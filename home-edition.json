@@ -7,51 +7,53 @@
     "13:17",
     "19:17"
   ],
-  "window_start": "2026-11-28T18:13:44.299Z",
-  "window_end": "2026-11-29T01:22:34.292Z",
-  "last_window_end": "2026-11-29T01:22:34.292Z",
-  "last_checked_at": "2026-11-29T01:29:03.190Z",
-  "last_published_at": "2026-11-29T01:29:03.190Z",
-  "home_content_changed_at": "2026-11-29T01:29:03.190Z",
+  "window_start": "2026-11-29T01:22:34.292Z",
+  "window_end": "2026-11-29T02:38:29.678Z",
+  "last_window_end": "2026-11-29T02:38:29.678Z",
+  "last_checked_at": "2026-11-29T02:41:23.553Z",
+  "last_published_at": "2026-11-29T02:41:23.553Z",
+  "home_content_changed_at": "2026-11-29T02:41:23.553Z",
   "consecutive_unchanged_editions": 0,
-  "consecutive_zero_candidate_editions": 0,
+  "consecutive_zero_candidate_editions": 1,
   "update_health": "DEGRADED",
   "update_health_reasons": [
+    "今回の新着掲載は0件です。前の日までに載せた記事は出さず、今日まだ載せていない記事だけを表示しています",
     "前の日と重ならない検証済み記事が3件未満です"
   ],
-  "edition_status": "NEW_STORIES",
-  "candidate_count": 1,
-  "distinct_candidate_count": 1,
+  "edition_status": "NO_NEW_STORIES",
+  "candidate_count": 0,
+  "distinct_candidate_count": 0,
   "duplicate_candidate_count": 0,
   "duplicate_groups": [],
-  "novel_candidate_count": 1,
+  "novel_candidate_count": 0,
   "cross_edition_duplicate_count": 0,
   "cross_edition_duplicate_groups": [],
   "selected_count": 2,
   "target_selected_count": 5,
   "minimum_selected_count": 3,
-  "new_selected_count": 1,
-  "continued_selected_count": 1,
+  "new_selected_count": 0,
+  "continued_selected_count": 2,
   "tool_evolution_selected_count": 1,
-  "carried_forward": false,
-  "partially_carried_forward": true,
+  "carried_forward": true,
+  "partially_carried_forward": false,
   "article_ids": [
-    "article_e3812e2b2813b203465b",
-    "article_a7882902eccb18e3079a"
-  ],
-  "new_article_ids": [
+    "article_a7882902eccb18e3079a",
     "article_e3812e2b2813b203465b"
   ],
+  "new_article_ids": [],
   "continued_article_ids": [
-    "article_a7882902eccb18e3079a"
+    "article_a7882902eccb18e3079a",
+    "article_e3812e2b2813b203465b"
   ],
   "continuation_sources": {
-    "article_a7882902eccb18e3079a": "previous_edition"
+    "article_a7882902eccb18e3079a": "previous_edition",
+    "article_e3812e2b2813b203465b": "previous_edition"
   },
   "daily_unique_rule": "前の日（日本時間）までにホームへ載せた記事と同じ出来事の記事は、二度とホームへ載せない",
   "edition_day_jst": "2026-11-29",
   "same_day_article_ids": [
-    "article_a7882902eccb18e3079a"
+    "article_a7882902eccb18e3079a",
+    "article_e3812e2b2813b203465b"
   ],
   "first_time_article_ids": [],
   "repeated_from_previous_day_ids": [],
@@ -3382,26 +3384,6 @@
     }
   ],
   "scores": {
-    "article_e3812e2b2813b203465b": {
-      "article_id": "article_e3812e2b2813b203465b",
-      "total": 79,
-      "breakdown": {
-        "importance": 45,
-        "topicality": 15,
-        "scope": 6,
-        "authority": 5,
-        "freshness": 8,
-        "tool_evolution": 0,
-        "economic_only": 0,
-        "penalty": 0
-      },
-      "reasons": [
-        "重要度A",
-        "主要AI企業・基盤",
-        "制度・安全への影響"
-      ],
-      "published_at": "2026-11-29T00:09:22.000Z"
-    },
     "article_a7882902eccb18e3079a": {
       "article_id": "article_a7882902eccb18e3079a",
       "total": 67,
@@ -3421,6 +3403,26 @@
         "AIツールの新機能・実践価値"
       ],
       "published_at": "2026-11-26T08:00:00.000Z"
+    },
+    "article_e3812e2b2813b203465b": {
+      "article_id": "article_e3812e2b2813b203465b",
+      "total": 71,
+      "breakdown": {
+        "importance": 45,
+        "topicality": 15,
+        "scope": 6,
+        "authority": 5,
+        "freshness": 0,
+        "tool_evolution": 0,
+        "economic_only": 0,
+        "penalty": 0
+      },
+      "reasons": [
+        "重要度A",
+        "主要AI企業・基盤",
+        "制度・安全への影響"
+      ],
+      "published_at": "2026-11-29T00:09:22.000Z"
     }
   },
   "recent_story_history": [
