@@ -76,7 +76,11 @@ for(const entry of archive.items){
   if(!fs.existsSync(path.join(root,"articles",entry.id,"index.html")))failures.push(`アーカイブの記事ページがありません: ${entry.id}`);
   if(!read("sitemap.xml").includes(`/articles/${entry.id}/`))failures.push(`アーカイブの記事がサイトマップにありません: ${entry.id}`);
 }
-const delayedArticle=data.find(item=>item.source_published_at&&item.fetched_at&&item.source_published_at.slice(0,10)!==item.fetched_at.slice(0,10)&&!item.source_updated_at);
+const delayedArticle=data.find(item=>!item.editorial_published_at&&item.source_published_at&&item.fetched_at&&item.source_published_at.slice(0,10)!==item.fetched_at.slice(0,10)&&!item.source_updated_at);
+for(const item of data.filter(it=>it.editorial_published_at)){
+  const html=read(`articles/${item.article_id}/index.html`),date=new Date(item.editorial_published_at).toISOString();
+  if(!html.includes(`"datePublished":"${date}"`)||!html.includes(`datetime="${date}"`))failures.push('編集部の掲載日時と検索用日時が不一致です');
+}
 if(delayedArticle){
   const page=read(`articles/${delayedArticle.article_id}/index.html`);
   const publishedDay=delayedArticle.source_published_at.slice(0,10);

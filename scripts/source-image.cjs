@@ -20,6 +20,7 @@ function videoThumbnail(item){
   return /^[A-Za-z0-9_-]{11}$/.test(id)?`https://i.ytimg.com/vi/${id}/hqdefault.jpg`:'';
 }
 function sourceImage(item,peers=[]){
+  if(item?.article_id==='article_live_translation_1161'&&item.source_url==='https://github.com/fmadore/Live-translation/releases/tag/v1.16.1')return 'https://reiki-ai-apps.github.io/AI-/assets/story-photos/live-translation-overlay-v1161.png';
   const video=videoThumbnail(item);
   if(video)return video;
   if(String(item?.content_type||'article')==='expert_video')return '';
@@ -51,6 +52,7 @@ function commonsImage(item,peers=[]){
 }
 function articleVisual(item,peers=[]){
   const actual=sourceImage(item,peers);
+  if(actual&&item?.article_id==='article_live_translation_1161')return {url:actual,kind:'source',label:'公式の字幕表示例 · Frédérick Madore（MIT）',alt:'スライドの下部に英語の発言を字幕で重ねた公式の表示例'};
   if(actual)return {url:actual,kind:String(item?.content_type||'')==='expert_video'?'video':'source',label:String(item?.content_type||'')==='expert_video'?'元動画のサムネイル':'情報元の記事画像'};
   const editorial=editorialImage(item);
   if(editorial)return {url:editorial,kind:'editorial',label:'AI制作のイメージ画像（実際の場面の写真ではありません）',alt:String(item.editorial_image_alt||item.title||'記事のイメージ画像')};

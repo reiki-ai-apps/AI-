@@ -59,8 +59,8 @@ const TOPICS=[
 function archiveEntry(item,id){
   return {
     id,title:clean(item.title,120),description:searchDescription(item,String(item.content_type||"")==="expert_video"),
-    published:isoDate(item.source_published_at||item.published_at||item.fetched_at),
-    lastmod:isoDate(item.source_updated_at||item.source_published_at||item.published_at),
+    published:isoDate(item.editorial_published_at||item.source_published_at||item.published_at||item.fetched_at),
+    lastmod:isoDate(item.editorial_published_at||item.source_updated_at||item.source_published_at||item.published_at),
     categories:(item.related_categories||[]).map(value=>clean(value,50)).slice(0,3),
     event_type:clean(item.event_type,30),tool_evolution:isToolEvolutionCandidate(item),content_type:clean(item.content_type,30),source_url:safeHttpUrl(item.source_url)
   };
@@ -89,8 +89,8 @@ function page(item,id,related=[],peers=[],topic=null){
   const appUrl=baseUrl;
   const title=clean(item.title,120)||"AI重要ニュース";
   const description=searchDescription(item,expertVideo);
-  const published=isoDate(item.source_published_at||item.published_at||item.fetched_at);
-  const updated=isoDate(item.source_updated_at||item.source_published_at||item.published_at);
+  const published=isoDate(item.editorial_published_at||item.source_published_at||item.published_at||item.fetched_at);
+  const updated=item.editorial_published_at?published:isoDate(item.source_updated_at||item.source_published_at||item.published_at);
   const image=sourceImage(item,peers)||editorialImage(item)||commonsImage(item,peers)?.url||'';
   const visual=articleVisual(item,peers);
   const articleLd={
@@ -142,7 +142,7 @@ function page(item,id,related=[],peers=[],topic=null){
 <article class="hero"><div class="meta"><span class="rank">${expertVideo?'AI学習動画':'重要度'+esc(String(item.importance||"B").toUpperCase())}</span>${expertVideo&&item.expert_name?`${esc(item.expert_name)}・${esc(item.expert_role||'AIの専門家')}｜`:''}${esc(item.source_name||"情報元確認済み")}・${esc(displayDate(item.source_published_at||item.published_at||item.fetched_at))}</div><h1>${esc(title)}</h1><p class="lead">${esc(description)}</p>
 ${visual?`<figure class="article-visual${visual.kind==='brand'?' is-brand':''}"><img class="article-image" src="${esc(visual.url)}" alt="${esc(visual.alt||visual.label)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.remove()"><figcaption>${esc(visual.label)}${visual.kind==='photo'?` · 写真: <a href="${esc(visual.creditUrl)}" target="_blank" rel="noopener noreferrer">${esc(visual.credit)}</a>${visual.licenseUrl?`（<a href="${esc(visual.licenseUrl)}" target="_blank" rel="noopener noreferrer">利用条件</a>）`:''} · 画面上でトリミング表示`:''}</figcaption></figure>`:''}
 <p class="byline">KIZASHI編集部｜${expertVideo?'発言者の見解と確認済み事実を分け、主張・理由・影響・未確定点を整理しています。':'公開情報を整理し、変化・仕事への影響・次の確認事項を明示しています。'}</p>
-<div class="actions"><a class="button" href="${appUrl}">${expertVideo?'動画の内容をやさしい要約で確認':'AI最新ニュースをやさしい要約で確認'}</a>${sourceUrl?`<a class="button secondary" href="${esc(sourceUrl)}" target="_blank" rel="noopener noreferrer">${expertVideo?'元の動画・講演を見る':'情報元の記事を確認'}</a>`:''}</div></article>
+${item.editorial_published_at?`<p class="byline">編集部掲載：<time datetime="${esc(published)}">${esc(displayDate(published))}</time>（上記は情報元の公開日）</p>`:''}<div class="actions"><a class="button" href="${appUrl}">${expertVideo?'動画の内容をやさしい要約で確認':'AI最新ニュースをやさしい要約で確認'}</a>${sourceUrl?`<a class="button secondary" href="${esc(sourceUrl)}" target="_blank" rel="noopener noreferrer">${expertVideo?'元の動画・講演を見る':'情報元の記事を確認'}</a>`:''}</div></article>
 ${paragraph(expertVideo?"動画のやさしい解説":"やさしい解説",item.detail||item.easy_summary)}${safeHttpUrl(item.context_source_url)?`\n<section><h2>解説の確認元</h2><p>${esc(item.context_source_note||'')}</p><a class="button secondary" href="${esc(safeHttpUrl(item.context_source_url))}" target="_blank" rel="noopener noreferrer">${esc(item.context_source_name||'補足資料を読む')}</a></section>`:''}
 ${paragraph(expertVideo?"この動画で学べること":"何が変わったか",item.change_summary||item.simple_explanation)}
 ${paragraph("仕事への影響",item.impact_summary)}

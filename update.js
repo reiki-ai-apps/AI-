@@ -68,6 +68,8 @@ const OFFICIAL_UPDATE_PAGES = {
 
 // 各ツール。feeds=検証済みフィード（公式RSS＋GoogleニュースRSS）、match=その記事が本当にそのツールの話か判定する正規表現
 const TOOLS = [
+  { name: "Live Translation & Subtitles", match: /live translation|subtitles|whisper|gemini/i, feeds: [
+    "https://github.com/fmadore/Live-translation/releases.atom" ] },
   { name: "ChatGPT / OpenAI", match: /chatgpt|openai/i, feeds: [
     "https://news.google.com/rss/search?q=OpenAI%20ChatGPT%20when:7d&hl=ja&gl=JP&ceid=JP:ja",
     "https://openai.com/news/rss.xml" ] },

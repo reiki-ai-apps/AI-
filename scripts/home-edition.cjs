@@ -101,7 +101,7 @@ function isToolEvolutionCandidate(item){
     /\b(?:chatgpt|claude|gemini|grok|copilot|cursor|windsurf|runway|midjourney|firefly|kling|veo|canva|suno|heygen|elevenlabs|notion|gamma|perplexity|deepseek|qwen|llama)\b/i.test(text)||
     /AIツール|動画生成|画像生成|音声生成|アプリ開発|デザイン編集|動画編集/.test(text);
   const release=type==="release"&&TOOL_STAGES.has(stage)&&
-    /公開|提供開始|一般提供|ベータ|追加|搭載|対応|新機能|新モデル|新版|更新|アップデート|バージョン|改善|release|launch|available|feature|version|update|upgrade/i.test(title);
+    /公開|提供開始|一般提供|ベータ|追加|搭載|対応|新機能|新モデル|新版|更新|アップデート|バージョン|変更点|改善|release|launch|available|feature|version|update|upgrade/i.test(title);
   const practical=["research","other"].includes(type)&&
     /使い方|活用法|活用術|使い分け|操作手順|実践|仕事で使|ワークフロー|how to|tutorial|workflow/i.test(title)&&
     /手順|具体例|比較|設定|入力|プロンプト|作成|編集|使い分け|workflow|step|example/i.test(String(item?.detail||item?.raw_excerpt||""));

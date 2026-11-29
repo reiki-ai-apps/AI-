@@ -2281,10 +2281,37 @@
   .reader-row h3{margin:4px 0 0;font-size:clamp(16px,2vw,20px);line-height:1.45;overflow-wrap:anywhere}
   .reader-label{font-size:12px;font-weight:700;color:var(--accent,#55d8e8)}
   .reader-list{margin:12px 0 20px}.reader-list>h2{font-size:16px;margin:0}
+  .reader-list h2 small{font-size:12px;font-weight:500;color:var(--muted)}
+  .reader-extra details{margin-top:12px}.reader-extra summary{cursor:pointer;padding:12px 16px;border:1px solid var(--border);border-radius:10px;font-weight:700}
+  .reader-extra summary:focus-visible{outline:2px solid currentColor}
   .has-daily-cover .daily-cover-note{display:none}
   .has-daily-cover .daily-cover-actions,.has-daily-cover .daily-cover-meta{padding-right:0}
   .has-daily-cover .daily-cover-image img[src$="canva-ai-choice.svg"]{object-fit:contain;background:#112638}
   @media(max-width:620px){.reader-row{gap:12px}.reader-row figure{width:82px}.reader-row img{height:64px}.has-daily-cover .daily-cover-meta{margin:8px 0}}
+  /* A誌面：主役を写真＋見出しに絞り、以下は紙面の目次として読む。 */
+  .radar-overview.mag-cover{display:block;position:relative;min-height:0;padding:0;border:0;border-radius:4px;clip-path:none;box-shadow:none;overflow:hidden}
+  .mag-cover::before,.mag-cover::after,.mag-cover .hud-hex-field,.mag-cover .radar-orb{display:none}
+  .mag-cover .overview-copy{max-width:none;transform:none;padding:0 0 18px}
+  .mag-cover .live-line{display:flex;gap:.65em;padding:12px 16px;margin:0;color:#a5fff1;letter-spacing:.06em}
+  .mag-cover .live-line:before{content:"KIZASHI /";font:900 15px/1 system-ui;letter-spacing:.04em;color:white}
+  .mag-cover .live-line,.mag-cover .daily-cover-actions .btn.btn-primary{border-radius:0!important;box-shadow:none!important;background:transparent!important;clip-path:none}
+  .mag-cover .daily-cover-image{width:100%;height:auto;aspect-ratio:2.35;margin:0;border:0;border-radius:0;box-shadow:none}
+  .mag-cover .daily-cover-image img{object-fit:cover}
+  .mag-cover .daily-cover-image:has(img[src*=live-translation]){aspect-ratio:16/9;background:#f3f0ea}
+  .mag-cover .daily-cover-image img[src*=live-translation]{object-fit:contain}
+  .radar-overview.mag-cover h2{margin:15px 16px 7px;font-size:clamp(25px,4vw,43px);line-height:1.22;max-width:32ch;letter-spacing:-.035em}
+  .mag-cover .overview-copy:has(.daily-cover-image):not(:has(img[src*=live-translation])) h2{position:relative;background:#091a2b;padding:10px 13px 0;margin-top:-10px;width:fit-content;max-width:calc(100% - 32px)}
+  .mag-cover .overview-copy>p,.mag-cover .daily-cover-meta,.mag-cover .daily-cover-actions{margin-left:16px;margin-right:16px}
+  .mag-cover .daily-cover-actions .btn{min-width:0;width:fit-content;background:none;border:0;border-bottom:2px solid #51e5ca;border-radius:0;box-shadow:none;padding:4px 0}
+  .home-feed .reader-list{--muted:#506375;--border:#c7cfd2;--accent:#006c6a;background:#faf8f2;color:#112438;padding:17px clamp(12px,3vw,24px);border-radius:4px;counter-reset:row 1}
+  .home-feed .reader-list h2{font-size:clamp(21px,4vw,28px);color:#112438}
+  .reader-list .reader-row{counter-increment:row;gap:10px}
+  .reader-list:not(.reader-extra) .reader-row::before{content:counter(row,decimal-leading-zero);font:700 13px/1 monospace;color:#11666b}
+  .reader-list .reader-row figure{width:clamp(68px,20vw,144px)}
+  .reader-list .reader-row h3,.reader-list .reader-row h3 a{color:#112438}
+  .reader-list .home-origin-badge{color:#155b52;background:#e4f3ed;border-color:#84bfb3}
+  .reader-list .home-origin-badge.is-continued{color:#364b69;background:#e7edf6;border-color:#aabbd0}
+  @media(max-width:620px){.mag-cover .daily-cover-image{aspect-ratio:1.85}.mag-cover .daily-cover-actions{display:flex}}
 </style>
 </head>
 <body>
@@ -3877,6 +3904,7 @@ function rankBadge(r){ return `<span class="rank ${r}" aria-label="重要度${r}
 function statusBadge(s){ return `<span class="status ${s}">${STATUS_LABELS[s]||s}</span>`; }
 function readProofBadge(u){ return isArticleRead(u)?`<span class="read-proof" aria-label="読了済み">${icon('check')}読了済み</span>`:''; }
 function homeOriginBadge(u){
+  if(u.home_display_date)return `<span class="home-origin-badge is-continued">${esc(u.home_display_date)}</span>`;
   if(Number(u?.home_top_rank)<=0)return '';
   // 2026-10-25 前の日の記事は載せない。同じ日の前の版の記事は「本日掲載」、まだ一度も載せていない少し前の記事は「初掲載」。
   const origin=String(u.home_top_origin||'');
@@ -3901,6 +3929,7 @@ function articleMedia(u){
   }catch{return '';}
 }
 function articleVisual(u){
+  if(u.article_id==='article_live_translation_1161'&&u.source_url==='https://github.com/fmadore/Live-translation/releases/tag/v1.16.1')return {url:'./assets/story-photos/live-translation-overlay-v1161.png',kind:'source',label:'公式の字幕表示例 · Frédérick Madore（MIT）',alt:'スライドに英語字幕を重ねた公式の表示例'};
   const actual=articleMedia(u);
   if(actual)return {url:actual,kind:isExpertVideo(u)?'video':'source',label:isExpertVideo(u)?'元動画のサムネイル':'情報元の記事画像'};
   const id=String(u.article_id||'');
@@ -4036,12 +4065,12 @@ function readerKind(u){
   const t=String(u.title||'');
   if(/使い方|活用法|使い分け|操作手順|入門|チュートリアル|how to/i.test(t))return '使い方';
   if(/新ツール|新アプリ|新モデル|初公開|新サービス/.test(t))return '新ツール';
-  if(/更新|新機能|機能|設定|対応|バージョン|アップデート|改善|強化/.test(t))return '機能アップデート';
+  if(/更新|新機能|機能|設定|対応|バージョン|アップデート|変更点|改善|強化/.test(t))return '機能アップデート';
   return 'ツールの進化';
 }
 function readerEdition(items){
   const urgent=items.find(u=>(u.rank==='S'||u.importance==='S')&&/大規模障害|全面停止|サービス停止中/.test(u.title)&&!/復旧|訓練|予測/.test(u.title));
-  const lead=urgent||items.find(readerKind);
+  const lead=urgent||items.find(u=>u.home_top_origin==='new'&&readerKind(u))||items.find(readerKind);
   return lead?[lead,...items.filter(u=>u!==lead)]:items;
 }
 // 表示用の話題。トップ記事の選定・順番には使わない。
@@ -4065,26 +4094,50 @@ function readerHeadlineRow(u){
   const thumb=media?`<figure><img src="${esc(media.url)}" alt="${esc(media.alt||media.label)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentElement.remove()"><figcaption>${media.kind==='photo'?`<a href="${esc(media.creditUrl)}" target="_blank" rel="noopener noreferrer">資料写真 · ${esc(media.credit)}</a>`:esc(media.label)}</figcaption></figure>`:'';
   return `<article class="reader-row">${thumb}<div>${topic?`<span class="reader-label">${esc(topic)}</span> `:''}${homeOriginBadge(u)} ${readProofBadge(u)}<h3><a href="${esc(publicArticleUrl(u))}" onclick="event.preventDefault();go('update-detail','${u.id}')">${esc(u.title)}</a></h3></div></article>`;
 }
+function homeReadingShelf(selected,all,now=Date.now()){
+  const keys=new Set(),main=[],others=[];
+  const day=t=>new Date(t+9*3600000).toISOString().slice(0,10);
+  function take(u){
+    const norm=s=>String(s||'').normalize('NFKC').toLowerCase().replace(/\s+/g,'');
+    const k=[['id',u.article_id||u.id],['url',u.source_url],['story',u.story_id],['title',norm(u.title)]];
+    const entity=norm(u.primary_entity),subject=norm(u.story_subject);
+    if(entity&&subject)k.push(['topic',entity+':'+subject]);
+    const common=/上場|IPO/i.test(u.title)?'IPO':/資金調達/.test(u.title)?'funding':'';
+    if(entity&&common)k.push(['event',entity+':'+common+':'+day(Date.parse(u.source_published_at)||now).slice(0,7)]);
+    const ids=k.filter(([,v])=>v).map(([p,v])=>p+':'+v);
+    if(!ids.length||ids.some(k=>keys.has(k)))return false;
+    ids.forEach(k=>keys.add(k));return true;
+  }
+  for(const u of selected)if(main.length<5&&take(u))main.push(u);
+  const published=all.filter(u=>u.in_public_feed&&!isExpertVideo(u)&&['published','date_only'].includes(u.source_date_status))
+    .map(u=>({u,t:Date.parse(u.source_published_at)})).filter(({t})=>t<=now&&t>=now-30*86400000)
+    .sort((a,b)=>b.t-a.t||String(a.u.article_id).localeCompare(String(b.u.article_id)));
+  const dated=({u,t})=>({...u,home_display_date:(day(t)===day(now)?'今日公開':day(t).slice(5).replace('-','/')+' 公開')});
+  // 同じ公開日の補充分では、新機能・使い方を優先。残りは公開日時順。
+  const fills=[...published].sort((a,b)=>day(b.t).localeCompare(day(a.t))||Number(/新機能|新モデル|設定を追加|使い方|活用法|アップデート/.test(b.u.title))-Number(/新機能|新モデル|設定を追加|使い方|活用法|アップデート/.test(a.u.title))||b.t-a.t);
+  for(const x of fills){if(main.length>=5)break;if(take(x.u))main.push(dated(x));}
+  for(const x of published){if(others.length>=20)break;if(take(x.u))others.push(dated(x));}
+  return {main,others};
+}
 function homeTopUpdates(){
   const selected=getUpdates().filter(item=>!isExpertVideo(item)&&Number(item.home_top_rank)>=1&&Number(item.home_top_rank)<=5)
     .sort((a,b)=>Number(a.home_top_rank)-Number(b.home_top_rank));
-  if(selected.length)return readerEdition(selected.slice(0,5));
-  // 旧キャッシュや初回同期の直前でもホームを空にせず、最大5件だけに抑える。
-  return readerEdition(getUpdates().filter(item=>!isExpertVideo(item)).sort((a,b)=>globalCoverScore(b)-globalCoverScore(a)||byPub(a,b)).slice(0,5));
+  return readerEdition(selected.slice(0,5));
 }
 function homeExpertVideos(items){
   const selected=[];const seenVideos=new Set();const seenExperts=new Set();const seenSubjects=new Set();
   const now=Date.now();
-  const fresh=(items||[]).filter(item=>isExpertVideo(item)&&(Number.isFinite(Date.parse(item.home_video_selected_at))||item.home_video_reserve===true)&&item.source_date_status==='published'&&
+  const recentArchive=item=>item.in_public_feed===true&&!!(item.expert_id||item.expert_name)&&/^https:\/\//.test(item.source_url||'')&&!!item.article_id;
+  const fresh=(items||[]).filter(item=>isExpertVideo(item)&&(Number.isFinite(Date.parse(item.home_video_selected_at))||item.home_video_reserve===true||recentArchive(item))&&item.source_date_status==='published'&&
     Date.parse(item.source_published_at)<=now&&Date.parse(item.source_published_at)>=now-10*86400000);
   const ranked=[...fresh].sort((a,b)=>Number(!!b.home_video_selected_at)-Number(!!a.home_video_selected_at)||
-    Number(a.home_video_origin==='reserve')-Number(b.home_video_origin==='reserve')||
+    Number(!!b.home_video_reserve)-Number(!!a.home_video_reserve)||
     (Date.parse(b.home_video_selected_at)||0)-(Date.parse(a.home_video_selected_at)||0)||byFeedOrder(a,b));
   for(const item of ranked){
     const videoKey=String(item.video_id||item.source_url||item.article_id||item.id||'');
     const people=[item.expert_id||item.expert_name||item.source_name,...(item.expert_ids||[])].filter(Boolean);
     if(!videoKey||seenVideos.has(videoKey)||people.some(id=>seenExperts.has(id))||(item.story_subject&&seenSubjects.has(item.story_subject)))continue;
-    selected.push(item.home_video_selected_at?item:{...item,home_video_origin:'reserve'});seenVideos.add(videoKey);people.forEach(id=>seenExperts.add(id));
+    selected.push(item.home_video_selected_at?item:{...item,home_video_origin:item.home_video_reserve?'reserve':'archive'});seenVideos.add(videoKey);people.forEach(id=>seenExperts.add(id));
     if(item.story_subject)seenSubjects.add(item.story_subject);
     if(selected.length>=2)break;
   }
@@ -4094,7 +4147,7 @@ function homeExpertVideos(items){
       const people=u=>[u.expert_id||u.expert_name||u.source_name,...(u.expert_ids||[])].filter(Boolean);
       const key=u=>String(u.video_id||u.source_url||u.article_id||u.id||'');
       if(key(a)&&key(b)&&key(a)!==key(b)&&!people(a).some(id=>people(b).includes(id))&&!(a.story_subject&&a.story_subject===b.story_subject))
-        return [a,b].map(u=>u.home_video_selected_at?u:{...u,home_video_origin:'reserve'});
+        return [a,b].map(u=>u.home_video_selected_at?u:{...u,home_video_origin:u.home_video_reserve?'reserve':'archive'});
     }
   }
   return selected;
@@ -4108,7 +4161,7 @@ function expertVideoCard(u){
     <div class="expert-video-card-top">${contentTypeBadge(u)}${readProofBadge(u)}<span class="expert-video-platform">${esc(u.platform||'動画・講演')}</span></div>
     ${thumbnail?`<div class="expert-video-thumb"><img src="${esc(thumbnail)}" alt="元動画のサムネイル" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentElement.remove()"></div>`:''}
     <div class="expert-video-person"><strong>${esc(u.expert_name||'専門家')}</strong><span>${esc(u.expert_role||'AIの専門家')}</span></div>
-    <p class="billing-help">${isNew?'本日の新着':u.home_video_origin==='reserve'?'初掲載':'前回の更新'} · 動画公開 ${esc(fmtDate(u.source_published_at))}</p>
+    <p class="billing-help">${isNew?'本日の新着':u.home_video_origin==='archive'?'最近の動画':u.home_video_origin==='reserve'?'初掲載':'前回の更新'} · 動画公開 ${esc(fmtDate(u.source_published_at))}</p>
     <h3>${esc(u.title)}</h3><div class="expert-video-summary">${esc(summary)}</div>
     <div class="expert-video-actions"><a class="btn btn-primary" href="${esc(publicArticleUrl(u))}" onclick="event.preventDefault();go('update-detail','${u.id}')">${icon('eye')}要点と背景</a>${u.source_url?`<button class="btn" onclick="openSourceArticle('${u.id}')">${icon('ext')}元動画を見る</button>`:''}</div>
   </article>`;
@@ -4117,7 +4170,7 @@ const TOP_STORY_REFRESH_MS=5*60000;
 let activeTopStoryId='';
 function refreshTopStoryIfNeeded(){
   if(document.visibilityState!=='visible'||route.name!=='home')return;
-  const nextId=String(homeTopUpdates()[0]?.id||'');
+  const nextId=String(homeReadingShelf(homeTopUpdates(),getUpdates()).main[0]?.id||'');
   if(nextId!==activeTopStoryId)render();
 }
 document.addEventListener('visibilitychange',refreshTopStoryIfNeeded);
@@ -4129,26 +4182,25 @@ function renderHome(v){
   const expertVideos=homeExpertVideos(allUpdates);
   const tryLater=allUpdates.filter(u=>u.status==='try_later').length;
   // ホームは各更新回で選ばれたトップ5専用。既読・テーマ設定で選定を変えない。
-  const list=homeTopUpdates();
-  const newCount=list.filter(item=>!['continued','same_day','first_time'].includes(item.home_top_origin)).length;
-  const continuedCount=Math.max(0,list.length-newCount);
+  const {main:list,others}=homeReadingShelf(homeTopUpdates(),articleUpdates);
+  const newCount=list.filter(item=>!item.home_display_date&&item.home_top_origin==='new').length;
   const sameDayCount=list.filter(item=>item.home_top_origin==='same_day').length;
   const firstTimeCount=list.filter(item=>item.home_top_origin==='first_time').length;
 
   document.getElementById('topActions').innerHTML =
     `<button class="btn btn-sm" onclick="openAllUpdates()">${icon('category')}分類から記事を探す</button>`;
 
-  const selectedAt=list[0]?.home_selected_at||list[0]?.fetched_at||'';
+  const selectedAt=list.find(u=>u.home_selected_at)?.home_selected_at||'';
   const latest=selectedAt?fmtDateTime(selectedAt):'確認中';
   // 1位を大型表示にし、残り4件と合わせてホーム全体を最大5件にする。
-  const cover=list[0]||selectLatestCover(articleUpdates);
+  const cover=list[0];
   activeTopStoryId=String(cover?.id||'');
   const canvaChoice=cover?.article_id==='article_ac7e91a40aaf8c6b2c88';
-  const coverTitle=canvaChoice?'Canvaの生成AIをオフにできるように':cover?.title;
+  const coverTitle=cover?.cover_headline||(canvaChoice?'Canvaの生成AIをオフにできるように':cover?.title);
   const coverSummary=canvaChoice?'AIを使わずにデザインしたい人向けの設定です。':cover?homeTeaser(cover.manual_summary||cover.simple_explanation||cover.ai_summary||cover.raw_excerpt,84):'';
   const coverTool=cover?toolById(cover.tool_id):null;
   const coverVisual=cover?articleVisual(cover):null;
-  const coverEditionNote=['continued','same_day','first_time'].includes(cover?.home_top_origin)
+  const coverEditionNote=cover?.home_display_date?'最近の公開記事からピックアップ':['continued','same_day','first_time'].includes(cover?.home_top_origin)
     ?'前の日までに載せていない記事から選定'
     :`今回の新着${newCount?` ${newCount}件`:''}を話題性・重要性で審査`;
   const coverCopy=cover?`
@@ -4177,7 +4229,7 @@ function renderHome(v){
     <p class="billing-help" data-update-health role="status" hidden></p>
     <div class="quick-stats">
       <span class="signal-count">注目ニュース ${list.length}件・新着 ${newCount}件${sameDayCount?`・本日掲載 ${sameDayCount}件`:''}${firstTimeCount?`・初掲載 ${firstTimeCount}件`:''}・更新確認 ${latest}</span>
-      ${newCount===0?'<p class="muted">今回の更新で新しい記事はありません。今日まだ載せていない記事だけを表示しています（前の日の記事は出しません）。</p>':''}
+      ${newCount===0?'<p class="muted">今回の見出しに新着はありません。最近の記事には公開日を表示しています。</p>':''}
       <button class="mini-chip" onclick="openUpdatesFiltered({type:'article'})">公開記事 ${articleUpdates.length}</button>
       ${expertVideos.length?`<button class="mini-chip" onclick="openUpdatesFiltered({type:'expert_video'})">AI学習動画 ${allUpdates.filter(isExpertVideo).length}</button>`:''}
       ${tryLater?`<button class="mini-chip" onclick="go('try-list')">後で見る ${tryLater}</button>`:''}
@@ -4189,8 +4241,8 @@ function renderHome(v){
   const todayVideoDay=new Date(Date.now()+9*3600000).toISOString().slice(0,10);
   const currentVideoCount=expertVideos.filter(u=>!['continued','reserve'].includes(u.home_video_origin)&&Number.isFinite(Date.parse(u.home_video_selected_at))&&new Date(Date.parse(u.home_video_selected_at)+9*3600000).toISOString().slice(0,10)===todayVideoDay).length;
   const videoRefreshNote=currentVideoCount>=2?'本日の新着2件を更新済み':currentVideoCount===1?
-    '本日の新着1件を掲載中。2件目は新しい動画がそろい次第、追加します（前の日の動画は載せません）。':expertVideos.length?
-    '前回の更新の動画です。今日の新しい動画を確認中です。':
+    (expertVideos.length===2?'本日の新着1件と、最近の動画1件です。':'本日の新着1件です。もう1件を確認中です。'):expertVideos.length?
+    '公開10日以内の動画です。各動画の公開日をご確認ください。':
     '今日の新しい動画を確認中です。前の日までの動画は分類ページから見られます。';
   const expertVideoHtml=`<section class="expert-video-section" aria-labelledby="expertVideoTitle">
     <div class="expert-video-head"><div><span class="expert-video-kicker">LEARN AI</span><h2 id="expertVideoTitle">AIを学ぶ動画</h2></div><p>短い時間で、AIの使い方や進化を学べる動画を紹介します。</p></div>
@@ -4202,7 +4254,7 @@ function renderHome(v){
   // それ以外の人には、今までどおりニュース・動画の後に出す。
   const todayOneTop=!!kizashiArrival;
   const todayOneHtml=todayOneTop?'':todayOneSection;
-  let html = `<section class="radar-overview ${cover?'has-daily-cover':''}" aria-label="${cover?'今回の重要ニュース':'AIシグナル概要'}">
+  let html = `<section class="radar-overview ${cover?'has-daily-cover mag-cover':''}" aria-label="${cover?'今回の重要ニュース':'AIシグナル概要'}">
     <div class="hud-hex-field" aria-hidden="true"><span class="hud-hex h1"></span><span class="hud-hex h2"></span><span class="hud-hex h3"></span><span class="hud-hex h4"></span><span class="hud-hex h5"></span></div>
     <div class="overview-copy">${coverCopy}</div>
     <div class="radar-orb" aria-label="注目ニュース${list.length}件、新着${newCount}件"><strong>${list.length}</strong><small>TOP STORIES</small></div>
@@ -4217,9 +4269,16 @@ function renderHome(v){
   }
 
   const feedList=cover?list.filter(item=>item.id!==cover.id).slice(0,4):list.slice(0,5);
-  if(feedList.length)html+='<section class="reader-list" aria-label="ほかの注目ニュース"><h2>ほかの注目ニュース</h2>';
+  if(feedList.length)html+=`<section class="reader-list" aria-label="今日の見出し"><h2>今日の目次 <small>トップを含む${list.length}件</small></h2>`;
   feedList.forEach(u=>{html+=readerHeadlineRow(u);});
   if(feedList.length)html+='</section>';
+  if(others.length){
+    const visible=others.slice(0,5),more=others.slice(5);
+    const heading=visible.every(u=>u.home_display_date==='今日公開')?'今日のニュース':'今日・最近のニュース';
+    html+=`<section class="reader-list reader-extra"><h2>${heading}</h2>${visible.map(readerHeadlineRow).join('')}`;
+    if(more.length)html+=`<details><summary>もっとニュースを見る（${more.length}件）</summary>${more.map(readerHeadlineRow).join('')}</details>`;
+    html+='</section>';
+  }
   html+=expertVideoHtml+homeSecondaryHtml+todayOneHtml+`</div>`;
 
   v.innerHTML=html;
@@ -5217,6 +5276,7 @@ function importedTimelineFields(it){
   const sequence=Number(it?.story_sequence);
   return {
     article_id:String(it?.article_id||''),
+    cover_headline:String(it?.cover_headline||'').slice(0,90),
     story_id:String(it?.story_id||''),
     story_sequence:Number.isFinite(sequence)&&sequence>=1?Math.floor(sequence):1,
     relation_type:String(it?.relation_type||'new'),
@@ -5246,6 +5306,8 @@ function patchTimelineFields(target,it){
 }
 function importedContextSourceFields(it){
   return {
+    in_public_feed:true,
+    story_subject:String(it.story_subject||''),
     home_video_selected_at:String(it.home_video_selected_at||''),
     home_video_origin:it.home_video_origin==='continued'?'continued':it.home_video_origin==='new'?'new':'',
     home_video_reserve:it.home_video_reserve===true,
@@ -5341,11 +5403,13 @@ async function performDataSync(renderChanges,allowPrune){
   try{
     setAutoStatus(true);
     const items=await fetchPublishedItems();
+    const publishedIds=new Set(items.filter(isCompletePublishedArticle).map(it=>it.article_id).filter(Boolean));
     setAutoStatus(false);
     let added=0,patched=0;
     // 前回版のトップ指定を先に外し、今回のdata.jsonに含まれる最大5件だけを付け直す。
     // 端末に長く残った記事が古いトップとして復活することを防ぐ。
     DB.load().updates.forEach(update=>{
+      if(update.in_public_feed&&!publishedIds.has(update.article_id)){update.in_public_feed=false;patched++;}
       // The server is authoritative for the daily video too, including when
       // yesterday's item was removed from today's public dataset.
       if(update.home_video_selected_at){update.home_video_selected_at='';patched++;}

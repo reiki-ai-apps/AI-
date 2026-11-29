@@ -41,14 +41,28 @@ const row=vm.runInNewContext(html.slice(html.indexOf('function readerHeadlineRow
   {articleVisual:()=>null,readerTopic:topic,esc:String,homeOriginBadge:()=>'本日掲載',readProofBadge:()=>'既読',publicArticleUrl:()=>'/detail'});
 assert.doesNotMatch(row({id:'test',title:'一般の話題'}),/reader-label|AIニュース/);
 assert.match(row({id:'test',title:'一般の話題'}),/本日掲載 既読/);
+const shelf=vm.runInNewContext(html.slice(html.indexOf('function homeReadingShelf('),html.indexOf('function homeTopUpdates('))+';homeReadingShelf',
+  {isExpertVideo:u=>u.content_type==='expert_video'});
+const now=Date.parse('2026-11-21T01:00:00Z');
+const pool=Array.from({length:32},(_,i)=>({article_id:'article_'+i,title:'記事'+i,in_public_feed:true,source_date_status:'published',source_published_at:new Date(now-i*3600000).toISOString()}));
+const picked={...pool[3],home_top_rank:1,home_top_origin:'new'};
+const shelfResult=shelf([picked],[...pool,{...pool[0],article_id:'dup'}, {...pool[1],in_public_feed:false,title:'private'}],now);
+assert.equal(shelfResult.main[0],picked);
+assert.equal(shelfResult.main.length,5);assert.equal(shelfResult.others.length,20);
+const combined=[...shelfResult.main,...shelfResult.others];
+assert.equal(new Set(combined.map(u=>u.title)).size,25);
+assert.ok(combined.slice(1).every(u=>u.home_display_date));
+assert.equal(combined.find(u=>u.article_id==='article_11').home_display_date,'11/20 公開');
+assert.equal(shelf([],pool,now).main.length,5);
+assert.equal(shelf([],[{...pool[1],content_type:'expert_video'},{...pool[0],in_public_feed:false}],now).main.length,0);
 
 for(const marker of [
   "const selected=getUpdates().filter(item=>!isExpertVideo(item)&&Number(item.home_top_rank)>=1",
-  "const list=homeTopUpdates();",
+  "const {main:list,others}=homeReadingShelf(homeTopUpdates(),articleUpdates);",
   "今回の新着${newCount?` ${newCount}件`:''}を話題性・重要性で審査",
   "前の日までに載せていない記事から選定",
   "const feedList=cover?list.filter(item=>item.id!==cover.id).slice(0,4):list.slice(0,5)",
-  "const nextId=String(homeTopUpdates()[0]?.id||'')"
+  "const nextId=String(homeReadingShelf(homeTopUpdates(),getUpdates()).main[0]?.id||'')"
 ]){
   if(!html.includes(marker))throw new Error(`global top-five contract missing: ${marker}`);
 }

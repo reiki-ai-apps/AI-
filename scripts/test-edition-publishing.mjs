@@ -234,9 +234,9 @@ const buildArticlesIndex=workflow.indexOf("node scripts/build-public-articles.mj
 assert.ok(validationIndex>=0&&finalizeIndex>validationIndex&&buildArticlesIndex>finalizeIndex,"記事検証後にトップ選定を作り直してから公開ページを生成する");
 
 const html=fs.readFileSync("index.html","utf8");
-assert.ok(html.includes('newCount===0?')&&html.includes('今回の更新で新しい記事はありません。今日まだ載せていない記事だけを表示しています（前の日の記事は出しません）。'),"新着0件を読者へ明示する");
+assert.ok(html.includes('newCount===0?')&&html.includes('今回の見出しに新着はありません。最近の記事には公開日を表示しています。'),"過去記事による補充を新着と呼ばない");
 assert.match(html,/function homeTopUpdates\(\)/,"ホーム専用の選定を使う");
-assert.match(html,/const list=homeTopUpdates\(\)/,"ホームは選定済みトップ記事だけを描画する");
+assert.match(html,/homeReadingShelf\(homeTopUpdates\(\),articleUpdates\)/,"選定済みトップ記事を先頭にし、残りを公開済み記事から補う");
 assert.match(html,/function homeOriginBadge\(u\)/,"ホーム記事を新着と継続掲載に分けて表示する");
 assert.match(html,/注目ニュース \$\{list\.length\}件・新着 \$\{newCount\}件/,"合計件数と本当の新着件数を分けて表示する");
 const renderHomeSource=html.slice(html.indexOf("function renderHome(v)"),html.indexOf("function byPub(a,b)"));

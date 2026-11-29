@@ -7,41 +7,40 @@
     "13:17",
     "19:17"
   ],
-  "window_start": "2026-11-29T02:38:29.678Z",
-  "window_end": "2026-11-29T10:59:36.387Z",
-  "last_window_end": "2026-11-29T10:59:36.387Z",
-  "last_checked_at": "2026-11-29T11:01:23.267Z",
-  "last_published_at": "2026-11-29T02:41:23.553Z",
-  "home_content_changed_at": "2026-11-29T02:41:23.553Z",
-  "consecutive_unchanged_editions": 1,
-  "consecutive_zero_candidate_editions": 2,
-  "update_health": "DEGRADED",
-  "update_health_reasons": [
-    "今回の新着掲載は0件です。前の日までに載せた記事は出さず、今日まだ載せていない記事だけを表示しています",
-    "新着候補0件が2回以上続いています",
-    "前の日と重ならない検証済み記事が3件未満です"
-  ],
-  "edition_status": "NO_NEW_STORIES",
-  "candidate_count": 0,
-  "distinct_candidate_count": 0,
+  "window_start": "2026-11-29T10:59:36.387Z",
+  "window_end": "2026-11-29T12:55:14.032Z",
+  "last_window_end": "2026-11-29T12:55:14.032Z",
+  "last_checked_at": "2026-11-29T12:55:14.032Z",
+  "last_published_at": "2026-11-29T12:55:14.032Z",
+  "home_content_changed_at": "2026-11-29T12:55:14.032Z",
+  "consecutive_unchanged_editions": 0,
+  "consecutive_zero_candidate_editions": 0,
+  "update_health": "HEALTHY",
+  "update_health_reasons": [],
+  "edition_status": "NEW_STORIES",
+  "candidate_count": 1,
+  "distinct_candidate_count": 1,
   "duplicate_candidate_count": 0,
   "duplicate_groups": [],
-  "novel_candidate_count": 0,
+  "novel_candidate_count": 1,
   "cross_edition_duplicate_count": 0,
   "cross_edition_duplicate_groups": [],
-  "selected_count": 2,
+  "selected_count": 3,
   "target_selected_count": 5,
   "minimum_selected_count": 3,
-  "new_selected_count": 0,
+  "new_selected_count": 1,
   "continued_selected_count": 2,
-  "tool_evolution_selected_count": 1,
-  "carried_forward": true,
-  "partially_carried_forward": false,
+  "tool_evolution_selected_count": 2,
+  "carried_forward": false,
+  "partially_carried_forward": true,
   "article_ids": [
-    "article_a7882902eccb18e3079a",
-    "article_e3812e2b2813b203465b"
+    "article_live_translation_1161",
+    "article_e3812e2b2813b203465b",
+    "article_a7882902eccb18e3079a"
   ],
-  "new_article_ids": [],
+  "new_article_ids": [
+    "article_live_translation_1161"
+  ],
   "continued_article_ids": [
     "article_a7882902eccb18e3079a",
     "article_e3812e2b2813b203465b"
@@ -58,7 +57,7 @@
   ],
   "first_time_article_ids": [],
   "repeated_from_previous_day_ids": [],
-  "blocked_previous_day_count": 41,
+  "blocked_previous_day_count": 40,
   "home_shown_days": {
     "article_730c1e906529abdc4a62": "2026-10-24",
     "article_4363ed6a8a73c54c0dca": "2026-10-24",
@@ -420,7 +419,8 @@
     "article_032697fcf45965df60df": "2026-11-28",
     "article_f0826cb6152bbcd836c1": "2026-11-28",
     "article_a7882902eccb18e3079a": "2026-11-29",
-    "article_e3812e2b2813b203465b": "2026-11-29"
+    "article_e3812e2b2813b203465b": "2026-11-29",
+    "article_live_translation_1161": "2026-11-29"
   },
   "home_shown_story_log": [
     {
@@ -3382,17 +3382,38 @@
       "selected_at": "2026-11-29T01:29:03.190Z",
       "edition_window_end": "2026-11-29T01:22:34.292Z",
       "shown_day": "2026-11-29"
+    },
+    {
+      "article_id": "article_live_translation_1161",
+      "story_id": "story_live_translation_1161",
+      "title": "Geminiの会議字幕、言い直しもそのまま表示。Live Translation 1.16.1の変更点",
+      "primary_entity": "Live Translation & Subtitles",
+      "story_subject": "Gemini字幕の逐語表示",
+      "event_type": "release",
+      "event_stage": "launched",
+      "event_scope": "",
+      "story_entities": [
+        "Live Translation & Subtitles",
+        "Gemini"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "",
+      "previous_article_id": "",
+      "selected_at": "2026-11-29T12:55:14.032Z",
+      "edition_window_end": "2026-11-29T12:55:14.032Z",
+      "shown_day": "2026-11-29"
     }
   ],
   "scores": {
-    "article_a7882902eccb18e3079a": {
-      "article_id": "article_a7882902eccb18e3079a",
-      "total": 67,
+    "article_live_translation_1161": {
+      "article_id": "article_live_translation_1161",
+      "total": 77,
       "breakdown": {
         "importance": 25,
-        "topicality": 10,
+        "topicality": 15,
         "scope": 3,
-        "authority": 5,
+        "authority": 10,
         "freshness": 0,
         "tool_evolution": 24,
         "economic_only": 0,
@@ -3400,10 +3421,12 @@
       },
       "reasons": [
         "重要度B",
+        "主要AI企業・基盤",
         "大きな製品・市場変化",
+        "公式一次情報",
         "AIツールの新機能・実践価値"
       ],
-      "published_at": "2026-11-26T08:00:00.000Z"
+      "published_at": "2026-11-24T14:08:00.000Z"
     },
     "article_e3812e2b2813b203465b": {
       "article_id": "article_e3812e2b2813b203465b",
@@ -3424,6 +3447,26 @@
         "制度・安全への影響"
       ],
       "published_at": "2026-11-29T00:09:22.000Z"
+    },
+    "article_a7882902eccb18e3079a": {
+      "article_id": "article_a7882902eccb18e3079a",
+      "total": 67,
+      "breakdown": {
+        "importance": 25,
+        "topicality": 10,
+        "scope": 3,
+        "authority": 5,
+        "freshness": 0,
+        "tool_evolution": 24,
+        "economic_only": 0,
+        "penalty": 0
+      },
+      "reasons": [
+        "重要度B",
+        "大きな製品・市場変化",
+        "AIツールの新機能・実践価値"
+      ],
+      "published_at": "2026-11-26T08:00:00.000Z"
     }
   },
   "recent_story_history": [
@@ -3872,6 +3915,26 @@
       "previous_article_id": "",
       "selected_at": "2026-11-29T01:29:03.190Z",
       "edition_window_end": "2026-11-29T01:22:34.292Z"
+    },
+    {
+      "article_id": "article_live_translation_1161",
+      "story_id": "story_live_translation_1161",
+      "title": "Geminiの会議字幕、言い直しもそのまま表示。Live Translation 1.16.1の変更点",
+      "primary_entity": "Live Translation & Subtitles",
+      "story_subject": "Gemini字幕の逐語表示",
+      "event_type": "release",
+      "event_stage": "launched",
+      "event_scope": "",
+      "story_entities": [
+        "Live Translation & Subtitles",
+        "Gemini"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "",
+      "previous_article_id": "",
+      "selected_at": "2026-11-29T12:55:14.032Z",
+      "edition_window_end": "2026-11-29T12:55:14.032Z"
     }
   ]
 }
