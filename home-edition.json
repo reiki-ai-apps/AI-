@@ -7,12 +7,12 @@
     "13:17",
     "19:17"
   ],
-  "window_start": "2026-11-28T13:00:37.328Z",
-  "window_end": "2026-11-28T18:13:44.299Z",
-  "last_window_end": "2026-11-28T18:13:44.299Z",
-  "last_checked_at": "2026-11-28T18:18:01.025Z",
-  "last_published_at": "2026-11-28T18:18:01.025Z",
-  "home_content_changed_at": "2026-11-28T18:18:01.025Z",
+  "window_start": "2026-11-28T18:13:44.299Z",
+  "window_end": "2026-11-29T01:22:34.292Z",
+  "last_window_end": "2026-11-29T01:22:34.292Z",
+  "last_checked_at": "2026-11-29T01:29:03.190Z",
+  "last_published_at": "2026-11-29T01:29:03.190Z",
+  "home_content_changed_at": "2026-11-29T01:29:03.190Z",
   "consecutive_unchanged_editions": 0,
   "consecutive_zero_candidate_editions": 0,
   "update_health": "DEGRADED",
@@ -27,28 +27,35 @@
   "novel_candidate_count": 1,
   "cross_edition_duplicate_count": 0,
   "cross_edition_duplicate_groups": [],
-  "selected_count": 1,
+  "selected_count": 2,
   "target_selected_count": 5,
   "minimum_selected_count": 3,
   "new_selected_count": 1,
-  "continued_selected_count": 0,
+  "continued_selected_count": 1,
   "tool_evolution_selected_count": 1,
   "carried_forward": false,
-  "partially_carried_forward": false,
+  "partially_carried_forward": true,
   "article_ids": [
+    "article_e3812e2b2813b203465b",
     "article_a7882902eccb18e3079a"
   ],
   "new_article_ids": [
+    "article_e3812e2b2813b203465b"
+  ],
+  "continued_article_ids": [
     "article_a7882902eccb18e3079a"
   ],
-  "continued_article_ids": [],
-  "continuation_sources": {},
+  "continuation_sources": {
+    "article_a7882902eccb18e3079a": "previous_edition"
+  },
   "daily_unique_rule": "前の日（日本時間）までにホームへ載せた記事と同じ出来事の記事は、二度とホームへ載せない",
   "edition_day_jst": "2026-11-29",
-  "same_day_article_ids": [],
+  "same_day_article_ids": [
+    "article_a7882902eccb18e3079a"
+  ],
   "first_time_article_ids": [],
   "repeated_from_previous_day_ids": [],
-  "blocked_previous_day_count": 42,
+  "blocked_previous_day_count": 41,
   "home_shown_days": {
     "article_730c1e906529abdc4a62": "2026-10-24",
     "article_4363ed6a8a73c54c0dca": "2026-10-24",
@@ -409,7 +416,8 @@
     "article_6563380af75c44d15402": "2026-11-28",
     "article_032697fcf45965df60df": "2026-11-28",
     "article_f0826cb6152bbcd836c1": "2026-11-28",
-    "article_a7882902eccb18e3079a": "2026-11-29"
+    "article_a7882902eccb18e3079a": "2026-11-29",
+    "article_e3812e2b2813b203465b": "2026-11-29"
   },
   "home_shown_story_log": [
     {
@@ -3348,9 +3356,52 @@
       "selected_at": "2026-11-28T18:18:01.025Z",
       "edition_window_end": "2026-11-28T18:13:44.299Z",
       "shown_day": "2026-11-29"
+    },
+    {
+      "article_id": "article_e3812e2b2813b203465b",
+      "story_id": "story_59206730b4706e35b6",
+      "title": "OpenAI、AI端末の営業秘密と部品調達を巡りAppleへ反訴",
+      "primary_entity": "OpenAI",
+      "story_subject": "AI端末の営業秘密・部品調達を巡るApple訴訟への反訴",
+      "event_type": "other",
+      "event_stage": "announced",
+      "event_scope": "AI端末開発・部品調達",
+      "story_entities": [
+        "OpenAI",
+        "Apple",
+        "openai",
+        "apple"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-11-29T01:29:03.190Z",
+      "edition_window_end": "2026-11-29T01:22:34.292Z",
+      "shown_day": "2026-11-29"
     }
   ],
   "scores": {
+    "article_e3812e2b2813b203465b": {
+      "article_id": "article_e3812e2b2813b203465b",
+      "total": 79,
+      "breakdown": {
+        "importance": 45,
+        "topicality": 15,
+        "scope": 6,
+        "authority": 5,
+        "freshness": 8,
+        "tool_evolution": 0,
+        "economic_only": 0,
+        "penalty": 0
+      },
+      "reasons": [
+        "重要度A",
+        "主要AI企業・基盤",
+        "制度・安全への影響"
+      ],
+      "published_at": "2026-11-29T00:09:22.000Z"
+    },
     "article_a7882902eccb18e3079a": {
       "article_id": "article_a7882902eccb18e3079a",
       "total": 67,
@@ -3373,82 +3424,6 @@
     }
   },
   "recent_story_history": [
-    {
-      "article_id": "article_074d96c650d264b1006f",
-      "story_id": "story_62e3e8b4a6d4247542",
-      "title": "Chariot、インド政府のAI計画で自国製基盤モデルを発表",
-      "primary_entity": "Chariot",
-      "story_subject": "IndiaAI Missionにおける自国製基盤モデル",
-      "event_type": "policy",
-      "event_stage": "announced",
-      "event_scope": "インド国内",
-      "story_entities": [
-        "Chariot",
-        "IndiaAI Mission",
-        "chariot",
-        "indiaaimission",
-        "indiaai"
-      ],
-      "fact_slots": [],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-11-25T20:00:22.645Z",
-      "edition_window_end": "2026-11-25T19:56:11.968Z"
-    },
-    {
-      "article_id": "article_2860433d052dde5aacd1",
-      "story_id": "story_69fa6a8f8822a7bb48",
-      "title": "Midjourney、アニメ風画像生成AI「Niji V8」を発表",
-      "primary_entity": "Midjourney",
-      "story_subject": "Niji V8",
-      "event_type": "release",
-      "event_stage": "announced",
-      "event_scope": "Midjourneyサービス全体",
-      "story_entities": [
-        "Midjourney",
-        "Niji V8",
-        "midjourney",
-        "nijiv8",
-        "niji"
-      ],
-      "fact_slots": [
-        {
-          "type": "version",
-          "scope": "Niji",
-          "value": "V8",
-          "normalized_value": "v8"
-        }
-      ],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-11-25T20:00:22.645Z",
-      "edition_window_end": "2026-11-25T19:56:11.968Z"
-    },
-    {
-      "article_id": "article_3f8c3845f2a51b11081c",
-      "story_id": "story_1ebf2d97dc16d54d3b",
-      "title": "「Kling AI」の快手、2026年7〜9月期は最終赤字に転落",
-      "primary_entity": "快手(Kuaishou)",
-      "story_subject": "Kling AI・快手決算",
-      "event_type": "other",
-      "event_stage": "completed",
-      "event_scope": "中国",
-      "story_entities": [
-        "Kling AI",
-        "Kuaishou",
-        "klingai",
-        "kuaishou",
-        "kling"
-      ],
-      "fact_slots": [],
-      "relation_type": "new",
-      "dedupe_decision": "uncertain",
-      "previous_article_id": "",
-      "selected_at": "2026-11-25T20:00:22.645Z",
-      "edition_window_end": "2026-11-25T19:56:11.968Z"
-    },
     {
       "article_id": "article_5bebc23d204d9e0b4d5d_rev_083ec6c4dd9f",
       "story_id": "story_ea45135b57310f414f",
@@ -3969,6 +3944,28 @@
       "previous_article_id": "",
       "selected_at": "2026-11-28T18:18:01.025Z",
       "edition_window_end": "2026-11-28T18:13:44.299Z"
+    },
+    {
+      "article_id": "article_e3812e2b2813b203465b",
+      "story_id": "story_59206730b4706e35b6",
+      "title": "OpenAI、AI端末の営業秘密と部品調達を巡りAppleへ反訴",
+      "primary_entity": "OpenAI",
+      "story_subject": "AI端末の営業秘密・部品調達を巡るApple訴訟への反訴",
+      "event_type": "other",
+      "event_stage": "announced",
+      "event_scope": "AI端末開発・部品調達",
+      "story_entities": [
+        "OpenAI",
+        "Apple",
+        "openai",
+        "apple"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-11-29T01:29:03.190Z",
+      "edition_window_end": "2026-11-29T01:22:34.292Z"
     }
   ]
 }
