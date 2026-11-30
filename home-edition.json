@@ -7,50 +7,57 @@
     "13:17",
     "19:17"
   ],
-  "window_start": "2026-11-30T01:59:36.781Z",
-  "window_end": "2026-11-30T15:29:17.197Z",
-  "last_window_end": "2026-11-30T15:29:17.197Z",
-  "last_checked_at": "2026-11-30T15:34:03.296Z",
-  "last_published_at": "2026-11-30T15:34:03.296Z",
-  "home_content_changed_at": "2026-11-30T15:34:03.296Z",
+  "window_start": "2026-11-30T15:29:17.197Z",
+  "window_end": "2026-11-30T23:23:13.350Z",
+  "last_window_end": "2026-11-30T23:23:13.350Z",
+  "last_checked_at": "2026-11-30T23:27:57.298Z",
+  "last_published_at": "2026-11-30T23:27:57.298Z",
+  "home_content_changed_at": "2026-11-30T23:27:57.298Z",
   "consecutive_unchanged_editions": 0,
   "consecutive_zero_candidate_editions": 0,
-  "update_health": "DEGRADED",
-  "update_health_reasons": [
-    "前の日と重ならない検証済み記事が3件未満です"
-  ],
+  "update_health": "HEALTHY",
+  "update_health_reasons": [],
   "edition_status": "NEW_STORIES",
-  "candidate_count": 2,
-  "distinct_candidate_count": 2,
+  "candidate_count": 1,
+  "distinct_candidate_count": 1,
   "duplicate_candidate_count": 0,
   "duplicate_groups": [],
-  "novel_candidate_count": 2,
+  "novel_candidate_count": 1,
   "cross_edition_duplicate_count": 0,
   "cross_edition_duplicate_groups": [],
-  "selected_count": 2,
+  "selected_count": 3,
   "target_selected_count": 5,
   "minimum_selected_count": 3,
-  "new_selected_count": 2,
-  "continued_selected_count": 0,
+  "new_selected_count": 1,
+  "continued_selected_count": 2,
   "tool_evolution_selected_count": 0,
   "carried_forward": false,
-  "partially_carried_forward": false,
+  "partially_carried_forward": true,
   "article_ids": [
+    "article_4e1a77644698870f9dfa",
     "article_a5387df8b47092a85e7b",
     "article_d0e8815e691466a47179"
   ],
   "new_article_ids": [
+    "article_4e1a77644698870f9dfa"
+  ],
+  "continued_article_ids": [
     "article_a5387df8b47092a85e7b",
     "article_d0e8815e691466a47179"
   ],
-  "continued_article_ids": [],
-  "continuation_sources": {},
+  "continuation_sources": {
+    "article_a5387df8b47092a85e7b": "previous_edition",
+    "article_d0e8815e691466a47179": "previous_edition"
+  },
   "daily_unique_rule": "前の日（日本時間）までにホームへ載せた記事と同じ出来事の記事は、二度とホームへ載せない",
   "edition_day_jst": "2026-12-01",
-  "same_day_article_ids": [],
+  "same_day_article_ids": [
+    "article_a5387df8b47092a85e7b",
+    "article_d0e8815e691466a47179"
+  ],
   "first_time_article_ids": [],
   "repeated_from_previous_day_ids": [],
-  "blocked_previous_day_count": 41,
+  "blocked_previous_day_count": 40,
   "home_shown_days": {
     "article_730c1e906529abdc4a62": "2026-10-24",
     "article_4363ed6a8a73c54c0dca": "2026-10-24",
@@ -413,7 +420,8 @@
     "article_cf63aef2cf7f98d4d3ac": "2026-11-30",
     "article_767be2b9cbac9ba729f4": "2026-11-30",
     "article_a5387df8b47092a85e7b": "2026-12-01",
-    "article_d0e8815e691466a47179": "2026-12-01"
+    "article_d0e8815e691466a47179": "2026-12-01",
+    "article_4e1a77644698870f9dfa": "2026-12-01"
   },
   "home_shown_story_log": [
     {
@@ -3163,18 +3171,59 @@
       "selected_at": "2026-11-30T15:34:03.296Z",
       "edition_window_end": "2026-11-30T15:29:17.197Z",
       "shown_day": "2026-12-01"
+    },
+    {
+      "article_id": "article_4e1a77644698870f9dfa",
+      "story_id": "story_83bd6a0290fc745678",
+      "title": "ByteDanceの「豆包」、手首装着型AI端末『豆小宝』を発表 カメラが引き出し・回転可能",
+      "primary_entity": "ByteDance",
+      "story_subject": "AI端末『豆小宝』の発表",
+      "event_type": "release",
+      "event_stage": "announced",
+      "event_scope": "中国",
+      "story_entities": [
+        "ByteDance",
+        "豆小宝",
+        "bytedance"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-11-30T23:27:57.298Z",
+      "edition_window_end": "2026-11-30T23:23:13.350Z",
+      "shown_day": "2026-12-01"
     }
   ],
   "scores": {
+    "article_4e1a77644698870f9dfa": {
+      "article_id": "article_4e1a77644698870f9dfa",
+      "total": 56,
+      "breakdown": {
+        "importance": 25,
+        "topicality": 10,
+        "scope": 6,
+        "authority": 5,
+        "freshness": 10,
+        "tool_evolution": 0,
+        "economic_only": 0,
+        "penalty": 0
+      },
+      "reasons": [
+        "重要度B",
+        "大きな製品・市場変化"
+      ],
+      "published_at": "2026-11-30T23:02:00.000Z"
+    },
     "article_a5387df8b47092a85e7b": {
       "article_id": "article_a5387df8b47092a85e7b",
-      "total": 65,
+      "total": 56,
       "breakdown": {
         "importance": 25,
         "topicality": 20,
         "scope": 6,
         "authority": 5,
-        "freshness": 9,
+        "freshness": 0,
         "tool_evolution": 0,
         "economic_only": 0,
         "penalty": 0
@@ -3188,13 +3237,13 @@
     },
     "article_d0e8815e691466a47179": {
       "article_id": "article_d0e8815e691466a47179",
-      "total": 54,
+      "total": 46,
       "breakdown": {
         "importance": 25,
         "topicality": 10,
         "scope": 6,
         "authority": 5,
-        "freshness": 8,
+        "freshness": 0,
         "tool_evolution": 0,
         "economic_only": 0,
         "penalty": 0
@@ -3207,61 +3256,6 @@
     }
   },
   "recent_story_history": [
-    {
-      "article_id": "article_15c0c643c61a201744fe",
-      "story_id": "story_df78d478c5dbbe38fe",
-      "title": "高市首相、AI企業との意見交換会でフィジカルAI推進の意向を改めて表明",
-      "primary_entity": "高市内閣(日本政府)",
-      "story_subject": "フィジカルAI推進方針",
-      "event_type": "policy",
-      "event_stage": "announced",
-      "event_scope": "日本",
-      "story_entities": [
-        "高市早苗",
-        "フィジカルAI",
-        "フィジカルai"
-      ],
-      "fact_slots": [],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-11-27T19:32:09.371Z",
-      "edition_window_end": "2026-11-27T19:27:59.322Z"
-    },
-    {
-      "article_id": "article_79a9203c075609946dc7",
-      "story_id": "story_30a2f0460deafad9b8",
-      "title": "ThinkingAI、AIとSaaSのデータ管理に関する2026年調査レポートを公開",
-      "primary_entity": "ThinkingAI",
-      "story_subject": "2026年AIとSaaSのデータ管理レポート",
-      "event_type": "research",
-      "event_stage": "completed",
-      "event_scope": "日本(企業向け調査)",
-      "story_entities": [
-        "ThinkingAI",
-        "thinkingai",
-        "saas"
-      ],
-      "fact_slots": [
-        {
-          "type": "other",
-          "scope": "社内情報漏えいを懸念する割合",
-          "value": "46.4%",
-          "normalized_value": "46.4%"
-        },
-        {
-          "type": "other",
-          "scope": "学習への利用を防ぐ仕組みがある割合",
-          "value": "19.9%",
-          "normalized_value": "19.9%"
-        }
-      ],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-11-27T19:32:09.371Z",
-      "edition_window_end": "2026-11-27T19:27:59.322Z"
-    },
     {
       "article_id": "article_6563380af75c44d15402",
       "story_id": "story_0213b6f62b8241533d",
@@ -3606,6 +3600,27 @@
       "previous_article_id": "",
       "selected_at": "2026-11-30T15:34:03.296Z",
       "edition_window_end": "2026-11-30T15:29:17.197Z"
+    },
+    {
+      "article_id": "article_4e1a77644698870f9dfa",
+      "story_id": "story_83bd6a0290fc745678",
+      "title": "ByteDanceの「豆包」、手首装着型AI端末『豆小宝』を発表 カメラが引き出し・回転可能",
+      "primary_entity": "ByteDance",
+      "story_subject": "AI端末『豆小宝』の発表",
+      "event_type": "release",
+      "event_stage": "announced",
+      "event_scope": "中国",
+      "story_entities": [
+        "ByteDance",
+        "豆小宝",
+        "bytedance"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-11-30T23:27:57.298Z",
+      "edition_window_end": "2026-11-30T23:23:13.350Z"
     }
   ]
 }
