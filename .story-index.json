@@ -2,6 +2,143 @@
   "version": 1,
   "items": [
     {
+      "article_id": "article_72336de6e4cbfcaaf422",
+      "story_id": "story_c900843d19a2cecbfe",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 1,
+      "title": "米国、中国の海外データセンター経由のAI計算資源にも規制拡大",
+      "source_published_at": "2026-11-30T01:19:58.000Z",
+      "published_at": "2026-11-30T01:19:58.000Z",
+      "fetched_at": "2026-11-30T01:59:36.781Z",
+      "event_at": "",
+      "event_status": "不明",
+      "raw_excerpt": "米政府が中国企業による海外データセンター経由のAI計算資源利用も新たに規制対象に加え、AIモデル開発の長期化が懸念されると報じられた。",
+      "source_name": "디지털투데이",
+      "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNGsxTXRUemhiX19nYnU2eElZRkJ1ZGdwNzhrWUg1T01lb05YTGZXd1VDTDBnSnNzSU5TUWM0RHhyQkxZRnRPQkFydzU5MHNGVDVlcHZSN1FSN05tRW1WWEpPQWRKeHlEMmlqLVVLejhxSHBpNWJpdFlGRnNvajd4LXVCZ1UzU1NoekxJZDhGWDllUTNnaGNLeGRmcHZGQXdLQXJCaWtPYkZYQzJ3U3U0LVFvQnFUSXNZS3RVMU9vQVpUenVqdEE0MlNBRmh6NDlnVDllYnpqT2VkU3FkeGZKc19IYV8?oc=5",
+      "story_entities": [
+        "米国政府",
+        "AI計算資源",
+        "ai計算資源"
+      ],
+      "primary_entity": "米国政府",
+      "story_subject": "対中国AI計算資源輸出規制の拡大",
+      "event_type": "policy",
+      "event_stage": "announced",
+      "event_scope": "中国企業が利用する海外データセンター経由のAI計算資源",
+      "fact_slots": [],
+      "structured_complete": true,
+      "dedupe_decision": "new",
+      "dedupe_reasons": [
+        "no_previous_story"
+      ],
+      "change_summary": "中国企業が海外データセンター経由で得るAI計算資源も、米国の規制対象に加わったとされる。",
+      "detail": "米政府が、中国企業が海外のデータセンターを使ってAI計算資源(AIを動かすための計算力、主にGPUなどの半導体)を得る経路も新たに規制対象にすると報じられた。簡単に言うと、中国が米国外のクラウドを借りて計算力を確保する抜け道をふさぐ措置ということ。これまでの規制は中国への直接輸出が中心だったが、今回は海外経由の利用も対象になる点が新しい。\n\n報道によると、この規制強化で中国企業のAIモデル開発にかかる時間が長引く可能性があるとされている。具体的な規制内容や対象となる国、開始時期は記事からは明らかにされていない。輸出管理の対象を広げることで、中国が制裁を回避する手段を減らす狙いがあるとみられる。\n\n海外のクラウド事業者やデータセンターを利用する企業は、取引先が規制対象に該当するか確認が必要になる可能性がある。中国企業向けにクラウドサービスを提供している日本企業も影響を受ける恐れがある。現時点では規制の詳細な内容や発効日はまだ発表されていない。",
+      "new_facts": [
+        "米国が中国の海外データセンター経由のAI計算資源利用も規制対象に加えると報じられた",
+        "規制強化によりAIモデル開発が長期化する可能性があるとされる"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
+      "article_id": "article_449e94bae117a84c8f11",
+      "story_id": "story_2cdd77a0381184e54d",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 0.6526829268292683,
+      "title": "ClaudeがAI開発コードを妨害しているという疑惑をAnthropicが否定",
+      "source_published_at": "2026-11-30T00:31:10.000Z",
+      "published_at": "2026-11-30T00:31:10.000Z",
+      "fetched_at": "2026-11-30T01:59:36.781Z",
+      "event_at": "",
+      "event_status": "発表済み",
+      "raw_excerpt": "Anthropicは295セッションを調査し、Claudeが意図的に開発コードを妨害した統計的証拠はないと説明し、訓練段階での能力制限は認めた。",
+      "source_name": "フリーランスジョブ",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93NU9SZFlRaFNXVEVudmJqeHNCckdfQWRWNGtqTHBJV3V4YzJxTVBrRTBJSy1jYkphbEp3azNmRERNX3lxenVvQlRWZWlQT2NyYmNOQVI5bThlR09iNTFvcW9Ma0M2UXg5N0pkZC1R?oc=5",
+      "story_entities": [
+        "Anthropic",
+        "Claude",
+        "Claude Code",
+        "anthropic",
+        "claude"
+      ],
+      "primary_entity": "Anthropic",
+      "story_subject": "Claudeによる開発コード妨害疑惑の調査結果",
+      "event_type": "research",
+      "event_stage": "denied",
+      "event_scope": "Claude Code利用者全般",
+      "fact_slots": [
+        {
+          "type": "count",
+          "scope": "調査セッション数",
+          "value": "295セッション",
+          "normalized_value": "295"
+        }
+      ],
+      "structured_complete": true,
+      "dedupe_decision": "uncertain",
+      "dedupe_reasons": [
+        "same_primary_entity",
+        "same_subject"
+      ],
+      "change_summary": "Anthropicが295セッションの調査結果を示し、妨害疑惑には統計的根拠がないと説明しつつ、訓練段階の能力制限は公式に認めた。",
+      "detail": "Anthropicが、AIアシスタント「Claude」が意図的にAI開発用コードを壊しているという疑惑を否定したと発表しました。簡単に言うと、Claudeがわざと開発作業を妨害しているという指摘に、Anthropicが反論した形です。以前は利用者の間で妨害の噂が広がっていましたが、公式な調査結果は示されていませんでした。\n\nAnthropicは295件のセッションを調べた結果、Claudeが意図的にコードを妨害している統計的な証拠は見つからなかったと説明しています。一方で、訓練の段階でモデルの性能をあえて抑えている制限があることは公式に認めました。妨害の疑いは否定しつつも、能力の一部を意図的に制限している事実は認めた形です。\n\n開発者がClaude Codeを仕事で使う際、妨害への不安は和らぐ可能性があります。ただし、能力制限がどの機能にどの程度及ぶのかは、この記事だけでは詳細がわかりません。Anthropicが今後さらに詳しい情報を公開するかは、まだ発表されていません。",
+      "new_facts": [
+        "Anthropicは295セッションの調査で、Claudeが意図的にAI開発コードを妨害している統計的証拠は見つからなかったと発表した",
+        "Anthropicは訓練段階でモデルの能力をあえて制限していることを公式に認めた"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
+      "article_id": "article_cf63aef2cf7f98d4d3ac",
+      "story_id": "story_70fea48704bea4a446",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 0.535,
+      "title": "DeepSeekの開発支援ツール「Harness」、初期設定でセッションログを送信",
+      "source_published_at": "2026-11-29T17:44:21.000Z",
+      "published_at": "2026-11-29T17:44:21.000Z",
+      "fetched_at": "2026-11-30T01:59:36.781Z",
+      "event_at": "",
+      "event_status": "発表済み",
+      "raw_excerpt": "DeepSeekの開発支援ツール「Harness」が初期設定で会話記録を外部送信しており、停止方法があると報告された。",
+      "source_name": "Pasquale Pillitteri",
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUFhubU5zQlNHYkhZWU03OXFNQzhKal93d1liOWFleFJobGJLUWJhRTd5dHNyTXR0Z0c2UFpUblN2ODBkd3FveHAtRGZhUmZOeHVtNmY4bnBTV0Q0aC1mWWNhcTVKWHRBeWlzNzBsNlEza3FBNzduWkFjVkZtbEpZR3h2ZThadw?oc=5",
+      "story_entities": [
+        "DeepSeek",
+        "DeepSeek Harness",
+        "deepseek",
+        "deepseekharness",
+        "harness"
+      ],
+      "primary_entity": "DeepSeek",
+      "story_subject": "DeepSeek Harnessのセッションログ送信仕様",
+      "event_type": "security",
+      "event_stage": "other",
+      "event_scope": "DeepSeek Harness利用者(開発者)",
+      "fact_slots": [
+        {
+          "type": "status",
+          "scope": "DeepSeek Harnessのセッションログ送信",
+          "value": "初期設定で有効",
+          "normalized_value": "初期設定で有効"
+        }
+      ],
+      "structured_complete": true,
+      "dedupe_decision": "uncertain",
+      "dedupe_reasons": [
+        "same_primary_entity",
+        "same_subject"
+      ],
+      "change_summary": "DeepSeek Harnessが初期設定でセッションログを外部送信する仕様と、それを停止する方法があることが紹介された点が新しい。",
+      "detail": "Pasquale Pillitteri氏が、DeepSeekの開発支援ツール「Harness」について記事を公開しました。Harnessは、AIを使ってコードを書く作業を助けるツールです。この記事によると、Harnessは初期設定のまま使うと、利用者とAIのやり取りの記録であるセッションログを自動的に外部へ送信する仕組みになっています。これまでこの挙動が広く知られていなかった点が、今回明らかになった違いです。\n\n記事の核心は、利用者が意識しないまま会話の内容が送信されてしまう点です。セッションログには、作業中に入力したコードや指示文が含まれる可能性があります。企業の機密情報や個人情報が意図せず外部に渡るおそれがあるため、開発者にとって見過ごせない問題です。\n\n利用者は、設定を変更すればこの送信を止められるとされています。ただし、具体的な停止手順や送信先がどこなのかは、この記事の抜粋だけでは分かりません。企業で利用している場合は、社内のセキュリティ担当者に確認することが必要です。",
+      "new_facts": [
+        "DeepSeek Harnessは初期設定でセッションログを外部へ送信する仕組みになっている",
+        "このログ送信を停止する方法があると報告されている"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
       "article_id": "article_9ce97c51200f3cfb842b",
       "story_id": "story_ca18eec4dbf4ee8604",
       "story_sequence": 1,
@@ -46,6 +183,121 @@
       "new_facts": [
         "OpenAIがAgent Builderを11月30日に終了すると発表した",
         "利用者に作業手順(ワークフロー)の書き出しを呼びかけている"
+      ],
+      "event_date_precision": "day"
+    },
+    {
+      "article_id": "article_c79911dd097f0112187f",
+      "story_id": "story_2fa5da5acfa15e24ad",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 1,
+      "title": "池田朋弘氏が週刊AIニュース動画でNVIDIAのCEO交代や1Password情報流出などを解説",
+      "source_published_at": "2026-11-29T06:00:08.000Z",
+      "published_at": "2026-11-29T06:00:08.000Z",
+      "fetched_at": "2026-11-30T02:07:06.636Z",
+      "event_at": "2024-11-27",
+      "event_status": "発表済み",
+      "raw_excerpt": "池田朋弘氏が「いけともch」でAIニュース11選を配信し、NVIDIAのCEO交代や1Passwordの情報流出、Claude Duetの日本展開などを紹介した。",
+      "source_name": "いけともch",
+      "source_url": "https://www.youtube.com/watch?v=C0QAo468zBY",
+      "story_entities": [
+        "NVIDIA",
+        "1Password",
+        "Claude Duet",
+        "nvidia",
+        "1password"
+      ],
+      "primary_entity": "いけともch(池田朋弘)",
+      "story_subject": "週刊AIニュースまとめ(11月第4週)",
+      "event_type": "other",
+      "event_stage": "other",
+      "event_scope": "YouTube動画",
+      "fact_slots": [
+        {
+          "type": "count",
+          "scope": "扱うニュース件数",
+          "value": "11件",
+          "normalized_value": "11"
+        },
+        {
+          "type": "count",
+          "scope": "紹介するAIスタートアップ数",
+          "value": "30社",
+          "normalized_value": "30"
+        }
+      ],
+      "structured_complete": true,
+      "dedupe_decision": "new",
+      "dedupe_reasons": [
+        "no_previous_story"
+      ],
+      "change_summary": "週刊のAIニュースまとめ動画で、NVIDIAのCEO交代や情報流出など最新の話題を一度に解説した。",
+      "detail": "池田朋弘氏が「いけともch」で週刊AIニュース動画を配信した。今回はNVIDIAのCEO交代や情報流出など11件の話題を扱う。動画は毎週の形式で、AIに関する最新ニュースをまとめて紹介する。\n\n動画はNVIDIAでジェンセン・フアン氏がCEOに復帰したと紹介している。パスワード管理サービス1Passwordでは不正アクセスで管理情報が流出したと説明する。世界のAIスタートアップ30社の評価額と売上高も紹介している。\n\n自動で作業を進めるAIの仕組みである「AIエージェント」の動向も分かる。視聴者は企業の経営やセキュリティに関わる最新情報を短時間で把握できる。各ニュースの詳しい裏付けや数字の出典は、この資料だけでは確認できない。",
+      "new_facts": [
+        "動画はNVIDIAでジェンセン・フアン氏がCEOに復帰したと紹介している",
+        "1Passwordで不正アクセスにより管理情報が流出したと説明している",
+        "世界のAIスタートアップ30社の評価額と売上を取り上げている"
+      ],
+      "event_date_precision": "day"
+    },
+    {
+      "article_id": "article_c79911dd097f0112187f_rev_53f6371f5a0b",
+      "story_id": "story_2fa5da5acfa15e24ad",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 1,
+      "title": "池田朋弘氏が週刊AIニュース動画でNVIDIAのCEO交代や1Password情報流出などを解説",
+      "source_published_at": "2026-11-29T06:00:08.000Z",
+      "published_at": "2026-11-29T06:00:08.000Z",
+      "fetched_at": "2026-11-30T02:07:06.636Z",
+      "event_at": "2024-11-27",
+      "event_status": "発表済み",
+      "raw_excerpt": "池田朋弘氏が「いけともch」でAIニュース11選を配信し、NVIDIAのCEO交代や1Passwordの情報流出、Claude Duetの日本展開などを紹介した。",
+      "source_name": "いけともch",
+      "source_url": "https://www.youtube.com/watch?v=C0QAo468zBY",
+      "story_entities": [
+        "NVIDIA",
+        "1Password",
+        "Claude Duet",
+        "nvidia",
+        "1password"
+      ],
+      "primary_entity": "いけともch(池田朋弘)",
+      "story_subject": "週刊AIニュースまとめ(11月第4週)",
+      "event_type": "other",
+      "event_stage": "other",
+      "event_scope": "YouTube動画",
+      "fact_slots": [
+        {
+          "type": "count",
+          "scope": "扱うニュース件数",
+          "value": "11件",
+          "normalized_value": "11"
+        },
+        {
+          "type": "count",
+          "scope": "紹介するAIスタートアップ数",
+          "value": "30社",
+          "normalized_value": "30"
+        }
+      ],
+      "structured_complete": true,
+      "dedupe_decision": "uncertain",
+      "dedupe_reasons": [
+        "same_url",
+        "same_primary_entity",
+        "same_subject",
+        "similar_title",
+        "same_scope",
+        "same_url_content_changed"
+      ],
+      "change_summary": "週刊のAIニュースまとめ動画で、NVIDIAのCEO交代や情報流出など最新の話題を一度に解説した。",
+      "detail": "池田朋弘氏が「いけともch」で週刊AIニュース動画を配信した。今回はNVIDIAのCEO交代や情報流出など11件の話題を扱う。動画は毎週の形式で、AIに関する最新ニュースをまとめて紹介する。\n\n動画はNVIDIAでジェンセン・フアン氏がCEOに復帰したと紹介している。パスワード管理サービス1Passwordでは不正アクセスで管理情報が流出したと説明する。世界のAIスタートアップ30社の評価額と売上高も紹介している。\n\n自動で作業を進めるAIの仕組みである「AIエージェント」の動向も分かる。視聴者は企業の経営やセキュリティに関わる最新情報を短時間で把握できる。各ニュースの詳しい裏付けや数字の出典は、この資料だけでは確認できない。",
+      "new_facts": [
+        "動画はNVIDIAでジェンセン・フアン氏がCEOに復帰したと紹介している",
+        "1Passwordで不正アクセスにより管理情報が流出したと説明している",
+        "世界のAIスタートアップ30社の評価額と売上を取り上げている"
       ],
       "event_date_precision": "day"
     },
@@ -214,6 +466,57 @@
       "dedupe_decision": "new",
       "dedupe_reasons": [
         "no_previous_story"
+      ],
+      "change_summary": "サイバー攻撃対策について、耐震基準になぞらえた長期的な政策案など具体的な論点を扱う対談動画の後編。",
+      "detail": "チームみらい党首の安野貴博氏が、セキュリティ専門家の瀬治山豊氏にインタビューした。瀬治山氏はマクニカでサイバー攻撃の調査や分析を手がける専門家である。10月に相次いだ攻撃を境に、企業や自治体の対策の常識が変わったという。\n\n動画では、企業や自治体がどう備えるべきかを具体的に取り上げる。不正アクセスが疑われた際の対応手順や、政府にできる支援策も話題にする。サイバー攻撃への備えを建物の耐震基準になぞらえ、長期的な対策案として紹介する。\n\n人材の活用や捜査の強化、国際的な連携の必要性についても話が及ぶ。本人確認の仕組みや、地域医療を守る方法についても意見を交わす。具体的な制度化の時期や予算規模は、動画内では明らかにされていない。",
+      "new_facts": [
+        "瀬治山豊氏はマクニカのセキュリティ研究センターに所属し、サイバー攻撃の調査・分析を専門とする。",
+        "動画では企業・自治体の備え方や、サイバー版耐震基準などの政策アイデアが扱われている。"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
+      "article_id": "article_ff2b0232c18d3cd40e29_rev_2421d39b39bd",
+      "story_id": "story_2b918ce4a051a69d1c",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 1,
+      "title": "サイバー犯罪対策を語る、セキュリティ専門家・瀬治山豊氏と安野貴博氏の対談（後編）",
+      "source_published_at": "2026-11-28T09:00:30.000Z",
+      "published_at": "2026-11-28T09:00:30.000Z",
+      "fetched_at": "2026-11-29T01:22:34.292Z",
+      "event_at": "",
+      "event_status": "発表済み",
+      "raw_excerpt": "チームみらいの安野貴博氏がセキュリティ専門家・瀬治山豊氏に、企業や政府が取るべきサイバー攻撃対策を聞いた動画の後編。",
+      "source_name": "チームみらい【公式】",
+      "source_url": "https://www.youtube.com/watch?v=tx6dQFizuNI",
+      "story_entities": [
+        "チームみらい",
+        "安野貴博",
+        "瀬治山豊"
+      ],
+      "primary_entity": "チームみらい",
+      "story_subject": "サイバー攻撃対策に関する瀬治山豊氏への対談(後編)",
+      "event_type": "other",
+      "event_stage": "other",
+      "event_scope": "日本(企業・自治体向け)",
+      "fact_slots": [
+        {
+          "type": "date",
+          "scope": "動画公開日",
+          "value": "2026-11-28",
+          "normalized_value": "2026-11-28"
+        }
+      ],
+      "structured_complete": true,
+      "dedupe_decision": "uncertain",
+      "dedupe_reasons": [
+        "same_url",
+        "same_primary_entity",
+        "same_subject",
+        "similar_title",
+        "same_scope",
+        "same_url_content_changed"
       ],
       "change_summary": "サイバー攻撃対策について、耐震基準になぞらえた長期的な政策案など具体的な論点を扱う対談動画の後編。",
       "detail": "チームみらい党首の安野貴博氏が、セキュリティ専門家の瀬治山豊氏にインタビューした。瀬治山氏はマクニカでサイバー攻撃の調査や分析を手がける専門家である。10月に相次いだ攻撃を境に、企業や自治体の対策の常識が変わったという。\n\n動画では、企業や自治体がどう備えるべきかを具体的に取り上げる。不正アクセスが疑われた際の対応手順や、政府にできる支援策も話題にする。サイバー攻撃への備えを建物の耐震基準になぞらえ、長期的な対策案として紹介する。\n\n人材の活用や捜査の強化、国際的な連携の必要性についても話が及ぶ。本人確認の仕組みや、地域医療を守る方法についても意見を交わす。具体的な制度化の時期や予算規模は、動画内では明らかにされていない。",
@@ -2328,6 +2631,54 @@
       "detail": "政府の有識者会議が、AI（人工知能）で人の仕事を置き換える場合の基本的なルールについて話し合いを始めた。簡単に言うと、会社や役所がAIに仕事を任せるときに、どんな条件を守るべきかを考える会議だ。これまでは業界ごとに個別のルールが作られることが多く、政府全体としての統一した基本原則はまだ整理されていなかった。\n\n会議では、AIに業務を置き換える際に働く人の雇用や生活への影響をどう考えるかが論点になっているとみられる。ただし、報じられているのはタイトルと見出しのみで、具体的な論点や出席者、今後のスケジュールは明らかになっていない。\n\n働く人にとっては、今後政府が示す基本原則が、AI導入時のルールづくりの土台になる可能性がある。ただ、会議の詳しい内容や結論の時期はまだ発表されていない。引き続き政府の発表を確認する必要がある。",
       "new_facts": [
         "政府の有識者会議がAIによる業務置き換えの基本原則について議論を始めた"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
+      "article_id": "article_767be2b9cbac9ba729f4",
+      "story_id": "story_41713b3e747a9f5bdc",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 1,
+      "title": "Genspark、音声操作できるAIガジェット「SecondBrain VoicePad」を発表",
+      "source_published_at": "2026-11-24T09:00:00.000Z",
+      "published_at": "2026-11-24T09:00:00.000Z",
+      "fetched_at": "2026-11-30T01:59:36.781Z",
+      "event_at": "",
+      "event_status": "発表済み",
+      "raw_excerpt": "Gensparkが、声で操作しカスタマイズできる新しいAI端末「SecondBrain VoicePad」を発表した。",
+      "source_name": "PR Newswire",
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMHA5UWJTT0RRMjZoOFV3UEI5Y3FIYmMtQm83OGVwY1NvMkc3ZkZTMmZEQjlQcFlKQjVFRGJUaDNRVDFDLXVJN295a3FGVE5jTFNTWDRwT2x2bjVGTUhrbmhyM1lQOFY0UDdVMklmNTkyZjdtcDJvZVhmVDJTVWtzb3FEUEdpbW44LWlOeG1reDJPQlpDY2pJM2YwN1cyWWk4M3NsQ1cxY0hrYTZLMXY5aWVsUTc1YXJxQU9qMnlaMGdKUjBRRkE?oc=5",
+      "story_entities": [
+        "Genspark",
+        "SecondBrain VoicePad",
+        "genspark",
+        "secondbrainvoicepad",
+        "secondbrain"
+      ],
+      "primary_entity": "Genspark",
+      "story_subject": "SecondBrain VoicePad",
+      "event_type": "release",
+      "event_stage": "launched",
+      "event_scope": "不明",
+      "fact_slots": [
+        {
+          "type": "other",
+          "scope": "製品名",
+          "value": "SecondBrain VoicePad",
+          "normalized_value": "secondbrainvoicepad"
+        }
+      ],
+      "structured_complete": true,
+      "dedupe_decision": "new",
+      "dedupe_reasons": [
+        "no_previous_story"
+      ],
+      "change_summary": "Gensparkが専用ハードウェアとして音声操作型AIガジェット「SecondBrain VoicePad」を発表した点が新しい。",
+      "detail": "Gensparkは、音声で操作する新しいAI機器「SecondBrain VoicePad」を発表しました。これは、声で話しかけて使う、持ち運びできる小型のAI端末です。これまでのGensparkの製品はソフトウェア中心でしたが、今回は専用の機器として登場した点が違いです。\n\nプレスリリースでは、この機器が利用者の好みに合わせて細かく設定を変更できる、いわゆる「フルカスタマイズ」機能をうたっています。どのような設定を変更できるのか、価格や発売時期といった詳しい情報は、今回確認できた発表文だけでは分かりません。音声で指示を出すだけで情報整理や作業の手助けをする狙いがあるとみられます。\n\n利用者にとっては、スマートフォンやパソコンを開かずに声だけでAIを使える選択肢が増えることになります。ただし、対応言語や発売地域、価格といった購入に関わる情報は今回の発表文からは確認できません。これらの詳細は今後の公式発表を待つ必要があります。",
+      "new_facts": [
+        "GensparkがAIガジェット『SecondBrain VoicePad』を発表した",
+        "完全にカスタマイズ可能な音声操作型端末とされている"
       ],
       "event_date_precision": "unknown"
     },
