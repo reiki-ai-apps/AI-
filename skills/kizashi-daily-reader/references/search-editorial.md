@@ -21,7 +21,7 @@
 
 ## 画像と検索用ページの公開ゲート
 
-- 実際の画面や使用許諾のある公式写真を優先し、出所・利用条件・クレジットを記録する。記事固有の制作画像が必要なら指定のMidjourneyを使う。許可済み連携または本人による生成がない場合はプロンプトを用意し、自動操作・無断の別サービス利用はしない。「AI制作イメージ」と実画面を区別する。画像に実際にはない効能をaltで補わない。
+- 画像の採否は[見出し画像の編集基準](../SKILL.md#見出し画像は何が変わったかを一場面で伝える)に従う。出所・利用条件・クレジットを確認し、記事専用の説明画像は承認済みのCodex画像生成も使える。Midjourneyの自動操作や追加の有料API利用を前提にしない。
 - 個別記事をJavaScriptなしで開き、HTTP 200、本文、固有title・H1・description、自己参照canonical、ホームからの通常のhref、月別一覧、sitemapの同じURLを照合する。画像は実在するimg src、内容を説明するalt、OG画像を検査。URLだけでなく読み込み・スマホ幅でのトリミングも確認する。
 - NewsArticleのheadline・image・author・datePublished・dateModifiedは表示内容と一致させる。発表日と編集部掲載日は別。実質更新のない再ビルドで更新日を進めない。構造化データは検索表示や掲載順位の保証ではない。
 - 媒体一次資料：[Googleの記事構造化データ](https://developers.google.com/search/docs/appearance/structured-data/article)、[画像検索の基本](https://developers.google.com/search/docs/appearance/google-images)、[タイトルリンク](https://developers.google.com/search/docs/appearance/title-link)。
