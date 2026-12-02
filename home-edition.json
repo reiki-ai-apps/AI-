@@ -7,12 +7,12 @@
     "13:17",
     "19:17"
   ],
-  "window_start": "2026-12-01T09:25:26.212Z",
-  "window_end": "2026-12-01T22:40:11.487Z",
-  "last_window_end": "2026-12-01T22:40:11.487Z",
-  "last_checked_at": "2026-12-01T22:44:48.487Z",
-  "last_published_at": "2026-12-01T22:44:48.487Z",
-  "home_content_changed_at": "2026-12-01T22:44:48.487Z",
+  "window_start": "2026-12-01T22:40:11.487Z",
+  "window_end": "2026-12-02T07:58:21.532Z",
+  "last_window_end": "2026-12-02T07:58:21.532Z",
+  "last_checked_at": "2026-12-02T08:03:40.840Z",
+  "last_published_at": "2026-12-02T08:03:40.840Z",
+  "home_content_changed_at": "2026-12-02T08:03:40.840Z",
   "consecutive_unchanged_editions": 0,
   "consecutive_zero_candidate_editions": 0,
   "update_health": "HEALTHY",
@@ -25,37 +25,45 @@
   "novel_candidate_count": 2,
   "cross_edition_duplicate_count": 0,
   "cross_edition_duplicate_groups": [],
-  "selected_count": 3,
+  "selected_count": 5,
   "target_selected_count": 5,
   "minimum_selected_count": 3,
   "new_selected_count": 2,
-  "continued_selected_count": 1,
+  "continued_selected_count": 3,
   "tool_evolution_selected_count": 0,
   "carried_forward": false,
   "partially_carried_forward": true,
   "article_ids": [
+    "article_ce340aff009358dbfe4a",
     "article_57f492addee93c5d03ca",
-    "article_618be8e73316e06a056e",
-    "article_daf8ab72dbcbd1330199"
+    "article_399c68339de0deb0a868",
+    "article_daf8ab72dbcbd1330199",
+    "article_618be8e73316e06a056e"
   ],
   "new_article_ids": [
-    "article_618be8e73316e06a056e",
-    "article_daf8ab72dbcbd1330199"
+    "article_ce340aff009358dbfe4a",
+    "article_399c68339de0deb0a868"
   ],
   "continued_article_ids": [
-    "article_57f492addee93c5d03ca"
+    "article_57f492addee93c5d03ca",
+    "article_daf8ab72dbcbd1330199",
+    "article_618be8e73316e06a056e"
   ],
   "continuation_sources": {
-    "article_57f492addee93c5d03ca": "recent_archive"
+    "article_57f492addee93c5d03ca": "previous_edition",
+    "article_daf8ab72dbcbd1330199": "previous_edition",
+    "article_618be8e73316e06a056e": "previous_edition"
   },
   "daily_unique_rule": "前の日（日本時間）までにホームへ載せた記事と同じ出来事の記事は、二度とホームへ載せない",
   "edition_day_jst": "2026-12-02",
-  "same_day_article_ids": [],
-  "first_time_article_ids": [
-    "article_57f492addee93c5d03ca"
+  "same_day_article_ids": [
+    "article_57f492addee93c5d03ca",
+    "article_daf8ab72dbcbd1330199",
+    "article_618be8e73316e06a056e"
   ],
+  "first_time_article_ids": [],
   "repeated_from_previous_day_ids": [],
-  "blocked_previous_day_count": 40,
+  "blocked_previous_day_count": 38,
   "home_shown_days": {
     "article_730c1e906529abdc4a62": "2026-10-24",
     "article_4363ed6a8a73c54c0dca": "2026-10-24",
@@ -418,7 +426,9 @@
     "article_fde06ebab381b8c39b09": "2026-12-01",
     "article_618be8e73316e06a056e": "2026-12-02",
     "article_daf8ab72dbcbd1330199": "2026-12-02",
-    "article_57f492addee93c5d03ca": "2026-12-02"
+    "article_57f492addee93c5d03ca": "2026-12-02",
+    "article_ce340aff009358dbfe4a": "2026-12-02",
+    "article_399c68339de0deb0a868": "2026-12-02"
   },
   "home_shown_story_log": [
     {
@@ -2989,9 +2999,75 @@
       "selected_at": "2026-12-01T22:44:48.487Z",
       "edition_window_end": "2026-12-01T22:40:11.487Z",
       "shown_day": "2026-12-02"
+    },
+    {
+      "article_id": "article_ce340aff009358dbfe4a",
+      "story_id": "story_21e6389aab38c76dee",
+      "title": "ソニー、カメラ撮影を証明する新サービスを開始",
+      "primary_entity": "ソニー",
+      "story_subject": "カメラ撮影証明サービス",
+      "event_type": "release",
+      "event_stage": "launched",
+      "event_scope": "日本",
+      "story_entities": [
+        "ソニー",
+        "AI生成画像判別",
+        "ai生成画像判別"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-02T08:03:40.840Z",
+      "edition_window_end": "2026-12-02T07:58:21.532Z",
+      "shown_day": "2026-12-02"
+    },
+    {
+      "article_id": "article_399c68339de0deb0a868",
+      "story_id": "story_40a4bd9154694610ca",
+      "title": "動画生成AI「Kling AI」がDolby Visionを統合",
+      "primary_entity": "Kling AI",
+      "story_subject": "Dolby Vision統合",
+      "event_type": "release",
+      "event_stage": "announced",
+      "event_scope": "Kling AIサービス全体",
+      "story_entities": [
+        "Kling AI",
+        "Dolby Vision",
+        "klingai",
+        "dolbyvision",
+        "kling"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-02T08:03:40.840Z",
+      "edition_window_end": "2026-12-02T07:58:21.532Z",
+      "shown_day": "2026-12-02"
     }
   ],
   "scores": {
+    "article_ce340aff009358dbfe4a": {
+      "article_id": "article_ce340aff009358dbfe4a",
+      "total": 86,
+      "breakdown": {
+        "importance": 45,
+        "topicality": 20,
+        "scope": 6,
+        "authority": 5,
+        "freshness": 10,
+        "tool_evolution": 0,
+        "economic_only": 0,
+        "penalty": 0
+      },
+      "reasons": [
+        "重要度A",
+        "制度・安全への影響",
+        "大きな製品・市場変化"
+      ],
+      "published_at": "2026-12-02T07:32:17.000Z"
+    },
     "article_57f492addee93c5d03ca": {
       "article_id": "article_57f492addee93c5d03ca",
       "total": 76,
@@ -3013,24 +3089,25 @@
       ],
       "published_at": "2026-11-26T23:35:00.000Z"
     },
-    "article_618be8e73316e06a056e": {
-      "article_id": "article_618be8e73316e06a056e",
-      "total": 48,
+    "article_399c68339de0deb0a868": {
+      "article_id": "article_399c68339de0deb0a868",
+      "total": 43,
       "breakdown": {
         "importance": 25,
-        "topicality": 5,
+        "topicality": 10,
         "scope": 3,
         "authority": 5,
-        "freshness": 10,
+        "freshness": 0,
         "tool_evolution": 0,
         "economic_only": 0,
         "penalty": 0
       },
       "reasons": [
         "重要度B",
-        "主要AI企業・基盤"
+        "大きな製品・市場変化",
+        "遅れて確認できた新着"
       ],
-      "published_at": "2026-12-01T22:26:53.000Z"
+      "published_at": "2026-12-01T16:58:25.000Z"
     },
     "article_daf8ab72dbcbd1330199": {
       "article_id": "article_daf8ab72dbcbd1330199",
@@ -3047,35 +3124,31 @@
       },
       "reasons": [
         "重要度B",
-        "大きな製品・市場変化",
-        "遅れて確認できた新着"
+        "大きな製品・市場変化"
       ],
       "published_at": "2026-11-30T17:44:35.000Z"
+    },
+    "article_618be8e73316e06a056e": {
+      "article_id": "article_618be8e73316e06a056e",
+      "total": 38,
+      "breakdown": {
+        "importance": 25,
+        "topicality": 5,
+        "scope": 3,
+        "authority": 5,
+        "freshness": 0,
+        "tool_evolution": 0,
+        "economic_only": 0,
+        "penalty": 0
+      },
+      "reasons": [
+        "重要度B",
+        "主要AI企業・基盤"
+      ],
+      "published_at": "2026-12-01T22:26:53.000Z"
     }
   },
   "recent_story_history": [
-    {
-      "article_id": "article_e3812e2b2813b203465b",
-      "story_id": "story_59206730b4706e35b6",
-      "title": "OpenAI、AI端末の営業秘密と部品調達を巡りAppleへ反訴",
-      "primary_entity": "OpenAI",
-      "story_subject": "AI端末の営業秘密・部品調達を巡るApple訴訟への反訴",
-      "event_type": "other",
-      "event_stage": "announced",
-      "event_scope": "AI端末開発・部品調達",
-      "story_entities": [
-        "OpenAI",
-        "Apple",
-        "openai",
-        "apple"
-      ],
-      "fact_slots": [],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-11-29T01:29:03.190Z",
-      "edition_window_end": "2026-11-29T01:22:34.292Z"
-    },
     {
       "article_id": "article_live_translation_1161",
       "story_id": "story_live_translation_1161",
@@ -3426,6 +3499,50 @@
       "previous_article_id": "",
       "selected_at": "2026-12-01T22:44:48.487Z",
       "edition_window_end": "2026-12-01T22:40:11.487Z"
+    },
+    {
+      "article_id": "article_ce340aff009358dbfe4a",
+      "story_id": "story_21e6389aab38c76dee",
+      "title": "ソニー、カメラ撮影を証明する新サービスを開始",
+      "primary_entity": "ソニー",
+      "story_subject": "カメラ撮影証明サービス",
+      "event_type": "release",
+      "event_stage": "launched",
+      "event_scope": "日本",
+      "story_entities": [
+        "ソニー",
+        "AI生成画像判別",
+        "ai生成画像判別"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-02T08:03:40.840Z",
+      "edition_window_end": "2026-12-02T07:58:21.532Z"
+    },
+    {
+      "article_id": "article_399c68339de0deb0a868",
+      "story_id": "story_40a4bd9154694610ca",
+      "title": "動画生成AI「Kling AI」がDolby Visionを統合",
+      "primary_entity": "Kling AI",
+      "story_subject": "Dolby Vision統合",
+      "event_type": "release",
+      "event_stage": "announced",
+      "event_scope": "Kling AIサービス全体",
+      "story_entities": [
+        "Kling AI",
+        "Dolby Vision",
+        "klingai",
+        "dolbyvision",
+        "kling"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-02T08:03:40.840Z",
+      "edition_window_end": "2026-12-02T07:58:21.532Z"
     }
   ]
 }
