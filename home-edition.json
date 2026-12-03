@@ -7,53 +7,50 @@
     "13:17",
     "19:17"
   ],
-  "window_start": "2026-12-02T16:14:44.579Z",
-  "window_end": "2026-12-02T17:02:09.893Z",
-  "last_window_end": "2026-12-02T17:02:09.893Z",
-  "last_checked_at": "2026-12-02T17:05:40.652Z",
-  "last_published_at": "2026-12-02T16:19:22.872Z",
-  "home_content_changed_at": "2026-12-02T16:19:22.872Z",
-  "consecutive_unchanged_editions": 1,
-  "consecutive_zero_candidate_editions": 1,
+  "window_start": "2026-12-02T17:02:09.893Z",
+  "window_end": "2026-12-03T03:50:40.857Z",
+  "last_window_end": "2026-12-03T03:50:40.857Z",
+  "last_checked_at": "2026-12-03T03:54:53.466Z",
+  "last_published_at": "2026-12-03T03:54:53.466Z",
+  "home_content_changed_at": "2026-12-03T03:54:53.466Z",
+  "consecutive_unchanged_editions": 0,
+  "consecutive_zero_candidate_editions": 0,
   "update_health": "DEGRADED",
   "update_health_reasons": [
-    "今回の新着掲載は0件です。前の日までに載せた記事は出さず、今日まだ載せていない記事だけを表示しています",
     "前の日と重ならない検証済み記事が3件未満です"
   ],
-  "edition_status": "NO_NEW_STORIES",
-  "candidate_count": 0,
-  "distinct_candidate_count": 0,
+  "edition_status": "NEW_STORIES",
+  "candidate_count": 2,
+  "distinct_candidate_count": 2,
   "duplicate_candidate_count": 0,
   "duplicate_groups": [],
-  "novel_candidate_count": 0,
+  "novel_candidate_count": 2,
   "cross_edition_duplicate_count": 0,
   "cross_edition_duplicate_groups": [],
-  "selected_count": 1,
+  "selected_count": 2,
   "target_selected_count": 5,
   "minimum_selected_count": 3,
-  "new_selected_count": 0,
-  "continued_selected_count": 1,
+  "new_selected_count": 2,
+  "continued_selected_count": 0,
   "tool_evolution_selected_count": 1,
-  "carried_forward": true,
+  "carried_forward": false,
   "partially_carried_forward": false,
   "article_ids": [
-    "article_3628217b36096b437797"
+    "article_10bda5927a9e58f9b557",
+    "article_5c58aa701197d9563eef"
   ],
-  "new_article_ids": [],
-  "continued_article_ids": [
-    "article_3628217b36096b437797"
+  "new_article_ids": [
+    "article_10bda5927a9e58f9b557",
+    "article_5c58aa701197d9563eef"
   ],
-  "continuation_sources": {
-    "article_3628217b36096b437797": "previous_edition"
-  },
+  "continued_article_ids": [],
+  "continuation_sources": {},
   "daily_unique_rule": "前の日（日本時間）までにホームへ載せた記事と同じ出来事の記事は、二度とホームへ載せない",
   "edition_day_jst": "2026-12-03",
-  "same_day_article_ids": [
-    "article_3628217b36096b437797"
-  ],
+  "same_day_article_ids": [],
   "first_time_article_ids": [],
   "repeated_from_previous_day_ids": [],
-  "blocked_previous_day_count": 43,
+  "blocked_previous_day_count": 41,
   "home_shown_days": {
     "article_730c1e906529abdc4a62": "2026-10-24",
     "article_4363ed6a8a73c54c0dca": "2026-10-24",
@@ -413,7 +410,9 @@
     "article_57f492addee93c5d03ca": "2026-12-02",
     "article_ce340aff009358dbfe4a": "2026-12-02",
     "article_399c68339de0deb0a868": "2026-12-02",
-    "article_3628217b36096b437797": "2026-12-03"
+    "article_3628217b36096b437797": "2026-12-03",
+    "article_10bda5927a9e58f9b557": "2026-12-03",
+    "article_5c58aa701197d9563eef": "2026-12-03"
   },
   "home_shown_story_log": [
     {
@@ -2947,173 +2946,101 @@
       "selected_at": "2026-12-02T16:19:22.872Z",
       "edition_window_end": "2026-12-02T16:14:44.579Z",
       "shown_day": "2026-12-03"
-    }
-  ],
-  "scores": {
-    "article_3628217b36096b437797": {
-      "article_id": "article_3628217b36096b437797",
-      "total": 75,
-      "breakdown": {
-        "importance": 25,
-        "topicality": 15,
-        "scope": 6,
-        "authority": 5,
-        "freshness": 0,
-        "tool_evolution": 24,
-        "economic_only": 0,
-        "penalty": 0
-      },
-      "reasons": [
-        "重要度B",
-        "主要AI企業・基盤",
-        "大きな製品・市場変化",
-        "AIツールの新機能・実践価値"
-      ],
-      "published_at": "2026-12-02T13:13:59.000Z"
-    }
-  },
-  "recent_story_history": [
-    {
-      "article_id": "article_9ce97c51200f3cfb842b",
-      "story_id": "story_ca18eec4dbf4ee8604",
-      "title": "OpenAI、「Agent Builder」を11月30日に終了 ワークフローの書き出しを呼びかけ",
-      "primary_entity": "OpenAI",
-      "story_subject": "Agent Builder",
-      "event_type": "other",
-      "event_stage": "cancelled",
-      "event_scope": "OpenAIプラットフォーム全体",
-      "story_entities": [
-        "OpenAI",
-        "Agent Builder",
-        "openai",
-        "agentbuilder",
-        "builder"
-      ],
-      "fact_slots": [
-        {
-          "type": "date",
-          "scope": "Agent Builder終了日",
-          "value": "2026-11-30",
-          "normalized_value": "2026-11-30"
-        }
-      ],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-11-29T18:46:01.275Z",
-      "edition_window_end": "2026-11-29T18:41:27.567Z"
     },
     {
-      "article_id": "article_72336de6e4cbfcaaf422",
-      "story_id": "story_c900843d19a2cecbfe",
-      "title": "米国、中国の海外データセンター経由のAI計算資源にも規制拡大",
-      "primary_entity": "米国政府",
-      "story_subject": "対中国AI計算資源輸出規制の拡大",
-      "event_type": "policy",
+      "article_id": "article_10bda5927a9e58f9b557",
+      "story_id": "story_a172fc63142a4b0f68",
+      "title": "Claudeが初のオンプレミス対応、AWSとAnthropicが企業内でAI提供へ",
+      "primary_entity": "Anthropic",
+      "story_subject": "Claudeのオンプレミス対応",
+      "event_type": "release",
       "event_stage": "announced",
-      "event_scope": "中国企業が利用する海外データセンター経由のAI計算資源",
+      "event_scope": "企業データセンター",
       "story_entities": [
-        "米国政府",
-        "AI計算資源",
-        "ai計算資源"
+        "Anthropic",
+        "Claude",
+        "AWS",
+        "anthropic",
+        "claude"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "uncertain",
+      "previous_article_id": "",
+      "selected_at": "2026-12-03T03:54:53.466Z",
+      "edition_window_end": "2026-12-03T03:50:40.857Z",
+      "shown_day": "2026-12-03"
+    },
+    {
+      "article_id": "article_5c58aa701197d9563eef",
+      "story_id": "story_564f3d63c056a09cae",
+      "title": "DeepSeek、ファーウェイ製AI半導体向けの推論コードを公開",
+      "primary_entity": "DeepSeek",
+      "story_subject": "Huawei Ascend向け推論コードの公開",
+      "event_type": "release",
+      "event_stage": "launched",
+      "event_scope": "中国",
+      "story_entities": [
+        "DeepSeek",
+        "Huawei Ascend",
+        "NVIDIA",
+        "deepseek",
+        "huaweiascend"
       ],
       "fact_slots": [],
       "relation_type": "new",
       "dedupe_decision": "new",
       "previous_article_id": "",
-      "selected_at": "2026-11-30T02:06:06.473Z",
-      "edition_window_end": "2026-11-30T01:59:36.781Z"
+      "selected_at": "2026-12-03T03:54:53.466Z",
+      "edition_window_end": "2026-12-03T03:50:40.857Z",
+      "shown_day": "2026-12-03"
+    }
+  ],
+  "scores": {
+    "article_10bda5927a9e58f9b557": {
+      "article_id": "article_10bda5927a9e58f9b557",
+      "total": 100,
+      "breakdown": {
+        "importance": 45,
+        "topicality": 15,
+        "scope": 6,
+        "authority": 5,
+        "freshness": 5,
+        "tool_evolution": 24,
+        "economic_only": 0,
+        "penalty": 0
+      },
+      "reasons": [
+        "重要度A",
+        "主要AI企業・基盤",
+        "大きな製品・市場変化",
+        "AIツールの新機能・実践価値"
+      ],
+      "published_at": "2026-12-02T22:46:00.000Z"
     },
-    {
-      "article_id": "article_449e94bae117a84c8f11",
-      "story_id": "story_2cdd77a0381184e54d",
-      "title": "ClaudeがAI開発コードを妨害しているという疑惑をAnthropicが否定",
-      "primary_entity": "Anthropic",
-      "story_subject": "Claudeによる開発コード妨害疑惑の調査結果",
-      "event_type": "research",
-      "event_stage": "denied",
-      "event_scope": "Claude Code利用者全般",
-      "story_entities": [
-        "Anthropic",
-        "Claude",
-        "Claude Code",
-        "anthropic",
-        "claude"
+    "article_5c58aa701197d9563eef": {
+      "article_id": "article_5c58aa701197d9563eef",
+      "total": 82,
+      "breakdown": {
+        "importance": 45,
+        "topicality": 20,
+        "scope": 6,
+        "authority": 5,
+        "freshness": 6,
+        "tool_evolution": 0,
+        "economic_only": 0,
+        "penalty": 0
+      },
+      "reasons": [
+        "重要度A",
+        "主要AI企業・基盤",
+        "制度・安全への影響",
+        "大きな製品・市場変化"
       ],
-      "fact_slots": [
-        {
-          "type": "count",
-          "scope": "調査セッション数",
-          "value": "295セッション",
-          "normalized_value": "295"
-        }
-      ],
-      "relation_type": "new",
-      "dedupe_decision": "uncertain",
-      "previous_article_id": "",
-      "selected_at": "2026-11-30T02:06:06.473Z",
-      "edition_window_end": "2026-11-30T01:59:36.781Z"
-    },
-    {
-      "article_id": "article_cf63aef2cf7f98d4d3ac",
-      "story_id": "story_70fea48704bea4a446",
-      "title": "DeepSeekの開発支援ツール「Harness」、初期設定でセッションログを送信",
-      "primary_entity": "DeepSeek",
-      "story_subject": "DeepSeek Harnessのセッションログ送信仕様",
-      "event_type": "security",
-      "event_stage": "other",
-      "event_scope": "DeepSeek Harness利用者(開発者)",
-      "story_entities": [
-        "DeepSeek",
-        "DeepSeek Harness",
-        "deepseek",
-        "deepseekharness",
-        "harness"
-      ],
-      "fact_slots": [
-        {
-          "type": "status",
-          "scope": "DeepSeek Harnessのセッションログ送信",
-          "value": "初期設定で有効",
-          "normalized_value": "初期設定で有効"
-        }
-      ],
-      "relation_type": "new",
-      "dedupe_decision": "uncertain",
-      "previous_article_id": "",
-      "selected_at": "2026-11-30T02:06:06.473Z",
-      "edition_window_end": "2026-11-30T01:59:36.781Z"
-    },
-    {
-      "article_id": "article_767be2b9cbac9ba729f4",
-      "story_id": "story_41713b3e747a9f5bdc",
-      "title": "Genspark、音声操作できるAIガジェット「SecondBrain VoicePad」を発表",
-      "primary_entity": "Genspark",
-      "story_subject": "SecondBrain VoicePad",
-      "event_type": "release",
-      "event_stage": "launched",
-      "event_scope": "不明",
-      "story_entities": [
-        "Genspark",
-        "SecondBrain VoicePad",
-        "genspark",
-        "secondbrainvoicepad",
-        "secondbrain"
-      ],
-      "fact_slots": [
-        {
-          "type": "other",
-          "scope": "製品名",
-          "value": "SecondBrain VoicePad",
-          "normalized_value": "secondbrainvoicepad"
-        }
-      ],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-11-30T02:06:06.473Z",
-      "edition_window_end": "2026-11-30T01:59:36.781Z"
-    },
+      "published_at": "2026-12-02T23:26:08.000Z"
+    }
+  },
+  "recent_story_history": [
     {
       "article_id": "article_a5387df8b47092a85e7b",
       "story_id": "story_c8d73ad1a9422140cd",
@@ -3383,6 +3310,52 @@
       "previous_article_id": "",
       "selected_at": "2026-12-02T16:19:22.872Z",
       "edition_window_end": "2026-12-02T16:14:44.579Z"
+    },
+    {
+      "article_id": "article_10bda5927a9e58f9b557",
+      "story_id": "story_a172fc63142a4b0f68",
+      "title": "Claudeが初のオンプレミス対応、AWSとAnthropicが企業内でAI提供へ",
+      "primary_entity": "Anthropic",
+      "story_subject": "Claudeのオンプレミス対応",
+      "event_type": "release",
+      "event_stage": "announced",
+      "event_scope": "企業データセンター",
+      "story_entities": [
+        "Anthropic",
+        "Claude",
+        "AWS",
+        "anthropic",
+        "claude"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "uncertain",
+      "previous_article_id": "",
+      "selected_at": "2026-12-03T03:54:53.466Z",
+      "edition_window_end": "2026-12-03T03:50:40.857Z"
+    },
+    {
+      "article_id": "article_5c58aa701197d9563eef",
+      "story_id": "story_564f3d63c056a09cae",
+      "title": "DeepSeek、ファーウェイ製AI半導体向けの推論コードを公開",
+      "primary_entity": "DeepSeek",
+      "story_subject": "Huawei Ascend向け推論コードの公開",
+      "event_type": "release",
+      "event_stage": "launched",
+      "event_scope": "中国",
+      "story_entities": [
+        "DeepSeek",
+        "Huawei Ascend",
+        "NVIDIA",
+        "deepseek",
+        "huaweiascend"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-03T03:54:53.466Z",
+      "edition_window_end": "2026-12-03T03:50:40.857Z"
     }
   ]
 }
