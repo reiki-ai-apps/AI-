@@ -7,47 +7,54 @@
     "13:17",
     "19:17"
   ],
-  "window_start": "2026-12-02T17:02:09.893Z",
-  "window_end": "2026-12-03T03:50:40.857Z",
-  "last_window_end": "2026-12-03T03:50:40.857Z",
-  "last_checked_at": "2026-12-03T03:54:53.466Z",
+  "window_start": "2026-12-03T03:50:40.857Z",
+  "window_end": "2026-12-03T12:34:43.434Z",
+  "last_window_end": "2026-12-03T12:34:43.434Z",
+  "last_checked_at": "2026-12-03T12:36:13.742Z",
   "last_published_at": "2026-12-03T03:54:53.466Z",
   "home_content_changed_at": "2026-12-03T03:54:53.466Z",
-  "consecutive_unchanged_editions": 0,
-  "consecutive_zero_candidate_editions": 0,
+  "consecutive_unchanged_editions": 1,
+  "consecutive_zero_candidate_editions": 1,
   "update_health": "DEGRADED",
   "update_health_reasons": [
+    "今回の新着掲載は0件です。前の日までに載せた記事は出さず、今日まだ載せていない記事だけを表示しています",
     "前の日と重ならない検証済み記事が3件未満です"
   ],
-  "edition_status": "NEW_STORIES",
-  "candidate_count": 2,
-  "distinct_candidate_count": 2,
+  "edition_status": "NO_NEW_STORIES",
+  "candidate_count": 0,
+  "distinct_candidate_count": 0,
   "duplicate_candidate_count": 0,
   "duplicate_groups": [],
-  "novel_candidate_count": 2,
+  "novel_candidate_count": 0,
   "cross_edition_duplicate_count": 0,
   "cross_edition_duplicate_groups": [],
   "selected_count": 2,
   "target_selected_count": 5,
   "minimum_selected_count": 3,
-  "new_selected_count": 2,
-  "continued_selected_count": 0,
+  "new_selected_count": 0,
+  "continued_selected_count": 2,
   "tool_evolution_selected_count": 1,
-  "carried_forward": false,
+  "carried_forward": true,
   "partially_carried_forward": false,
   "article_ids": [
     "article_10bda5927a9e58f9b557",
     "article_5c58aa701197d9563eef"
   ],
-  "new_article_ids": [
+  "new_article_ids": [],
+  "continued_article_ids": [
     "article_10bda5927a9e58f9b557",
     "article_5c58aa701197d9563eef"
   ],
-  "continued_article_ids": [],
-  "continuation_sources": {},
+  "continuation_sources": {
+    "article_10bda5927a9e58f9b557": "previous_edition",
+    "article_5c58aa701197d9563eef": "previous_edition"
+  },
   "daily_unique_rule": "前の日（日本時間）までにホームへ載せた記事と同じ出来事の記事は、二度とホームへ載せない",
   "edition_day_jst": "2026-12-03",
-  "same_day_article_ids": [],
+  "same_day_article_ids": [
+    "article_10bda5927a9e58f9b557",
+    "article_5c58aa701197d9563eef"
+  ],
   "first_time_article_ids": [],
   "repeated_from_previous_day_ids": [],
   "blocked_previous_day_count": 41,
@@ -2999,13 +3006,13 @@
   "scores": {
     "article_10bda5927a9e58f9b557": {
       "article_id": "article_10bda5927a9e58f9b557",
-      "total": 100,
+      "total": 95,
       "breakdown": {
         "importance": 45,
         "topicality": 15,
         "scope": 6,
         "authority": 5,
-        "freshness": 5,
+        "freshness": 0,
         "tool_evolution": 24,
         "economic_only": 0,
         "penalty": 0
@@ -3020,13 +3027,13 @@
     },
     "article_5c58aa701197d9563eef": {
       "article_id": "article_5c58aa701197d9563eef",
-      "total": 82,
+      "total": 76,
       "breakdown": {
         "importance": 45,
         "topicality": 20,
         "scope": 6,
         "authority": 5,
-        "freshness": 6,
+        "freshness": 0,
         "tool_evolution": 0,
         "economic_only": 0,
         "penalty": 0
