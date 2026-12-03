@@ -91,8 +91,8 @@ function page(item,id,related=[],peers=[],topic=null){
   const description=searchDescription(item,expertVideo);
   const published=isoDate(item.editorial_published_at||item.source_published_at||item.published_at||item.fetched_at);
   const updated=item.editorial_published_at?published:isoDate(item.source_updated_at||item.source_published_at||item.published_at);
-  const image=sourceImage(item,peers)||editorialImage(item)||commonsImage(item,peers)?.url||'';
   const visual=articleVisual(item,peers);
+  const image=visual?.url||'';
   const articleLd={
     "@type":expertVideo?"Article":"NewsArticle",
     "@id":`${canonical}#article`,

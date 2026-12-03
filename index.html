@@ -2299,6 +2299,11 @@
   .mag-cover .daily-cover-image img{object-fit:cover}
   .mag-cover .daily-cover-image:has(img[src*=live-translation]){aspect-ratio:16/9;background:#f3f0ea}
   .mag-cover .daily-cover-image img[src*=live-translation]{object-fit:contain}
+  .mag-cover .daily-cover-image:has(img[src$="-evidence.png"]){aspect-ratio:16/9}
+  .mag-cover .daily-cover-image img[src$="-evidence.png"],.reader-row figure img[src$="-evidence.png"]{object-fit:contain}
+  .reader-list .reader-row:has(img[src$="-evidence.png"]){display:flex;flex-direction:column;align-items:stretch}
+  .reader-list .reader-row figure:has(img[src$="-evidence.png"]){width:100%;height:auto}
+  .reader-list .reader-row figure img[src$="-evidence.png"]{width:100%;height:auto;aspect-ratio:16/9}
   .radar-overview.mag-cover h2{margin:15px 16px 7px;font-size:clamp(25px,4vw,43px);line-height:1.22;max-width:32ch;letter-spacing:-.035em}
   .mag-cover .overview-copy:has(.daily-cover-image):not(:has(img[src*=live-translation])) h2{position:relative;background:#091a2b;padding:10px 13px 0;margin-top:-10px;width:fit-content;max-width:calc(100% - 32px)}
   .mag-cover .overview-copy>p,.mag-cover .daily-cover-meta,.mag-cover .daily-cover-actions{margin-left:16px;margin-right:16px}
@@ -3929,6 +3934,8 @@ function articleMedia(u){
   }catch{return '';}
 }
 function articleVisual(u){
+  if(u?.article_id==='article_5c58aa701197d9563eef')return {kind:'diagram',url:'./assets/story-visuals/5c58aa701197d9563eef-evidence.png',label:'公式READMEの抜粋・強調：DeepSeek',alt:'DeepInferの公式READMEで対応機器としてHuawei Ascend 950 NPUsが記載されている箇所。'};
+  if(u?.article_id==='article_10bda5927a9e58f9b557')return {kind:'diagram',url:'./assets/story-visuals/10bda5927a9e58f9b557-evidence.png',label:'AWSの発表に基づく編集部図解',alt:'Claudeの推論場所としてクラウド側に加え、自社設備内のAWS AI Factoriesを選べることを比較した図。'};
   if(u.article_id==='article_live_translation_1161'&&u.source_url==='https://github.com/fmadore/Live-translation/releases/tag/v1.16.1')return {url:'./assets/story-photos/live-translation-overlay-v1161.png',kind:'source',label:'公式の字幕表示例 · Frédérick Madore（MIT）',alt:'スライドに英語字幕を重ねた公式の表示例'};
   const actual=articleMedia(u);
   if(actual)return {url:actual,kind:isExpertVideo(u)?'video':'source',label:isExpertVideo(u)?'元動画のサムネイル':'情報元の記事画像'};

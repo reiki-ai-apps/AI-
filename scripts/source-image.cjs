@@ -51,6 +51,8 @@ function commonsImage(item,peers=[]){
     creditUrl:page.toString(),licenseUrl:httpUrl(item.commons_image_license_url)?.toString()||''};
 }
 function articleVisual(item,peers=[]){
+  if(item?.article_id==='article_5c58aa701197d9563eef')return {kind:'diagram',url:'https://reiki-ai-apps.github.io/AI-/assets/story-visuals/5c58aa701197d9563eef-evidence.png',label:'公式READMEの抜粋・強調：DeepSeek',alt:'DeepInferの公式READMEで対応機器としてHuawei Ascend 950 NPUsが記載されている箇所。'};
+  if(item?.article_id==='article_10bda5927a9e58f9b557')return {kind:'diagram',url:'https://reiki-ai-apps.github.io/AI-/assets/story-visuals/10bda5927a9e58f9b557-evidence.png',label:'AWSの発表に基づく編集部図解',alt:'Claudeの推論場所としてクラウド側に加え、自社設備内のAWS AI Factoriesを選べることを比較した図。'};
   const actual=sourceImage(item,peers);
   if(actual&&item?.article_id==='article_live_translation_1161')return {url:actual,kind:'source',label:'公式の字幕表示例 · Frédérick Madore（MIT）',alt:'スライドの下部に英語の発言を字幕で重ねた公式の表示例'};
   if(actual)return {url:actual,kind:String(item?.content_type||'')==='expert_video'?'video':'source',label:String(item?.content_type||'')==='expert_video'?'元動画のサムネイル':'情報元の記事画像'};
