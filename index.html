@@ -2340,10 +2340,11 @@
   .radar-overview.mag-cover .overview-copy>p,.radar-overview.mag-cover .daily-cover-source,.radar-overview.mag-cover .daily-cover-note{color:#425469}
   .radar-overview.mag-cover .daily-cover-actions a.btn{color:#075c60}
   #frontpage-headlines{scroll-margin-top:150px}
+  @media(min-width:900px){.mag-cover .overview-copy:has(.daily-cover-image){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-content:start;align-items:start}.mag-cover .radar-frontplate{grid-column:1/-1}.mag-cover .overview-copy .daily-cover-image{grid-column:1;grid-row:2/span 4}.mag-cover .overview-copy:has(.daily-cover-image)>:is(h2,p,.daily-cover-meta,.daily-cover-actions){grid-column:2}}
 </style>
 </head>
 <body>
-<div class="ai-boot" id="aiBoot" aria-hidden="true">
+<div class="ai-boot" style="display:none" id="aiBoot" aria-hidden="true">
   <div class="boot-panel">
     <div class="boot-icon-wrap"><img class="boot-icon" data-ai-icon src="./assets/ai-radar-icon.webp" alt="" width="152" height="152" /></div>
     <strong class="boot-title">AI進化レーダー</strong>
@@ -3936,7 +3937,9 @@ function homeOriginBadge(u){
   if(Number(u?.home_top_rank)<=0)return '';
   // 2026-10-25 前の日の記事は載せない。同じ日の前の版の記事は「本日掲載」、まだ一度も載せていない少し前の記事は「初掲載」。
   const origin=String(u.home_top_origin||'');
-  const label=origin==='same_day'?'本日掲載':origin==='first_time'?'初掲載':origin==='continued'?'継続掲載':'新着';
+  const day=d=>Number.isFinite(d)?new Date(d+9*3600000).toISOString().slice(0,10):'';
+  const today=day(Date.now()),publication=day(Date.parse(u.source_published_at));
+  const label=origin==='continued'?'過去記事を再選定':origin==='first_time'?'今回初めて掲載':publication&&publication!==today?publication.slice(5).replace('-','/')+' 公開':origin==='same_day'?'本日の既掲載':publication===today?'今日公開':'今回掲載';
   return `<span class="home-origin-badge${origin&&origin!=='new'?' is-continued':''}">${label}</span>`;
 }
 function catChips(cats,max){ cats=cats||[]; const shown=max?cats.slice(0,max):cats; let h=shown.map(c=>`<span class="chip cat">${esc(c)}</span>`).join(''); if(max&&cats.length>max)h+=`<span class="chip more">ほか${cats.length-max}件</span>`; return h; }
@@ -4004,7 +4007,7 @@ function updateCard(u){
     </div>
     ${visual?`<div class="ucard-image${visual.kind==='brand'?' is-brand':''}"><img src="${esc(visual.url)}" alt="${esc(visual.alt||visual.label)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentElement.remove()">${visual.kind==='photo'?`<a href="${esc(visual.creditUrl)}" target="_blank" rel="noopener noreferrer" title="${esc(visual.label)} · ${esc(visual.credit)}">資料写真 · ${esc(visual.credit)}</a>`:`<span>${esc(visual.label)}</span>`}</div>`:''}
     ${expertVideo?`<div class="expert-video-person"><strong>${esc(u.expert_name||'専門家')}</strong><span>${esc(u.expert_role||'AIの専門家')}</span></div>`:''}
-    <a class="ucard-title-link" href="${esc(publicArticleUrl(u))}" onclick="event.preventDefault();go('update-detail','${u.id}')" aria-label="${esc(u.title)}の要約をアプリ内で見る"><h3>${esc(u.title)}</h3></a>
+    <a class="ucard-title-link" href="${esc(publicArticleUrl(u))}" aria-label="${esc(u.title)}の記事を読む"><h3>${esc(u.title)}</h3></a>
     ${timelineMeta(u)}
     ${u.continuation_lead?`<button class="continuation-card" onclick="go('update-detail','${u.id}')"><strong>前回からの続き</strong><span>${esc(u.continuation_lead)}</span></button>`:''}
     <div class="summary-wrap"><div class="summary">${esc(sum)}</div></div>
@@ -4014,7 +4017,7 @@ function updateCard(u){
         ${u.source_name?`<div class="ucard-meta-group"><span class="ucard-meta-label">情報元</span><span class="chip more">${esc(u.source_name)}</span></div>`:''}
       </div>
       <div class="card-actions">
-        <a class="card-open card-detail" href="${esc(publicArticleUrl(u))}" onclick="event.preventDefault();go('update-detail','${u.id}')">${icon('eye')}詳しく読む</a>
+        <a class="card-open card-detail" href="${esc(publicArticleUrl(u))}">${icon('eye')}詳しく読む</a>
         ${u.source_url?`<button class="card-source" onclick="openSourceArticle('${u.id}')" aria-label="${expertVideo?'元の動画・講演':'情報元の記事'}を外部サイトで見る">${icon('ext')}${expertVideo?'元の動画・講演を見る':'情報元の記事を読む'}</button>`:''}
         ${!isArticleRead(u)?`<button class="mark-read card-action-labeled" onclick="markRead('${u.id}')" aria-label="読了の印を付ける" title="記事は残したまま、読んだ証を付ける">${icon('check')}<span>読了にする</span></button>`:''}
         ${u.status!=='try_later'?`<button class="icon-action card-action-labeled" onclick="quickStatus('${u.id}','try_later');render()" aria-label="後で見るに保存" title="後で見る一覧に保存する">${icon('flask')}<span>後で見る</span></button>`:''}
@@ -4122,7 +4125,7 @@ function readerHeadlineRow(u){
   const media=articleVisual(u);
   const topic=readerTopic(u);
   const thumb=media?`<figure data-visual="${esc(media.kind)}"><img src="${esc(media.url)}" alt="${esc(media.alt||media.label)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentElement.remove()"><figcaption>${media.kind==='photo'?`<a href="${esc(media.creditUrl)}" target="_blank" rel="noopener noreferrer">資料写真 · ${esc(media.credit)}</a>`:esc(media.label)}</figcaption></figure>`:'';
-  return `<article class="reader-row">${thumb}<div>${topic?`<span class="reader-label">${esc(topic)}</span> `:''}${homeOriginBadge(u)} ${readProofBadge(u)}<h3><a href="${esc(publicArticleUrl(u))}" onclick="event.preventDefault();go('update-detail','${u.id}')">${esc(u.title)}</a></h3></div></article>`;
+  return `<article class="reader-row">${thumb}<div>${topic?`<span class="reader-label">${esc(topic)}</span> `:''}${homeOriginBadge(u)} ${readProofBadge(u)}<h3><a href="${esc(publicArticleUrl(u))}">${esc(u.title)}</a></h3></div></article>`;
 }
 function homeReadingShelf(selected,all,now=Date.now()){
   const keys=new Set(),main=[],others=[];
@@ -4193,7 +4196,7 @@ function expertVideoCard(u){
     <div class="expert-video-person"><strong>${esc(u.expert_name||'専門家')}</strong><span>${esc(u.expert_role||'AIの専門家')}</span></div>
     <p class="billing-help">${isNew?'本日の新着':u.home_video_origin==='archive'?'最近の動画':u.home_video_origin==='reserve'?'初掲載':'前回の更新'} · 動画公開 ${esc(fmtDate(u.source_published_at))}</p>
     <h3>${esc(u.title)}</h3><div class="expert-video-summary">${esc(summary)}</div>
-    <div class="expert-video-actions"><a class="btn btn-primary" href="${esc(publicArticleUrl(u))}" onclick="event.preventDefault();go('update-detail','${u.id}')">${icon('eye')}要点と背景</a>${u.source_url?`<button class="btn" onclick="openSourceArticle('${u.id}')">${icon('ext')}元動画を見る</button>`:''}</div>
+    <div class="expert-video-actions"><a class="btn btn-primary" href="${esc(publicArticleUrl(u))}">${icon('eye')}要点と背景</a>${u.source_url?`<button class="btn" onclick="openSourceArticle('${u.id}')">${icon('ext')}元動画を見る</button>`:''}</div>
   </article>`;
 }
 const TOP_STORY_REFRESH_MS=5*60000;
@@ -4234,12 +4237,12 @@ function renderHome(v){
     ?'前の日までに載せていない記事から選定'
     :`今回の新着${newCount?` ${newCount}件`:''}を話題性・重要性で審査`;
   const coverCopy=cover?`
-      <header class="radar-frontplate" aria-label="今日の注目ニュース"><div><small>KIZASHI ／ AI NEWS</small><strong>ニュースの一面</strong></div>${list.length>1?'<button type="button" onclick="document.getElementById(\'frontpage-headlines\')?.focus()">見出し一覧 ↓</button>':''}</header>
+      <header class="radar-frontplate" aria-label="今日の注目ニュース"><div><small>KIZASHI ／ ${selectedAt?esc(fmtDate(selectedAt))+" 選定":"AI NEWS"}</small><strong>ニュースの一面</strong></div>${list.length>1?'<button type="button" onclick="document.getElementById(\'frontpage-headlines\')?.focus()">見出し一覧 ↓</button>':''}</header>
       ${coverVisual?`<div class="daily-cover-image${coverVisual.kind==='brand'?' is-brand':''}" data-visual="${esc(coverVisual.kind)}"><img src="${esc(coverVisual.url)}" alt="${esc(coverVisual.alt||coverVisual.label)}" decoding="async" fetchpriority="high" referrerpolicy="no-referrer" onerror="this.parentElement.remove()">${coverVisual.kind==='photo'?`<a href="${esc(coverVisual.creditUrl)}" target="_blank" rel="noopener noreferrer" title="${esc(coverVisual.label)} · ${esc(coverVisual.credit)}">資料写真 · ${esc(coverVisual.credit)}</a>`:`<span>${esc(coverVisual.label)}</span>`}</div>`:''}
-      <h2><a href="${esc(publicArticleUrl(cover))}" onclick="event.preventDefault();go('update-detail','${cover.id}')">${esc(coverTitle)}</a></h2>
+      <h2><a href="${esc(publicArticleUrl(cover))}">${esc(coverTitle)}</a></h2>
       <p>${esc(coverSummary)}</p>
       <div class="daily-cover-meta">${homeOriginBadge(cover)}${readProofBadge(cover)}<span class="daily-cover-source">${esc(cover.source_name||coverTool?.name||'確認中')}・${esc(sourcePublishedLabel(cover))}</span></div>
-      <div class="daily-cover-actions"><a class="btn btn-primary" href="${esc(publicArticleUrl(cover))}" onclick="event.preventDefault();go('update-detail','${cover.id}')">${icon('eye')}詳しく読む</a><span class="daily-cover-note">${coverEditionNote}</span></div>`:`
+      <div class="daily-cover-actions"><a class="btn btn-primary" href="${esc(publicArticleUrl(cover))}">${icon('eye')}詳しく読む</a></div>`:`
       <div class="live-line"><span class="live-dot"></span>LIVE INTELLIGENCE FEED</div>
       <h2>世界のAI変化を、<br>仕事の判断へ。</h2>
       <p>英語・中国語・日本語の情報を横断監視。何が変わったか、仕事への影響、次にやることまで、やさしい日本語で確認できます。</p>
