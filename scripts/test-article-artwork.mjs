@@ -30,7 +30,15 @@ const current=require('../data.json').filter(entry=>entry.editorial_image_url);
 // The archive rotates. A count of four, five or zero is not a workflow failure.
 assert.equal(new Set(current.map(entry=>entry.editorial_image_url)).size,current.length,'no editorial image is reused');
 for(const entry of current){
-  assert.equal(articleVisual(entry).kind,'editorial','article-specific imagery is used');
+  const chosen=articleVisual(entry);
+  if(chosen?.kind==='diagram'){
+    const asset=chosen.url.split('/assets/')[1];
+    assert.ok(asset?.includes(entry.article_id.replace(/^article_/,''))&&fs.existsSync(new URL('../assets/'+asset,import.meta.url)),'evidence diagram belongs to this story and exists');
+  }else if(chosen?.kind==='source'){
+    assert.equal(chosen.url,sourceImage(entry));
+  }else{
+    assert.equal(chosen?.url,editorialImage(entry),'fallback belongs to this story');
+  }
   assert.ok(editorialImage(entry).endsWith(entry.editorial_image_url),'local image is tied to this article id');
   assert.equal(editorialImage({...entry,article_id:'article_notthisone'}),'','an editorial image cannot be borrowed by another article');
 }

@@ -2271,6 +2271,7 @@
   .search-footer strong{display:block;margin-bottom:4px;color:inherit;font-size:14px}
   .search-footer a{display:inline-block;margin:0 16px 4px 0;color:var(--accent,#55d8e8);text-decoration:none}
   .search-footer a:hover{text-decoration:underline}
+  .search-footer a,.mag-cover .daily-cover-actions a.btn{min-height:44px;display:inline-flex;align-items:center}
   .reader-row{display:flex;align-items:center;gap:14px;padding:14px 2px;border-bottom:1px solid var(--border);min-width:0}
   .reader-row figure{flex:none;position:relative;margin:0;width:96px}
   .reader-row img{width:100%;height:72px;display:block;object-fit:cover;border-radius:8px}
@@ -2370,7 +2371,7 @@
     </header>
     <div id="mobileOperatorMetricsSlot" class="mobile-operator-metrics-slot" hidden aria-live="polite"><span id="mobileOperatorMetrics" class="operator-metrics" hidden></span></div>
     <main class="content" id="view"></main>
-    <nav class="search-footer" aria-label="公開記事を探す"><strong>公開記事を探す</strong><a href="./topics/">生成AIニュースをテーマ別に探す</a><a href="./archive/">AIニュースを月別に探す</a></nav>
+    <nav class="search-footer" aria-label="公開記事を探す"><strong>知りたいことから探す</strong><a href="./topics/ai-tools/">AIツールの新機能を知る</a><a href="./topics/image-video-ai/">画像・動画生成AIを調べる</a><a href="./topics/">テーマをすべて見る</a><a href="./archive/">過去のニュースを月別に読む</a></nav>
   </div>
 </div>
 <nav class="bottom-nav" id="bottomNav" aria-label="モバイルナビゲーション"></nav>
@@ -4204,7 +4205,7 @@ function renderHome(v){
   activeTopStoryId=String(cover?.id||'');
   const canvaChoice=cover?.article_id==='article_ac7e91a40aaf8c6b2c88';
   const coverTitle=cover?.cover_headline||(canvaChoice?'Canvaの生成AIをオフにできるように':cover?.title);
-  const coverSummary=canvaChoice?'AIを使わずにデザインしたい人向けの設定です。':cover?homeTeaser(cover.manual_summary||cover.simple_explanation||cover.ai_summary||cover.raw_excerpt,84):'';
+  const coverSummary=canvaChoice?'AIを使わずにデザインしたい人向けの設定です。':cover?homeTeaser(cover.manual_summary||cover.impact_summary||cover.simple_explanation||cover.ai_summary||cover.raw_excerpt,84):'';
   const coverTool=cover?toolById(cover.tool_id):null;
   const coverVisual=cover?articleVisual(cover):null;
   const coverEditionNote=cover?.home_display_date?'最近の公開記事からピックアップ':['continued','same_day','first_time'].includes(cover?.home_top_origin)
