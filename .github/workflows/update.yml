@@ -244,6 +244,7 @@ jobs:
           node scripts/sync-home-edition.mjs
           node scripts/enrich-source-images.mjs
           node scripts/enrich-commons-images.mjs
+          node scripts/prepare-home-visuals.mjs
           node scripts/test-public-archive.mjs
           node scripts/build-public-articles.mjs
           node scripts/test-home-article-images.mjs
@@ -260,7 +261,7 @@ jobs:
         run: |
           git config user.name "ai-radar-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add update-health.json data.json home-edition.json .story-index.json index.html articles archive topics public-article-archive.json assets/story-photos sitemap.xml robots.txt .expert-video-state.json
+          git add update-health.json data.json home-edition.json .story-index.json index.html articles archive topics public-article-archive.json assets/story-photos sitemap.xml robots.txt .expert-video-state.json home-image-queue.json
           if git diff --staged --quiet; then
             echo "Published data is already current"
             exit 0
