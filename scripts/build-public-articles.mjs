@@ -10,7 +10,7 @@ const {isToolEvolutionCandidate}=require('./home-edition.cjs');
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),"..");
 const reviewed=require('./verified-reader-facts.json');
 const original=JSON.parse(fs.readFileSync(path.join(root,"data.json"),"utf8"));
-const data=original.map(item=>{const f=reviewed[item.article_id];return f?{...item,title:f.title,change_summary:f.answer,impact_summary:f.impact,detail:f.answer,action_suggestion:f.next||'',context_source_url:f.url,context_source_name:f.source}:item});
+const data=original.map(item=>{const f=reviewed[item.article_id];return f?{...item,title:f.title,change_summary:f.answer,impact_summary:f.impact,detail:f.detail||item.detail,action_suggestion:f.next||item.action_suggestion||'利用する前に、情報元の対象範囲と前提条件を確認してください。',context_source_url:f.url,context_source_name:f.source}:item});
 if(JSON.stringify(original)!==JSON.stringify(data))fs.writeFileSync(path.join(root,'data.json'),JSON.stringify(data,null,2)+'\n');
 const baseUrl="https://reiki-ai-apps.github.io/AI-/";
 const outRoot=path.join(root,"articles");
@@ -148,7 +148,7 @@ function page(item,id,related=[],peers=[],topic=null){
 ${visual?`<figure class="article-visual${visual.kind==='brand'?' is-brand':''}"><img class="article-image" src="${esc(visual.url)}" alt="${esc(visual.alt||visual.label)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.remove()"><figcaption>${esc(visual.label)}${visual.kind==='photo'?` · 写真: <a href="${esc(visual.creditUrl)}" target="_blank" rel="noopener noreferrer">${esc(visual.credit)}</a>${visual.licenseUrl?`（<a href="${esc(visual.licenseUrl)}" target="_blank" rel="noopener noreferrer">利用条件</a>）`:''} · 画面上でトリミング表示`:''}</figcaption></figure>`:''}
 <p class="byline">KIZASHI編集部｜${expertVideo?'発言者の見解と確認済み事実を分け、主張・理由・影響・未確定点を整理しています。':'公開情報を整理し、変化・仕事への影響・次の確認事項を明示しています。'}</p>
 ${item.editorial_published_at?`<p class="byline">編集部掲載：<time datetime="${esc(published)}">${esc(displayDate(published))}</time>（上記は情報元の公開日）</p>`:''}<div class="actions"><a class="button" href="${appUrl}">${expertVideo?'動画の内容をやさしい要約で確認':'AI最新ニュースをやさしい要約で確認'}</a>${sourceUrl?`<a class="button secondary" href="${esc(sourceUrl)}" target="_blank" rel="noopener noreferrer">${expertVideo?'元の動画・講演を見る':'情報元の記事を確認'}</a>`:''}</div></article>
-${!fact&&item.detail&&clean(item.detail,500)!==answer?`<details><summary>やさしい解説を読む</summary>${paragraph("背景",item.detail)}</details>`:""}${safeHttpUrl(item.context_source_url)?`\n<section><h2>解説の確認元</h2><p>${esc(item.context_source_note||'')}</p><a class="button secondary" href="${esc(safeHttpUrl(item.context_source_url))}" target="_blank" rel="noopener noreferrer">${esc(item.context_source_name||'補足資料を読む')}</a></section>`:''}
+${item.detail&&clean(item.detail,500)!==answer?`<details><summary>やさしい解説を読む</summary>${paragraph(expertVideo?"動画のやさしい解説":"やさしい解説",item.detail)}</details>`:""}${safeHttpUrl(item.context_source_url)?`\n<section><h2>解説の確認元</h2><p>${esc(item.context_source_note||'')}</p><a class="button secondary" href="${esc(safeHttpUrl(item.context_source_url))}" target="_blank" rel="noopener noreferrer">${esc(item.context_source_name||'補足資料を読む')}</a></section>`:''}
 
 ${paragraph("仕事への影響｜KIZASHIの見方",clean(item.impact_summary,500)!==answer?item.impact_summary:"")}
 ${paragraph(expertVideo?"次に確かめること":"次に確認すること",fact?fact.next:item.action_suggestion)}
