@@ -35,6 +35,7 @@ jobs:
           node scripts/test-publication-cap.mjs
           node scripts/test-article-artwork.mjs
           node scripts/test-home-edition-sync.mjs
+          node scripts/test-visual-release-gate.mjs
 
       - name: test AI cache, protected slots, and reuse rules
         run: |
@@ -245,6 +246,34 @@ jobs:
           node scripts/enrich-source-images.mjs
           node scripts/enrich-commons-images.mjs
           node scripts/prepare-home-visuals.mjs
+      - name: check atomic edition
+        if: steps.build_data.outcome == 'success'
+        id: visual_release
+        run: node scripts/visual-release-gate.mjs --stage
+
+      - name: package unpublished candidate
+        if: steps.visual_release.outputs.ready == 'false'
+        run: |
+          mkdir "$RUNNER_TEMP/visual-candidate"
+          for f in data.json home-edition.json home-image-queue.json update-health.json .story-index.json .expert-video-state.json; do
+            cp -- "$f" "$RUNNER_TEMP/visual-candidate/$f"
+          done
+          git rev-parse HEAD > "$RUNNER_TEMP/visual-candidate/base-commit.txt"
+
+      - name: retain for image production (not deployed to Pages)
+        if: steps.visual_release.outputs.ready == 'false'
+        uses: actions/upload-artifact@v4
+        with:
+          name: visual-candidate-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/visual-candidate/
+          include-hidden-files: true
+          retention-days: 3
+          if-no-files-found: error
+
+      - name: validate complete public edition
+        if: steps.visual_release.outputs.ready == 'true'
+        run: |
+          node scripts/visual-release-gate.mjs
           node scripts/test-public-archive.mjs
           node scripts/build-public-articles.mjs
           node scripts/test-home-article-images.mjs
@@ -257,7 +286,7 @@ jobs:
           node scripts/test-dark-theme.mjs
 
       - name: persist validated public data
-        if: steps.build_data.outcome == 'success'
+        if: steps.visual_release.outputs.ready == 'true' && success()
         run: |
           git config user.name "ai-radar-bot"
           git config user.email "actions@users.noreply.github.com"
@@ -267,10 +296,5 @@ jobs:
             exit 0
           fi
           git commit -m "update validated AI news"
-          for attempt in 1 2 3; do
-            if git push; then exit 0; fi
-            echo "Public data push failed (attempt ${attempt}); rebasing before retry"
-            git pull --rebase --autostash origin main
-          done
-          echo "Validated public data could not be persisted"
-          exit 1
+          # Never silently rebase a reviewed edition across another publication.
+          git push origin HEAD:main

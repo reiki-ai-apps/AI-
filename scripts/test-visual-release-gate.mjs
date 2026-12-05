@@ -1,0 +1,17 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {ready} from './visual-release-gate.mjs';
+const ids=['a','b','c','d','e'], e={edition_day_jst:'today',article_ids:ids}, q={edition:'today',total:5,pending:[]};
+const items=ids.map((article_id,i)=>({article_id,home_top_rank:i+1,url:article_id})),v=x=>({url:x.url});
+assert.ok(ready(e,items,q,v));
+for(const count of [0,1,4])assert.ok(!ready({...e,article_ids:ids.slice(0,count)},items,q,v));
+assert.ok(!ready(e,items,{...q,pending:[{article_id:'e'}]},v));
+assert.ok(!ready(e,items,q,x=>x.article_id==='e'?null:v(x)));
+assert.ok(!ready(e,items,q,()=>({url:'copy'})));
+assert.ok(!ready(e,items,{...q,edition:'yesterday'},v));
+const workflow=fs.readFileSync(new URL('../.github/workflows/update.yml',import.meta.url),'utf8');
+const publish=workflow.split('- name: persist validated public data')[1];
+assert.match(publish,/if: steps\.visual_release\.outputs\.ready == 'true' && success\(\)/);
+assert.match(workflow,/if: steps\.visual_release\.outputs\.ready == 'false'\s+uses: actions\/upload-artifact@/);
+assert.ok(workflow.indexOf('node scripts/prepare-home-visuals.mjs')<workflow.indexOf('node scripts/visual-release-gate.mjs --stage'));
+console.log('Atomic edition: five required, no missing, duplicate or outdated assets');

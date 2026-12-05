@@ -1,0 +1,23 @@
+// Run only in a clean, disposable checkout of the latest main.
+import fs from 'node:fs';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import {execFileSync} from 'node:child_process';
+const git=(...args)=>execFileSync('git',args,{encoding:'utf8'}).trim();
+const dir=process.argv[2];assert.ok(dir,'Pass extracted visual-candidate directory');
+const files=['data.json','home-edition.json','home-image-queue.json','update-health.json','.story-index.json','.expert-video-state.json'];
+const base=fs.readFileSync(path.join(dir,'base-commit.txt'),'utf8').trim();
+assert.match(base,/^[0-9a-f]{40}$/);
+assert.equal(git('status','--porcelain'),'','Working tree must be clean');
+assert.equal(git('rev-parse','HEAD'),git('rev-parse','origin/main'),'Fetch current main first');
+git('merge-base','--is-ancestor',base,'HEAD');
+assert.equal(git('diff','--name-only',base,'HEAD','--',...files,'assets/story-photos/reviewed.json'),'','Publication changed since candidate was prepared');
+const payload=files.map(f=>[f,fs.readFileSync(path.join(dir,f),'utf8')]);
+for(const [,s] of payload)JSON.parse(s);
+const edition=JSON.parse(payload[1][1]),queue=JSON.parse(payload[2][1]);
+const today=new Date(Date.now()+9*3600000).toISOString().slice(0,10);
+assert.equal(edition.edition_day_jst,today,'Expired candidate');
+assert.equal(edition.article_ids.length,5,'Wait for five real headlines');
+assert.equal(queue.edition,today);assert.equal(queue.total,5);
+for(const [f,s] of payload)fs.writeFileSync(f,s);
+console.log('Loaded unpublished candidate only into working tree:',edition.article_ids);
