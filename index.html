@@ -2330,6 +2330,16 @@
   .reader-list .reader-row figure[data-visual]{margin:0}
   .reader-list .reader-row figure[data-visual] img{background:#132238}
   .reader-list .reader-row figcaption{margin-top:4px;color:#415566}
+  .mag-cover .radar-frontplate{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px;background:#102d37;border-top:4px solid #5df2cf;color:#fff}
+  .radar-frontplate small,.radar-frontplate strong{display:block}
+  .radar-frontplate small{color:#8debd6;font:700 11px/1.5 system-ui;letter-spacing:.14em}
+  .radar-frontplate strong{font-size:clamp(24px,5vw,34px);line-height:1.35}
+  .radar-frontplate button{border:1px solid #89c4be;background:transparent;color:#fff;border-radius:22px;padding:0 12px;min-height:44px;cursor:pointer}
+  .radar-overview.mag-cover .overview-copy{background:#faf8f2;color:#132739}
+  .radar-overview.mag-cover .overview-copy h2,.radar-overview.mag-cover .overview-copy h2 a{color:#132739}
+  .radar-overview.mag-cover .overview-copy>p,.radar-overview.mag-cover .daily-cover-source,.radar-overview.mag-cover .daily-cover-note{color:#425469}
+  .radar-overview.mag-cover .daily-cover-actions a.btn{color:#075c60}
+  #frontpage-headlines{scroll-margin-top:150px}
 </style>
 </head>
 <body>
@@ -4224,7 +4234,7 @@ function renderHome(v){
     ?'前の日までに載せていない記事から選定'
     :`今回の新着${newCount?` ${newCount}件`:''}を話題性・重要性で審査`;
   const coverCopy=cover?`
-      <div class="live-line"><span class="live-dot"></span>今日の注目ニュース${readerKind(cover)?' ／ '+esc(readerKind(cover)):''}</div>
+      <header class="radar-frontplate" aria-label="今日の注目ニュース"><div><small>KIZASHI ／ AI NEWS</small><strong>ニュースの一面</strong></div>${list.length>1?'<button type="button" onclick="document.getElementById(\'frontpage-headlines\')?.focus()">見出し一覧 ↓</button>':''}</header>
       ${coverVisual?`<div class="daily-cover-image${coverVisual.kind==='brand'?' is-brand':''}" data-visual="${esc(coverVisual.kind)}"><img src="${esc(coverVisual.url)}" alt="${esc(coverVisual.alt||coverVisual.label)}" decoding="async" fetchpriority="high" referrerpolicy="no-referrer" onerror="this.parentElement.remove()">${coverVisual.kind==='photo'?`<a href="${esc(coverVisual.creditUrl)}" target="_blank" rel="noopener noreferrer" title="${esc(coverVisual.label)} · ${esc(coverVisual.credit)}">資料写真 · ${esc(coverVisual.credit)}</a>`:`<span>${esc(coverVisual.label)}</span>`}</div>`:''}
       <h2><a href="${esc(publicArticleUrl(cover))}" onclick="event.preventDefault();go('update-detail','${cover.id}')">${esc(coverTitle)}</a></h2>
       <p>${esc(coverSummary)}</p>
@@ -4289,7 +4299,7 @@ function renderHome(v){
   }
 
   const feedList=cover?list.filter(item=>item.id!==cover.id).slice(0,4):list.slice(0,5);
-  if(feedList.length)html+=`<section class="reader-list" aria-label="今日の見出し"><h2>今日の目次 <small>トップを含む${list.length}件</small></h2>`;
+  if(feedList.length)html+=`<section class="reader-list" aria-label="今日の見出し"><h2 id="frontpage-headlines" tabindex="-1">見出し一覧 <small>トップを含む${list.length}件</small></h2>`;
   feedList.forEach(u=>{html+=readerHeadlineRow(u);});
   if(feedList.length)html+='</section>';
   if(others.length){
