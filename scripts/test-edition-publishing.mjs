@@ -221,9 +221,10 @@ assert.deepEqual(guarded.map(item=>item.article_id),["gemini-rich","runway-tool"
 const workflow=fs.readFileSync(".github/workflows/update.yml","utf8");
 const crons=[...workflow.matchAll(/cron:\s*["']([^"']+)["']/g)].map(match=>match[1]);
 const videoRecoveryCron='43 21-23,0-2 * * *';
-assert.deepEqual(crons.filter(x=>x!==videoRecoveryCron),["17 20 * * *","17 4 * * *","17 10 * * *"],"通常記事の定期更新は朝・昼・夜の3回だけ");
+const eveningRecoveryCron='43 12 * * *';
+assert.deepEqual(crons.filter(x=>![videoRecoveryCron,eveningRecoveryCron].includes(x)),["17 20 * * *","17 4 * * *","17 10 * * *"],"通常記事の定期更新は朝・昼・夜の3回だけ");
 assert.ok(crons.includes(videoRecoveryCron),'動画だけの朝の再確認がある');
-assert.ok(workflow.includes("AI_EXPERT_RETRY_ONLY: ${{ github.event.schedule == '"+videoRecoveryCron+"' && '1' || '0' }}"),'追加の実行は原則動画だけ');
+assert.ok(crons.includes(eveningRecoveryCron)&&workflow.includes("AI_EXPERT_RETRY_ONLY: ${{ (github.event.schedule == '"+videoRecoveryCron+"' || github.event.schedule == '"+eveningRecoveryCron+"') && '1' || '0' }}"),'朝・夜の追加実行は原則動画だけ');
 assert.ok(workflow.includes("if [ '${{ steps.build_data.outputs.full_update }}' = 'true' ]; then node scripts/finalize-home-edition.mjs; fi"),'記事を作った回だけトップ5を確定し直す');
 const runner=fs.readFileSync("scripts/run-scheduled-update.mjs","utf8");
 assert.match(runner,/!articlesDueToday\(read\('home-edition\.json',\{\}\)\)/,"その日の記事の版が無ければ、動画の再確認の回でも記事を作る");

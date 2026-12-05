@@ -6,6 +6,7 @@ on:
     - cron: "17 20 * * *" # 05:17 JST: prepare the morning articles + daily expert video early
     - cron: "17 4 * * *"  # 13:17 JST
     - cron: "17 10 * * *" # 19:17 JST
+    - cron: "43 12 * * *" # 21:43 JST: catch evening uploads only if two verified slots are not ready
     - cron: "43 21-23,0-2 * * *" # 06:43-11:43 JST: video recovery; also builds today's articles if the day's edition is still missing
   workflow_dispatch:
 
@@ -78,7 +79,7 @@ jobs:
         run: node scripts/run-scheduled-update.mjs
         env:
           AI_UPDATE_SCHEDULE: ${{ github.event.schedule }}
-          AI_EXPERT_RETRY_ONLY: ${{ github.event.schedule == '43 21-23,0-2 * * *' && '1' || '0' }}
+          AI_EXPERT_RETRY_ONLY: ${{ (github.event.schedule == '43 21-23,0-2 * * *' || github.event.schedule == '43 12 * * *') && '1' || '0' }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           ANTHROPIC_MODEL: claude-sonnet-5
           AI_DAILY_BUDGET_USD: ${{ vars.AI_DAILY_BUDGET_USD }}

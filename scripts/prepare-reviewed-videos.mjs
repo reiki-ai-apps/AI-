@@ -36,23 +36,32 @@ for(const review of reviews){
   fresh.push(item);
 }
 const enriched=ctx.connectStoryTimeline(fresh,history.items);
-if(enriched.length!==2)throw Error('need two distinct reviewed videos');
+if(!enriched.length||enriched.length>2||enriched.length!==reviews.length)throw Error('need one or two distinct reviewed videos');
 const combined=[...enriched,...previous];
 const articleCount=previous.filter(x=>!isExpertVideoItem(x)).length;
 const videoIds=new Set(selectDailyExpertVideoArchivePicks(combined.filter(isExpertVideoItem),state,60-articleCount,now).map(x=>x.article_id));
 const result=finalizeExpertVideoEdition(combined.filter(x=>!isExpertVideoItem(x)||videoIds.has(x.article_id)),state,now,{refreshDue:true,attemptedSources:2,successfulSources:2,candidateCount:2});
 if(result.state.status!=='published'||result.items.length>60)throw Error('invalid recovered edition');
 result.state.last_manual_recovery_method='official_description_and_chapters_editorial_review';
+const added=result.items.filter(x=>enriched.some(y=>y.article_id===x.article_id));
+if(added.length!==enriched.length||added.some(x=>!result.state.featured_video_keys.includes(x.video_id)))throw Error('reviewed video did not fill a slot');
+if(process.argv.includes('--apply')){
+  const write=(name,value)=>fs.writeFileSync(name,JSON.stringify(value,null,2)+'\n');
+  write('data.json',result.items);
+  write('.story-index.json',ctx.updateStoryIndex(history,added));
+  write('.expert-video-state.json',result.state);
+  console.log('Verified video slots:',result.state.featured_video_keys);process.exit(0);
+}
 const block=(v,n)=>JSON.stringify(v,null,2).split('\n').map(l=>' '.repeat(n)+l).join('\n');
 const lines=(s,p)=>s.split('\n').map(l=>p+l).join('\n');
-let patch='*** Begin Patch\n*** Update File: data.json\n@@\n [\n'+lines(result.items.slice(0,2).map(x=>block(x,2)+',').join('\n'),'+')+'\n';
+let patch='*** Begin Patch\n*** Update File: data.json\n@@\n [\n'+lines(added.map(x=>block(x,2)+',').join('\n'),'+')+'\n';
 previous.forEach((old,i)=>{
   const next=result.items.find(x=>x.article_id===old.article_id);
   const comma=i===previous.length-1?'':',',nextComma=next===result.items.at(-1)?'':',';
   if(JSON.stringify(old)===JSON.stringify(next)&&comma===nextComma)return;
   patch+='@@\n'+lines(block(old,2)+comma,'-')+'\n'+(next?lines(block(next,2)+nextComma,'+')+'\n':'');
 });
-const indexItems=ctx.updateStoryIndex({version:1,items:[]},result.items.slice(0,2)).items;
+const indexItems=ctx.updateStoryIndex({version:1,items:[]},added).items;
 patch+='*** Update File: .story-index.json\n@@\n   "items": [\n'+lines(indexItems.map(x=>block(x,4)+',').join('\n'),'+')+'\n';
 patch+='*** Update File: .expert-video-state.json\n@@\n'+lines(JSON.stringify(state,null,2),'-')+'\n'+lines(JSON.stringify(result.state,null,2),'+')+'\n*** End Patch';
 console.log(JSON.stringify({patch,selected:result.state.featured_video_keys,titles:enriched.map(x=>x.title),retired:previous.filter(x=>!result.items.some(y=>y.article_id===x.article_id)).map(x=>x.article_id)}));
