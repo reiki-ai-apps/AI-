@@ -2318,6 +2318,18 @@
   .reader-list .home-origin-badge{color:#155b52;background:#e4f3ed;border-color:#84bfb3}
   .reader-list .home-origin-badge.is-continued{color:#364b69;background:#e7edf6;border-color:#aabbd0}
   @media(max-width:620px){.mag-cover .daily-cover-image{aspect-ratio:1.85}.mag-cover .daily-cover-actions{display:flex}}
+  /* Keep captions off the subject; do not crop evidence or product controls. */
+  .mag-cover .daily-cover-image[data-visual]{aspect-ratio:auto;height:auto}
+  .mag-cover .daily-cover-image[data-visual] img{height:auto;aspect-ratio:16/9}
+  .mag-cover .daily-cover-image:is([data-visual="source"],[data-visual="diagram"]) img,
+  .reader-row figure:is([data-visual="source"],[data-visual="diagram"]) img{object-fit:contain}
+  .mag-cover .daily-cover-image[data-visual] :is(span,a){position:static;display:block;width:fit-content;margin:4px 16px;padding:0;background:none;color:#c6d9e5;font-size:11px;line-height:1.5}
+  .radar-overview.mag-cover .overview-copy:has(.daily-cover-image[data-visual]) h2{margin:12px 16px 6px;padding:0;background:none}
+  .reader-list .reader-row{align-items:flex-start;padding-block:16px}
+  .reader-list .reader-row::before{align-self:flex-start;margin-top:5px}
+  .reader-list .reader-row figure[data-visual]{margin:0}
+  .reader-list .reader-row figure[data-visual] img{background:#132238}
+  .reader-list .reader-row figcaption{margin-top:4px;color:#415566}
 </style>
 </head>
 <body>
@@ -4099,7 +4111,7 @@ function readerTopic(u){
 function readerHeadlineRow(u){
   const media=articleVisual(u);
   const topic=readerTopic(u);
-  const thumb=media?`<figure><img src="${esc(media.url)}" alt="${esc(media.alt||media.label)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentElement.remove()"><figcaption>${media.kind==='photo'?`<a href="${esc(media.creditUrl)}" target="_blank" rel="noopener noreferrer">資料写真 · ${esc(media.credit)}</a>`:esc(media.label)}</figcaption></figure>`:'';
+  const thumb=media?`<figure data-visual="${esc(media.kind)}"><img src="${esc(media.url)}" alt="${esc(media.alt||media.label)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentElement.remove()"><figcaption>${media.kind==='photo'?`<a href="${esc(media.creditUrl)}" target="_blank" rel="noopener noreferrer">資料写真 · ${esc(media.credit)}</a>`:esc(media.label)}</figcaption></figure>`:'';
   return `<article class="reader-row">${thumb}<div>${topic?`<span class="reader-label">${esc(topic)}</span> `:''}${homeOriginBadge(u)} ${readProofBadge(u)}<h3><a href="${esc(publicArticleUrl(u))}" onclick="event.preventDefault();go('update-detail','${u.id}')">${esc(u.title)}</a></h3></div></article>`;
 }
 function homeReadingShelf(selected,all,now=Date.now()){
@@ -4213,7 +4225,7 @@ function renderHome(v){
     :`今回の新着${newCount?` ${newCount}件`:''}を話題性・重要性で審査`;
   const coverCopy=cover?`
       <div class="live-line"><span class="live-dot"></span>今日の注目ニュース${readerKind(cover)?' ／ '+esc(readerKind(cover)):''}</div>
-      ${coverVisual?`<div class="daily-cover-image${coverVisual.kind==='brand'?' is-brand':''}"><img src="${esc(coverVisual.url)}" alt="${esc(coverVisual.alt||coverVisual.label)}" decoding="async" fetchpriority="high" referrerpolicy="no-referrer" onerror="this.parentElement.remove()">${coverVisual.kind==='photo'?`<a href="${esc(coverVisual.creditUrl)}" target="_blank" rel="noopener noreferrer" title="${esc(coverVisual.label)} · ${esc(coverVisual.credit)}">資料写真 · ${esc(coverVisual.credit)}</a>`:`<span>${esc(coverVisual.label)}</span>`}</div>`:''}
+      ${coverVisual?`<div class="daily-cover-image${coverVisual.kind==='brand'?' is-brand':''}" data-visual="${esc(coverVisual.kind)}"><img src="${esc(coverVisual.url)}" alt="${esc(coverVisual.alt||coverVisual.label)}" decoding="async" fetchpriority="high" referrerpolicy="no-referrer" onerror="this.parentElement.remove()">${coverVisual.kind==='photo'?`<a href="${esc(coverVisual.creditUrl)}" target="_blank" rel="noopener noreferrer" title="${esc(coverVisual.label)} · ${esc(coverVisual.credit)}">資料写真 · ${esc(coverVisual.credit)}</a>`:`<span>${esc(coverVisual.label)}</span>`}</div>`:''}
       <h2><a href="${esc(publicArticleUrl(cover))}" onclick="event.preventDefault();go('update-detail','${cover.id}')">${esc(coverTitle)}</a></h2>
       <p>${esc(coverSummary)}</p>
       <div class="daily-cover-meta">${homeOriginBadge(cover)}${readProofBadge(cover)}<span class="daily-cover-source">${esc(cover.source_name||coverTool?.name||'確認中')}・${esc(sourcePublishedLabel(cover))}</span></div>
