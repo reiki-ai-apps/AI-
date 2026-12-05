@@ -7,7 +7,7 @@ export function classifyUpdateFailure(log=''){
 }
 export function makeUpdateHealth({code,failure='',edition={},video={},now=Date.now()}){
   const date=v=>Number.isFinite(Date.parse(v))?new Date(v).toISOString():null;
-  const last=date(edition.last_checked_at);
+  const last=date(edition.home_content_changed_at||edition.last_published_at||edition.last_checked_at);
   const stale=!last||now-Date.parse(last)>24*3600000;
   const jst=new Date(now+9*3600000).toISOString();
   const videoDue=jst.slice(11,16)>='12:00';
