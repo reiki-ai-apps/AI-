@@ -51,6 +51,8 @@ function commonsImage(item,peers=[]){
     creditUrl:page.toString(),licenseUrl:httpUrl(item.commons_image_license_url)?.toString()||''};
 }
 function articleVisual(item,peers=[]){
+  const pic=item?.reviewed_photo;
+  if(pic?.path==='assets/story-photos/'+item.article_id+'-real.jpg'&&pic.alt&&pic.credit&&httpUrl(pic.source)&&httpUrl(pic.license)&&fs.existsSync(path.resolve(__dirname,'..',pic.path)))return {url:'https://reiki-ai-apps.github.io/AI-/'+pic.path,kind:'photo',label:'資料写真（製品の実演ではありません）',alt:pic.alt,credit:pic.credit,creditUrl:pic.source,licenseUrl:pic.license};
   if(item?.article_id==='article_5c58aa701197d9563eef')return {kind:'diagram',url:'https://reiki-ai-apps.github.io/AI-/assets/story-visuals/5c58aa701197d9563eef-evidence.png',label:'公式READMEの抜粋・強調：DeepSeek',alt:'DeepInferの公式READMEで対応機器としてHuawei Ascend 950 NPUsが記載されている箇所。'};
   if(item?.article_id==='article_10bda5927a9e58f9b557')return {kind:'diagram',url:'https://reiki-ai-apps.github.io/AI-/assets/story-visuals/10bda5927a9e58f9b557-evidence.png',label:'AWSの発表に基づく編集部図解',alt:'Claudeの推論場所としてクラウド側に加え、自社設備内のAWS AI Factoriesを選べることを比較した図。'};
   const actual=sourceImage(item,peers);

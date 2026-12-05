@@ -3963,6 +3963,8 @@ function articleVisual(u){
   if(u?.article_id==='article_5c58aa701197d9563eef')return {kind:'diagram',url:'./assets/story-visuals/5c58aa701197d9563eef-evidence.png',label:'公式READMEの抜粋・強調：DeepSeek',alt:'DeepInferの公式READMEで対応機器としてHuawei Ascend 950 NPUsが記載されている箇所。'};
   if(u?.article_id==='article_10bda5927a9e58f9b557')return {kind:'diagram',url:'./assets/story-visuals/10bda5927a9e58f9b557-evidence.png',label:'AWSの発表に基づく編集部図解',alt:'Claudeの推論場所としてクラウド側に加え、自社設備内のAWS AI Factoriesを選べることを比較した図。'};
   if(u.article_id==='article_live_translation_1161'&&u.source_url==='https://github.com/fmadore/Live-translation/releases/tag/v1.16.1')return {url:'./assets/story-photos/live-translation-overlay-v1161.png',kind:'source',label:'公式の字幕表示例 · Frédérick Madore（MIT）',alt:'スライドに英語字幕を重ねた公式の表示例'};
+  const pic=u.reviewed_photo;
+  if(pic?.path==='assets/story-photos/'+u.article_id+'-real.jpg'&&pic.alt&&pic.credit&&safeExternalUrl(pic.source)&&safeExternalUrl(pic.license))return {url:'./'+pic.path,kind:'photo',label:'資料写真（製品の実演ではありません）',alt:pic.alt,credit:pic.credit,creditUrl:safeExternalUrl(pic.source),licenseUrl:safeExternalUrl(pic.license)};
   const actual=articleMedia(u);
   if(actual)return {url:actual,kind:isExpertVideo(u)?'video':'source',label:isExpertVideo(u)?'元動画のサムネイル':'情報元の記事画像'};
   const id=String(u.article_id||'');
@@ -5371,6 +5373,7 @@ function patchPublishedArticleFields(target,it,tool){
     source_image_page_url:safeExternalUrl(it.source_image_page_url),
     editorial_image_url:String(it.editorial_image_url||''),
     editorial_image_alt:String(it.editorial_image_alt||''),
+    reviewed_photo:it.reviewed_photo||null,
     commons_image_url:safeExternalUrl(it.commons_image_url),
     commons_image_page_url:safeExternalUrl(it.commons_image_page_url),
     commons_image_license_url:safeExternalUrl(it.commons_image_license_url),
@@ -5477,6 +5480,7 @@ async function performDataSync(renderChanges,allowPrune){
         source_image_page_url:safeExternalUrl(it.source_image_page_url),
         editorial_image_url:String(it.editorial_image_url||''),
         editorial_image_alt:String(it.editorial_image_alt||''),
+        reviewed_photo:it.reviewed_photo||null,
         commons_image_url:safeExternalUrl(it.commons_image_url),
         commons_image_page_url:safeExternalUrl(it.commons_image_page_url),
         commons_image_license_url:safeExternalUrl(it.commons_image_license_url),

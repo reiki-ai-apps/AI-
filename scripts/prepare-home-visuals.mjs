@@ -12,6 +12,14 @@ for(const id of edition.article_ids){
   const item=items.find(x=>x.article_id===id);if(!item)throw Error('Missing selected article '+id);
   const r=review[id],file='assets/story-photos/'+id+'.png';
   const approvedSource=r?.kind==='source'&&r.url&&r.url===item.source_image_url&&r.license&&r.evidence;
+  delete item.reviewed_photo;
+  if(r?.kind==='licensed-photo'&&r.alt&&r.credit&&/^https:\/\//.test(r.source)&&/^https:\/\//.test(r.license)){
+    const path='assets/story-photos/'+id+'-real.jpg';
+    const bytes=fs.readFileSync(path),hash=createHash('sha256').update(bytes).digest('hex');
+    if(bytes.readUInt16BE(0)!==0xffd8||seen.has(hash))throw Error('Invalid or duplicated real photograph '+id);
+    seen.add(hash);item.reviewed_photo={...r,path};
+    delete item.editorial_image_url;delete item.editorial_image_alt;
+  }
   if(!approvedSource){delete item.source_image_url;delete item.source_image_page_url;}
   for(const key of Object.keys(item))if(key.startsWith('commons_image_'))delete item[key];
   if(r?.kind==='editorial'&&r.alt&&fs.existsSync(file)){
@@ -20,7 +28,7 @@ for(const id of edition.article_ids){
     seen.add(hash);item.editorial_image_url=file;item.editorial_image_alt=r.alt;
   }
   const visual=articleVisual(item,items);
-  if(!visual||!(approvedSource||visual.kind==='diagram'||(visual.kind==='editorial'&&item.editorial_image_alt))){
+  if(!visual||!(approvedSource||(visual.kind==='photo'&&item.reviewed_photo)||visual.kind==='diagram'||(visual.kind==='editorial'&&item.editorial_image_alt))){
     pending.push({article_id:id,title:item.title,change:item.change_summary||item.raw_excerpt,source:item.source_url});
   }
 }
