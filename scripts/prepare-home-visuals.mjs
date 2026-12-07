@@ -7,6 +7,15 @@ const require=createRequire(import.meta.url);
 const {articleVisual}=require('./source-image.cjs');
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8')),write=(p,o)=>fs.writeFileSync(p,JSON.stringify(o,null,2)+'\n');
 const items=read('data.json'),edition=read('home-edition.json'),review=read('assets/story-photos/reviewed.json'),pending=[],seen=new Set();
+const video=read('.expert-video-state.json'),day=edition.edition_day_jst;
+for(const x of items){
+  const isVideo=x.content_type==='expert_video';
+  const shown=isVideo?video.video_shown_days?.[x.video_id||x.source_url]:edition.home_shown_days?.[x.article_id];
+  const fetched=Date.parse(x.fetched_at);
+  // The expanded shelf may only add newly arrived stories; older items remain in the archive.
+  x.home_shelf_excluded=Boolean(shown&&shown!==day)||(!isVideo&&!edition.article_ids.includes(x.article_id)&&
+    (!Number.isFinite(fetched)||new Date(fetched+32400000).toISOString().slice(0,10)!==day));
+}
 for(const id of edition.article_ids){
   if(!/^article_[A-Za-z0-9_-]{8,90}$/.test(id))throw Error('Invalid article ID');
   const item=items.find(x=>x.article_id===id);if(!item)throw Error('Missing selected article '+id);

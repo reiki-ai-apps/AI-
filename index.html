@@ -4130,6 +4130,7 @@ function readerHeadlineRow(u){
   return `<article class="reader-row">${thumb}<div>${topic?`<span class="reader-label">${esc(topic)}</span> `:''}${homeOriginBadge(u)} ${readProofBadge(u)}<h3><a href="${esc(publicArticleUrl(u))}">${esc(u.title)}</a></h3></div></article>`;
 }
 function homeReadingShelf(selected,all,now=Date.now()){
+  all=all.filter(x=>!x.home_shelf_excluded);
   const keys=new Set(),main=[],others=[];
   const day=t=>new Date(t+9*3600000).toISOString().slice(0,10);
   function take(u){
@@ -4160,6 +4161,7 @@ function homeTopUpdates(){
   return readerEdition(selected.slice(0,5));
 }
 function homeExpertVideos(items){
+  items=(items||[]).filter(x=>!x.home_shelf_excluded);
   const selected=[];const seenVideos=new Set();const seenExperts=new Set();const seenSubjects=new Set();
   const now=Date.now();
   const recentArchive=item=>item.in_public_feed===true&&!!(item.expert_id||item.expert_name)&&/^https:\/\//.test(item.source_url||'')&&!!item.article_id;
@@ -5393,6 +5395,7 @@ function patchPublishedArticleFields(target,it,tool){
     importance:String(it.importance||''),
     related_categories:[...categories],
     home_top_rank:Number(it.home_top_rank)||0,
+    home_shelf_excluded:!!it.home_shelf_excluded,
     home_top_score:Number(it.home_top_score)||0,
     home_score_breakdown:it.home_score_breakdown&&typeof it.home_score_breakdown==='object'?{...it.home_score_breakdown}:null,
     home_selection_reasons:Array.isArray(it.home_selection_reasons)?it.home_selection_reasons.map(String).filter(Boolean):[],
@@ -5505,6 +5508,7 @@ async function performDataSync(renderChanges,allowPrune){
         importance:(it.importance||'').toString(),
         related_categories:(Array.isArray(it.related_categories)&&it.related_categories.length)?it.related_categories:(tool.related_businesses?[...tool.related_businesses]:[]),
         home_top_rank:Number(it.home_top_rank)||0,
+        home_shelf_excluded:!!it.home_shelf_excluded,
         home_top_score:Number(it.home_top_score)||0,
         home_score_breakdown:it.home_score_breakdown&&typeof it.home_score_breakdown==='object'?{...it.home_score_breakdown}:null,
         home_selection_reasons:Array.isArray(it.home_selection_reasons)?it.home_selection_reasons.map(String).filter(Boolean):[],

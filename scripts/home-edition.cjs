@@ -623,9 +623,8 @@ function buildHomeEdition(items,previous={},options={}){
     }
   }
   const nextShownDays={};
-  const keepFrom=jstDay(windowEnd-SHOWN_DAYS_KEEP*24*3600000);
   for(const [id,day] of Object.entries(shownDays)){
-    if(day>=keepFrom)nextShownDays[id]=day;
+    nextShownDays[id]=day;
   }
   for(const id of articleIds){
     if(!nextShownDays[id])nextShownDays[id]=editionDay;

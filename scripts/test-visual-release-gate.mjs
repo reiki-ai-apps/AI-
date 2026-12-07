@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {ready} from './visual-release-gate.mjs';
+import {ready,decide} from './visual-release-gate.mjs';
 const ids=['a','b','c','d','e'], e={edition_day_jst:'today',article_ids:ids}, q={edition:'today',total:5,pending:[]};
 const items=ids.map((article_id,i)=>({article_id,home_top_rank:i+1,url:article_id})),v=x=>({url:x.url});
 assert.ok(ready(e,items,q,v));
@@ -15,3 +15,9 @@ assert.match(publish,/if: steps\.visual_release\.outputs\.ready == 'true' && suc
 assert.match(workflow,/if: steps\.visual_release\.outputs\.ready == 'false'\s+uses: actions\/upload-artifact@/);
 assert.ok(workflow.indexOf('node scripts/prepare-home-visuals.mjs')<workflow.indexOf('node scripts/visual-release-gate.mjs --stage'));
 console.log('Atomic edition: five required, no missing, duplicate or outdated assets');
+const day='2026-12-07',ed={...e,edition_day_jst:day},queued={...q,edition:day,pending:[{article_id:'e'}]},prior={edition_day_jst:'2026-12-06',home_content_changed_at:'2026-12-06T10:00:00Z'};
+const partial=x=>x.article_id==='e'?null:v(x),early=Date.parse(day+'T06:00:00+09:00'),late=early+3*3600000;
+assert.equal(decide(ed,items,queued,prior,early,partial),false);
+assert.equal(decide(ed,items,queued,prior,late,partial),true);
+assert.equal(decide(ed,items,queued,{...prior,article_ids:['b']},late,partial),false);
+assert.equal(decide(ed,items,queued,prior,late,x=>x.article_id==='e'?null:{url:'duplicate'}),false);

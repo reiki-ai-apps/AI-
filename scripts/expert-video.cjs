@@ -136,7 +136,7 @@ function finalizeExpertVideoEdition(items,state={},now=Date.now(),attempt={}){
   }
   const shownDays={};
   const keepFrom=jstDayKey(now-VIDEO_SHOWN_DAYS_KEEP*86400000);
-  for(const [key,day] of Object.entries(state.video_shown_days||{}))if(String(day)>=keepFrom)shownDays[key]=String(day);
+  for(const [key,day] of Object.entries(state.video_shown_days||{}))if(key&&day)shownDays[key]=String(day);
   for(const entry of next.published_history||[])if(entry.video_key&&entry.day_jst&&!shownDays[entry.video_key]&&String(entry.day_jst)>=keepFrom&&(String(entry.day_jst)<today||displayedKeys.has(entry.video_key)))shownDays[entry.video_key]=String(entry.day_jst);
   for(const item of selected)if(!shownDays[expertVideoKey(item)])shownDays[expertVideoKey(item)]=today;
   next.video_shown_days=shownDays;

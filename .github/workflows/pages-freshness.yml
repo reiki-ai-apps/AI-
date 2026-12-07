@@ -1,0 +1,19 @@
+name: Published news freshness
+on:
+  schedule:
+    - cron: '37 */4 * * *'
+  workflow_dispatch:
+permissions: {}
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fail when the actual Pages edition has not changed for 24 hours
+        run: |
+          node --input-type=module <<'NODE'
+          const r=await fetch('https://reiki-ai-apps.github.io/AI-/home-edition.json?freshness='+Date.now(),{signal:AbortSignal.timeout(20000)});
+          if(!r.ok)throw Error('Pages HTTP '+r.status);
+          const e=await r.json(),timestamp=e.home_content_changed_at||e.last_published_at,age=Date.now()-Date.parse(timestamp);
+          if(!Number.isFinite(age)||age<0||age>=86400000)throw Error('Stale or invalid public edition: '+timestamp);
+          console.log('Public content last changed:',timestamp);
+          NODE

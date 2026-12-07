@@ -250,6 +250,9 @@ jobs:
         if: steps.build_data.outcome == 'success'
         id: visual_release
         run: node scripts/visual-release-gate.mjs --stage
+      - name: explain independent news and image status
+        if: steps.visual_release.outputs.ready == 'true'
+        run: node -e "const q=require('./home-image-queue.json'); console.log('Publish news now; outstanding image jobs:',q.pending.length)"
 
       - name: package unpublished candidate
         if: steps.visual_release.outputs.ready == 'false'
