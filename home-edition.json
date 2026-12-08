@@ -7,12 +7,12 @@
     "13:17",
     "19:17"
   ],
-  "window_start": "2026-12-07T02:53:34.321Z",
-  "window_end": "2026-12-07T23:49:08.278Z",
-  "last_window_end": "2026-12-07T23:49:08.278Z",
-  "last_checked_at": "2026-12-07T23:55:36.980Z",
-  "last_published_at": "2026-12-07T23:55:36.980Z",
-  "home_content_changed_at": "2026-12-07T23:55:36.980Z",
+  "window_start": "2026-12-07T23:49:08.278Z",
+  "window_end": "2026-12-08T06:46:28.975Z",
+  "last_window_end": "2026-12-08T06:46:28.975Z",
+  "last_checked_at": "2026-12-08T06:52:55.108Z",
+  "last_published_at": "2026-12-08T06:52:55.108Z",
+  "home_content_changed_at": "2026-12-08T06:52:55.108Z",
   "consecutive_unchanged_editions": 0,
   "consecutive_zero_candidate_editions": 0,
   "update_health": "HEALTHY",
@@ -36,13 +36,13 @@
   "article_ids": [
     "article_b7f5ce316163c6b226e3",
     "article_8a77d4dc3cd08324b95a",
-    "article_7220ff39603df8fae81d",
-    "article_94864c6c7c10f1f336d3",
-    "article_778d78d8d9093db4a27c"
+    "article_c75cfaac37a07e379fa9",
+    "article_8504924ad35c86c03c05",
+    "article_94864c6c7c10f1f336d3"
   ],
   "new_article_ids": [
-    "article_7220ff39603df8fae81d",
-    "article_778d78d8d9093db4a27c"
+    "article_c75cfaac37a07e379fa9",
+    "article_8504924ad35c86c03c05"
   ],
   "continued_article_ids": [
     "article_94864c6c7c10f1f336d3",
@@ -423,7 +423,9 @@
     "article_8a77d4dc3cd08324b95a": "2026-12-08",
     "article_7220ff39603df8fae81d": "2026-12-08",
     "article_94864c6c7c10f1f336d3": "2026-12-08",
-    "article_778d78d8d9093db4a27c": "2026-12-08"
+    "article_778d78d8d9093db4a27c": "2026-12-08",
+    "article_c75cfaac37a07e379fa9": "2026-12-08",
+    "article_8504924ad35c86c03c05": "2026-12-08"
   },
   "home_shown_story_log": [
     {
@@ -2466,6 +2468,53 @@
       "selected_at": "2026-12-07T23:55:36.980Z",
       "edition_window_end": "2026-12-07T23:49:08.278Z",
       "shown_day": "2026-12-08"
+    },
+    {
+      "article_id": "article_c75cfaac37a07e379fa9",
+      "story_id": "story_ee3ab594147b0bdef8",
+      "title": "DAIJOBU、AIガバナンス・セキュリティ構築支援サービスを提供開始",
+      "primary_entity": "DAIJOBU",
+      "story_subject": "AIガバナンス・セキュリティ構築支援サービス",
+      "event_type": "release",
+      "event_stage": "launched",
+      "event_scope": "日本企業向け",
+      "story_entities": [
+        "DAIJOBU",
+        "AIガバナンス・セキュリティ構築支援サービス",
+        "daijobu",
+        "aiガバナンスセキュリティ構築支援サービス"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-08T06:52:55.108Z",
+      "edition_window_end": "2026-12-08T06:46:28.975Z",
+      "shown_day": "2026-12-08"
+    },
+    {
+      "article_id": "article_8504924ad35c86c03c05",
+      "story_id": "story_a02ebcae2d5ba05ee7",
+      "title": "Cursorの「Grok Build」でOpenAIの最新モデル対応が復活",
+      "primary_entity": "Cursor",
+      "story_subject": "Grok BuildでのOpenAIモデル対応復活",
+      "event_type": "other",
+      "event_stage": "other",
+      "event_scope": "Cursorアプリ",
+      "story_entities": [
+        "Cursor",
+        "OpenAI",
+        "Grok Build",
+        "cursor",
+        "openai"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "uncertain",
+      "previous_article_id": "",
+      "selected_at": "2026-12-08T06:52:55.108Z",
+      "edition_window_end": "2026-12-08T06:46:28.975Z",
+      "shown_day": "2026-12-08"
     }
   ],
   "scores": {
@@ -2511,13 +2560,33 @@
       ],
       "published_at": "2026-12-05T04:42:35.000Z"
     },
-    "article_7220ff39603df8fae81d": {
-      "article_id": "article_7220ff39603df8fae81d",
-      "total": 46,
+    "article_c75cfaac37a07e379fa9": {
+      "article_id": "article_c75cfaac37a07e379fa9",
+      "total": 58,
       "breakdown": {
         "importance": 25,
-        "topicality": 10,
+        "topicality": 20,
         "scope": 6,
+        "authority": 5,
+        "freshness": 2,
+        "tool_evolution": 0,
+        "economic_only": 0,
+        "penalty": 0
+      },
+      "reasons": [
+        "重要度B",
+        "制度・安全への影響",
+        "大きな製品・市場変化"
+      ],
+      "published_at": "2026-12-08T01:17:23.000Z"
+    },
+    "article_8504924ad35c86c03c05": {
+      "article_id": "article_8504924ad35c86c03c05",
+      "total": 48,
+      "breakdown": {
+        "importance": 25,
+        "topicality": 15,
+        "scope": 3,
         "authority": 5,
         "freshness": 0,
         "tool_evolution": 0,
@@ -2526,9 +2595,10 @@
       },
       "reasons": [
         "重要度B",
+        "主要AI企業・基盤",
         "大きな製品・市場変化"
       ],
-      "published_at": "2026-12-05T23:34:48.000Z"
+      "published_at": "2026-12-03T03:06:53.000Z"
     },
     "article_94864c6c7c10f1f336d3": {
       "article_id": "article_94864c6c7c10f1f336d3",
@@ -2549,26 +2619,6 @@
         "AIツールの新機能・実践価値"
       ],
       "published_at": "2026-12-04T06:05:00.000Z"
-    },
-    "article_778d78d8d9093db4a27c": {
-      "article_id": "article_778d78d8d9093db4a27c",
-      "total": 37,
-      "breakdown": {
-        "importance": 25,
-        "topicality": 5,
-        "scope": 6,
-        "authority": 5,
-        "freshness": 6,
-        "tool_evolution": 0,
-        "economic_only": 0,
-        "penalty": -10
-      },
-      "reasons": [
-        "重要度B",
-        "主要AI企業・基盤",
-        "未確認情報を減点"
-      ],
-      "published_at": "2026-12-07T14:58:00.000Z"
     }
   },
   "recent_story_history": [
@@ -2969,6 +3019,51 @@
       "previous_article_id": "",
       "selected_at": "2026-12-07T23:55:36.980Z",
       "edition_window_end": "2026-12-07T23:49:08.278Z"
+    },
+    {
+      "article_id": "article_c75cfaac37a07e379fa9",
+      "story_id": "story_ee3ab594147b0bdef8",
+      "title": "DAIJOBU、AIガバナンス・セキュリティ構築支援サービスを提供開始",
+      "primary_entity": "DAIJOBU",
+      "story_subject": "AIガバナンス・セキュリティ構築支援サービス",
+      "event_type": "release",
+      "event_stage": "launched",
+      "event_scope": "日本企業向け",
+      "story_entities": [
+        "DAIJOBU",
+        "AIガバナンス・セキュリティ構築支援サービス",
+        "daijobu",
+        "aiガバナンスセキュリティ構築支援サービス"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-08T06:52:55.108Z",
+      "edition_window_end": "2026-12-08T06:46:28.975Z"
+    },
+    {
+      "article_id": "article_8504924ad35c86c03c05",
+      "story_id": "story_a02ebcae2d5ba05ee7",
+      "title": "Cursorの「Grok Build」でOpenAIの最新モデル対応が復活",
+      "primary_entity": "Cursor",
+      "story_subject": "Grok BuildでのOpenAIモデル対応復活",
+      "event_type": "other",
+      "event_stage": "other",
+      "event_scope": "Cursorアプリ",
+      "story_entities": [
+        "Cursor",
+        "OpenAI",
+        "Grok Build",
+        "cursor",
+        "openai"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "uncertain",
+      "previous_article_id": "",
+      "selected_at": "2026-12-08T06:52:55.108Z",
+      "edition_window_end": "2026-12-08T06:46:28.975Z"
     }
   ]
 }
