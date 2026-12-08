@@ -22,6 +22,11 @@ for(const id of edition.article_ids){
   const r=review[id],file='assets/story-photos/'+id+'.png';
   const approvedSource=r?.kind==='source'&&r.url&&r.url===item.source_image_url&&r.license&&r.evidence;
   delete item.reviewed_photo;
+  if(r?.kind==='press-diagram'&&r.alt&&r.credit&&/^https:\/\//.test(r.source)&&/^https:\/\//.test(r.license)){
+    const bytes=fs.readFileSync(file),hash=createHash('sha256').update(bytes).digest('hex');
+    if(!bytes.subarray(0,8).equals(Buffer.from('89504e470d0a1a0a','hex'))||seen.has(hash))throw Error('Invalid press diagram '+id);
+    seen.add(hash);item.reviewed_photo={...r,path:file};
+  }
   if(r?.kind==='licensed-photo'&&r.alt&&r.credit&&/^https:\/\//.test(r.source)&&/^https:\/\//.test(r.license)){
     const path='assets/story-photos/'+id+'-real.jpg';
     const bytes=fs.readFileSync(path),hash=createHash('sha256').update(bytes).digest('hex');

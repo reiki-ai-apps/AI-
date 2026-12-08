@@ -3964,6 +3964,7 @@ function articleVisual(u){
   if(u?.article_id==='article_10bda5927a9e58f9b557')return {kind:'diagram',url:'./assets/story-visuals/10bda5927a9e58f9b557-evidence.png',label:'AWSの発表に基づく編集部図解',alt:'Claudeの推論場所としてクラウド側に加え、自社設備内のAWS AI Factoriesを選べることを比較した図。'};
   if(u.article_id==='article_live_translation_1161'&&u.source_url==='https://github.com/fmadore/Live-translation/releases/tag/v1.16.1')return {url:'./assets/story-photos/live-translation-overlay-v1161.png',kind:'source',label:'公式の字幕表示例 · Frédérick Madore（MIT）',alt:'スライドに英語字幕を重ねた公式の表示例'};
   const pic=u.reviewed_photo;
+  if(pic?.kind==='press-diagram'&&pic.path==='assets/story-photos/'+u.article_id+'.png'&&safeExternalUrl(pic.source)&&safeExternalUrl(pic.license))return {url:'./'+pic.path,kind:'diagram',alt:pic.alt,label:'公式資料図 · '+pic.credit,creditUrl:safeExternalUrl(pic.source)};
   if(pic?.path==='assets/story-photos/'+u.article_id+'-real.jpg'&&pic.alt&&pic.credit&&safeExternalUrl(pic.source)&&safeExternalUrl(pic.license))return {url:'./'+pic.path,kind:'photo',label:'資料写真（製品の実演ではありません）',alt:pic.alt,credit:pic.credit,creditUrl:safeExternalUrl(pic.source),licenseUrl:safeExternalUrl(pic.license)};
   const actual=articleMedia(u);
   if(actual)return {url:actual,kind:isExpertVideo(u)?'video':'source',label:isExpertVideo(u)?'元動画のサムネイル':'情報元の記事画像'};
