@@ -7,54 +7,68 @@
     "13:17",
     "19:17"
   ],
-  "window_start": "2026-12-08T06:46:28.975Z",
-  "window_end": "2026-12-08T23:46:33.255Z",
-  "last_window_end": "2026-12-08T23:46:33.255Z",
-  "last_checked_at": "2026-12-08T23:51:29.038Z",
-  "last_published_at": "2026-12-08T23:51:29.038Z",
-  "home_content_changed_at": "2026-12-08T23:51:29.038Z",
+  "window_start": "2026-12-08T23:46:33.255Z",
+  "window_end": "2026-12-09T04:51:32.477Z",
+  "last_window_end": "2026-12-09T04:51:32.477Z",
+  "last_checked_at": "2026-12-09T04:52:28.704Z",
+  "last_published_at": "2026-12-09T04:52:28.704Z",
+  "home_content_changed_at": "2026-12-09T04:52:28.704Z",
   "consecutive_unchanged_editions": 0,
-  "consecutive_zero_candidate_editions": 0,
-  "update_health": "HEALTHY",
-  "update_health_reasons": [],
-  "edition_status": "NEW_STORIES",
-  "candidate_count": 5,
-  "distinct_candidate_count": 5,
+  "consecutive_zero_candidate_editions": 1,
+  "update_health": "DEGRADED",
+  "update_health_reasons": [
+    "今回の新着掲載は0件です。前の日までに載せた記事は出さず、今日まだ載せていない記事だけを表示しています"
+  ],
+  "edition_status": "NO_NEW_STORIES",
+  "candidate_count": 0,
+  "distinct_candidate_count": 0,
   "duplicate_candidate_count": 0,
   "duplicate_groups": [],
-  "novel_candidate_count": 5,
+  "novel_candidate_count": 0,
   "cross_edition_duplicate_count": 0,
   "cross_edition_duplicate_groups": [],
   "selected_count": 5,
   "target_selected_count": 5,
   "minimum_selected_count": 3,
-  "new_selected_count": 5,
-  "continued_selected_count": 0,
+  "new_selected_count": 0,
+  "continued_selected_count": 5,
   "tool_evolution_selected_count": 2,
-  "carried_forward": false,
+  "carried_forward": true,
   "partially_carried_forward": false,
   "article_ids": [
     "article_10d1bd676adbcbe2d706",
     "article_6b02ad2a8cb3ae316308",
-    "article_4ec7f00c8712d146edf9",
     "article_9ce9f37307c121b56a81",
+    "article_4ec7f00c8712d146edf9",
     "article_1c5b6b7f89b0b92aa950"
   ],
-  "new_article_ids": [
+  "new_article_ids": [],
+  "continued_article_ids": [
     "article_10d1bd676adbcbe2d706",
     "article_6b02ad2a8cb3ae316308",
-    "article_4ec7f00c8712d146edf9",
     "article_9ce9f37307c121b56a81",
+    "article_4ec7f00c8712d146edf9",
     "article_1c5b6b7f89b0b92aa950"
   ],
-  "continued_article_ids": [],
-  "continuation_sources": {},
+  "continuation_sources": {
+    "article_10d1bd676adbcbe2d706": "previous_edition",
+    "article_6b02ad2a8cb3ae316308": "previous_edition",
+    "article_9ce9f37307c121b56a81": "previous_edition",
+    "article_4ec7f00c8712d146edf9": "previous_edition",
+    "article_1c5b6b7f89b0b92aa950": "previous_edition"
+  },
   "daily_unique_rule": "前の日（日本時間）までにホームへ載せた記事と同じ出来事の記事は、二度とホームへ載せない",
   "edition_day_jst": "2026-12-09",
-  "same_day_article_ids": [],
+  "same_day_article_ids": [
+    "article_10d1bd676adbcbe2d706",
+    "article_6b02ad2a8cb3ae316308",
+    "article_9ce9f37307c121b56a81",
+    "article_4ec7f00c8712d146edf9",
+    "article_1c5b6b7f89b0b92aa950"
+  ],
   "first_time_article_ids": [],
   "repeated_from_previous_day_ids": [],
-  "blocked_previous_day_count": 28,
+  "blocked_previous_day_count": 30,
   "home_shown_days": {
     "article_730c1e906529abdc4a62": "2026-10-24",
     "article_4363ed6a8a73c54c0dca": "2026-10-24",
@@ -2370,13 +2384,13 @@
   "scores": {
     "article_10d1bd676adbcbe2d706": {
       "article_id": "article_10d1bd676adbcbe2d706",
-      "total": 79,
+      "total": 75,
       "breakdown": {
         "importance": 25,
         "topicality": 15,
         "scope": 6,
         "authority": 5,
-        "freshness": 4,
+        "freshness": 0,
         "tool_evolution": 24,
         "economic_only": 0,
         "penalty": 0
@@ -2391,13 +2405,13 @@
     },
     "article_6b02ad2a8cb3ae316308": {
       "article_id": "article_6b02ad2a8cb3ae316308",
-      "total": 78,
+      "total": 70,
       "breakdown": {
         "importance": 25,
         "topicality": 10,
         "scope": 6,
         "authority": 5,
-        "freshness": 8,
+        "freshness": 0,
         "tool_evolution": 24,
         "economic_only": 0,
         "penalty": 0
@@ -2409,35 +2423,15 @@
       ],
       "published_at": "2026-12-08T21:06:00.000Z"
     },
-    "article_4ec7f00c8712d146edf9": {
-      "article_id": "article_4ec7f00c8712d146edf9",
-      "total": 56,
-      "breakdown": {
-        "importance": 25,
-        "topicality": 15,
-        "scope": 3,
-        "authority": 5,
-        "freshness": 8,
-        "tool_evolution": 0,
-        "economic_only": 0,
-        "penalty": 0
-      },
-      "reasons": [
-        "重要度B",
-        "主要AI企業・基盤",
-        "制度・安全への影響"
-      ],
-      "published_at": "2026-12-08T21:02:09.000Z"
-    },
     "article_9ce9f37307c121b56a81": {
       "article_id": "article_9ce9f37307c121b56a81",
-      "total": 56,
+      "total": 51,
       "breakdown": {
         "importance": 25,
         "topicality": 15,
         "scope": 6,
         "authority": 5,
-        "freshness": 5,
+        "freshness": 0,
         "tool_evolution": 0,
         "economic_only": 0,
         "penalty": 0
@@ -2449,15 +2443,35 @@
       ],
       "published_at": "2026-12-08T15:19:11.000Z"
     },
+    "article_4ec7f00c8712d146edf9": {
+      "article_id": "article_4ec7f00c8712d146edf9",
+      "total": 48,
+      "breakdown": {
+        "importance": 25,
+        "topicality": 15,
+        "scope": 3,
+        "authority": 5,
+        "freshness": 0,
+        "tool_evolution": 0,
+        "economic_only": 0,
+        "penalty": 0
+      },
+      "reasons": [
+        "重要度B",
+        "主要AI企業・基盤",
+        "制度・安全への影響"
+      ],
+      "published_at": "2026-12-08T21:02:09.000Z"
+    },
     "article_1c5b6b7f89b0b92aa950": {
       "article_id": "article_1c5b6b7f89b0b92aa950",
-      "total": 51,
+      "total": 46,
       "breakdown": {
         "importance": 25,
         "topicality": 10,
         "scope": 6,
         "authority": 5,
-        "freshness": 5,
+        "freshness": 0,
         "tool_evolution": 0,
         "economic_only": 0,
         "penalty": 0
