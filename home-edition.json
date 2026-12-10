@@ -7,61 +7,61 @@
     "13:17",
     "19:17"
   ],
-  "window_start": "2026-12-09T04:51:32.477Z",
-  "window_end": "2026-12-10T00:53:23.310Z",
-  "last_window_end": "2026-12-10T00:53:23.310Z",
-  "last_checked_at": "2026-12-10T01:06:01.159Z",
-  "last_published_at": "2026-12-10T01:06:01.159Z",
-  "home_content_changed_at": "2026-12-10T01:06:01.159Z",
+  "window_start": "2026-12-10T00:53:23.310Z",
+  "window_end": "2026-12-10T08:52:57.318Z",
+  "last_window_end": "2026-12-10T08:52:57.318Z",
+  "last_checked_at": "2026-12-10T08:59:16.780Z",
+  "last_published_at": "2026-12-10T08:59:16.780Z",
+  "home_content_changed_at": "2026-12-10T08:59:16.780Z",
   "consecutive_unchanged_editions": 0,
   "consecutive_zero_candidate_editions": 0,
   "update_health": "HEALTHY",
   "update_health_reasons": [],
   "edition_status": "NEW_STORIES",
-  "candidate_count": 6,
-  "distinct_candidate_count": 5,
-  "duplicate_candidate_count": 1,
-  "duplicate_groups": [
-    {
-      "representative_id": "article_40f0021b21b1b1cc660c",
-      "duplicate_ids": [
-        "article_5f1b362eed557e56a67a"
-      ]
-    }
-  ],
-  "novel_candidate_count": 5,
+  "candidate_count": 3,
+  "distinct_candidate_count": 3,
+  "duplicate_candidate_count": 0,
+  "duplicate_groups": [],
+  "novel_candidate_count": 3,
   "cross_edition_duplicate_count": 0,
   "cross_edition_duplicate_groups": [],
   "selected_count": 5,
   "target_selected_count": 5,
   "minimum_selected_count": 3,
-  "new_selected_count": 5,
-  "continued_selected_count": 0,
+  "new_selected_count": 3,
+  "continued_selected_count": 2,
   "tool_evolution_selected_count": 2,
   "carried_forward": false,
-  "partially_carried_forward": false,
+  "partially_carried_forward": true,
   "article_ids": [
     "article_40f0021b21b1b1cc660c",
-    "article_3e6f0d2fd77cbdd7c1ac",
     "article_d98d463ed3792b0d03b4",
-    "article_bfaf69012a41e874c87b",
-    "article_83a51c46b6ac781d874d"
+    "article_4cd24bf67dc0a96b2665",
+    "article_683ab4e3c5ada1c29618",
+    "article_1a039a9093974fbb2dae"
   ],
   "new_article_ids": [
-    "article_40f0021b21b1b1cc660c",
-    "article_3e6f0d2fd77cbdd7c1ac",
-    "article_d98d463ed3792b0d03b4",
-    "article_bfaf69012a41e874c87b",
-    "article_83a51c46b6ac781d874d"
+    "article_4cd24bf67dc0a96b2665",
+    "article_683ab4e3c5ada1c29618",
+    "article_1a039a9093974fbb2dae"
   ],
-  "continued_article_ids": [],
-  "continuation_sources": {},
+  "continued_article_ids": [
+    "article_40f0021b21b1b1cc660c",
+    "article_d98d463ed3792b0d03b4"
+  ],
+  "continuation_sources": {
+    "article_40f0021b21b1b1cc660c": "previous_edition",
+    "article_d98d463ed3792b0d03b4": "previous_edition"
+  },
   "daily_unique_rule": "前の日（日本時間）までにホームへ載せた記事と同じ出来事の記事は、二度とホームへ載せない",
   "edition_day_jst": "2026-12-10",
-  "same_day_article_ids": [],
+  "same_day_article_ids": [
+    "article_40f0021b21b1b1cc660c",
+    "article_d98d463ed3792b0d03b4"
+  ],
   "first_time_article_ids": [],
   "repeated_from_previous_day_ids": [],
-  "blocked_previous_day_count": 33,
+  "blocked_previous_day_count": 30,
   "home_shown_days": {
     "article_730c1e906529abdc4a62": "2026-10-24",
     "article_4363ed6a8a73c54c0dca": "2026-10-24",
@@ -433,7 +433,10 @@
     "article_3e6f0d2fd77cbdd7c1ac": "2026-12-10",
     "article_d98d463ed3792b0d03b4": "2026-12-10",
     "article_bfaf69012a41e874c87b": "2026-12-10",
-    "article_83a51c46b6ac781d874d": "2026-12-10"
+    "article_83a51c46b6ac781d874d": "2026-12-10",
+    "article_4cd24bf67dc0a96b2665": "2026-12-10",
+    "article_683ab4e3c5ada1c29618": "2026-12-10",
+    "article_1a039a9093974fbb2dae": "2026-12-10"
   },
   "home_shown_story_log": [
     {
@@ -2361,18 +2364,110 @@
       "selected_at": "2026-12-10T01:06:01.159Z",
       "edition_window_end": "2026-12-10T00:53:23.310Z",
       "shown_day": "2026-12-10"
+    },
+    {
+      "article_id": "article_4cd24bf67dc0a96b2665",
+      "story_id": "story_88ccac215596718fec",
+      "title": "米議会、中国製AIツールのダウンロード者登録を義務付ける法案提出、中国が反応",
+      "primary_entity": "米議会",
+      "story_subject": "中国製AIツールのダウンロード登録法案",
+      "event_type": "policy",
+      "event_stage": "proposed",
+      "event_scope": "米国",
+      "story_entities": [
+        "米議会",
+        "中国製AIツール",
+        "中国製aiツール"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-10T08:59:16.780Z",
+      "edition_window_end": "2026-12-10T08:52:57.318Z",
+      "shown_day": "2026-12-10"
+    },
+    {
+      "article_id": "article_683ab4e3c5ada1c29618",
+      "story_id": "story_477e24868d9cd01e07",
+      "title": "ファンタジスタ、AIデータセンター事業で業務提携の基本合意",
+      "primary_entity": "ファンタジスタ",
+      "story_subject": "AIデータセンター事業の業務提携基本合意",
+      "event_type": "partnership",
+      "event_stage": "announced",
+      "event_scope": "日本",
+      "story_entities": [
+        "ファンタジスタ",
+        "AIデータセンター",
+        "aiデータセンター"
+      ],
+      "fact_slots": [
+        {
+          "type": "date",
+          "scope": "開示日",
+          "value": "2026-12-10",
+          "normalized_value": "2026-12-10"
+        }
+      ],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-10T08:59:16.780Z",
+      "edition_window_end": "2026-12-10T08:52:57.318Z",
+      "shown_day": "2026-12-10"
+    },
+    {
+      "article_id": "article_1a039a9093974fbb2dae",
+      "story_id": "story_374ef333eeb232e967",
+      "title": "生成AI活用率、東京44.6%・四国30.0%・愛媛33.4% ネクストスケール調べ",
+      "primary_entity": "ネクストスケール",
+      "story_subject": "生成AI活用率の地域別調査",
+      "event_type": "research",
+      "event_stage": "completed",
+      "event_scope": "日本",
+      "story_entities": [
+        "ネクストスケール",
+        "生成AI活用率",
+        "生成ai活用率"
+      ],
+      "fact_slots": [
+        {
+          "type": "amount",
+          "scope": "東京の生成AI活用率",
+          "value": "44.6%",
+          "normalized_value": "44.6%"
+        },
+        {
+          "type": "amount",
+          "scope": "四国の生成AI活用率",
+          "value": "30.0%",
+          "normalized_value": "30%"
+        },
+        {
+          "type": "amount",
+          "scope": "愛媛の生成AI活用率",
+          "value": "33.4%",
+          "normalized_value": "33.4%"
+        }
+      ],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-10T08:59:16.780Z",
+      "edition_window_end": "2026-12-10T08:52:57.318Z",
+      "shown_day": "2026-12-10"
     }
   ],
   "scores": {
     "article_40f0021b21b1b1cc660c": {
       "article_id": "article_40f0021b21b1b1cc660c",
-      "total": 85,
+      "total": 75,
       "breakdown": {
         "importance": 25,
         "topicality": 15,
         "scope": 6,
         "authority": 5,
-        "freshness": 10,
+        "freshness": 0,
         "tool_evolution": 24,
         "economic_only": 0,
         "penalty": 0
@@ -2385,35 +2480,15 @@
       ],
       "published_at": "2026-12-10T00:35:00.000Z"
     },
-    "article_3e6f0d2fd77cbdd7c1ac": {
-      "article_id": "article_3e6f0d2fd77cbdd7c1ac",
-      "total": 81,
-      "breakdown": {
-        "importance": 45,
-        "topicality": 15,
-        "scope": 6,
-        "authority": 5,
-        "freshness": 10,
-        "tool_evolution": 0,
-        "economic_only": 0,
-        "penalty": 0
-      },
-      "reasons": [
-        "重要度A",
-        "主要AI企業・基盤",
-        "大きな製品・市場変化"
-      ],
-      "published_at": "2026-12-10T00:25:00.000Z"
-    },
     "article_d98d463ed3792b0d03b4": {
       "article_id": "article_d98d463ed3792b0d03b4",
-      "total": 80,
+      "total": 72,
       "breakdown": {
         "importance": 25,
         "topicality": 15,
         "scope": 3,
         "authority": 5,
-        "freshness": 8,
+        "freshness": 0,
         "tool_evolution": 24,
         "economic_only": 0,
         "penalty": 0
@@ -2426,170 +2501,64 @@
       ],
       "published_at": "2026-12-09T19:58:05.000Z"
     },
-    "article_bfaf69012a41e874c87b": {
-      "article_id": "article_bfaf69012a41e874c87b",
-      "total": 77,
+    "article_4cd24bf67dc0a96b2665": {
+      "article_id": "article_4cd24bf67dc0a96b2665",
+      "total": 59,
       "breakdown": {
-        "importance": 45,
-        "topicality": 20,
+        "importance": 25,
+        "topicality": 10,
+        "scope": 10,
+        "authority": 5,
+        "freshness": 9,
+        "tool_evolution": 0,
+        "economic_only": 0,
+        "penalty": 0
+      },
+      "reasons": [
+        "重要度B",
+        "制度・安全への影響"
+      ],
+      "published_at": "2026-12-10T07:51:13.000Z"
+    },
+    "article_683ab4e3c5ada1c29618": {
+      "article_id": "article_683ab4e3c5ada1c29618",
+      "total": 54,
+      "breakdown": {
+        "importance": 25,
+        "topicality": 10,
         "scope": 6,
         "authority": 5,
-        "freshness": 1,
+        "freshness": 8,
         "tool_evolution": 0,
         "economic_only": 0,
         "penalty": 0
       },
       "reasons": [
-        "重要度A",
-        "主要AI企業・基盤",
-        "制度・安全への影響",
+        "重要度B",
         "大きな製品・市場変化"
       ],
-      "published_at": "2026-12-09T06:41:00.000Z"
+      "published_at": "2026-12-10T07:00:00.000Z"
     },
-    "article_83a51c46b6ac781d874d": {
-      "article_id": "article_83a51c46b6ac781d874d",
-      "total": 61,
+    "article_1a039a9093974fbb2dae": {
+      "article_id": "article_1a039a9093974fbb2dae",
+      "total": 44,
       "breakdown": {
-        "importance": 45,
-        "topicality": 5,
-        "scope": 3,
+        "importance": 25,
+        "topicality": 0,
+        "scope": 6,
         "authority": 5,
-        "freshness": 3,
+        "freshness": 8,
         "tool_evolution": 0,
         "economic_only": 0,
         "penalty": 0
       },
       "reasons": [
-        "重要度A",
-        "主要AI企業・基盤"
+        "重要度B"
       ],
-      "published_at": "2026-12-09T10:52:00.000Z"
+      "published_at": "2026-12-10T07:09:44.000Z"
     }
   },
   "recent_story_history": [
-    {
-      "article_id": "article_2185eed93bfcbea5ade1",
-      "story_id": "story_5eccf36d8e44c61dd4",
-      "title": "ESET、消費者・中小企業向けにAI詐欺対策機能を追加",
-      "primary_entity": "ESET",
-      "story_subject": "ESETのAI詐欺対策機能",
-      "event_type": "release",
-      "event_stage": "announced",
-      "event_scope": "消費者・中小企業向け製品",
-      "story_entities": [
-        "ESET",
-        "AI詐欺対策",
-        "eset",
-        "ai詐欺対策"
-      ],
-      "fact_slots": [],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-12-07T02:55:09.160Z",
-      "edition_window_end": "2026-12-07T02:53:34.321Z"
-    },
-    {
-      "article_id": "article_e45734185eb9e6bb6cab",
-      "story_id": "story_0fa777ce5496f313e8",
-      "title": "韓国EASTSOFT、AIエージェント「アルビソ」ベータ版を14日公開へ",
-      "primary_entity": "EASTSOFT",
-      "story_subject": "AIエージェント「アルビソ」ベータ版",
-      "event_type": "release",
-      "event_stage": "beta",
-      "event_scope": "韓国",
-      "story_entities": [
-        "EASTSOFT",
-        "アルビソ",
-        "eastsoft"
-      ],
-      "fact_slots": [
-        {
-          "type": "date",
-          "scope": "ベータ版公開予定日",
-          "value": "14日",
-          "normalized_value": "14日"
-        }
-      ],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-12-07T02:55:09.160Z",
-      "edition_window_end": "2026-12-07T02:53:34.321Z"
-    },
-    {
-      "article_id": "article_30163989cbc456c7d572",
-      "story_id": "story_25c6de6d6eacbabfe0",
-      "title": "韓国政府、AIサブスク費用を補助 大学生は来年3月から無料利用へ",
-      "primary_entity": "韓国政府",
-      "story_subject": "AIサブスク補助制度",
-      "event_type": "policy",
-      "event_stage": "planned",
-      "event_scope": "韓国",
-      "story_entities": [
-        "韓国政府",
-        "AIサブスク補助",
-        "aiサブスク補助"
-      ],
-      "fact_slots": [
-        {
-          "type": "amount",
-          "scope": "AIサブスク補助予算",
-          "value": "200億ウォン",
-          "normalized_value": "20000000000"
-        }
-      ],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-12-07T02:55:09.160Z",
-      "edition_window_end": "2026-12-07T02:53:34.321Z"
-    },
-    {
-      "article_id": "article_f8246eb8a3f00929ee3b",
-      "story_id": "story_86d1ece141f9c89839",
-      "title": "AnthropicとOpenAI、AIモデルが暗号化の脆弱性を発見と発表",
-      "primary_entity": "Anthropic",
-      "story_subject": "AIモデルによる暗号化脆弱性の発見",
-      "event_type": "research",
-      "event_stage": "announced",
-      "event_scope": "不明",
-      "story_entities": [
-        "Anthropic",
-        "OpenAI",
-        "anthropic",
-        "openai"
-      ],
-      "fact_slots": [],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-12-07T02:55:09.160Z",
-      "edition_window_end": "2026-12-07T02:53:34.321Z"
-    },
-    {
-      "article_id": "article_663f86ca6498f939ca03",
-      "story_id": "story_2915b6d4c590ac7ef9",
-      "title": "Runwayが映像をHDR化する新モデル「Ruby」を発表",
-      "primary_entity": "Runway",
-      "story_subject": "Ruby(SDR→HDR変換モデル)",
-      "event_type": "release",
-      "event_stage": "announced",
-      "event_scope": "Runwayの動画生成モデル",
-      "story_entities": [
-        "Runway",
-        "Ruby",
-        "runway",
-        "ruby"
-      ],
-      "fact_slots": [],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-12-07T02:55:09.160Z",
-      "edition_window_end": "2026-12-07T02:53:34.321Z"
-    },
     {
       "article_id": "article_b7f5ce316163c6b226e3",
       "story_id": "story_79e2cda1b2aea41088",
@@ -3024,6 +2993,95 @@
       "previous_article_id": "",
       "selected_at": "2026-12-10T01:06:01.159Z",
       "edition_window_end": "2026-12-10T00:53:23.310Z"
+    },
+    {
+      "article_id": "article_4cd24bf67dc0a96b2665",
+      "story_id": "story_88ccac215596718fec",
+      "title": "米議会、中国製AIツールのダウンロード者登録を義務付ける法案提出、中国が反応",
+      "primary_entity": "米議会",
+      "story_subject": "中国製AIツールのダウンロード登録法案",
+      "event_type": "policy",
+      "event_stage": "proposed",
+      "event_scope": "米国",
+      "story_entities": [
+        "米議会",
+        "中国製AIツール",
+        "中国製aiツール"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-10T08:59:16.780Z",
+      "edition_window_end": "2026-12-10T08:52:57.318Z"
+    },
+    {
+      "article_id": "article_683ab4e3c5ada1c29618",
+      "story_id": "story_477e24868d9cd01e07",
+      "title": "ファンタジスタ、AIデータセンター事業で業務提携の基本合意",
+      "primary_entity": "ファンタジスタ",
+      "story_subject": "AIデータセンター事業の業務提携基本合意",
+      "event_type": "partnership",
+      "event_stage": "announced",
+      "event_scope": "日本",
+      "story_entities": [
+        "ファンタジスタ",
+        "AIデータセンター",
+        "aiデータセンター"
+      ],
+      "fact_slots": [
+        {
+          "type": "date",
+          "scope": "開示日",
+          "value": "2026-12-10",
+          "normalized_value": "2026-12-10"
+        }
+      ],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-10T08:59:16.780Z",
+      "edition_window_end": "2026-12-10T08:52:57.318Z"
+    },
+    {
+      "article_id": "article_1a039a9093974fbb2dae",
+      "story_id": "story_374ef333eeb232e967",
+      "title": "生成AI活用率、東京44.6%・四国30.0%・愛媛33.4% ネクストスケール調べ",
+      "primary_entity": "ネクストスケール",
+      "story_subject": "生成AI活用率の地域別調査",
+      "event_type": "research",
+      "event_stage": "completed",
+      "event_scope": "日本",
+      "story_entities": [
+        "ネクストスケール",
+        "生成AI活用率",
+        "生成ai活用率"
+      ],
+      "fact_slots": [
+        {
+          "type": "amount",
+          "scope": "東京の生成AI活用率",
+          "value": "44.6%",
+          "normalized_value": "44.6%"
+        },
+        {
+          "type": "amount",
+          "scope": "四国の生成AI活用率",
+          "value": "30.0%",
+          "normalized_value": "30%"
+        },
+        {
+          "type": "amount",
+          "scope": "愛媛の生成AI活用率",
+          "value": "33.4%",
+          "normalized_value": "33.4%"
+        }
+      ],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-10T08:59:16.780Z",
+      "edition_window_end": "2026-12-10T08:52:57.318Z"
     }
   ]
 }
