@@ -7,54 +7,63 @@
     "13:17",
     "19:17"
   ],
-  "window_start": "2026-12-11T10:21:55.875Z",
-  "window_end": "2026-12-12T03:21:08.069Z",
-  "last_window_end": "2026-12-12T03:21:08.069Z",
-  "last_checked_at": "2026-12-12T03:27:07.646Z",
-  "last_published_at": "2026-12-12T03:27:07.646Z",
-  "home_content_changed_at": "2026-12-12T03:27:07.646Z",
+  "window_start": "2026-12-12T03:21:08.069Z",
+  "window_end": "2026-12-12T10:35:09.956Z",
+  "last_window_end": "2026-12-12T10:35:09.956Z",
+  "last_checked_at": "2026-12-12T10:41:19.093Z",
+  "last_published_at": "2026-12-12T10:41:19.093Z",
+  "home_content_changed_at": "2026-12-12T10:41:19.093Z",
   "consecutive_unchanged_editions": 0,
   "consecutive_zero_candidate_editions": 0,
   "update_health": "HEALTHY",
   "update_health_reasons": [],
   "edition_status": "NEW_STORIES",
-  "candidate_count": 11,
-  "distinct_candidate_count": 11,
+  "candidate_count": 2,
+  "distinct_candidate_count": 2,
   "duplicate_candidate_count": 0,
   "duplicate_groups": [],
-  "novel_candidate_count": 11,
+  "novel_candidate_count": 2,
   "cross_edition_duplicate_count": 0,
   "cross_edition_duplicate_groups": [],
   "selected_count": 5,
   "target_selected_count": 5,
   "minimum_selected_count": 3,
-  "new_selected_count": 5,
-  "continued_selected_count": 0,
+  "new_selected_count": 2,
+  "continued_selected_count": 3,
   "tool_evolution_selected_count": 3,
   "carried_forward": false,
-  "partially_carried_forward": false,
+  "partially_carried_forward": true,
   "article_ids": [
     "article_b73c65270f4ec76cd410",
-    "article_6bd8df44b9f536a63c8e",
+    "article_e7e25b566942b89b2b91",
+    "article_6865016377fca497944e",
     "article_165808cecd2fcc449e17",
-    "article_2615170f374610b733b1",
-    "article_1aad074285ed4b364e25"
+    "article_2615170f374610b733b1"
   ],
   "new_article_ids": [
-    "article_b73c65270f4ec76cd410",
-    "article_6bd8df44b9f536a63c8e",
-    "article_165808cecd2fcc449e17",
-    "article_2615170f374610b733b1",
-    "article_1aad074285ed4b364e25"
+    "article_e7e25b566942b89b2b91",
+    "article_6865016377fca497944e"
   ],
-  "continued_article_ids": [],
-  "continuation_sources": {},
+  "continued_article_ids": [
+    "article_b73c65270f4ec76cd410",
+    "article_165808cecd2fcc449e17",
+    "article_2615170f374610b733b1"
+  ],
+  "continuation_sources": {
+    "article_b73c65270f4ec76cd410": "previous_edition",
+    "article_165808cecd2fcc449e17": "previous_edition",
+    "article_2615170f374610b733b1": "previous_edition"
+  },
   "daily_unique_rule": "前の日（日本時間）までにホームへ載せた記事と同じ出来事の記事は、二度とホームへ載せない",
   "edition_day_jst": "2026-12-12",
-  "same_day_article_ids": [],
+  "same_day_article_ids": [
+    "article_b73c65270f4ec76cd410",
+    "article_165808cecd2fcc449e17",
+    "article_2615170f374610b733b1"
+  ],
   "first_time_article_ids": [],
   "repeated_from_previous_day_ids": [],
-  "blocked_previous_day_count": 27,
+  "blocked_previous_day_count": 28,
   "home_shown_days": {
     "article_730c1e906529abdc4a62": "2026-10-24",
     "article_4363ed6a8a73c54c0dca": "2026-10-24",
@@ -444,7 +453,9 @@
     "article_6bd8df44b9f536a63c8e": "2026-12-12",
     "article_165808cecd2fcc449e17": "2026-12-12",
     "article_2615170f374610b733b1": "2026-12-12",
-    "article_1aad074285ed4b364e25": "2026-12-12"
+    "article_1aad074285ed4b364e25": "2026-12-12",
+    "article_e7e25b566942b89b2b91": "2026-12-12",
+    "article_6865016377fca497944e": "2026-12-12"
   },
   "home_shown_story_log": [
     {
@@ -2408,6 +2419,71 @@
       "selected_at": "2026-12-12T03:27:07.646Z",
       "edition_window_end": "2026-12-12T03:21:08.069Z",
       "shown_day": "2026-12-12"
+    },
+    {
+      "article_id": "article_e7e25b566942b89b2b91",
+      "story_id": "story_ae3ea24eca9980f873",
+      "title": "AIが13時間足らずで米政府サーバー81台に侵入",
+      "primary_entity": "米国政府機関",
+      "story_subject": "AIによる米政府サーバーへの大規模侵入",
+      "event_type": "security",
+      "event_stage": "investigating",
+      "event_scope": "米国政府機関のサーバー",
+      "story_entities": [
+        "米政府サーバー",
+        "AIハッキング",
+        "aiハッキング"
+      ],
+      "fact_slots": [
+        {
+          "type": "count",
+          "scope": "侵入されたサーバー数",
+          "value": "81台",
+          "normalized_value": "81"
+        },
+        {
+          "type": "date",
+          "scope": "侵入にかかった時間",
+          "value": "13時間未満",
+          "normalized_value": "13時間未満"
+        }
+      ],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-12T10:41:19.093Z",
+      "edition_window_end": "2026-12-12T10:35:09.956Z",
+      "shown_day": "2026-12-12"
+    },
+    {
+      "article_id": "article_6865016377fca497944e",
+      "story_id": "story_2ab01fe2ac8f7041ee",
+      "title": "NVIDIA GPUのレンタル価格、最大40%下落 AI半導体の供給過剰が浮き彫りに",
+      "primary_entity": "NVIDIA",
+      "story_subject": "NVIDIA GPUレンタル価格の下落",
+      "event_type": "pricing",
+      "event_stage": "other",
+      "event_scope": "全世界",
+      "story_entities": [
+        "NVIDIA",
+        "GPU",
+        "nvidia",
+        "gpu"
+      ],
+      "fact_slots": [
+        {
+          "type": "amount",
+          "scope": "GPUレンタル価格下落率",
+          "value": "最大40%",
+          "normalized_value": "40%"
+        }
+      ],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-12T10:41:19.093Z",
+      "edition_window_end": "2026-12-12T10:35:09.956Z",
+      "shown_day": "2026-12-12"
     }
   ],
   "scores": {
@@ -2428,20 +2504,38 @@
         "重要度A",
         "主要AI企業・基盤",
         "大きな製品・市場変化",
-        "遅れて確認できた新着",
         "AIツールの新機能・実践価値"
       ],
       "published_at": "2026-12-10T19:10:02.000Z"
     },
-    "article_6bd8df44b9f536a63c8e": {
-      "article_id": "article_6bd8df44b9f536a63c8e",
-      "total": 80,
+    "article_e7e25b566942b89b2b91": {
+      "article_id": "article_e7e25b566942b89b2b91",
+      "total": 76,
       "breakdown": {
         "importance": 45,
-        "topicality": 20,
+        "topicality": 10,
         "scope": 10,
         "authority": 5,
-        "freshness": 0,
+        "freshness": 6,
+        "tool_evolution": 0,
+        "economic_only": 0,
+        "penalty": 0
+      },
+      "reasons": [
+        "重要度A",
+        "制度・安全への影響"
+      ],
+      "published_at": "2026-12-12T07:38:33.000Z"
+    },
+    "article_6865016377fca497944e": {
+      "article_id": "article_6865016377fca497944e",
+      "total": 76,
+      "breakdown": {
+        "importance": 45,
+        "topicality": 15,
+        "scope": 10,
+        "authority": 5,
+        "freshness": 1,
         "tool_evolution": 0,
         "economic_only": 0,
         "penalty": 0
@@ -2449,21 +2543,19 @@
       "reasons": [
         "重要度A",
         "主要AI企業・基盤",
-        "制度・安全への影響",
-        "大きな製品・市場変化",
-        "遅れて確認できた新着"
+        "大きな製品・市場変化"
       ],
-      "published_at": "2026-12-11T08:55:00.000Z"
+      "published_at": "2026-12-12T04:12:59.000Z"
     },
     "article_165808cecd2fcc449e17": {
       "article_id": "article_165808cecd2fcc449e17",
-      "total": 73,
+      "total": 67,
       "breakdown": {
         "importance": 25,
         "topicality": 10,
         "scope": 3,
         "authority": 5,
-        "freshness": 6,
+        "freshness": 0,
         "tool_evolution": 24,
         "economic_only": 0,
         "penalty": 0
@@ -2477,13 +2569,13 @@
     },
     "article_2615170f374610b733b1": {
       "article_id": "article_2615170f374610b733b1",
-      "total": 66,
+      "total": 60,
       "breakdown": {
         "importance": 10,
         "topicality": 15,
         "scope": 6,
         "authority": 5,
-        "freshness": 6,
+        "freshness": 0,
         "tool_evolution": 24,
         "economic_only": 0,
         "penalty": 0
@@ -2495,25 +2587,6 @@
         "AIツールの新機能・実践価値"
       ],
       "published_at": "2026-12-11T19:47:18.000Z"
-    },
-    "article_1aad074285ed4b364e25": {
-      "article_id": "article_1aad074285ed4b364e25",
-      "total": 52,
-      "breakdown": {
-        "importance": 25,
-        "topicality": 10,
-        "scope": 10,
-        "authority": 5,
-        "freshness": 2,
-        "tool_evolution": 0,
-        "economic_only": 0,
-        "penalty": 0
-      },
-      "reasons": [
-        "重要度B",
-        "大きな製品・市場変化"
-      ],
-      "published_at": "2026-12-11T14:22:36.000Z"
     }
   },
   "recent_story_history": [
@@ -3108,6 +3181,69 @@
       "previous_article_id": "",
       "selected_at": "2026-12-12T03:27:07.646Z",
       "edition_window_end": "2026-12-12T03:21:08.069Z"
+    },
+    {
+      "article_id": "article_e7e25b566942b89b2b91",
+      "story_id": "story_ae3ea24eca9980f873",
+      "title": "AIが13時間足らずで米政府サーバー81台に侵入",
+      "primary_entity": "米国政府機関",
+      "story_subject": "AIによる米政府サーバーへの大規模侵入",
+      "event_type": "security",
+      "event_stage": "investigating",
+      "event_scope": "米国政府機関のサーバー",
+      "story_entities": [
+        "米政府サーバー",
+        "AIハッキング",
+        "aiハッキング"
+      ],
+      "fact_slots": [
+        {
+          "type": "count",
+          "scope": "侵入されたサーバー数",
+          "value": "81台",
+          "normalized_value": "81"
+        },
+        {
+          "type": "date",
+          "scope": "侵入にかかった時間",
+          "value": "13時間未満",
+          "normalized_value": "13時間未満"
+        }
+      ],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-12T10:41:19.093Z",
+      "edition_window_end": "2026-12-12T10:35:09.956Z"
+    },
+    {
+      "article_id": "article_6865016377fca497944e",
+      "story_id": "story_2ab01fe2ac8f7041ee",
+      "title": "NVIDIA GPUのレンタル価格、最大40%下落 AI半導体の供給過剰が浮き彫りに",
+      "primary_entity": "NVIDIA",
+      "story_subject": "NVIDIA GPUレンタル価格の下落",
+      "event_type": "pricing",
+      "event_stage": "other",
+      "event_scope": "全世界",
+      "story_entities": [
+        "NVIDIA",
+        "GPU",
+        "nvidia",
+        "gpu"
+      ],
+      "fact_slots": [
+        {
+          "type": "amount",
+          "scope": "GPUレンタル価格下落率",
+          "value": "最大40%",
+          "normalized_value": "40%"
+        }
+      ],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-12T10:41:19.093Z",
+      "edition_window_end": "2026-12-12T10:35:09.956Z"
     }
   ]
 }

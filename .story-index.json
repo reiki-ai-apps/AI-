@@ -2,6 +2,145 @@
   "version": 1,
   "items": [
     {
+      "article_id": "article_e7e25b566942b89b2b91",
+      "story_id": "story_ae3ea24eca9980f873",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 1,
+      "title": "AIが13時間足らずで米政府サーバー81台に侵入",
+      "source_published_at": "2026-12-12T07:38:33.000Z",
+      "published_at": "2026-12-12T07:38:33.000Z",
+      "fetched_at": "2026-12-12T10:35:09.956Z",
+      "event_at": "",
+      "event_status": "不明",
+      "raw_excerpt": "AIを使った攻撃によって米国の政府サーバー81台が13時間足らずで侵入されたと報じられたが、攻撃の詳細はまだ明らかになっていない。",
+      "source_name": "Pasquale Pillitteri",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUzZMeVd2SG4wZmo0TkNIN0dHSnlWNVp2VEEzY3RZUWhKUFMxang4dE93OGQ3ZDNlRU9fUTdPLWx3anUzV0Y1UnRaLXNvMXNFV0Q2RzA2eEo0bXRzbHBsTnlqQjVoa0RVbUdXNGdCMUlPMkJvTGpwT0NJSUJKTE9aOUZYTU9FWjFyajRSeg?oc=5",
+      "story_entities": [
+        "米政府サーバー",
+        "AIハッキング",
+        "aiハッキング"
+      ],
+      "primary_entity": "米国政府機関",
+      "story_subject": "AIによる米政府サーバーへの大規模侵入",
+      "event_type": "security",
+      "event_stage": "investigating",
+      "event_scope": "米国政府機関のサーバー",
+      "fact_slots": [
+        {
+          "type": "count",
+          "scope": "侵入されたサーバー数",
+          "value": "81台",
+          "normalized_value": "81"
+        },
+        {
+          "type": "date",
+          "scope": "侵入にかかった時間",
+          "value": "13時間未満",
+          "normalized_value": "13時間未満"
+        }
+      ],
+      "structured_complete": true,
+      "dedupe_decision": "new",
+      "dedupe_reasons": [
+        "no_previous_story"
+      ],
+      "change_summary": "AIを使った攻撃で政府サーバー81台が短時間で侵入されたと報じられた。",
+      "detail": "米国の政府機関が運用するサーバー81台が、人工知能(AI)を使った攻撃によって侵入されたと報じられた。簡単に言うと、AIを悪用したハッカーが短時間で多数のコンピューターへの侵入に成功したという内容。従来のハッキングより速いペースで被害が広がった点が特徴とされる。\n\n報道によれば、侵入は13時間足らずという短い時間で完了したとされる。ただし、どのようなAI技術が使われたのか、どの政府機関が影響を受けたのかなど、具体的な手口や被害範囲は明らかにされていない。AIが攻撃の自動化や高速化に使われた可能性がある点が注目される。\n\n政府機関のシステムを利用する人や企業にとっては、AIを使った攻撃への対策強化が課題となる可能性がある。ただし今回の報道は情報源や詳細が少なく、被害の全容や対応状況はまだ発表されていない。続報を待つ必要がある。",
+      "new_facts": [
+        "AIを使った攻撃により米国政府サーバー81台が13時間足らずで侵入されたと報じられた"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
+      "article_id": "article_6865016377fca497944e",
+      "story_id": "story_2ab01fe2ac8f7041ee",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 1,
+      "title": "NVIDIA GPUのレンタル価格、最大40%下落 AI半導体の供給過剰が浮き彫りに",
+      "source_published_at": "2026-12-12T04:12:59.000Z",
+      "published_at": "2026-12-12T04:12:59.000Z",
+      "fetched_at": "2026-12-12T10:35:09.956Z",
+      "event_at": "",
+      "event_status": "継続中",
+      "raw_excerpt": "AI計算用のNVIDIA製GPUのレンタル価格が最大40%下落し、AI半導体の供給過剰が指摘されている。",
+      "source_name": "Yahoo!ニュース",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ycnE0TG5vaTUtMVcwQlhPWGR1WGlidC1qSV9Yc1Bydm5wdWd5LVludEdzMGJheUk4V01HaGE0ZVRGR1Z6YnIzR3ZvZXB1cFNnTDVfY1hxNFdTTkpGMWg1SWV0dmtHYnp5QVZLRW9QYXlGbWpKMlF2VVBhY0pqTW8?oc=5",
+      "story_entities": [
+        "NVIDIA",
+        "GPU",
+        "nvidia",
+        "gpu"
+      ],
+      "primary_entity": "NVIDIA",
+      "story_subject": "NVIDIA GPUレンタル価格の下落",
+      "event_type": "pricing",
+      "event_stage": "other",
+      "event_scope": "全世界",
+      "fact_slots": [
+        {
+          "type": "amount",
+          "scope": "GPUレンタル価格下落率",
+          "value": "最大40%",
+          "normalized_value": "40%"
+        }
+      ],
+      "structured_complete": true,
+      "dedupe_decision": "new",
+      "dedupe_reasons": [
+        "no_previous_story"
+      ],
+      "change_summary": "NVIDIA製GPUのレンタル価格が最大40%下落し、AI半導体の供給過剰が表面化したことが報じられた。",
+      "detail": "ITmediaの報道によると、AI計算に使われるNVIDIA製の画像処理半導体『GPU』のレンタル価格が、最大で40%下落していることが分かった。簡単に言うと、AIを動かすための高性能な計算チップを借りる値段が大きく下がったということ。これまでAI半導体は品薄で価格が高止まりしていたが、状況が変わりつつある。\n\n記事では、GPUのレンタル価格下落の背景としてAI半導体の供給過剰が指摘されている。各企業がAI開発向けにGPUを大量に確保・投資してきた結果、需要の伸びに対して供給が追いついた、あるいは上回ったことが要因とみられる。価格の下落幅は最大40%とされている。\n\nAI開発企業にとっては計算コストが下がる可能性があり、中小企業やスタートアップがAIサービスを始めやすくなる面がある。一方で、半導体関連企業の収益環境には逆風となりうる。供給過剰がどの程度続くのか、今後の価格動向は記事内でも明確にされていない。",
+      "new_facts": [
+        "NVIDIA製GPUのレンタル価格が最大40%下落したことが報じられた",
+        "背景にAI半導体の供給過剰が指摘されている"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
+      "article_id": "article_4e5138e48d557603d191",
+      "story_id": "story_f1a0a43522c336cfc1",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 1,
+      "title": "AI研究者・今井翔太氏、AI時代に読むべき3冊をTBS番組で紹介",
+      "source_published_at": "2026-12-12T02:00:07.000Z",
+      "published_at": "2026-12-12T02:00:07.000Z",
+      "fetched_at": "2026-12-12T10:35:09.956Z",
+      "event_at": "",
+      "event_status": "発表済み",
+      "raw_excerpt": "AI研究者の今井翔太氏がTBSの番組で『スーパーインテリジェンス』など3冊を取り上げ、AI時代に本を読む意味を語った。",
+      "source_name": "TBS CROSS DIG with Bloomberg",
+      "source_url": "https://www.youtube.com/watch?v=Xl4IufXPrZ0",
+      "story_entities": [
+        "今井翔太",
+        "スーパーインテリジェンス",
+        "LIFE 3.0",
+        "life3.0"
+      ],
+      "primary_entity": "今井翔太",
+      "story_subject": "AI時代に読むべき本の紹介(書評企画)",
+      "event_type": "other",
+      "event_stage": "other",
+      "event_scope": "日本・TBS番組",
+      "fact_slots": [],
+      "structured_complete": true,
+      "dedupe_decision": "new",
+      "dedupe_reasons": [
+        "no_previous_story"
+      ],
+      "change_summary": "AI研究者の今井翔太氏が、AIの暴走や限界を論じた書籍を基にAI時代の読書の意義を語った点が内容の軸。",
+      "detail": "AI研究者の今井翔太氏が、TBSの番組「AI QUEST」で読書をテーマに語った。ChatGPTなどAIにすぐ答えを聞ける時代に、本を読む意味を考える内容である。収録は、東京・赤坂のブリッツスタジオで書店イベントとして公開収録された。\n\n今井氏は番組で、AI時代に読むべき本として3冊を選んで紹介した。2014年刊行の「スーパーインテリジェンス」を、今のAIが暴走を予言した教科書と評した。「考える脳 考えるコンピューター」では、脳とAIに共通する予測の仕組みを解説した。\n\nもう1冊の「LIFE 3.0」では、物理法則から見たAIの限界を取り上げたという。これらはAIの可能性と限界を考える、今井氏個人の見解として語られた内容である。各書籍の技術的な検証の詳細や結論は、動画内では明らかにされていない。",
+      "new_facts": [
+        "今井翔太氏がTBS番組『AI QUEST』でAI時代に読むべき3冊を紹介した",
+        "『スーパーインテリジェンス』を現在のAIの暴走を予言した教科書と評した",
+        "収録は赤坂BLITZスタジオの書店イベント会場で行われた"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
       "article_id": "article_ca6063d5d9e92ab39345",
       "story_id": "story_8debcc66e92f59fd7f",
       "story_sequence": 1,
@@ -147,6 +286,45 @@
       "event_date_precision": "unknown"
     },
     {
+      "article_id": "article_86fb46c67db49506d2d9",
+      "story_id": "story_cee67354d502db16ce",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 1,
+      "title": "AIで消えた『日本語の壁』、日本企業がサイバー攻撃の標的に",
+      "source_published_at": "2026-12-11T23:00:00.000Z",
+      "published_at": "2026-12-11T23:00:00.000Z",
+      "fetched_at": "2026-12-12T10:35:09.956Z",
+      "event_at": "",
+      "event_status": "不明",
+      "raw_excerpt": "AI翻訳の発達で日本語が攻撃の障壁でなくなり、日本企業が海外からのサイバー攻撃を受けやすくなったと専門家が指摘。",
+      "source_name": "Infoseek",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MMEJuZ2hoX0piSExCVERrQ05lVl94M3V6T1podTM2Ny1JS2dCaGEwcktOVzBvNTJXVm0waXJEeHFHOVJDVGtrNTFMVTJIeTFHUDZNeEh1ZUpZb3lE?oc=5",
+      "story_entities": [
+        "サントリー",
+        "アサヒ"
+      ],
+      "primary_entity": "サントリー",
+      "story_subject": "AIによる日本語翻訳の精度向上とサイバー攻撃リスク",
+      "event_type": "security",
+      "event_stage": "other",
+      "event_scope": "日本",
+      "fact_slots": [],
+      "structured_complete": true,
+      "dedupe_decision": "new",
+      "dedupe_reasons": [
+        "no_previous_story"
+      ],
+      "change_summary": "AI翻訳の精度向上により、日本語が海外からのサイバー攻撃を防ぐ障壁として機能しなくなったと専門家が指摘した。",
+      "detail": "セキュリティ専門家が、AI技術の発達により海外の攻撃者が自然な日本語の攻撃メールを作れるようになったと解説した。簡単に言うと、これまで日本語の難しさが海外からの攻撃を防ぐ壁になっていたが、その壁がAIによって消えたということ。以前は機械翻訳の精度が低く、不自然な日本語の文面で攻撃が見破られやすかった。\n\n記事では、飲料大手サントリーがサイバー攻撃を受けた後、早期の出荷再開のめどが立ったことが紹介されている。同業のアサヒが受けた被害を踏まえ、サントリーは事前に対応策を準備していた可能性があると専門家は分析した。AIによる自動翻訳は不自然さのない文章を作れるため、攻撃者は言語の壁なく日本企業を標的にできるようになったとされる。\n\n日本企業はこれまで言語の特殊性に守られていた面があり、海外発の攻撃への備えが十分でない場合がある。今後は言語に頼らない防御体制の見直しが必要になる可能性がある。被害の全容や具体的な対策内容は記事内では詳しく触れられておらず、まだ明らかになっていない。",
+      "new_facts": [
+        "AI翻訳の精度向上で日本語の壁が攻撃防止として機能しなくなったとセキュリティ専門家が指摘",
+        "サントリーは早期の出荷再開のめどが立ったとされる",
+        "サントリーは同業アサヒの被害を見て対応策を準備していた可能性があると分析されている"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
       "article_id": "article_2615170f374610b733b1",
       "story_id": "story_72e12ed7670ddaed05",
       "story_sequence": 1,
@@ -181,7 +359,7 @@
         "same_subject",
         "same_event_type",
         "no_material_change",
-        "stale_duplicate_kept_as_uncertain"
+        "published_item_protected"
       ],
       "change_summary": "Grok BotがApple Watchに対応し、音声で話しかけられる機能が加わった。",
       "detail": "AI企業xAIが提供するチャットボット「Grok」が、Apple Watchに対応しました。チャットボットとは、文字や音声で会話できるAIプログラムのことです。これにより、スマートフォンを取り出さなくても、手首の腕時計型端末から音声でGrokに話しかけられるようになりました。これまではスマートフォンのアプリからの利用が中心でした。\n\n記事では、Apple Watchから音声でGrokに話しかける具体的な使い方と、対応する機種が紹介されています。音声操作ができることで、手が離せない場面でもAIに質問や指示を出しやすくなります。対応機種や設定の詳細は記事内で案内されています。\n\n利用者は、外出先や作業中などスマートフォンを取り出しにくい場面でもGrokを使えるようになります。ただし対応するApple Watchの機種や設定方法を事前に確認する必要があります。料金プランに変更があるかどうかは記事内で明確にされていません。",
