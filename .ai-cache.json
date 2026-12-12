@@ -18445,17 +18445,6 @@
         "enrichment_version": "ai-radar-2026-08-30-v13-core-depth"
       }
     },
-    "url:https://www.youtube.com/watch?v=q8s8zaxawk0": {
-      "canonical_url": "https://www.youtube.com/watch?v=q8s8zaxawk0",
-      "content_hash": "433d67fe4b118228b7f735dbc664009649c51e942595bb8cec644972e4dc9ede",
-      "story_key": "2e24927af5cda5421854ec7ca9f1e32861ca28118e7efcbfd853710fe2794b3a",
-      "status": "rejected",
-      "processed_at": "2026-12-10T03:39:08.542Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "expert",
-      "reason": "ai_skip: 説明文に求人案内のみで具体的な発言内容が確認できない"
-    },
     "url:https://news.google.com/rss/articles/cbmibkfvx3lxte5lahnfekrdbhlpblr1yxhfmzdxejnosgfiethwuvdrmc04b05qrzbvekz6uvjstkrxsmvhzehwedljc0lix1rkznniak9orwjxus1qcwcwt0zyzujnqun0emlscvdlr0zkewtuce1b": {
       "canonical_url": "https://news.google.com/rss/articles/cbmibkfvx3lxte5lahnfekrdbhlpblr1yxhfmzdxejnosgfiethwuvdrmc04b05qrzbvekz6uvjstkrxsmvhzehwedljc0lix1rkznniak9orwjxus1qcwcwt0zyzujnqun0emlscvdlr0zkewtuce1b",
       "content_hash": "2f7673b4ecdd9dc2639250074c360173b85b623d52cadd28b8c96bc672f28a49",
@@ -20817,6 +20806,340 @@
       "lane": "regular",
       "reason": "ai_skip: アイドルMVの宣伝記事でAI活用は付随的な内容のため除外"
     },
+    "url:https://www.youtube.com/watch?v=xl4iufxprz0": {
+      "canonical_url": "https://www.youtube.com/watch?v=xl4iufxprz0",
+      "content_hash": "9f8490a1a7c4d95bc392e9f3b2a7dfab301d301d287290f00a4bd40276cfcae3",
+      "story_key": "00d700b9e5d5980a9577d4e4de5a432a1e9dd7b8dfd9e8e6dc0b97da0a3ec4a8",
+      "status": "retry",
+      "processed_at": "2026-12-12T03:22:52.060Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "expert",
+      "reason": "missing_or_incomplete_ai_output",
+      "editorial_revision": {
+        "draft": {
+          "i": 0,
+          "title_ja": "AI研究者・今井翔太氏、AI時代に読むべき3冊をTBS番組で紹介",
+          "summary_ja": "AI研究者の今井翔太氏がTBSの番組で『スーパーインテリジェンス』など3冊を取り上げ、AI時代に本を読む意味を語った。",
+          "detail_paragraphs": [
+            [
+              "AI研究者の今井翔太氏がTBSの番組で読書をテーマに語った。",
+              "AIにすぐ答えを聞ける時代に本を読む意味を考える内容である。",
+              "赤坂の書店イベント会場での公開収録だった。"
+            ],
+            [
+              "今井氏は2014年刊行の『スーパーインテリジェンス』を取り上げた。",
+              "今のAIの暴走ぶりを予言した教科書だと評価したという。",
+              "『考える脳 考えるコンピューター』では脳とAIに共通する予測の仕組みを解説した。"
+            ],
+            [
+              "AIの可能性と限界を考えるきっかけになる内容である。",
+              "これは今井氏個人の見解であり学術的結論ではない。",
+              "各書籍の技術的な検証の詳細は動画内で明らかにされていない。"
+            ]
+          ],
+          "change_ja": "AI研究者の今井翔太氏が、AIの暴走や限界を論じた書籍を基にAI時代の読書の意義を語った点が内容の軸。",
+          "impact_ja": "AIを日常的に使う人にとって、AIの可能性と限界を考える視点を得る機会になる。",
+          "action_ja": "動画はYouTubeで公開済みで、紹介された書籍の詳細はAmazonリンク等で確認できる。",
+          "event_date": "",
+          "event_status": "発表済み",
+          "story_entities": [
+            "今井翔太",
+            "スーパーインテリジェンス",
+            "LIFE 3.0"
+          ],
+          "importance": "C",
+          "categories": [
+            "AIツール・モデル",
+            "研究・技術"
+          ],
+          "primary_entity": "今井翔太",
+          "story_subject": "AI時代に読むべき本の紹介（書評企画）",
+          "event_type": "other",
+          "event_stage": "other",
+          "event_scope": "日本・TBS番組",
+          "fact_slots": [],
+          "new_facts_ja": [
+            "今井翔太氏がTBS番組『AI QUEST』でAI時代に読むべき3冊を紹介した",
+            "『スーパーインテリジェンス』を現在のAIの暴走を予言した教科書と評した",
+            "収録は赤坂BLITZスタジオの書店イベント会場で行われた"
+          ]
+        },
+        "issues": [
+          "高校生向け解説の長さ・段落・文数が基準未達です"
+        ],
+        "measured": {
+          "characters": 259,
+          "paragraphs": 3,
+          "sentences": 9
+        }
+      }
+    },
+    "url:https://news.google.com/rss/articles/cbmibkfvx3lxtfbnuujqv3cxlxo5ek1dqnd4rzyteuhjwdgwtmdzmwvcs1hqu0xnntktsdhnbfpmc2jvatvktkn1dlytvuh1axdxmxrfvwfmzk5kc0r4dkdznugttes4udjxd2k1bg9qr2hzekttb3p3": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmibkfvx3lxtfbnuujqv3cxlxo5ek1dqnd4rzyteuhjwdgwtmdzmwvcs1hqu0xnntktsdhnbfpmc2jvatvktkn1dlytvuh1axdxmxrfvwfmzk5kc0r4dkdznugttes4udjxd2k1bg9qr2hzekttb3p3",
+      "content_hash": "0daadc6bd7cde56380894313620941070775b66e611e229fba7095bd9b1711d3",
+      "story_key": "5dddd6a8a0642e4d65a47deca09024057c49b153cd2398795791bb8fcf76e3fe",
+      "status": "enriched",
+      "processed_at": "2026-12-12T03:24:49.367Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "regular",
+      "reason": "",
+      "result": {
+        "tool": "Claude / Claude Code",
+        "content_type": "article",
+        "expert_id": "",
+        "expert_ids": [],
+        "expert_name": "",
+        "expert_names": [],
+        "expert_role": "",
+        "expert_tier": "",
+        "platform": "",
+        "video_id": "",
+        "source_trust": "",
+        "title": "米CFTC、Anthropicとの随意契約14億円に専門家が疑問",
+        "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNUUJQV3cxLXo5ek1DQnd4RzYteUhjWDgwTmdZMWVCS1hqU0xNNTktSDhnbFpmc2JVaTVkTkN1dlYtVUh1aXdxMXRfVWFMZk5Kc0R4dkdZNUgtTEs4UDJxd2k1bG9qR2hzektTb3p3?oc=5",
+        "source_name": "ai.freelance-job.com",
+        "is_official": false,
+        "published_at": "2026-12-11T23:35:36.000Z",
+        "source_published_at": "2026-12-11T23:35:36.000Z",
+        "source_updated_at": "",
+        "source_date_status": "published",
+        "fetched_at": "2026-12-12T03:21:08.069Z",
+        "event_at": "",
+        "event_status": "発表済み",
+        "event_date_precision": "unknown",
+        "story_entities": [
+          "CFTC",
+          "Anthropic",
+          "Claude"
+        ],
+        "primary_entity": "CFTC",
+        "story_subject": "CFTCとAnthropicの随意契約",
+        "event_type": "policy",
+        "event_stage": "announced",
+        "event_scope": "米国政府機関",
+        "fact_slots": [
+          {
+            "type": "amount",
+            "scope": "契約金額",
+            "value": "約14億円",
+            "normalized_value": "1400000000JPY"
+          }
+        ],
+        "new_facts": [
+          "CFTCがAnthropicとのClaude利用契約を随意契約で結ぶ方針",
+          "契約金額は約14億円",
+          "専門家がClaudeのみが要件を満たすという根拠に疑問を呈した"
+        ],
+        "structured_complete": true,
+        "raw_excerpt": "米商品先物取引委員会がAnthropicのClaudeを使う約14億円の随意契約を結ぶ方針で、専門家が正当性に疑問を呈している。",
+        "detail": "米政府の商品先物取引委員会(CFTC)が、AI企業アンソロピックの対話AI「Claude」を使うための契約を、入札なしで結ぶ方針を示しました。これは「随意契約」と呼ばれる仕組みで、他社と競争させずに特定の企業とだけ契約を結ぶやり方です。契約金額は日本円でおよそ14億円にのぼるとされています。\n\nCFTCは「Claudeだけが必要な条件を満たしている」と説明していますが、専門家はこの根拠に疑問を投げかけています。随意契約は通常の入札よりも価格や選定理由の透明性が低くなりやすく、税金の使い方として注目されています。政府機関がどのAI企業を選ぶかは、他のAI企業との競争や今後の政府調達のルールにも影響します。\n\n今後、他の政府機関でも特定のAI企業とだけ契約を結ぶ動きが広がるかどうかが注目されます。随意契約の妥当性についての調査や説明が求められる可能性があります。契約の詳しい条件や専門家が指摘する具体的な疑問点については、まだ詳細が明らかになっていません。",
+        "change_summary": "CFTCがAnthropicと約14億円の随意契約を結ぶ方針を示し、専門家がその根拠に疑問を呈した。",
+        "impact_summary": "政府機関のAI調達の透明性や、他のAI企業との競争環境への影響が注目される。",
+        "action_suggestion": "随意契約の正当性についての今後の説明や調査結果が注目されるが、詳細はまだ公表されていない。",
+        "importance": "A",
+        "related_categories": [
+          "政策・行政",
+          "企業・株式"
+        ],
+        "enrichment_version": "ai-radar-2026-08-30-v13-core-depth"
+      }
+    },
+    "url:https://news.google.com/rss/articles/cbmia0fvx3lxtfbos0xawnhumnfqcfdhdtb0bvawddjpzhlyzglun3lfrtyxtxmxrmhhrvgwluhlcfl4bvpizklhawlhndb6b3rxq2diq2s2djkxwmvct2e5cwozbxlimgw5tdr5ztrodnlia1bz": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmia0fvx3lxtfbos0xawnhumnfqcfdhdtb0bvawddjpzhlyzglun3lfrtyxtxmxrmhhrvgwluhlcfl4bvpizklhawlhndb6b3rxq2diq2s2djkxwmvct2e5cwozbxlimgw5tdr5ztrodnlia1bz",
+      "content_hash": "cc32283b5051bf5c5caad6dfc51af85d9793e68f40ad0a66aeffd07fc8bbc79a",
+      "story_key": "0c05f1d42418bd0a838e04dbab0ce29d2627191d850194e428919b3804ff7537",
+      "status": "enriched",
+      "processed_at": "2026-12-12T03:24:49.367Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "regular",
+      "reason": "",
+      "result": {
+        "tool": "世界の新モデル・速報",
+        "content_type": "article",
+        "expert_id": "",
+        "expert_ids": [],
+        "expert_name": "",
+        "expert_names": [],
+        "expert_role": "",
+        "expert_tier": "",
+        "platform": "",
+        "video_id": "",
+        "source_trust": "",
+        "title": "nota、パラメータ30%削減のロボット操作AIモデルを公開",
+        "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoS0xaWnhuMnFQcFdhdTB0bVAwdDJPZHlyZGlUN3lfRTYxTXMxRmhhRVgwLUhLcFl4bVpIZklHaWlHNDB6b3RxQ2dIQ2s2djkxWmVCT2E5cWozbXlIMGw5TDR5ZTRodnlia1BZ?oc=5",
+        "source_name": "www.korit.jp",
+        "is_official": false,
+        "published_at": "2026-12-12T01:03:29.000Z",
+        "source_published_at": "2026-12-12T01:03:29.000Z",
+        "source_updated_at": "",
+        "source_date_status": "published",
+        "fetched_at": "2026-12-12T03:21:08.069Z",
+        "event_at": "",
+        "event_status": "発表済み",
+        "event_date_precision": "unknown",
+        "story_entities": [
+          "nota",
+          "AAAI 2027",
+          "ロボット操作AI"
+        ],
+        "primary_entity": "nota",
+        "story_subject": "ロボット操作AIモデル",
+        "event_type": "research",
+        "event_stage": "announced",
+        "event_scope": "ロボティクス分野",
+        "fact_slots": [
+          {
+            "type": "amount",
+            "scope": "パラメータ削減率",
+            "value": "30%",
+            "normalized_value": "30%"
+          },
+          {
+            "type": "count",
+            "scope": "AAAI2027論文採択数",
+            "value": "3編",
+            "normalized_value": "3"
+          }
+        ],
+        "new_facts": [
+          "notaがパラメータを30%削減したロボット操作AIモデルを公開",
+          "AAAI 2027に論文3編が採択された"
+        ],
+        "structured_complete": true,
+        "raw_excerpt": "notaが計算量を従来より30%削減したロボット操作向けAIモデルを公開し、AAAI 2027に論文3編が採択された。",
+        "detail": "notaという企業が、ロボットの動作を制御するAIモデルを新たに公開しました。このモデルはパラメータと呼ばれる計算に使う数値の数を、従来より30%減らしています。パラメータが減ると、同じ性能でも必要な計算量やメモリが少なくて済みます。\n\nこのモデルに関する研究は、AI分野の国際会議「AAAI 2027」に論文3編が採択されたと報告されています。パラメータを減らしながら性能を保つ技術は、ロボットに搭載する機械の処理負担を軽くする狙いがあります。計算資源が限られる現場でもロボットAIを動かしやすくなる点が注目されています。\n\nロボット開発者にとっては、より軽い処理でロボットを動かせる選択肢が増えることになります。ただし、この記事内では具体的な性能の数値や公開時期の詳細までは明らかにされていません。実際の製品への採用や性能の第三者評価は、まだ示されていません。",
+        "change_summary": "notaがパラメータを30%削減したロボット操作AIモデルを公開し、AAAI 2027に論文3編が採択された。",
+        "impact_summary": "処理負担が軽いロボットAIが普及すれば、計算資源が限られる現場でもロボット導入のハードルが下がる可能性がある。",
+        "action_suggestion": "モデルの具体的な性能数値や公開時期、採択された論文3編の内容については記事内で詳細が示されていない。",
+        "importance": "B",
+        "related_categories": [
+          "研究・技術",
+          "アプリ開発・自動化"
+        ],
+        "enrichment_version": "ai-radar-2026-08-30-v13-core-depth"
+      }
+    },
+    "url:https://news.google.com/rss/articles/cbmimgfbvv95cuxprtd4cxbiwfllsep1yvbpblh0tuzxmlfswgtrrejxqwhfmtviegvqu3dnrlrvqmdzqke1nkdxtnplm0zsnzdzynj1uvm5njzemdywaxetn3j5m0ettjbasmfrs3dhswe1nc1xq1nps053zzvtytfnbkllmhl0cmlyyvnhmljov0nyywwtq0lwdlhsr0fgnwmxtwrr": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmimgfbvv95cuxprtd4cxbiwfllsep1yvbpblh0tuzxmlfswgtrrejxqwhfmtviegvqu3dnrlrvqmdzqke1nkdxtnplm0zsnzdzynj1uvm5njzemdywaxetn3j5m0ettjbasmfrs3dhswe1nc1xq1nps053zzvtytfnbkllmhl0cmlyyvnhmljov0nyywwtq0lwdlhsr0fgnwmxtwrr",
+      "content_hash": "6ffb6f799dfa50a7e6878921745e82c2d524cc5920609304f5b7cc93aa074600",
+      "story_key": "7f3f681d9174403e26a2b2fa93bc0c9e133ee7024df2e27faa657346e4f8dd2b",
+      "status": "enriched",
+      "processed_at": "2026-12-12T03:24:49.367Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "regular",
+      "reason": "",
+      "result": {
+        "tool": "AI業界・経営重要速報",
+        "content_type": "article",
+        "expert_id": "",
+        "expert_ids": [],
+        "expert_name": "",
+        "expert_names": [],
+        "expert_role": "",
+        "expert_tier": "",
+        "platform": "",
+        "video_id": "",
+        "source_trust": "",
+        "title": "BoxのCEO、「あらゆる企業がAI対応に苦労する」と警告",
+        "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRTd4cXBiWFllSEp1YVBPblh0TUZXMlFSWGtRREJXQWhfMTVIeGVQU3dNRlRvQmdZQkE1NkdxTnpLM0ZSNzdZYnJ1UVM5NjZEMDYwaXEtN3J5M0EtTjBaSmFrS3dHSWE1NC1XQ1NPS053ZzVtYTFnbkllMHl0cmlyYVNhMlJoV0NYYWwtQ0lWdlhsR0FGNWMxTWRR?oc=5",
+        "source_name": "Yahoo Finance",
+        "is_official": false,
+        "published_at": "2026-12-12T00:30:00.000Z",
+        "source_published_at": "2026-12-12T00:30:00.000Z",
+        "source_updated_at": "",
+        "source_date_status": "published",
+        "fetched_at": "2026-12-12T03:21:08.069Z",
+        "event_at": "",
+        "event_status": "発表済み",
+        "event_date_precision": "unknown",
+        "story_entities": [
+          "Box",
+          "AI導入",
+          "企業経営"
+        ],
+        "primary_entity": "Box",
+        "story_subject": "企業のAI対応とBox CEOの警告",
+        "event_type": "other",
+        "event_stage": "other",
+        "event_scope": "企業全般",
+        "fact_slots": [],
+        "new_facts": [
+          "Box CEOがあらゆる企業がAI技術についていくのに苦労すると警告した",
+          "CEOはそこから生まれる4つの事業機会を指摘した"
+        ],
+        "structured_complete": true,
+        "raw_excerpt": "BoxのCEOが、すべての企業がAI技術の進化についていくのに苦労すると警告し、そこから生まれる4つの事業機会を指摘した。",
+        "detail": "クラウドストレージ企業Boxの最高経営責任者(CEO)が、あらゆる企業がAI技術の急速な進化に追いつくのに苦労するだろうと警告しました。CEOは、この苦労の中から新たに生まれる4つの事業機会があると指摘しています。これは、AIの進化が速すぎて企業の対応が追いつかない状況を踏まえた発言です。\n\n記事では、企業がAIを導入する際に直面する課題と、そこから生まれるビジネスチャンスについて触れられています。AI技術の進化スピードが速いため、企業は既存の仕事のやり方やシステムを頻繁に見直す必要に迫られています。この変化に対応できるかどうかが、企業間の競争力の差につながる可能性があります。\n\n経営者や企業の担当者は、自社がAIの進化についていけているかを見直す材料になります。ただし、記事内では4つの事業機会の具体的な内容までは詳しく示されていません。CEOが挙げた機会の詳細や、どの業界に特に影響するかは、まだ明らかになっていません。",
+        "change_summary": "Box CEOが企業のAI対応の遅れと、そこから生まれる4つの事業機会を指摘した。",
+        "impact_summary": "経営者はAI技術への対応遅れが競争力低下につながるかを見直す材料になる。",
+        "action_suggestion": "4つの事業機会の具体的な内容については、記事内で詳細が示されていない。",
+        "importance": "B",
+        "related_categories": [
+          "企業・株式",
+          "AIツール・モデル"
+        ],
+        "enrichment_version": "ai-radar-2026-08-30-v13-core-depth"
+      }
+    },
+    "url:https://news.google.com/rss/articles/cbmia0fvx3lxte5oszjjq1pcz1a4nvotbxrvu2xtvwq4tedwsms4z1hhwtrtntrqn3kwyzywx0yxm3u4nmtteedtq0pmzjhmbnjfc2f4rkvdefd0rdvuqk1vmvhyytu5dfburhzsq1ywm1fgnkxv": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmia0fvx3lxte5oszjjq1pcz1a4nvotbxrvu2xtvwq4tedwsms4z1hhwtrtntrqn3kwyzywx0yxm3u4nmtteedtq0pmzjhmbnjfc2f4rkvdefd0rdvuqk1vmvhyytu5dfburhzsq1ywm1fgnkxv",
+      "content_hash": "b9d7a332f4305de596dbd3c27d30a0611dc76d7cc0e8365e8b4b7a20d994e6d5",
+      "story_key": "8169108a3f7ed130c60403bd193cf848824ff7f5c842e549db9bac8f28111aa5",
+      "status": "rejected",
+      "processed_at": "2026-12-12T03:26:12.327Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "regular",
+      "reason": "ai_skip: タイトルの繰り返しのみで具体的事実が確認できない比較記事"
+    },
+    "url:https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026": {
+      "canonical_url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026",
+      "content_hash": "1c5d047f033993a2de7e74b6f75c75ddf86dac7637d10a72fc8eaa09d002750a",
+      "story_key": "493235cb75d6c9d75cb8a1d3916c07a6cbd87447d41dd1a9014845f93d0133e1",
+      "status": "rejected",
+      "processed_at": "2026-12-12T03:26:12.327Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "regular",
+      "reason": "ai_skip: 公式ブログのユーザー活用トレンド紹介で宣伝色が強い内容"
+    },
+    "url:https://news.google.com/rss/articles/cbmiwafbvv95cuxoret3ql9veur4t2x1evbzndfxytzprvbst3ltdegxtupltve4n21uqu1zts01ndzlcfnltjmwwldlvnyzauxpbg4yseldohjur2fmwnjkodlzoexszuk0axl5mnbveemttwvmsnp6mu1asxvtdy1jstr6wgdks0plbdl0uhvvwmtkrmxfogl3zveyzgtimnpowgvqrvi4ckvqogu0slbewlzzm0n4r1roena3rlpxnwjkcdrxetjlcvm": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmiwafbvv95cuxoret3ql9veur4t2x1evbzndfxytzprvbst3ltdegxtupltve4n21uqu1zts01ndzlcfnltjmwwldlvnyzauxpbg4yseldohjur2fmwnjkodlzoexszuk0axl5mnbveemttwvmsnp6mu1asxvtdy1jstr6wgdks0plbdl0uhvvwmtkrmxfogl3zveyzgtimnpowgvqrvi4ckvqogu0slbewlzzm0n4r1roena3rlpxnwjkcdrxetjlcvm",
+      "content_hash": "3f0658f724e909f37323a83b1cdf400ee31926502472ffb1d5c7b284602a6766",
+      "story_key": "1fe80e3acaac28a811f5aac33d8710eca2494f51ac752be52b1ceea01695055e",
+      "status": "rejected",
+      "processed_at": "2026-12-12T03:26:12.327Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "regular",
+      "reason": "ai_skip: 具体的事実が確認できない企業の宣伝的な活用紹介記事"
+    },
+    "url:https://news.google.com/rss/articles/cbmivgfbvv95cuxpm0d2sxq5wvhrq25lnml1lvhyrhoztm5tqjj1a002rmvftmxsxzfprwdnzhy4rgttsvjzsmzsu3hwagrwmg1ca3c1zmznqjfcqjzfsxzndwu3b1h2nwjscepxvtrrz1dxufhzzljzbgviytjbsuvpadntnvi0qmjbre5sohrfuwhpsho3wljtdjzwqmfwaxezae8zr2xhaetwulzwqkhaa1peq2plzmplog11nmf1tnpna05fefb3": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmivgfbvv95cuxpm0d2sxq5wvhrq25lnml1lvhyrhoztm5tqjj1a002rmvftmxsxzfprwdnzhy4rgttsvjzsmzsu3hwagrwmg1ca3c1zmznqjfcqjzfsxzndwu3b1h2nwjscepxvtrrz1dxufhzzljzbgviytjbsuvpadntnvi0qmjbre5sohrfuwhpsho3wljtdjzwqmfwaxezae8zr2xhaetwulzwqkhaa1peq2plzmplog11nmf1tnpna05fefb3",
+      "content_hash": "43ee48e7c5a172ad8b81fb087e91304b68b99f7fe3c638ad6162ad80894aa6a4",
+      "story_key": "3c2ee165dd1e3072025d6ae219f4820da6f183c186beca493dcef222bfe1d637",
+      "status": "rejected",
+      "processed_at": "2026-12-12T03:27:00.678Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "regular",
+      "reason": "ai_skip: 新機能の具体的内容が本文になく実質情報なし"
+    },
+    "url:https://news.google.com/rss/articles/cbmiy0fvx3lxtfbhv3djnnbsvjlpblfhzdhyexnnvfvxbkfutevrunj0mvvydmqxow9kmkfvr2d0d2vpefbbuwvkvw1pmtdoq3bqvkk1dhg5njh1ndncdudrzkzwsmk2njvwwje5ma": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmiy0fvx3lxtfbhv3djnnbsvjlpblfhzdhyexnnvfvxbkfutevrunj0mvvydmqxow9kmkfvr2d0d2vpefbbuwvkvw1pmtdoq3bqvkk1dhg5njh1ndncdudrzkzwsmk2njvwwje5ma",
+      "content_hash": "dd36993cf104f6e0217638d38d7afb80b3f9bc46400c7322a9b545893f6a1f56",
+      "story_key": "5689a98e0c2d0635f0144761a59fbd501e1297c9194ec6a1db7bd9466c71a65a",
+      "status": "rejected",
+      "processed_at": "2026-12-12T03:27:00.678Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "regular",
+      "reason": "ai_skip: 比較の具体的内容や根拠が本文から確認できない"
+    },
     "url:https://news.google.com/rss/articles/cbmiwkfvx3lxte1cwdlmdhryrdvpmtntuhjktfl3nez5sutvrfbslutjqndheegwzmh3tlpjadjkofb3bjbynl9sved6m1zrrkutejdgt0zmm0dyyjblcutxueljuq": {
       "canonical_url": "https://news.google.com/rss/articles/cbmiwkfvx3lxte1cwdlmdhryrdvpmtntuhjktfl3nez5sutvrfbslutjqndheegwzmh3tlpjadjkofb3bjbynl9sved6m1zrrkutejdgt0zmm0dyyjblcutxueljuq",
       "content_hash": "5e969ba92bc30f82d664221afc46dd32de3efc6f2e3bb66c68fcc5a74485061a",
@@ -21282,429 +21605,7 @@
         ],
         "home_shelf_excluded": true
       }
-    },
-    "url:https://www.youtube.com/watch?v=xl4iufxprz0": {
-      "canonical_url": "https://www.youtube.com/watch?v=xl4iufxprz0",
-      "content_hash": "9f8490a1a7c4d95bc392e9f3b2a7dfab301d301d287290f00a4bd40276cfcae3",
-      "story_key": "00d700b9e5d5980a9577d4e4de5a432a1e9dd7b8dfd9e8e6dc0b97da0a3ec4a8",
-      "status": "retry",
-      "processed_at": "2026-12-12T03:22:52.060Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "expert",
-      "reason": "missing_or_incomplete_ai_output",
-      "editorial_revision": {
-        "draft": {
-          "i": 0,
-          "title_ja": "AI研究者・今井翔太氏、AI時代に読むべき3冊をTBS番組で紹介",
-          "summary_ja": "AI研究者の今井翔太氏がTBSの番組で『スーパーインテリジェンス』など3冊を取り上げ、AI時代に本を読む意味を語った。",
-          "detail_paragraphs": [
-            [
-              "AI研究者の今井翔太氏がTBSの番組で読書をテーマに語った。",
-              "AIにすぐ答えを聞ける時代に本を読む意味を考える内容である。",
-              "赤坂の書店イベント会場での公開収録だった。"
-            ],
-            [
-              "今井氏は2014年刊行の『スーパーインテリジェンス』を取り上げた。",
-              "今のAIの暴走ぶりを予言した教科書だと評価したという。",
-              "『考える脳 考えるコンピューター』では脳とAIに共通する予測の仕組みを解説した。"
-            ],
-            [
-              "AIの可能性と限界を考えるきっかけになる内容である。",
-              "これは今井氏個人の見解であり学術的結論ではない。",
-              "各書籍の技術的な検証の詳細は動画内で明らかにされていない。"
-            ]
-          ],
-          "change_ja": "AI研究者の今井翔太氏が、AIの暴走や限界を論じた書籍を基にAI時代の読書の意義を語った点が内容の軸。",
-          "impact_ja": "AIを日常的に使う人にとって、AIの可能性と限界を考える視点を得る機会になる。",
-          "action_ja": "動画はYouTubeで公開済みで、紹介された書籍の詳細はAmazonリンク等で確認できる。",
-          "event_date": "",
-          "event_status": "発表済み",
-          "story_entities": [
-            "今井翔太",
-            "スーパーインテリジェンス",
-            "LIFE 3.0"
-          ],
-          "importance": "C",
-          "categories": [
-            "AIツール・モデル",
-            "研究・技術"
-          ],
-          "primary_entity": "今井翔太",
-          "story_subject": "AI時代に読むべき本の紹介（書評企画）",
-          "event_type": "other",
-          "event_stage": "other",
-          "event_scope": "日本・TBS番組",
-          "fact_slots": [],
-          "new_facts_ja": [
-            "今井翔太氏がTBS番組『AI QUEST』でAI時代に読むべき3冊を紹介した",
-            "『スーパーインテリジェンス』を現在のAIの暴走を予言した教科書と評した",
-            "収録は赤坂BLITZスタジオの書店イベント会場で行われた"
-          ]
-        },
-        "issues": [
-          "高校生向け解説の長さ・段落・文数が基準未達です"
-        ],
-        "measured": {
-          "characters": 259,
-          "paragraphs": 3,
-          "sentences": 9
-        }
-      }
-    },
-    "url:https://news.google.com/rss/articles/cbmibkfvx3lxtfbnuujqv3cxlxo5ek1dqnd4rzyteuhjwdgwtmdzmwvcs1hqu0xnntktsdhnbfpmc2jvatvktkn1dlytvuh1axdxmxrfvwfmzk5kc0r4dkdznugttes4udjxd2k1bg9qr2hzekttb3p3": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmibkfvx3lxtfbnuujqv3cxlxo5ek1dqnd4rzyteuhjwdgwtmdzmwvcs1hqu0xnntktsdhnbfpmc2jvatvktkn1dlytvuh1axdxmxrfvwfmzk5kc0r4dkdznugttes4udjxd2k1bg9qr2hzekttb3p3",
-      "content_hash": "0daadc6bd7cde56380894313620941070775b66e611e229fba7095bd9b1711d3",
-      "story_key": "5dddd6a8a0642e4d65a47deca09024057c49b153cd2398795791bb8fcf76e3fe",
-      "status": "enriched",
-      "processed_at": "2026-12-12T03:24:49.367Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "",
-      "result": {
-        "tool": "Claude / Claude Code",
-        "content_type": "article",
-        "expert_id": "",
-        "expert_ids": [],
-        "expert_name": "",
-        "expert_names": [],
-        "expert_role": "",
-        "expert_tier": "",
-        "platform": "",
-        "video_id": "",
-        "source_trust": "",
-        "title": "米CFTC、Anthropicとの随意契約14億円に専門家が疑問",
-        "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNUUJQV3cxLXo5ek1DQnd4RzYteUhjWDgwTmdZMWVCS1hqU0xNNTktSDhnbFpmc2JVaTVkTkN1dlYtVUh1aXdxMXRfVWFMZk5Kc0R4dkdZNUgtTEs4UDJxd2k1bG9qR2hzektTb3p3?oc=5",
-        "source_name": "ai.freelance-job.com",
-        "is_official": false,
-        "published_at": "2026-12-11T23:35:36.000Z",
-        "source_published_at": "2026-12-11T23:35:36.000Z",
-        "source_updated_at": "",
-        "source_date_status": "published",
-        "fetched_at": "2026-12-12T03:21:08.069Z",
-        "event_at": "",
-        "event_status": "発表済み",
-        "event_date_precision": "unknown",
-        "story_entities": [
-          "CFTC",
-          "Anthropic",
-          "Claude"
-        ],
-        "primary_entity": "CFTC",
-        "story_subject": "CFTCとAnthropicの随意契約",
-        "event_type": "policy",
-        "event_stage": "announced",
-        "event_scope": "米国政府機関",
-        "fact_slots": [
-          {
-            "type": "amount",
-            "scope": "契約金額",
-            "value": "約14億円",
-            "normalized_value": "1400000000JPY"
-          }
-        ],
-        "new_facts": [
-          "CFTCがAnthropicとのClaude利用契約を随意契約で結ぶ方針",
-          "契約金額は約14億円",
-          "専門家がClaudeのみが要件を満たすという根拠に疑問を呈した"
-        ],
-        "structured_complete": true,
-        "raw_excerpt": "米商品先物取引委員会がAnthropicのClaudeを使う約14億円の随意契約を結ぶ方針で、専門家が正当性に疑問を呈している。",
-        "detail": "米政府の商品先物取引委員会(CFTC)が、AI企業アンソロピックの対話AI「Claude」を使うための契約を、入札なしで結ぶ方針を示しました。これは「随意契約」と呼ばれる仕組みで、他社と競争させずに特定の企業とだけ契約を結ぶやり方です。契約金額は日本円でおよそ14億円にのぼるとされています。\n\nCFTCは「Claudeだけが必要な条件を満たしている」と説明していますが、専門家はこの根拠に疑問を投げかけています。随意契約は通常の入札よりも価格や選定理由の透明性が低くなりやすく、税金の使い方として注目されています。政府機関がどのAI企業を選ぶかは、他のAI企業との競争や今後の政府調達のルールにも影響します。\n\n今後、他の政府機関でも特定のAI企業とだけ契約を結ぶ動きが広がるかどうかが注目されます。随意契約の妥当性についての調査や説明が求められる可能性があります。契約の詳しい条件や専門家が指摘する具体的な疑問点については、まだ詳細が明らかになっていません。",
-        "change_summary": "CFTCがAnthropicと約14億円の随意契約を結ぶ方針を示し、専門家がその根拠に疑問を呈した。",
-        "impact_summary": "政府機関のAI調達の透明性や、他のAI企業との競争環境への影響が注目される。",
-        "action_suggestion": "随意契約の正当性についての今後の説明や調査結果が注目されるが、詳細はまだ公表されていない。",
-        "importance": "A",
-        "related_categories": [
-          "政策・行政",
-          "企業・株式"
-        ],
-        "enrichment_version": "ai-radar-2026-08-30-v13-core-depth"
-      }
-    },
-    "url:https://news.google.com/rss/articles/cbmia0fvx3lxtfbos0xawnhumnfqcfdhdtb0bvawddjpzhlyzglun3lfrtyxtxmxrmhhrvgwluhlcfl4bvpizklhawlhndb6b3rxq2diq2s2djkxwmvct2e5cwozbxlimgw5tdr5ztrodnlia1bz": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmia0fvx3lxtfbos0xawnhumnfqcfdhdtb0bvawddjpzhlyzglun3lfrtyxtxmxrmhhrvgwluhlcfl4bvpizklhawlhndb6b3rxq2diq2s2djkxwmvct2e5cwozbxlimgw5tdr5ztrodnlia1bz",
-      "content_hash": "cc32283b5051bf5c5caad6dfc51af85d9793e68f40ad0a66aeffd07fc8bbc79a",
-      "story_key": "0c05f1d42418bd0a838e04dbab0ce29d2627191d850194e428919b3804ff7537",
-      "status": "enriched",
-      "processed_at": "2026-12-12T03:24:49.367Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "",
-      "result": {
-        "tool": "世界の新モデル・速報",
-        "content_type": "article",
-        "expert_id": "",
-        "expert_ids": [],
-        "expert_name": "",
-        "expert_names": [],
-        "expert_role": "",
-        "expert_tier": "",
-        "platform": "",
-        "video_id": "",
-        "source_trust": "",
-        "title": "nota、パラメータ30%削減のロボット操作AIモデルを公開",
-        "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoS0xaWnhuMnFQcFdhdTB0bVAwdDJPZHlyZGlUN3lfRTYxTXMxRmhhRVgwLUhLcFl4bVpIZklHaWlHNDB6b3RxQ2dIQ2s2djkxWmVCT2E5cWozbXlIMGw5TDR5ZTRodnlia1BZ?oc=5",
-        "source_name": "www.korit.jp",
-        "is_official": false,
-        "published_at": "2026-12-12T01:03:29.000Z",
-        "source_published_at": "2026-12-12T01:03:29.000Z",
-        "source_updated_at": "",
-        "source_date_status": "published",
-        "fetched_at": "2026-12-12T03:21:08.069Z",
-        "event_at": "",
-        "event_status": "発表済み",
-        "event_date_precision": "unknown",
-        "story_entities": [
-          "nota",
-          "AAAI 2027",
-          "ロボット操作AI"
-        ],
-        "primary_entity": "nota",
-        "story_subject": "ロボット操作AIモデル",
-        "event_type": "research",
-        "event_stage": "announced",
-        "event_scope": "ロボティクス分野",
-        "fact_slots": [
-          {
-            "type": "amount",
-            "scope": "パラメータ削減率",
-            "value": "30%",
-            "normalized_value": "30%"
-          },
-          {
-            "type": "count",
-            "scope": "AAAI2027論文採択数",
-            "value": "3編",
-            "normalized_value": "3"
-          }
-        ],
-        "new_facts": [
-          "notaがパラメータを30%削減したロボット操作AIモデルを公開",
-          "AAAI 2027に論文3編が採択された"
-        ],
-        "structured_complete": true,
-        "raw_excerpt": "notaが計算量を従来より30%削減したロボット操作向けAIモデルを公開し、AAAI 2027に論文3編が採択された。",
-        "detail": "notaという企業が、ロボットの動作を制御するAIモデルを新たに公開しました。このモデルはパラメータと呼ばれる計算に使う数値の数を、従来より30%減らしています。パラメータが減ると、同じ性能でも必要な計算量やメモリが少なくて済みます。\n\nこのモデルに関する研究は、AI分野の国際会議「AAAI 2027」に論文3編が採択されたと報告されています。パラメータを減らしながら性能を保つ技術は、ロボットに搭載する機械の処理負担を軽くする狙いがあります。計算資源が限られる現場でもロボットAIを動かしやすくなる点が注目されています。\n\nロボット開発者にとっては、より軽い処理でロボットを動かせる選択肢が増えることになります。ただし、この記事内では具体的な性能の数値や公開時期の詳細までは明らかにされていません。実際の製品への採用や性能の第三者評価は、まだ示されていません。",
-        "change_summary": "notaがパラメータを30%削減したロボット操作AIモデルを公開し、AAAI 2027に論文3編が採択された。",
-        "impact_summary": "処理負担が軽いロボットAIが普及すれば、計算資源が限られる現場でもロボット導入のハードルが下がる可能性がある。",
-        "action_suggestion": "モデルの具体的な性能数値や公開時期、採択された論文3編の内容については記事内で詳細が示されていない。",
-        "importance": "B",
-        "related_categories": [
-          "研究・技術",
-          "アプリ開発・自動化"
-        ],
-        "enrichment_version": "ai-radar-2026-08-30-v13-core-depth"
-      }
-    },
-    "url:https://news.google.com/rss/articles/cbmimgfbvv95cuxprtd4cxbiwfllsep1yvbpblh0tuzxmlfswgtrrejxqwhfmtviegvqu3dnrlrvqmdzqke1nkdxtnplm0zsnzdzynj1uvm5njzemdywaxetn3j5m0ettjbasmfrs3dhswe1nc1xq1nps053zzvtytfnbkllmhl0cmlyyvnhmljov0nyywwtq0lwdlhsr0fgnwmxtwrr": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmimgfbvv95cuxprtd4cxbiwfllsep1yvbpblh0tuzxmlfswgtrrejxqwhfmtviegvqu3dnrlrvqmdzqke1nkdxtnplm0zsnzdzynj1uvm5njzemdywaxetn3j5m0ettjbasmfrs3dhswe1nc1xq1nps053zzvtytfnbkllmhl0cmlyyvnhmljov0nyywwtq0lwdlhsr0fgnwmxtwrr",
-      "content_hash": "6ffb6f799dfa50a7e6878921745e82c2d524cc5920609304f5b7cc93aa074600",
-      "story_key": "7f3f681d9174403e26a2b2fa93bc0c9e133ee7024df2e27faa657346e4f8dd2b",
-      "status": "enriched",
-      "processed_at": "2026-12-12T03:24:49.367Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "",
-      "result": {
-        "tool": "AI業界・経営重要速報",
-        "content_type": "article",
-        "expert_id": "",
-        "expert_ids": [],
-        "expert_name": "",
-        "expert_names": [],
-        "expert_role": "",
-        "expert_tier": "",
-        "platform": "",
-        "video_id": "",
-        "source_trust": "",
-        "title": "BoxのCEO、「あらゆる企業がAI対応に苦労する」と警告",
-        "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRTd4cXBiWFllSEp1YVBPblh0TUZXMlFSWGtRREJXQWhfMTVIeGVQU3dNRlRvQmdZQkE1NkdxTnpLM0ZSNzdZYnJ1UVM5NjZEMDYwaXEtN3J5M0EtTjBaSmFrS3dHSWE1NC1XQ1NPS053ZzVtYTFnbkllMHl0cmlyYVNhMlJoV0NYYWwtQ0lWdlhsR0FGNWMxTWRR?oc=5",
-        "source_name": "Yahoo Finance",
-        "is_official": false,
-        "published_at": "2026-12-12T00:30:00.000Z",
-        "source_published_at": "2026-12-12T00:30:00.000Z",
-        "source_updated_at": "",
-        "source_date_status": "published",
-        "fetched_at": "2026-12-12T03:21:08.069Z",
-        "event_at": "",
-        "event_status": "発表済み",
-        "event_date_precision": "unknown",
-        "story_entities": [
-          "Box",
-          "AI導入",
-          "企業経営"
-        ],
-        "primary_entity": "Box",
-        "story_subject": "企業のAI対応とBox CEOの警告",
-        "event_type": "other",
-        "event_stage": "other",
-        "event_scope": "企業全般",
-        "fact_slots": [],
-        "new_facts": [
-          "Box CEOがあらゆる企業がAI技術についていくのに苦労すると警告した",
-          "CEOはそこから生まれる4つの事業機会を指摘した"
-        ],
-        "structured_complete": true,
-        "raw_excerpt": "BoxのCEOが、すべての企業がAI技術の進化についていくのに苦労すると警告し、そこから生まれる4つの事業機会を指摘した。",
-        "detail": "クラウドストレージ企業Boxの最高経営責任者(CEO)が、あらゆる企業がAI技術の急速な進化に追いつくのに苦労するだろうと警告しました。CEOは、この苦労の中から新たに生まれる4つの事業機会があると指摘しています。これは、AIの進化が速すぎて企業の対応が追いつかない状況を踏まえた発言です。\n\n記事では、企業がAIを導入する際に直面する課題と、そこから生まれるビジネスチャンスについて触れられています。AI技術の進化スピードが速いため、企業は既存の仕事のやり方やシステムを頻繁に見直す必要に迫られています。この変化に対応できるかどうかが、企業間の競争力の差につながる可能性があります。\n\n経営者や企業の担当者は、自社がAIの進化についていけているかを見直す材料になります。ただし、記事内では4つの事業機会の具体的な内容までは詳しく示されていません。CEOが挙げた機会の詳細や、どの業界に特に影響するかは、まだ明らかになっていません。",
-        "change_summary": "Box CEOが企業のAI対応の遅れと、そこから生まれる4つの事業機会を指摘した。",
-        "impact_summary": "経営者はAI技術への対応遅れが競争力低下につながるかを見直す材料になる。",
-        "action_suggestion": "4つの事業機会の具体的な内容については、記事内で詳細が示されていない。",
-        "importance": "B",
-        "related_categories": [
-          "企業・株式",
-          "AIツール・モデル"
-        ],
-        "enrichment_version": "ai-radar-2026-08-30-v13-core-depth"
-      }
-    },
-    "url:https://news.google.com/rss/articles/cbmixefvx3lxte9mmejuz2hox0pisexcverrq05lvl94m3v6t1podtm2ny1js2dcagewcktovzbvntjxvm0waxjeehfhovjdvgtrntfmvtjietfhudzneeh1zupzb3le": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmixefvx3lxte9mmejuz2hox0pisexcverrq05lvl94m3v6t1podtm2ny1js2dcagewcktovzbvntjxvm0waxjeehfhovjdvgtrntfmvtjietfhudzneeh1zupzb3le",
-      "content_hash": "2ba9c40b3bfe33dedcd04552ba15797295d3fc03da6e06aa933f28a108d9396d",
-      "story_key": "28837561e0a81bb2f074eaef19dd51527e795a55cc18eea84d4f6cb26d5f111a",
-      "status": "retry",
-      "processed_at": "2026-12-12T03:24:49.367Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "missing_or_incomplete_ai_output"
-    },
-    "url:https://news.google.com/rss/articles/cbmidefvx3lxte1totb4t00xqwrwadfwsujst0nhr3bwofdnv1flsjbfag44oxncz3viyu82wlbovhdnzfdsy2vdzwh0d0nkufdevjnrznbuy0ttv0g3chdzsviza1nuthr5nky4qy1wogvsnc1tstjpry1onwli": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmidefvx3lxte1totb4t00xqwrwadfwsujst0nhr3bwofdnv1flsjbfag44oxncz3viyu82wlbovhdnzfdsy2vdzwh0d0nkufdevjnrznbuy0ttv0g3chdzsviza1nuthr5nky4qy1wogvsnc1tstjpry1onwli",
-      "content_hash": "c781944e32151b58f34bdf7ca3250f5de6cceb9182a5ebdf3d962c445a316fe9",
-      "story_key": "4ba84112b4168ff335e70d93c329fdc477529f8a96ed81cffbcf12ccc3bbd6ec",
-      "status": "retry",
-      "processed_at": "2026-12-12T03:24:49.367Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "missing_or_incomplete_ai_output"
-    },
-    "url:https://news.google.com/rss/articles/cbmio0fvx3lxte1ldwowsge3r2njoxjeml9szwxyy2t2s1zxykvozey5mzmtytzjtw1iskdoamxvsghlyk80": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmio0fvx3lxte1ldwowsge3r2njoxjeml9szwxyy2t2s1zxykvozey5mzmtytzjtw1iskdoamxvsghlyk80",
-      "content_hash": "652a395a28a72dc3fc038148b56c5f67bbadd4b65fd107d8eb313462d89d4800",
-      "story_key": "b33bba4021436810275ebd962029e3c6c5435ac4d55d4a740a17c10f9af7087a",
-      "status": "retry",
-      "processed_at": "2026-12-12T03:24:49.367Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "missing_or_incomplete_ai_output"
-    },
-    "url:https://news.google.com/rss/articles/cbmia0fvx3lxte5oszjjq1pcz1a4nvotbxrvu2xtvwq4tedwsms4z1hhwtrtntrqn3kwyzywx0yxm3u4nmtteedtq0pmzjhmbnjfc2f4rkvdefd0rdvuqk1vmvhyytu5dfburhzsq1ywm1fgnkxv": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmia0fvx3lxte5oszjjq1pcz1a4nvotbxrvu2xtvwq4tedwsms4z1hhwtrtntrqn3kwyzywx0yxm3u4nmtteedtq0pmzjhmbnjfc2f4rkvdefd0rdvuqk1vmvhyytu5dfburhzsq1ywm1fgnkxv",
-      "content_hash": "b9d7a332f4305de596dbd3c27d30a0611dc76d7cc0e8365e8b4b7a20d994e6d5",
-      "story_key": "8169108a3f7ed130c60403bd193cf848824ff7f5c842e549db9bac8f28111aa5",
-      "status": "rejected",
-      "processed_at": "2026-12-12T03:26:12.327Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "ai_skip: タイトルの繰り返しのみで具体的事実が確認できない比較記事"
-    },
-    "url:https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026": {
-      "canonical_url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026",
-      "content_hash": "1c5d047f033993a2de7e74b6f75c75ddf86dac7637d10a72fc8eaa09d002750a",
-      "story_key": "493235cb75d6c9d75cb8a1d3916c07a6cbd87447d41dd1a9014845f93d0133e1",
-      "status": "rejected",
-      "processed_at": "2026-12-12T03:26:12.327Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "ai_skip: 公式ブログのユーザー活用トレンド紹介で宣伝色が強い内容"
-    },
-    "url:https://news.google.com/rss/articles/cbmiwafbvv95cuxoret3ql9veur4t2x1evbzndfxytzprvbst3ltdegxtupltve4n21uqu1zts01ndzlcfnltjmwwldlvnyzauxpbg4yseldohjur2fmwnjkodlzoexszuk0axl5mnbveemttwvmsnp6mu1asxvtdy1jstr6wgdks0plbdl0uhvvwmtkrmxfogl3zveyzgtimnpowgvqrvi4ckvqogu0slbewlzzm0n4r1roena3rlpxnwjkcdrxetjlcvm": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmiwafbvv95cuxoret3ql9veur4t2x1evbzndfxytzprvbst3ltdegxtupltve4n21uqu1zts01ndzlcfnltjmwwldlvnyzauxpbg4yseldohjur2fmwnjkodlzoexszuk0axl5mnbveemttwvmsnp6mu1asxvtdy1jstr6wgdks0plbdl0uhvvwmtkrmxfogl3zveyzgtimnpowgvqrvi4ckvqogu0slbewlzzm0n4r1roena3rlpxnwjkcdrxetjlcvm",
-      "content_hash": "3f0658f724e909f37323a83b1cdf400ee31926502472ffb1d5c7b284602a6766",
-      "story_key": "1fe80e3acaac28a811f5aac33d8710eca2494f51ac752be52b1ceea01695055e",
-      "status": "rejected",
-      "processed_at": "2026-12-12T03:26:12.327Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "ai_skip: 具体的事実が確認できない企業の宣伝的な活用紹介記事"
-    },
-    "url:https://news.google.com/rss/articles/cbmiwkfvx3lxte1mwfjnyjzsz1bvcnjubhnqnxvmqk1hbmdhtvdid1f5mznjx0h1evhuy21vefvsy1frr1gtrflcz0jgtda0qtm0cjktrzfjynlenenznedodthtqq": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmiwkfvx3lxte1mwfjnyjzsz1bvcnjubhnqnxvmqk1hbmdhtvdid1f5mznjx0h1evhuy21vefvsy1frr1gtrflcz0jgtda0qtm0cjktrzfjynlenenznedodthtqq",
-      "content_hash": "8411b28a227841712fe7db05f270373531200721ef0372fcb4f125c3b83d23f6",
-      "story_key": "73129d26854f6cccbf1e737f1cd577ed6df88eddd14455154593c3231c467cd7",
-      "status": "retry",
-      "processed_at": "2026-12-12T03:26:12.327Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "missing_or_incomplete_ai_output"
-    },
-    "url:https://news.google.com/rss/articles/cbmicefvx3lxte50d0dgemxzzmetlxjhskr5wuhiek1kmflyejrntta5t0rhsulix0jgatz6mffodefemjzlwdfwu2tpd28yc3hhs09rdmyzwjr6ulbiti01zny3rgc5tlfgn1fpy0pzsgjzdmlvq2vzngu": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmicefvx3lxte50d0dgemxzzmetlxjhskr5wuhiek1kmflyejrntta5t0rhsulix0jgatz6mffodefemjzlwdfwu2tpd28yc3hhs09rdmyzwjr6ulbiti01zny3rgc5tlfgn1fpy0pzsgjzdmlvq2vzngu",
-      "content_hash": "5f7a189d14d740eb926c41e224eda45e3950f3ebec09f3180cd4572d1fcc862c",
-      "story_key": "26382e651f53e9827dacf0644e9699310a73000f6272059c663f22127dbaca66",
-      "status": "retry",
-      "processed_at": "2026-12-12T03:26:12.327Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "missing_or_incomplete_ai_output"
-    },
-    "url:https://news.google.com/rss/articles/cbmibkfvx3lxte1vdnpkaenpx2r5ogptudvnzi1ywkzknmvpq0dsvc1dwnhwmmhqv01vqnzeslctevm3ekkzz0zsnevqm1rlv1dts1fkm045ue5wr1uzowoxcvlfq1mtc3bfevi1dlr5ruzfufjjrc1b": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmibkfvx3lxte1vdnpkaenpx2r5ogptudvnzi1ywkzknmvpq0dsvc1dwnhwmmhqv01vqnzeslctevm3ekkzz0zsnevqm1rlv1dts1fkm045ue5wr1uzowoxcvlfq1mtc3bfevi1dlr5ruzfufjjrc1b",
-      "content_hash": "e568eb66fe75fcd07be1736ad28a503b97640951ed022ae5e396d3d77dea0c11",
-      "story_key": "2e99ddb1b40966b7008612b022e5878269c7c2db598851ff9ae1aa876d1200c3",
-      "status": "retry",
-      "processed_at": "2026-12-12T03:26:12.327Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "missing_or_incomplete_ai_output"
-    },
-    "url:https://news.google.com/rss/articles/cbmivgfbvv95cuxpm0d2sxq5wvhrq25lnml1lvhyrhoztm5tqjj1a002rmvftmxsxzfprwdnzhy4rgttsvjzsmzsu3hwagrwmg1ca3c1zmznqjfcqjzfsxzndwu3b1h2nwjscepxvtrrz1dxufhzzljzbgviytjbsuvpadntnvi0qmjbre5sohrfuwhpsho3wljtdjzwqmfwaxezae8zr2xhaetwulzwqkhaa1peq2plzmplog11nmf1tnpna05fefb3": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmivgfbvv95cuxpm0d2sxq5wvhrq25lnml1lvhyrhoztm5tqjj1a002rmvftmxsxzfprwdnzhy4rgttsvjzsmzsu3hwagrwmg1ca3c1zmznqjfcqjzfsxzndwu3b1h2nwjscepxvtrrz1dxufhzzljzbgviytjbsuvpadntnvi0qmjbre5sohrfuwhpsho3wljtdjzwqmfwaxezae8zr2xhaetwulzwqkhaa1peq2plzmplog11nmf1tnpna05fefb3",
-      "content_hash": "43ee48e7c5a172ad8b81fb087e91304b68b99f7fe3c638ad6162ad80894aa6a4",
-      "story_key": "3c2ee165dd1e3072025d6ae219f4820da6f183c186beca493dcef222bfe1d637",
-      "status": "rejected",
-      "processed_at": "2026-12-12T03:27:00.678Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "ai_skip: 新機能の具体的内容が本文になく実質情報なし"
-    },
-    "url:https://news.google.com/rss/articles/cbmiy0fvx3lxtfbhv3djnnbsvjlpblfhzdhyexnnvfvxbkfutevrunj0mvvydmqxow9kmkfvr2d0d2vpefbbuwvkvw1pmtdoq3bqvkk1dhg5njh1ndncdudrzkzwsmk2njvwwje5ma": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmiy0fvx3lxtfbhv3djnnbsvjlpblfhzdhyexnnvfvxbkfutevrunj0mvvydmqxow9kmkfvr2d0d2vpefbbuwvkvw1pmtdoq3bqvkk1dhg5njh1ndncdudrzkzwsmk2njvwwje5ma",
-      "content_hash": "dd36993cf104f6e0217638d38d7afb80b3f9bc46400c7322a9b545893f6a1f56",
-      "story_key": "5689a98e0c2d0635f0144761a59fbd501e1297c9194ec6a1db7bd9466c71a65a",
-      "status": "rejected",
-      "processed_at": "2026-12-12T03:27:00.678Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "ai_skip: 比較の具体的内容や根拠が本文から確認できない"
-    },
-    "url:https://news.google.com/rss/articles/cbmiyefvx3lxte40x2swmv9yu2zmvun2vu9bula1zm91udftcwljqtu0yuvhb0zeukratdrxrxfzb2vix3h0odhkbxfpq1izt2z5yxctwtzyn3lsv3njsmtwzxnkt2jvczhnnq": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmiyefvx3lxte40x2swmv9yu2zmvun2vu9bula1zm91udftcwljqtu0yuvhb0zeukratdrxrxfzb2vix3h0odhkbxfpq1izt2z5yxctwtzyn3lsv3njsmtwzxnkt2jvczhnnq",
-      "content_hash": "c0dbf341ccc906772916baa62af66cd0eeefb439c0f44687ec2e5ad240f955d9",
-      "story_key": "7f3c58ff924d6d78ec15d2f9a6434333e472763ab0708bc16f5b15f59a18fa16",
-      "status": "retry",
-      "processed_at": "2026-12-12T03:27:00.678Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "missing_or_incomplete_ai_output"
-    },
-    "url:https://news.google.com/rss/articles/cbmihgfbvv95cuxqota5wxdos1nqnjjwqutoelq4tfbsrghrdwezsfjdz3vjrk5em2hut0oxmjb2yjfnt3o0btfzulvqnne2ee1tuty5uy1jbvz5ze9oekjflwznclp1r2rlbudovu9gwuzxagxgdhrmtwjyaws3t3voekf2bxpqtgi0rfawqxbzuq": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmihgfbvv95cuxqota5wxdos1nqnjjwqutoelq4tfbsrghrdwezsfjdz3vjrk5em2hut0oxmjb2yjfnt3o0btfzulvqnne2ee1tuty5uy1jbvz5ze9oekjflwznclp1r2rlbudovu9gwuzxagxgdhrmtwjyaws3t3voekf2bxpqtgi0rfawqxbzuq",
-      "content_hash": "b34e9c580624058abaee530b61a5464e35e9cb27b9d22e15d65eb2edee3843f6",
-      "story_key": "fb35da5e6a03b4b9aa12fde4e4931483c97ba0b50ad83abf40bf357845cc8ea8",
-      "status": "retry",
-      "processed_at": "2026-12-12T03:27:00.678Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "missing_or_incomplete_ai_output"
     }
   },
-  "updated_at": "2026-12-12T03:27:00.678Z"
+  "updated_at": "2026-12-12T06:09:34.568Z"
 }
