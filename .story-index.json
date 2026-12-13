@@ -2,6 +2,263 @@
   "version": 1,
   "items": [
     {
+      "article_id": "article_880675788118eb74a6e7",
+      "story_id": "story_6c38377a2ced86d781",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 0.82,
+      "title": "Claude Codeがバージョン2.1.346に更新、macOSとLinuxの安全実行環境を変更",
+      "source_published_at": "2026-12-12T23:44:33.000Z",
+      "published_at": "2026-12-12T23:44:33.000Z",
+      "fetched_at": "2026-12-13T01:59:35.530Z",
+      "event_at": "",
+      "event_status": "発表済み",
+      "raw_excerpt": "Anthropicの開発者向けツール「Claude Code」が2.1.346に更新され、macOSとLinuxでのサンドボックスの仕組みが変更された。",
+      "source_name": "Pasquale Pillitteri",
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOck9wSGZGTm1BV3ZvU2VRM19MaW9lZEo1SlRLejBEdWUySHpOdUU2UFVvakFZYkNTelkwVDduVVZTRVNXcTEzRE5ORnk1bXVkNDhjTHFJSG9EbjNYUkFyTmZvWlN2RXU2MnhGNjVYWXdsRV9sVjZLcE9MTzI2TU92UFoxY21tR3UtXzVodE1CVzFWV1E?oc=5",
+      "story_entities": [
+        "Claude Code",
+        "Anthropic",
+        "claudecode",
+        "anthropic",
+        "claude"
+      ],
+      "primary_entity": "Anthropic",
+      "story_subject": "Claude Code 2.1.346",
+      "event_type": "release",
+      "event_stage": "launched",
+      "event_scope": "macOS・Linux",
+      "fact_slots": [
+        {
+          "type": "version",
+          "scope": "Claude Code",
+          "value": "2.1.346",
+          "normalized_value": "2.1.346"
+        }
+      ],
+      "structured_complete": true,
+      "dedupe_decision": "uncertain",
+      "dedupe_reasons": [
+        "same_primary_entity",
+        "same_subject",
+        "same_event_type",
+        "material_fact_changed",
+        "low_confidence_follow_up_demoted"
+      ],
+      "change_summary": "Claude Codeが2.1.346に更新され、macOSとLinuxのサンドボックス仕組みが変わった。",
+      "detail": "Anthropicのコーディング支援ツール「Claude Code」が、バージョン2.1.346へ更新された。このツールはAIが自動でプログラムを書いたり修正したりする機能を持つ。今回の更新では、macOSとLinuxで動くときの「サンドボックス」という安全な作業環境の仕組みが変更された。\n\nサンドボックスとは、AIがパソコンの重要な部分に誤って影響を与えないよう、作業範囲を区切って隔離する仕組みのことだ。今回の変更がどのような内容かについて、詳細はまだ公開されていない。バージョン番号の更新が確認されている程度にとどまる。\n\n開発者がClaude Codeを日常的に使う上で、動作環境の挙動が変わる可能性がある。アップデート内容を確認してから利用することが望ましい。現時点で具体的な変更点や影響範囲は公表されていない。",
+      "new_facts": [
+        "Claude Codeがバージョン2.1.346に更新された",
+        "macOSとLinuxのサンドボックスの仕組みが変更された"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
+      "article_id": "article_715932da6c74cf36b3a6",
+      "story_id": "story_b703584b3b3f2b0a87",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 0.6167441860465116,
+      "title": "Google「Gemini Transcribe」刷新、8時間録音を一括文字起こし・話者8人まで分離",
+      "source_published_at": "2026-12-12T23:35:44.000Z",
+      "published_at": "2026-12-12T23:35:44.000Z",
+      "fetched_at": "2026-12-13T01:59:35.530Z",
+      "event_at": "",
+      "event_status": "発表済み",
+      "raw_excerpt": "Googleが音声文字起こしAI「Gemini Transcribe」を刷新し、最大8時間の録音を一括処理でき、話者を最大8人まで分離できるようにした。",
+      "source_name": "ai.freelance-job.com",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82Q083WHluWGVNcV9Zd0JWY1V1M1hIWHlBMGJieEN0QzBNUnlfX0FIQ1VabFBaWHpmby0zVVVqbnh5WnJlbk5vRWJZRzJBYnhyVlB2bXpkdmZRb1BWQUJabThPMmFuY2pkMWZMZWJ3?oc=5",
+      "story_entities": [
+        "Google",
+        "Gemini Transcribe",
+        "google",
+        "geminitranscribe",
+        "google-gemini"
+      ],
+      "primary_entity": "Google",
+      "story_subject": "Gemini Transcribe",
+      "event_type": "release",
+      "event_stage": "launched",
+      "event_scope": "YouTube・文字起こしサービス",
+      "fact_slots": [
+        {
+          "type": "count",
+          "scope": "録音時間",
+          "value": "最大8時間",
+          "normalized_value": "8"
+        },
+        {
+          "type": "count",
+          "scope": "話者分離人数",
+          "value": "最大8人",
+          "normalized_value": "8"
+        }
+      ],
+      "structured_complete": true,
+      "dedupe_decision": "uncertain",
+      "dedupe_reasons": [
+        "same_primary_entity",
+        "same_subject"
+      ],
+      "change_summary": "Gemini Transcribeが刷新され、8時間録音の一括処理と話者8人までの分離に対応した。",
+      "detail": "Googleが音声文字起こしAI「Gemini Transcribe」を刷新した。このサービスは話し声を自動で文字に変換する機能を持つ。今回の更新で、最大8時間という長い録音データを一度にまとめて処理できるようになった。\n\nさらに、YouTubeの自動字幕機能でも、話している人を最大8人まで聞き分けて区別できるようになった。これまでは長時間の録音を分割処理する必要があったり、話者の区別が難しかったりした。今回の刷新で、会議や講演など長時間の音声を扱う作業が効率化される。\n\n長時間の会議やインタビューを記録する人にとって、文字起こしの手間が減る可能性がある。ただし、対応言語や精度、利用料金などの詳細はまだ明らかになっていない。今後の公式発表を確認する必要がある。",
+      "new_facts": [
+        "Googleが音声文字起こしAI「Gemini Transcribe」を刷新した",
+        "最大8時間の録音を一括処理できるようになった",
+        "YouTubeの自動字幕で話者を最大8人まで分離できるようになった"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
+      "article_id": "article_8df3431a7153d8e828ca",
+      "story_id": "story_33a4ea6f421fda7955",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 1,
+      "title": "NISTがAIリスク管理フレームワークの改訂版草案（SI RMF 2.0）を公表、意見募集へ",
+      "source_published_at": "2026-12-12T18:41:10.000Z",
+      "published_at": "2026-12-12T18:41:10.000Z",
+      "fetched_at": "2026-12-12T19:40:38.517Z",
+      "event_at": "",
+      "event_status": "継続中",
+      "raw_excerpt": "米国立標準技術研究所(NIST)がAIリスク管理フレームワークの改訂版草案を公表し、意見募集を行うと報じられた。",
+      "source_name": "OpenTools",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbW0xcEZLanBxanoyNG11NDY1Z24xZzY1OFVvZlBvWm9xam1rSDFZMXJMZkRCVG9SbzJTT3ZzdDQ0S29Vc3Zac2FoZFlKMlluSTlpVzF3UXVFR2dTN2NiUU9XbTNrWTd0clpqQjZXdG1RSVhwRU5lQWR0b05IZFEtcXZ6S0ZleEZPMjhpWnFLWU5jcUo5X3Ewek1Cbk1lWXR6LXZEbWpaa1B6Zw?oc=5",
+      "story_entities": [
+        "NIST",
+        "AIリスク管理フレームワーク",
+        "nist",
+        "aiリスク管理フレームワーク"
+      ],
+      "primary_entity": "NIST",
+      "story_subject": "AIリスク管理フレームワーク改訂草案(SI RMF 2.0)",
+      "event_type": "policy",
+      "event_stage": "proposed",
+      "event_scope": "米国・AI業界全般",
+      "fact_slots": [],
+      "structured_complete": true,
+      "dedupe_decision": "new",
+      "dedupe_reasons": [
+        "no_previous_story"
+      ],
+      "change_summary": "NISTがAIリスク管理フレームワークの改訂草案（SI RMF 2.0）を公表し、意見募集の段階に入った。",
+      "detail": "米国立標準技術研究所(NIST)が、AIのリスクを管理するための指針「AIリスク管理フレームワーク」の改訂版草案を公表したと報じられた。簡単に言うと、AIを使う企業や組織が気をつけるべきリスクの洗い出し方をまとめた政府のガイドライン。今回の草案は記事内で「SI RMF 2.0」と呼ばれており、現行版からの更新にあたる。\n\n記事では、何が変更されたのかと、意見を提出する方法が紹介されている。ただし具体的な変更点の中身や、意見募集の締め切りなどの詳細は抜粋からは確認できない。NISTのフレームワークは、AI開発企業や利用企業が自主的なリスク管理の目安として参照している文書。\n\n企業のAI担当者にとっては、今後のリスク管理の基準が変わる可能性があるため、草案の内容を確認しておく必要がある。意見募集の具体的な期限や提出方法は、まだ記事からは確認できていない。",
+      "new_facts": [
+        "NISTがAIリスク管理フレームワークの改訂草案(SI RMF 2.0)を公表し、意見募集を行っていると報じられた"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
+      "article_id": "article_58f052b0b0be05dc34ba",
+      "story_id": "story_aac53b321995b78e0c",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 0.6140000000000001,
+      "title": "安野貴博氏、AI失業対策提言への質問に回答",
+      "source_published_at": "2026-12-12T12:58:22.000Z",
+      "published_at": "2026-12-12T12:58:22.000Z",
+      "fetched_at": "2026-12-13T01:59:35.530Z",
+      "event_at": "",
+      "event_status": "発表済み",
+      "raw_excerpt": "チームみらいの安野貴博氏が、10月に提出したAI失業対策提言について寄せられた質問にYouTube動画で答えた。",
+      "source_name": "チームみらい【公式】",
+      "source_url": "https://www.youtube.com/watch?v=XIJGErA1wwo",
+      "story_entities": [
+        "チームみらい",
+        "安野貴博",
+        "AI失業対策提言",
+        "ai失業対策提言",
+        "youtube"
+      ],
+      "primary_entity": "安野貴博",
+      "story_subject": "AI失業対策提言",
+      "event_type": "other",
+      "event_stage": "other",
+      "event_scope": "日本",
+      "fact_slots": [
+        {
+          "type": "date",
+          "scope": "AI失業対策提言提出日",
+          "value": "2026-10-26",
+          "normalized_value": "2026-10-26"
+        },
+        {
+          "type": "count",
+          "scope": "寄せられた声の件数",
+          "value": "440件",
+          "normalized_value": "440"
+        }
+      ],
+      "structured_complete": true,
+      "dedupe_decision": "uncertain",
+      "dedupe_reasons": [
+        "shared_entity",
+        "same_subject",
+        "same_scope"
+      ],
+      "change_summary": "AI失業対策提言について、安野貴博氏が視聴者からの440件の質問・意見に答える動画を新たに公開した。",
+      "detail": "チームみらいの党首である安野貴博氏が、視聴者の質問に答える動画を公開した。これは10月に政府へ提出した「AI失業対策提言」についての質問への回答である。前回の解説配信には440件の声が寄せられていた。\n\n提言は2026年10月26日に木原稔内閣官房長官へ提出された。動画では提言の柱である「制度を先に整える案」を説明している。もう一つの柱である「働く人を支える案」も合わせて解説している。\n\n動画では自分の仕事や暮らしへの影響についても話している。ベーシックインカムや所得の再分配など提言の枠を超えた論点も扱う。提言が実際の政策にどう反映されるかはまだ発表されていない。",
+      "new_facts": [
+        "チームみらいは2026年10月26日、木原稔内閣官房長官に「AI失業対策提言」を提出した",
+        "提出後の解説生配信には440件の質問・意見が寄せられた",
+        "今回の動画では提言の2本柱とベーシックインカムなどの論点に安野貴博氏が回答している"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
+      "article_id": "article_5fa03ddb6f456034a167",
+      "story_id": "story_a0f6f9f5bd85451391",
+      "story_sequence": 2,
+      "relation_type": "follow_up",
+      "relation_confidence": 0.885,
+      "title": "OpenAIが「GPT-6.3 Astra」を発表、音声と動画を直接理解しコスト削減へ",
+      "source_published_at": "2026-12-12T11:44:14.000Z",
+      "published_at": "2026-12-12T11:44:14.000Z",
+      "fetched_at": "2026-12-13T01:59:35.530Z",
+      "event_at": "",
+      "event_status": "発表済み",
+      "raw_excerpt": "OpenAIが新モデル「GPT-6.3 Astra」を発表し、音声と動画を直接理解できるようになり動画分析のコストを抑えられるとした。",
+      "source_name": "Media Innovation",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHRmREVnVvVUlRc2xLdWlKRzhicTItZzZ5SWtuQ0hnamJJa3QwdmhLQjdkNTJlb05YdFNUbUN6alZoVXpJcU1jWmUtVm8tOFdZT0hqYkJoWENsbUNhc2JuOFFmTlJBMkxZMFE?oc=5",
+      "story_entities": [
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "openai",
+        "gpt-6.3astra",
+        "gpt-6.3"
+      ],
+      "primary_entity": "OpenAI",
+      "story_subject": "GPT-6.3 Astra",
+      "event_type": "release",
+      "event_stage": "announced",
+      "event_scope": "全世界",
+      "fact_slots": [
+        {
+          "type": "version",
+          "scope": "OpenAIモデル",
+          "value": "GPT-6.3 Astra",
+          "normalized_value": "gpt6.3astra"
+        }
+      ],
+      "structured_complete": true,
+      "dedupe_decision": "follow_up",
+      "dedupe_reasons": [
+        "same_primary_entity",
+        "same_subject",
+        "same_event_type",
+        "same_scope",
+        "stage_changed"
+      ],
+      "change_summary": "OpenAIが音声・動画を直接理解できる新モデル「GPT-6.3 Astra」を発表した。",
+      "detail": "OpenAIが新しい人工知能モデル「GPT-6.3 Astra」を発表した。このモデルは、人の声や動画の内容を直接理解できる点が特徴だという。これまでは動画を解析する際に別の処理を挟む必要があり、コストがかかっていた。\n\n発表によると、新モデルは音声と動画をそのまま読み取れるため、動画分析にかかる費用を減らせるとされている。ただし、具体的な性能数値や対応言語、提供時期などの詳細はまだ公開されていない。\n\n動画を使った分析業務を行う企業にとっては、コスト面での変化が期待される内容だ。ただし現時点では情報が限られており、実際にどの程度費用が下がるのかは不明だ。続報を確認する必要がある。",
+      "new_facts": [
+        "OpenAIが「GPT-6.3 Astra」という新モデルを発表した",
+        "音声と動画をネイティブに理解できるとされる",
+        "動画分析のコスト削減につながるとされる"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
       "article_id": "article_bae7cc24d9d8343efdef",
       "story_id": "story_30f944887afbf32d55",
       "story_sequence": 1,
@@ -48,6 +305,110 @@
         "自分の写真で服を試着できる「VirtualFit」というサイトを紹介した",
         "著書14冊を並べた本棚をBlenderとThree.jsで立体的に表示する方法を解説した",
         "Google AI StudioでAPIキーを取得し公開前に料金を確認する手順を示した"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
+      "article_id": "article_bae7cc24d9d8343efdef_rev_8a277ac0a14b",
+      "story_id": "story_30f944887afbf32d55",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 1,
+      "title": "KEITO氏、Claude CodeとNano Banana 3でWebサイトを作る手順を解説",
+      "source_published_at": "2026-12-12T09:00:37.000Z",
+      "published_at": "2026-12-12T09:00:37.000Z",
+      "fetched_at": "2026-12-12T11:30:19.329Z",
+      "event_at": "",
+      "event_status": "発表済み",
+      "raw_excerpt": "AI活用解説者のKEITO氏が、Claude CodeとNano Banana 3を使い4つのAI生成Webサイトの作り方を動画で紹介した。",
+      "source_name": "KEITO【AI&WEB ch】",
+      "source_url": "https://www.youtube.com/watch?v=ycnq_SKtEoA",
+      "story_entities": [
+        "KEITO",
+        "Claude Code",
+        "Nano Banana 3",
+        "keito",
+        "claudecode"
+      ],
+      "primary_entity": "KEITO",
+      "story_subject": "Claude CodeとNano Banana 3を使ったWebサイト制作",
+      "event_type": "other",
+      "event_stage": "other",
+      "event_scope": "YouTube動画",
+      "fact_slots": [
+        {
+          "type": "count",
+          "scope": "紹介されたWebサイト数",
+          "value": "4件",
+          "normalized_value": "4"
+        }
+      ],
+      "structured_complete": true,
+      "dedupe_decision": "uncertain",
+      "dedupe_reasons": [
+        "same_url",
+        "same_primary_entity",
+        "same_subject",
+        "similar_title",
+        "same_scope",
+        "same_url_content_changed"
+      ],
+      "change_summary": "AIにコードを書かせるClaude Codeと画像生成AIのNano Banana 3を組み合わせ、試着機能や立体表示を持つWebサイトを作る具体的な手順を公開した点が新しい。",
+      "detail": "KEITOがClaude CodeとNano Banana 3で4つのWebサイトを作る動画を公開した。Claude Codeは文章で指示するとプログラムを自動で書いてくれるAIツールである。Nano Banana 3はGoogleの画像生成AIで、服や人物の画像を作れる。\n\n自分の写真を使って服を試着できる「VirtualFit」というサイトを紹介した。商品ページのURLを入力すると試着画像を自動で生成する仕組みを説明した。著書14冊を並べた本棚を、BlenderとThree.jsで立体的に表示する方法も扱った。\n\n寿司店のマグロ解体ショーや雪の宿を歩く演出も、50点以上の素材で作った。AIサービスを呼び出す接続窓口であるAPIの鍵をGoogle AI Studioで取得する手順を示した。公開前に利用料金を確認する流れも扱ったが、具体的な金額は動画内でのみ確認できる。",
+      "new_facts": [
+        "KEITOがClaude CodeとNano Banana 3を使い4つのAI生成Webサイトを公開した",
+        "自分の写真で服を試着できる「VirtualFit」というサイトを紹介した",
+        "著書14冊を並べた本棚をBlenderとThree.jsで立体的に表示する方法を解説した",
+        "Google AI StudioでAPIキーを取得し公開前に料金を確認する手順を示した"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
+      "article_id": "article_be0fb67332a2ff20078b",
+      "story_id": "story_bfc7be55daa2842bbe",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 0.5868571428571429,
+      "title": "Canva、計算コスト高騰で延期していたAIエージェント「Cora」の展開を開始",
+      "source_published_at": "2026-12-12T08:01:28.000Z",
+      "published_at": "2026-12-12T08:01:28.000Z",
+      "fetched_at": "2026-12-12T19:40:38.517Z",
+      "event_at": "",
+      "event_status": "開始済み",
+      "raw_excerpt": "デザインツールのCanvaは、計算処理コストの高騰で延期していたAIエージェント『Cora』の提供を開始したと報じられた。",
+      "source_name": "Newsbytes.PH",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaWRQTUxpVUExZGZmeVN1Qk5qMmx5b0s0bm1BajFPbnU2VEg0TU52cWwzMkNQUnZZTk1hMEhWdjdGdUFTLTltZEpxZnFVV0s0OGo1U2VSTmZaMUFuMXJnTUVKajh3QkFIS2NFOHBMdGZrWjFwd1pvQUFoUjIyNmZ1V19GLW9MSkJKQkc3RHlQUlVJY3U3N2V2SFZCTUxkak8wUU1hSHRuMzhBaGZVSm9sSUMwNFc?oc=5",
+      "story_entities": [
+        "Canva",
+        "Cora",
+        "canva",
+        "cora"
+      ],
+      "primary_entity": "Canva",
+      "story_subject": "Cora AIエージェント",
+      "event_type": "release",
+      "event_stage": "launched",
+      "event_scope": "Canvaの利用者",
+      "fact_slots": [
+        {
+          "type": "status",
+          "scope": "Cora展開状況",
+          "value": "展開開始",
+          "normalized_value": "展開開始"
+        }
+      ],
+      "structured_complete": true,
+      "dedupe_decision": "uncertain",
+      "dedupe_reasons": [
+        "same_primary_entity",
+        "uncertain_subject",
+        "same_event_type"
+      ],
+      "change_summary": "計算コスト高騰で延期していたCanvaのAIエージェント『Cora』が展開を開始した。",
+      "detail": "オンラインデザインツールを提供するCanvaは、AIエージェント『Cora』の展開を始めたと報じられた。AIエージェントとは、指示を受けて複数の作業を自動でこなすAIのことだ。Coraは当初、計算処理にかかる費用、いわゆるコンピューティングコストが想定より高くなったため、展開が止まっていたという。\n\n記事によれば、今回の展開再開は、その費用の問題が解決したか見通しが立ったことを受けたものとみられる。ただし、費用がどのように抑えられたのか、具体的な金額や期間については明らかにされていない。AIエージェントの運用には大量の計算処理が必要になることが多く、費用の管理が各社の課題になっている。\n\nCanvaを使ってデザイン作業をしている利用者は、Cora機能が実際に使えるようになる可能性がある。ただし、全利用者に展開されたのか、一部地域や有料プランに限られるのかは記事からは分からない。Canvaからの詳しい条件や機能説明は今後の発表を確認する必要がある。",
+      "new_facts": [
+        "CanvaはAIエージェント『Cora』の展開を開始した",
+        "Coraは計算コストの高騰により以前展開が止まっていた"
       ],
       "event_date_precision": "unknown"
     },
@@ -99,6 +460,95 @@
       "detail": "米国の政府機関が運用するサーバー81台が、人工知能(AI)を使った攻撃によって侵入されたと報じられた。簡単に言うと、AIを悪用したハッカーが短時間で多数のコンピューターへの侵入に成功したという内容。従来のハッキングより速いペースで被害が広がった点が特徴とされる。\n\n報道によれば、侵入は13時間足らずという短い時間で完了したとされる。ただし、どのようなAI技術が使われたのか、どの政府機関が影響を受けたのかなど、具体的な手口や被害範囲は明らかにされていない。AIが攻撃の自動化や高速化に使われた可能性がある点が注目される。\n\n政府機関のシステムを利用する人や企業にとっては、AIを使った攻撃への対策強化が課題となる可能性がある。ただし今回の報道は情報源や詳細が少なく、被害の全容や対応状況はまだ発表されていない。続報を待つ必要がある。",
       "new_facts": [
         "AIを使った攻撃により米国政府サーバー81台が13時間足らずで侵入されたと報じられた"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
+      "article_id": "article_87ac77fc8a1fff69d6e1",
+      "story_id": "story_a0f6f9f5bd85451391",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 1,
+      "title": "OpenAIの新モデル「GPT-6.3 Astra」、『3倍使える』という噂の真偽は未確認",
+      "source_published_at": "2026-12-12T06:10:00.000Z",
+      "published_at": "2026-12-12T06:10:00.000Z",
+      "fetched_at": "2026-12-12T19:40:38.517Z",
+      "event_at": "",
+      "event_status": "不明",
+      "raw_excerpt": "OpenAIの新モデル「GPT-6.3 Astra」について『3倍使える』との噂が報じられたが、具体的な性能数値は確認されていない。",
+      "source_name": "Gizmodo",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qbllZcll5RTNJVkt6OUVQRjlpbThMRjczcXRKODh1VURuc0tJd3ZNRHY5Z1ZjMWdHRDBmUlVZaW9nLWVfa2wzUUxqa2hqMlhUdlJWS2VPLVdCQmxKcXpr?oc=5",
+      "story_entities": [
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "openai",
+        "gpt-6.3astra",
+        "gpt-6.3"
+      ],
+      "primary_entity": "OpenAI",
+      "story_subject": "GPT-6.3 Astra",
+      "event_type": "release",
+      "event_stage": "rumor",
+      "event_scope": "全世界",
+      "fact_slots": [
+        {
+          "type": "version",
+          "scope": "OpenAIの新モデル名",
+          "value": "GPT-6.3 Astra",
+          "normalized_value": "gpt6.3astra"
+        }
+      ],
+      "structured_complete": true,
+      "dedupe_decision": "new",
+      "dedupe_reasons": [
+        "no_previous_story"
+      ],
+      "change_summary": "OpenAIの新モデル『GPT-6.3 Astra』が『3倍使える』と噂されているが、性能の根拠は未確認。",
+      "detail": "IT系メディアのGizmodoが、OpenAIの新しいAIモデル『GPT-6.3 Astra』について報じた。簡単に言うと、このモデルは『今までより3倍使える』とうわさされているチャットAIのことだ。ただし今回の記事は噂の真偽を確かめる内容であり、OpenAIが正式に性能を発表したという情報ではない。\n\n記事のタイトルには『3倍使える』という表現があるが、具体的に何が3倍になるのか、処理速度なのか扱える文章量なのかは明らかにされていない。モデル名の『Astra』が何を意味するのかも不明だ。噂が広がる背景には、OpenAIが短い間隔で新モデルを出してきた実績があるとみられる。\n\n利用者にとっては、今の時点でGPT-6.3 Astraを実際に使えるかどうかも分かっていない。噂の段階なので、正式な発表や公式サイトでの情報を確認してから判断する必要がある。OpenAIからの公式発表はまだ確認されていない。",
+      "new_facts": [
+        "OpenAIの新モデル『GPT-6.3 Astra』について『3倍使える』との噂が報じられた",
+        "具体的な性能数値は記事内で確認されていない"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
+      "article_id": "article_2cd304d62c2242ea3a3a",
+      "story_id": "story_4b64ed28161801fb12",
+      "story_sequence": 2,
+      "relation_type": "follow_up",
+      "relation_confidence": 0.8753846153846154,
+      "title": "Midjourneyが全ユーザーをV9に移行、思考モードと4Kアップスケーラーを搭載",
+      "source_published_at": "2026-12-12T05:27:36.000Z",
+      "published_at": "2026-12-12T05:27:36.000Z",
+      "fetched_at": "2026-12-13T01:59:35.530Z",
+      "event_at": "",
+      "event_status": "継続中",
+      "raw_excerpt": "画像生成AI「Midjourney」が利用者を新版V9に移行させ、思考モードと4K高解像度化機能を追加した。",
+      "source_name": "MLQ.ai",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN0p0NHFOOGtHMHBzV0FGMkprdEZTcm5hTXZMZC03U2tFRkxHd3c0c3ltVVdYWjhaR0U5cmN6eTkyeEhXUTFzclNFVHA4eDFjQ3pmQTBhbFN1UjNzNmF6MGhXU1JYMzlnZkpYMFRxSVpwNW1SZUhHdDZvMVUzMldRMEx4MjhvY3JfXzBFWThpMA?oc=5",
+      "story_entities": [
+        "Midjourney",
+        "midjourney"
+      ],
+      "primary_entity": "Midjourney",
+      "story_subject": "Midjourney V9",
+      "event_type": "release",
+      "event_stage": "launched",
+      "event_scope": "全ユーザー",
+      "fact_slots": [],
+      "structured_complete": true,
+      "dedupe_decision": "follow_up",
+      "dedupe_reasons": [
+        "same_primary_entity",
+        "same_subject",
+        "same_event_type",
+        "same_scope"
+      ],
+      "change_summary": "Midjourneyが全利用者をV9へ移行し、思考モードと4Kアップスケーラーを追加した。",
+      "detail": "画像生成AI「Midjourney」が、利用者を新しいバージョン「V9」へ移行させ始めた。V9には、生成前にAIがじっくり考える「思考モード」と、画像を高精細な4K画質に引き伸ばす機能が加わった。\n\n思考モードは、指示を出してすぐ画像を作るのではなく、内容を一度検討してから生成する仕組みだとみられる。4Kアップスケーラーは、生成した画像を印刷や大画面表示にも耐える高い解像度に変換する機能だ。これまでのバージョンに比べ、画質や仕上がりの精度を高める狙いがあるとみられる。\n\nイラストやデザインの仕事でMidjourneyを使う人にとって、より高画質な作品を作りやすくなる可能性がある。ただし、移行の対象範囲や料金プランごとの違いなど、詳細はまだ明らかになっていない。公式の案内を確認する必要がある。",
+      "new_facts": [
+        "Midjourneyが利用者をV9へ移行させている",
+        "V9に思考モードと4Kアップスケーラーが追加された"
       ],
       "event_date_precision": "unknown"
     },
@@ -378,6 +828,47 @@
         "CFTCがAnthropicとのClaude利用契約を随意契約で結ぶ方針",
         "契約金額は約14億円",
         "専門家がClaudeのみが要件を満たすという根拠に疑問を呈した"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
+      "article_id": "article_2136159d108f4edc0306",
+      "story_id": "story_68fb0298f488eed48d",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 1,
+      "title": "ChatGPTやClaudeからCanvaを操作できるMCPサーバーが一般公開",
+      "source_published_at": "2026-12-11T23:35:22.000Z",
+      "published_at": "2026-12-11T23:35:22.000Z",
+      "fetched_at": "2026-12-13T01:59:35.530Z",
+      "event_at": "",
+      "event_status": "開始済み",
+      "raw_excerpt": "CanvaをAIから操作できるMCPサーバーが一般公開され、ChatGPTやClaudeから編集可能なCanvaファイルを受け取れるようになった。",
+      "source_name": "ai.freelance-job.com",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vdnpKaENpX2R5OGpTUDVNZi1yWkZkNmVPQ0dSVC1DWnhwMmhQV01VQnZESlcteVM3ekkzZ0ZSNEVQM1RlV1dTS1FKM045UE5WR1UzOWoxcVlFQ1Mtc3BfeVI1dlR5RUZFUFJJRC1B?oc=5",
+      "story_entities": [
+        "Canva",
+        "ChatGPT",
+        "Claude",
+        "canva",
+        "chatgpt"
+      ],
+      "primary_entity": "Canva",
+      "story_subject": "Canva MCPサーバー",
+      "event_type": "release",
+      "event_stage": "launched",
+      "event_scope": "ChatGPT・Claude連携",
+      "fact_slots": [],
+      "structured_complete": true,
+      "dedupe_decision": "new",
+      "dedupe_reasons": [
+        "no_previous_story"
+      ],
+      "change_summary": "Canvaを操作できるMCPサーバーが一般公開され、AIが編集可能なCanvaファイルを返せるようになった。",
+      "detail": "デザインツール「Canva」を外部のAIから直接操作できる仕組みが一般公開された。これは「MCPサーバー」と呼ばれる、AIと外部サービスをつなぐ仲介の仕組みを使ったものだ。ChatGPTやClaudeといったAIチャットから、Canvaのデザインを操作できるようになった。\n\nこれまでAIにデザイン作業を頼むと、編集できない画像であるPNGとして結果が返ってくることが多かった。今回の公開により、AIが返すのはそのまま編集し直せるCanvaのファイルになった。これにより、AIが作った案をデザイナーがCanva上ですぐ手直しできるようになる。\n\nデザイン業務でAIを使う人にとって、作業のやり直しや調整がしやすくなる変化だ。ただし、利用できる機能の範囲や対応プランなど、詳細な条件はまだ明らかになっていない。実際に試して確認する必要がある。",
+      "new_facts": [
+        "CanvaをAIから操作できるMCPサーバーが一般公開された",
+        "ChatGPTやClaudeから編集可能なCanvaファイルを受け取れるようになった"
       ],
       "event_date_precision": "unknown"
     },
@@ -1772,6 +2263,68 @@
         "ファンタジスタがAIデータセンター事業に関する業務提携の基本合意を発表した"
       ],
       "event_date_precision": "day"
+    },
+    {
+      "article_id": "article_d7e8fda93322c78e96a9",
+      "story_id": "story_97856a5d26f72f2e98",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 0.5257142857142857,
+      "title": "「AIが暗号を破った」の真相、Anthropic論文を解説",
+      "source_published_at": "2026-12-10T03:00:28.000Z",
+      "published_at": "2026-12-10T03:00:28.000Z",
+      "fetched_at": "2026-12-13T01:59:35.530Z",
+      "event_at": "",
+      "event_status": "発表済み",
+      "raw_excerpt": "いけともchの池田朋弘氏が、Anthropicの暗号研究論文をもとに「AIが暗号を破った」という噂の真偽とリスクを解説した。",
+      "source_name": "いけともch",
+      "source_url": "https://www.youtube.com/watch?v=oewU96gDS0k",
+      "story_entities": [
+        "Anthropic",
+        "Claude",
+        "Cloudflare",
+        "anthropic",
+        "claude"
+      ],
+      "primary_entity": "池田朋弘(いけともch)",
+      "story_subject": "Anthropicの暗号研究論文とポスト量子暗号移行",
+      "event_type": "research",
+      "event_stage": "other",
+      "event_scope": "世界",
+      "fact_slots": [
+        {
+          "type": "date",
+          "scope": "Anthropic研究発表",
+          "value": "2026年7月",
+          "normalized_value": "2026年7月"
+        },
+        {
+          "type": "other",
+          "scope": "AIによる弱点発見の所要時間",
+          "value": "約60時間",
+          "normalized_value": "60"
+        },
+        {
+          "type": "date",
+          "scope": "Cloudflareの移行目標",
+          "value": "2027年末",
+          "normalized_value": "2027年末"
+        }
+      ],
+      "structured_complete": true,
+      "dedupe_decision": "uncertain",
+      "dedupe_reasons": [
+        "shared_entity",
+        "same_subject"
+      ],
+      "change_summary": "AIが既存の暗号方式の弱点を人間より大幅に早く発見した研究結果をもとに、移行の必要性を解説している。",
+      "detail": "「いけともch」の池田朋弘氏が解説動画を公開した。内容はAnthropicの暗号研究論文と米NSAの移行警告についてである。「AIが暗号を破った」という噂の実態を整理している。\n\n2026年7月の研究で、専門家が2年かけて審査した暗号方式の弱点をAIが見つけた。AIはこの弱点をおよそ60時間で発見したという。その候補方式は発見翌日に標準化の候補から外れた。\n\n暗号が解読されると、過去の通信の解読と今の通信の乗っ取りが同時に起きる。Cloudflareは対策完了の目標を2029年から2027年末へ前倒しした。動画では、OSやブラウザを最新に保つなど今できる備えを紹介している。",
+      "new_facts": [
+        "Anthropicの2026年7月の研究で、AIが暗号方式の弱点を約60時間で発見した",
+        "その候補方式は発見の翌日に標準化から撤退した",
+        "Cloudflareは量子暗号移行の完了目標を2029年から2027年末へ前倒しした"
+      ],
+      "event_date_precision": "unknown"
     },
     {
       "article_id": "article_40f0021b21b1b1cc660c",
