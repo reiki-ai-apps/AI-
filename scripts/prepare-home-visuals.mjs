@@ -20,6 +20,10 @@ for(const x of items){
 for(const id of edition.article_ids){
   if(!/^article_[A-Za-z0-9_-]{8,90}$/.test(id))throw Error('Invalid article ID');
   const item=items.find(x=>x.article_id===id);if(!item)throw Error('Missing selected article '+id);
+  if(id==='article_418c3536618690cdcc3a'){
+    const f=require('./verified-reader-facts.json')[id];
+    Object.assign(item,{title:f.title,change_summary:f.answer,detail:f.detail,raw_excerpt:f.answer,impact_summary:f.impact,action_suggestion:f.next,story_subject:'B300搭載サーバーの提示額',new_facts:[f.answer],fact_slots:[{type:'price',scope:'B300搭載サーバー1台の最大提示額',value:'270万米ドル',normalized_value:'2700000USD'}]});
+  }
   const r=review[id],file='assets/story-photos/'+id+'.png';
   const approvedSource=r?.kind==='source'&&r.url&&r.url===item.source_image_url&&r.license&&r.evidence;
   delete item.reviewed_photo;
@@ -45,6 +49,7 @@ for(const id of edition.article_ids){
   const visual=articleVisual(item,items);
   if(!visual||!(approvedSource||(visual.kind==='photo'&&item.reviewed_photo)||visual.kind==='diagram'||(visual.kind==='editorial'&&item.editorial_image_alt))){
     const f=figure(item),path='assets/story-photos/'+id+'-brief.svg';
+    if(!f){pending.push({article_id:id,title:item.title,change:item.change_summary,source:item.source_url});continue;}
     fs.writeFileSync(path,f.svg);
     item.reviewed_photo={kind:'news-figure',path,credit:'KIZASHI編集部',alt:f.alt,source:f.source};
     if(!articleVisual(item,items))throw Error('Missing generated visual for '+id);

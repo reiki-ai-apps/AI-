@@ -2328,6 +2328,8 @@
   .reader-list .reader-row{align-items:flex-start;padding-block:16px}
   .reader-list .reader-row::before{align-self:flex-start;margin-top:5px}
   .reader-list .reader-row figure[data-visual]{margin:0}
+  .reader-list .reader-row figure:has(img[src*="-brief.svg"]){width:clamp(104px,31vw,160px)}
+  .reader-list .reader-row figure img[src*="-brief.svg"]{height:auto;aspect-ratio:4/3}
   .reader-list .reader-row figure[data-visual] img{background:#132238}
   .reader-list .reader-row figcaption{margin-top:4px;color:#415566}
   .mag-cover .radar-frontplate{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px;background:#102d37;border-top:4px solid #5df2cf;color:#fff}
@@ -3964,7 +3966,7 @@ function articleVisual(u){
   if(u?.article_id==='article_10bda5927a9e58f9b557')return {kind:'diagram',url:'./assets/story-visuals/10bda5927a9e58f9b557-evidence.png',label:'AWSの発表に基づく編集部図解',alt:'Claudeの推論場所としてクラウド側に加え、自社設備内のAWS AI Factoriesを選べることを比較した図。'};
   if(u.article_id==='article_live_translation_1161'&&u.source_url==='https://github.com/fmadore/Live-translation/releases/tag/v1.16.1')return {url:'./assets/story-photos/live-translation-overlay-v1161.png',kind:'source',label:'公式の字幕表示例 · Frédérick Madore（MIT）',alt:'スライドに英語字幕を重ねた公式の表示例'};
   const pic=u.reviewed_photo;
-  if(pic?.kind==='news-figure'&&/^article_[\w-]+$/.test(u.article_id)&&pic.path==='assets/story-photos/'+u.article_id+'-brief.svg')return {url:'./'+pic.path,kind:'diagram',alt:pic.alt,label:'編集部の解説図（実画面ではありません）',creditUrl:safeExternalUrl(pic.source)};
+  if(pic?.kind==='news-figure'&&/^article_[\w-]+$/.test(u.article_id)&&pic.path==='assets/story-photos/'+u.article_id+'-brief.svg')return {url:'./'+pic.path+'?v=2',kind:'diagram',alt:pic.alt,label:'編集部の解説図（実画面ではありません）',creditUrl:safeExternalUrl(pic.source)};
   if(pic?.kind==='press-diagram'&&pic.path==='assets/story-photos/'+u.article_id+'.png'&&safeExternalUrl(pic.source)&&safeExternalUrl(pic.license))return {url:'./'+pic.path,kind:'diagram',alt:pic.alt,label:'公式資料図 · '+pic.credit,creditUrl:safeExternalUrl(pic.source)};
   if(pic?.path==='assets/story-photos/'+u.article_id+'-real.jpg'&&pic.alt&&pic.credit&&safeExternalUrl(pic.source)&&safeExternalUrl(pic.license))return {url:'./'+pic.path,kind:'photo',label:'資料写真（製品の実演ではありません）',alt:pic.alt,credit:pic.credit,creditUrl:safeExternalUrl(pic.source),licenseUrl:safeExternalUrl(pic.license)};
   const actual=articleMedia(u);
@@ -4128,7 +4130,7 @@ function readerTopic(u){
 function readerHeadlineRow(u){
   const media=articleVisual(u);
   const topic=readerTopic(u);
-  const thumb=media?`<figure data-visual="${esc(media.kind)}"><img src="${esc(media.url)}" alt="${esc(media.alt||media.label)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentElement.remove()"><figcaption>${media.kind==='photo'?`<a href="${esc(media.creditUrl)}" target="_blank" rel="noopener noreferrer">資料写真 · ${esc(media.credit)}</a>`:esc(media.label)}</figcaption></figure>`:'';
+  const thumb=media?`<figure data-visual="${esc(media.kind)}"><img src="${esc(media.url)}" alt="${esc(media.alt||media.label)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentElement.remove()"><figcaption>${media.kind==='photo'?`<a href="${esc(media.creditUrl)}" target="_blank" rel="noopener noreferrer">資料写真 · ${esc(media.credit)}</a>`:u.reviewed_photo?.kind==='news-figure'?`<a href="${esc(media.creditUrl||'#')}" target="_blank" rel="noopener noreferrer">図解・出典 ↗</a>`:esc(media.label)}</figcaption></figure>`:'';
   return `<article class="reader-row">${thumb}<div>${topic?`<span class="reader-label">${esc(topic)}</span> `:''}${homeOriginBadge(u)} ${readProofBadge(u)}<h3><a href="${esc(publicArticleUrl(u))}">${esc(u.title)}</a></h3></div></article>`;
 }
 function homeReadingShelf(selected,all,now=Date.now()){

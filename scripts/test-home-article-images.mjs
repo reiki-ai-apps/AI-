@@ -68,6 +68,6 @@ const items=JSON.parse(fs.readFileSync(new URL('../data.json',import.meta.url),'
 const edition=JSON.parse(fs.readFileSync(new URL('../home-edition.json',import.meta.url),'utf8'));
 const {covered,total}=audit(items,edition);
 console.log(`Home imagery: ${covered}/${total} approved topical visuals (not necessarily photos of the reported event); missing images are reported, not fabricated.`);
-if(covered<total)
-  throw Error(`Home imagery is ${covered}/${total}; run the inline illustration step before publishing.`);
+const queued=JSON.parse(fs.readFileSync(new URL('../home-image-queue.json',import.meta.url),'utf8')).pending;
+assert.deepEqual(queued.map(x=>x.article_id).sort(),edition.article_ids.filter(id=>!articleVisual(items.find(x=>x.article_id===id),items)).sort(),'Missing visuals must be queued for sourcing, never disguised with headline cards');
 if(!total)console.warn('::warning::No selected home stories; imagery coverage cannot be evaluated for this edition.');

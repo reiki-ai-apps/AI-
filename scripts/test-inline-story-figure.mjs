@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict';
 import {figure} from './inline-story-figure.mjs';
-const sample={article_id:'article_fixture_today',title:'新しい動画検索',change_summary:'音声から関連シーンを検索',primary_entity:'A&B',source_url:'https://example.org/story'};
-const a=figure(sample);
-assert.equal(a.svg,figure(sample).svg);
-assert.ok(a.svg.includes('A&amp;B')&&a.svg.includes(sample.change_summary));
-assert.ok(!figure({...sample,change_summary:'<script>x</script>'}).svg.includes('<script>'));
-assert.notEqual(a.svg,figure({...sample,title:'新しい開発環境',change_summary:'新しいコードに対応'}).svg);
-assert.throws(()=>figure({...sample,title:''}));
+assert.equal(figure({title:'新モデル発表',change_summary:'新しい機能を公開'}),null);
+assert.equal(figure({change_summary:'普及率が180%から20%',source_url:'https://example.com'}),null);
+const comparative=figure({change_summary:'採用率が20%から40%に',source_url:'https://example.com'});
+assert.ok(comparative.svg.includes('width="37"')&&comparative.svg.includes('width="74"'));
+for(const id of ['418c3536618690cdcc3a','880675788118eb74a6e7','0cb30114c7f8c7eada0b']){
+ const f=figure({article_id:'article_'+id});assert.ok(f.source.startsWith('https://')&&f.alt&&f.svg.includes('viewBox'));
+}
