@@ -1,6 +1,7 @@
 // Reattach reviewed images after feed replacement. Never count a publisher OG
 // tag or company-name match as proof of relevance and permission.
 import fs from 'node:fs';
+import {figure} from './inline-story-figure.mjs';
 import {createRequire} from 'node:module';
 import {createHash} from 'node:crypto';
 const require=createRequire(import.meta.url);
@@ -43,9 +44,13 @@ for(const id of edition.article_ids){
   }
   const visual=articleVisual(item,items);
   if(!visual||!(approvedSource||(visual.kind==='photo'&&item.reviewed_photo)||visual.kind==='diagram'||(visual.kind==='editorial'&&item.editorial_image_alt))){
-    pending.push({article_id:id,title:item.title,change:item.change_summary||item.raw_excerpt,source:item.source_url});
+    const f=figure(item),path='assets/story-photos/'+id+'-brief.svg';
+    fs.writeFileSync(path,f.svg);
+    item.reviewed_photo={kind:'news-figure',path,credit:'KIZASHI編集部',alt:f.alt,source:f.source};
+    if(!articleVisual(item,items))throw Error('Missing generated visual for '+id);
   }
 }
 write('data.json',items);
-write('home-image-queue.json',{edition:edition.edition_day_jst,total:edition.article_ids.length,pending});
+write('home-image-queue.json',{edition:edition.edition_day_jst,total:edition.article_ids.length,pending,
+  photo_upgrade_ids:edition.article_ids.filter(id=>items.find(it=>it.article_id===id)?.reviewed_photo?.kind==='news-figure')});
 console.log('Images ready: '+(edition.article_ids.length-pending.length)+'/'+edition.article_ids.length+'; queued for editorial production: '+pending.length);

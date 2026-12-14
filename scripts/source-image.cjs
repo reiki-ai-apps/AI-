@@ -52,6 +52,7 @@ function commonsImage(item,peers=[]){
 }
 function articleVisual(item,peers=[]){
   const pic=item?.reviewed_photo;
+  if(pic?.kind==='news-figure'&&/^article_[\w-]+$/.test(item.article_id)&&pic.path==='assets/story-photos/'+item.article_id+'-brief.svg'&&fs.existsSync(path.resolve(__dirname,'..',pic.path)))return {url:'https://reiki-ai-apps.github.io/AI-/'+pic.path,kind:'diagram',alt:pic.alt,label:'編集部の解説図（実画面ではありません）',creditUrl:httpUrl(pic.source)?.toString()};
   if(pic?.kind==='press-diagram'&&pic.path==='assets/story-photos/'+item.article_id+'.png'&&httpUrl(pic.source)&&httpUrl(pic.license)&&fs.existsSync(path.resolve(__dirname,'..',pic.path)))return {url:'https://reiki-ai-apps.github.io/AI-/'+pic.path,kind:'diagram',alt:pic.alt,label:'公式資料図 · '+pic.credit,creditUrl:pic.source};
   if(pic?.path==='assets/story-photos/'+item.article_id+'-real.jpg'&&pic.alt&&pic.credit&&httpUrl(pic.source)&&httpUrl(pic.license)&&fs.existsSync(path.resolve(__dirname,'..',pic.path)))return {url:'https://reiki-ai-apps.github.io/AI-/'+pic.path,kind:'photo',label:'資料写真（製品の実演ではありません）',alt:pic.alt,credit:pic.credit,creditUrl:pic.source,licenseUrl:pic.license};
   if(item?.article_id==='article_5c58aa701197d9563eef')return {kind:'diagram',url:'https://reiki-ai-apps.github.io/AI-/assets/story-visuals/5c58aa701197d9563eef-evidence.png',label:'公式READMEの抜粋・強調：DeepSeek',alt:'DeepInferの公式READMEで対応機器としてHuawei Ascend 950 NPUsが記載されている箇所。'};

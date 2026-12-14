@@ -34,6 +34,7 @@ jobs:
           node scripts/test-dedupe.mjs
           node scripts/test-publication-cap.mjs
           node scripts/test-article-artwork.mjs
+          node scripts/test-inline-story-figure.mjs
           node scripts/test-home-edition-sync.mjs
           node scripts/test-visual-release-gate.mjs
 
@@ -245,6 +246,7 @@ jobs:
           node scripts/sync-home-edition.mjs
           node scripts/enrich-source-images.mjs
           node scripts/enrich-commons-images.mjs
+          node scripts/materialize-home-photos.mjs
           node scripts/prepare-home-visuals.mjs
       - name: check atomic edition
         if: steps.build_data.outcome == 'success'

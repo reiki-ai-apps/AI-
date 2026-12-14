@@ -69,5 +69,5 @@ const edition=JSON.parse(fs.readFileSync(new URL('../home-edition.json',import.m
 const {covered,total}=audit(items,edition);
 console.log(`Home imagery: ${covered}/${total} approved topical visuals (not necessarily photos of the reported event); missing images are reported, not fabricated.`);
 if(covered<total)
-  console.warn(`::warning::Home imagery is ${covered}/${total}; remaining stories need a verified publisher photo, relevant licensed photograph, or unique editorial artwork.`);
+  throw Error(`Home imagery is ${covered}/${total}; run the inline illustration step before publishing.`);
 if(!total)console.warn('::warning::No selected home stories; imagery coverage cannot be evaluated for this edition.');
