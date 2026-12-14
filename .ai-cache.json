@@ -22219,6 +22219,298 @@
       "lane": "expert",
       "reason": "ai_skip: 反応まとめのみで具体的な主張や論点が確認できない"
     },
+    "url:https://news.google.com/rss/articles/cbmi1afbvv95cuxnlvrjehz3sw9rv2tibjq0ctjmnnn5u0dvegjrlw5lofzrzmvlmet1mhf6wfq4uwk1uujhedrhmnznt2o5aenkqkxaa09ddkt1cgdmzehzr3jms29tzi1xddgtsnu0oehjqkfya0nybvk4mwixujrua1bntmhvx0facnbwb1v1swtbq0tusjjiduzbmfpns1dgdenwcnrcy3zqmfctlxuwne83u1jmtuxgeglhzurjqzj5d1bamxfrujbaovrkv09mrvfluhpfvkzinvo2bw": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmi1afbvv95cuxnlvrjehz3sw9rv2tibjq0ctjmnnn5u0dvegjrlw5lofzrzmvlmet1mhf6wfq4uwk1uujhedrhmnznt2o5aenkqkxaa09ddkt1cgdmzehzr3jms29tzi1xddgtsnu0oehjqkfya0nybvk4mwixujrua1bntmhvx0facnbwb1v1swtbq0tusjjiduzbmfpns1dgdenwcnrcy3zqmfctlxuwne83u1jmtuxgeglhzurjqzj5d1bamxfrujbaovrkv09mrvfluhpfvkzinvo2bw",
+      "content_hash": "8ec7e4e86dbfe8807d2776e63bbec9fc98451c9e0b39fd60e8fc9c82513df334",
+      "story_key": "9747ff7ab1b6eacf6bcf54e52fdf391a0af9f8276203d519bbcd89bb5f10d23e",
+      "status": "enriched",
+      "processed_at": "2026-12-14T09:02:03.744Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "regular",
+      "reason": "",
+      "result": {
+        "tool": "NVIDIA・AI半導体",
+        "content_type": "article",
+        "expert_id": "",
+        "expert_ids": [],
+        "expert_name": "",
+        "expert_names": [],
+        "expert_role": "",
+        "expert_tier": "",
+        "platform": "",
+        "video_id": "",
+        "source_trust": "",
+        "title": "NVIDIA「B300」、中国の闇市場で270万ドルに高騰 米規制強化が背景",
+        "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNLVRjeHZ3SW9rV2tibjQ0cTJmNnN5U0dveGJrLW5lOFZRZmVlMEt1MHF6WFQ4UWk1UUJheDRhMnZNT2o5aENKQkxaa09Ddkt1cGdmZEhZR3JmS29tZi1XdDgtSnU0OEhJQkFYa0NybVk4MWIxUjRUa1BnTmhvX0FacnBwb1V1SWtBQ0tuSjJIdUZBMFpnS1dGdENwcnRCY3ZqMFctLXUwNE83U1JmTUxGeGlhZURjQzJ5d1BaMXFrUjBaOVRkV09MRVFLUHpFVkZiNVo2bw?oc=5",
+        "source_name": "디지털투데이",
+        "is_official": false,
+        "published_at": "2026-12-14T04:51:32.000Z",
+        "source_published_at": "2026-12-14T04:51:32.000Z",
+        "source_updated_at": "",
+        "source_date_status": "published",
+        "fetched_at": "2026-12-14T08:59:57.043Z",
+        "event_at": "",
+        "event_status": "継続中",
+        "event_date_precision": "unknown",
+        "story_entities": [
+          "NVIDIA",
+          "B300",
+          "米国輸出規制"
+        ],
+        "primary_entity": "NVIDIA",
+        "story_subject": "B300 AIチップの中国闇市場価格高騰",
+        "event_type": "policy",
+        "event_stage": "other",
+        "event_scope": "中国",
+        "fact_slots": [
+          {
+            "type": "price",
+            "scope": "B300チップの中国闇市場価格",
+            "value": "270万米ドル",
+            "normalized_value": "2700000USD"
+          }
+        ],
+        "new_facts": [
+          "NVIDIAのAI半導体B300が中国闇市場で1個270万ドルの高値で取引されていると報じられた",
+          "米国の対中輸出規制強化が価格急騰の背景とされる"
+        ],
+        "structured_complete": true,
+        "raw_excerpt": "米国の対中輸出規制強化を受け、NVIDIAの新型AIチップ「B300」が中国の闇市場で1個270万ドルまで値上がりしていると報じられた。",
+        "detail": "韓国メディアの報道によると、NVIDIAの新型AI半導体「B300」が中国の闇市場で1個あたり270万ドルという高値で取引されているという。AI半導体とは、人工知能の計算処理を高速で行うための専用部品のことで、B300はNVIDIAが開発した最新世代の製品にあたる。\n\n価格が急騰した背景には、米国政府が中国向けの先端半導体輸出規制をさらに強めたことがあるとされる。正規のルートで購入できなくなったため、中国の業者や企業が闇市場を通じて高値でも調達しようとしている状況が伝えられている。具体的な取引量や供給元については記事から確認できない。\n\nこの報道からは、米中間の技術規制がAI半導体の価格や流通に直接影響を与えている実態がうかがえる。日本企業にとっても、半導体の調達コストや供給網の変化を注視する必要がある話題といえる。規制の詳細な適用範囲や今後の価格推移については、現時点で続報が待たれる。",
+        "change_summary": "NVIDIAの最新AI半導体「B300」が、米国の対中輸出規制強化を受けて中国闇市場で270万ドルという異例の高値になっていると報じられた。",
+        "impact_summary": "AI半導体の国際的な価格と流通に規制が与える影響が可視化され、関連企業の調達戦略やコストに波及する可能性がある。",
+        "action_suggestion": "規制の具体的な適用範囲や今後の価格動向について、公式発表や追加報道を確認する必要がある。",
+        "importance": "B",
+        "related_categories": [
+          "半導体・インフラ",
+          "政策・行政"
+        ],
+        "enrichment_version": "ai-radar-2026-08-30-v13-core-depth"
+      }
+    },
+    "url:https://news.google.com/rss/articles/cbmiz0fvx3lxte9fnvpkqvrlruzzdjrkn1aydu01qxf4ow0tve5qs0nqoetknnplm2vlyzd1rjbsymvsaddtv2o0t0dttezcnue4ajv1qumzam0yclp5wdljqxbfukdgsxplcvfosk5rze0": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmiz0fvx3lxte9fnvpkqvrlruzzdjrkn1aydu01qxf4ow0tve5qs0nqoetknnplm2vlyzd1rjbsymvsaddtv2o0t0dttezcnue4ajv1qumzam0yclp5wdljqxbfukdgsxplcvfosk5rze0",
+      "content_hash": "2812502a53e99df1aeaafe173fe7b21834531d83ee47a1c019c34364fc7638a4",
+      "story_key": "40f030f3a2b47c707313ee0e31d1d1d4ea8705545ec855f5c1e8fa527428ccc5",
+      "status": "enriched",
+      "processed_at": "2026-12-14T09:02:03.744Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "regular",
+      "reason": "",
+      "result": {
+        "tool": "ChatGPT / OpenAI",
+        "content_type": "article",
+        "expert_id": "",
+        "expert_ids": [],
+        "expert_name": "",
+        "expert_names": [],
+        "expert_role": "",
+        "expert_tier": "",
+        "platform": "",
+        "video_id": "",
+        "source_trust": "",
+        "title": "OpenAI、音と動きを直接理解する新モデル「GPT-6.3 Astra」を発表",
+        "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fNVpKQVRlRUZzdjRKN1AydU01QXF4OW0tVE5qS0NqOEtkNnplM2VlYzd1RjBsYmVsaDdtV2o0T0dTTEZCNUE4ajV1QUMzam0yclp5WDlJQXBfUkdGSXplcVFOSk5RZE0?oc=5",
+        "source_name": "ケータイ Watch",
+        "is_official": false,
+        "published_at": "2026-12-14T03:51:20.000Z",
+        "source_published_at": "2026-12-14T03:51:20.000Z",
+        "source_updated_at": "",
+        "source_date_status": "published",
+        "fetched_at": "2026-12-14T08:59:57.043Z",
+        "event_at": "",
+        "event_status": "発表済み",
+        "event_date_precision": "unknown",
+        "story_entities": [
+          "OpenAI",
+          "GPT-6.3 Astra"
+        ],
+        "primary_entity": "OpenAI",
+        "story_subject": "GPT-6.3 Astra",
+        "event_type": "release",
+        "event_stage": "announced",
+        "event_scope": "全世界",
+        "fact_slots": [
+          {
+            "type": "other",
+            "scope": "利用枠の拡大倍率",
+            "value": "3倍",
+            "normalized_value": "3"
+          }
+        ],
+        "new_facts": [
+          "OpenAIが音と動きを直接理解する新モデルGPT-6.3 Astraを発表した",
+          "利用できる回数の上限が従来の3倍に拡大された"
+        ],
+        "structured_complete": true,
+        "raw_excerpt": "OpenAIが音声や動きをそのまま理解できる新型AIモデル「GPT-6.3 Astra」を発表し、利用できる回数の上限を3倍に拡大した。",
+        "detail": "OpenAIが新しいAIモデル「GPT-6.3 Astra」を発表した。このモデルは音声や映像の動きを、文字に変換する前の状態のまま直接理解できる点が特徴とされる。これまでのモデルは音声をいったん文字に変換してから処理することが多かったが、Astraはその中間の変換を省いて扱えるという違いがある。\n\n発表にあわせて、ユーザーが利用できる回数の上限、いわゆる利用枠が従来の3倍に拡大されたことも明らかになった。これにより、同じ契約内容でもより多くの会話ややり取りができるようになる見込みだ。価格や対応言語、提供開始の具体的な日付など詳細は記事からは確認できない。\n\nこの発表により、音声や映像を使ったAIサービスを提供する企業や開発者にとって、選択肢が広がる可能性がある。利用者にとっては同じ料金でより多く使えるようになる点がメリットだが、具体的な提供範囲や対応端末、料金プランの詳細は今後の公式情報を確認する必要がある。",
+        "change_summary": "音声や動きを直接理解する新モデルの投入と、利用回数上限の3倍への拡大が同時に発表された。",
+        "impact_summary": "音声・映像を扱うAIアプリやサービスの開発者にとって、新たな技術選択肢と利用コストの改善が期待される。",
+        "action_suggestion": "提供開始時期や料金体系、対応言語などの詳細について、OpenAIの公式発表を確認する必要がある。",
+        "importance": "A",
+        "related_categories": [
+          "AIツール・モデル"
+        ],
+        "enrichment_version": "ai-radar-2026-08-30-v13-core-depth"
+      }
+    },
+    "url:https://news.google.com/rss/articles/cbmickfvx3lxte9wx1p5q2xjela3v3a0qxbvothsvnj6ohzid1nurv9vyzdhrnu5amtwugrxzwj3cfi3rmfvce1famlvlxa0wfrzslm4aklvd3zcyth2dvlkvdb1tfvwuvbxzzvwcgfjltftrupdx3vcof81uq": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmickfvx3lxte9wx1p5q2xjela3v3a0qxbvothsvnj6ohzid1nurv9vyzdhrnu5amtwugrxzwj3cfi3rmfvce1famlvlxa0wfrzslm4aklvd3zcyth2dvlkvdb1tfvwuvbxzzvwcgfjltftrupdx3vcof81uq",
+      "content_hash": "05437870dade5b2783618b8c02a9f830b987e33e2d1219216764f54fc7c6ea19",
+      "story_key": "7d73dda4de161d22b81bf9bf04cc238d4ddcaf24d6dbe216538ada9df03946ac",
+      "status": "rejected",
+      "processed_at": "2026-12-14T09:02:03.744Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "regular",
+      "reason": "ai_skip: セキュリティ講座の宣伝的な告知記事のため除外"
+    },
+    "url:https://news.google.com/rss/articles/cbmiskfvx3lxtfbyy3jawwzvbvlxt2rscy1sa21wavdvv2p0txfxmvzuae02avzqlwzaewyxohrvtljwszvsmzaxzfnfuxvychlpa3nb": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmiskfvx3lxtfbyy3jawwzvbvlxt2rscy1sa21wavdvv2p0txfxmvzuae02avzqlwzaewyxohrvtljwszvsmzaxzfnfuxvychlpa3nb",
+      "content_hash": "c7b04b9a2d2ba671d8f95c4b83acce40a22554d23522851c5d2e1ec5fff21175",
+      "story_key": "67ec139d9caf0cdc6904c6f285d6cfd9e83153c693966cb6faa397b148791fbc",
+      "status": "rejected",
+      "processed_at": "2026-12-14T09:02:03.744Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "regular",
+      "reason": "ai_skip: 具体的な事実に乏しい企業紹介リスト記事のため除外"
+    },
+    "url:https://news.google.com/rss/articles/cbmif0fvx3lxte16yw5ymkjjbknqszzrqkf3cwh2dhdbd3fit25ank53bfbatvlwd2vmr3pxbtlsyti0aty2sfd2z1lsszz6b3frr0jpoeixzgzuavlfvvbobjbhsug5m1ftt1f2sfjruwoybu9ruu5nntd0qmrbtfrsr2dwtf83bdq": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmif0fvx3lxte16yw5ymkjjbknqszzrqkf3cwh2dhdbd3fit25ank53bfbatvlwd2vmr3pxbtlsyti0aty2sfd2z1lsszz6b3frr0jpoeixzgzuavlfvvbobjbhsug5m1ftt1f2sfjruwoybu9ruu5nntd0qmrbtfrsr2dwtf83bdq",
+      "content_hash": "4d61fc1832aa217605a65fc0045b545c4b9883a9c96e4496b8bc1227a4ec965a",
+      "story_key": "7f7a0a48bf1d6d6efae9dd1533b0fc4a18b2ed54296db5c665cab7fa8fc6805d",
+      "status": "retry",
+      "processed_at": "2026-12-14T09:02:03.744Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "regular",
+      "reason": "missing_or_incomplete_ai_output"
+    },
+    "url:https://news.google.com/rss/articles/cbmiu0fvx3lxte02ofczsjjot0vsaje5dzrdsvpsu01clwr0sgxebflinlnpmvlysktzn1rkx2dvmnfnnxvsq29py3bxa2v0r2tuvgvnb29rt0joy0w4": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmiu0fvx3lxte02ofczsjjot0vsaje5dzrdsvpsu01clwr0sgxebflinlnpmvlysktzn1rkx2dvmnfnnxvsq29py3bxa2v0r2tuvgvnb29rt0joy0w4",
+      "content_hash": "85474b715761644be36d739eec650b81dafafbb91be535353e20bf719e04b6e3",
+      "story_key": "dc2ca2e0987f14f84a0b7635d37ccb4f81faa1448f110becc1357fc856bd9a43",
+      "status": "retry",
+      "processed_at": "2026-12-14T09:02:03.744Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "regular",
+      "reason": "missing_or_incomplete_ai_output"
+    },
+    "url:https://news.google.com/rss/articles/cbmiz0fvx3lxte1qctqxntduy1k5agjsam5dzw9wwlvpskpqrdj0ughid08wn0nkadjszwg0be5irzvmbxmxcwvttwjfbi1xn3l2dnhhcde2nkdkrwlsbgpkedixul9orhfmrgrozv9ulu0": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmiz0fvx3lxte1qctqxntduy1k5agjsam5dzw9wwlvpskpqrdj0ughid08wn0nkadjszwg0be5irzvmbxmxcwvttwjfbi1xn3l2dnhhcde2nkdkrwlsbgpkedixul9orhfmrgrozv9ulu0",
+      "content_hash": "a0d8b5d520a53a01ea8aaec30b2721cf329f9bb42807c5c6a950be7ce4c96f31",
+      "story_key": "202779b822e7bd29b7eb258ea529cbb4d0f457c5b90fcb4a55f58b06bfa6775a",
+      "status": "rejected",
+      "processed_at": "2026-12-14T09:02:08.991Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "regular",
+      "reason": "ai_skip: タイトルのみで本文情報がなく事実を確認できない"
+    },
+    "url:https://news.google.com/rss/articles/cbmiqkfvx3lxte5lmkf6uwmxc3dnlw55q3b4zhu3zmhvs1n1dm4xodhwejfcc0v0z3e2mld6nupkb3fyz2lray05mnu0zw": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmiqkfvx3lxte5lmkf6uwmxc3dnlw55q3b4zhu3zmhvs1n1dm4xodhwejfcc0v0z3e2mld6nupkb3fyz2lray05mnu0zw",
+      "content_hash": "32540c061254e675d26ac2784193a3e27b29948688183180142579a7f1c09de0",
+      "story_key": "493af3c0c7c3dddb2861abc103323b081a724b6cb7097232e18146ee5d0f7165",
+      "status": "rejected",
+      "processed_at": "2026-12-14T09:02:08.991Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "regular",
+      "reason": "ai_skip: タイトルのみで本文情報がなく事実を確認できない"
+    },
+    "url:https://news.google.com/rss/articles/cbmimafbvv95cuxpqle0nvrxsvvjmzjxqxlongxwnkffynrxenzqbdhsvljiwkf1be8tcmj3lupndk9qt3nqbhvtrf9vwgdiazb1mxhkqvjfmgvzx3pvavz3bmm1tvduazfimmw5wmk2ampiy2s2zm41b3jhm0x3qmljyzdjn19vwgdrrzjdwxrmwejjdi1vyzjtsmxtuny3rndmng": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmimafbvv95cuxpqle0nvrxsvvjmzjxqxlongxwnkffynrxenzqbdhsvljiwkf1be8tcmj3lupndk9qt3nqbhvtrf9vwgdiazb1mxhkqvjfmgvzx3pvavz3bmm1tvduazfimmw5wmk2ampiy2s2zm41b3jhm0x3qmljyzdjn19vwgdrrzjdwxrmwejjdi1vyzjtsmxtuny3rndmng",
+      "content_hash": "136b059128cf7a4303ad27029d19e64c26c2f2f68a45d579d4d1c188c1119755",
+      "story_key": "04ad0dd8394a957d726463a0ae61933aac49a35dc60bcc0c8fb4d0666ee5c4b7",
+      "status": "rejected",
+      "processed_at": "2026-12-14T09:03:29.720Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "emergency",
+      "reason": "ai_skip: 抜粋が短く具体的な発表内容や事実が確認できない"
+    },
+    "url:https://news.google.com/rss/articles/cbmiggfbvv95cuxpngrncuhonfq5nu03mfb5wlm5cnzrx0p2a2zxdey0s3fcnxpomm5frwz3bky0sedvvnf2cwpiyvfvtjjwchotuxblynzqt3rzlwhimtryrfg3atjssm1ytm1lwdlynw1hdzlpme1jduzitkmzovd5cvdjv1zovk5gx0f3": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmiggfbvv95cuxpngrncuhonfq5nu03mfb5wlm5cnzrx0p2a2zxdey0s3fcnxpomm5frwz3bky0sedvvnf2cwpiyvfvtjjwchotuxblynzqt3rzlwhimtryrfg3atjssm1ytm1lwdlynw1hdzlpme1jduzitkmzovd5cvdjv1zovk5gx0f3",
+      "content_hash": "dc37acd46cb513408f56e064748c88dee688b3d40bbba6fbdb15f429d4d5c299",
+      "story_key": "df0b50addd82f9ffa57169614deaa5a13288a1d93f84183fbf144bdcea23ba60",
+      "status": "retry",
+      "processed_at": "2026-12-14T09:03:29.720Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "emergency",
+      "reason": "missing_or_incomplete_ai_output"
+    },
+    "url:https://news.google.com/rss/articles/cbmihgfbvv95cuxpanjpbtbcs2t0mulzc3jqoujtder1uus3dhnmyzvovgnyrwnbuxaxajfooukycnrdv0ktauxzy09xa1nozlzvwwnjsta5rwowztj6r2xhujvgbev3evpoqndxeuprdwy1whfxr0nmbtbiywnqahz2exqtswhpsgxtdvfzyxbozw": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmihgfbvv95cuxpanjpbtbcs2t0mulzc3jqoujtder1uus3dhnmyzvovgnyrwnbuxaxajfooukycnrdv0ktauxzy09xa1nozlzvwwnjsta5rwowztj6r2xhujvgbev3evpoqndxeuprdwy1whfxr0nmbtbiywnqahz2exqtswhpsgxtdvfzyxbozw",
+      "content_hash": "07bc4c7b609305d3cb75f13fcbbda4371de0385190f9921e1508949d6be9e656",
+      "story_key": "13201251701c8dfb9da36026faa0ad7a67efadf6055ca8438abd1dabf75901a8",
+      "status": "retry",
+      "processed_at": "2026-12-14T09:03:29.720Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "emergency",
+      "reason": "missing_or_incomplete_ai_output"
+    },
+    "url:https://arxiv.org/abs/2612.17422": {
+      "canonical_url": "https://arxiv.org/abs/2612.17422",
+      "content_hash": "5726e6e4be1c443b117492de4c3cfd49881edfd9042ca104ca52da7749d452c2",
+      "story_key": "91dbdc493e797d3e71d5939a29b9ff120466a7ff124f7b6930b229d048f4561f",
+      "status": "retry",
+      "processed_at": "2026-12-14T09:03:29.720Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "emergency",
+      "reason": "missing_or_incomplete_ai_output"
+    },
+    "url:https://news.google.com/rss/articles/cbmiywfbvv95cuxnds1ynhpebhjmowzhnu1iq1jwt2rvbv9dyktxd0dywglqqs1omjrrnw5xu0tgexhros1wbjy1ntzywff3ogswyw1rdlbccexuyugzwwlldvbttm5pnkoxdxm4denxrnndylfxefluz24yy1d3wwjhvkstawzsvzbub3rrltfodjhpqk5pz2xitflhy1a3mvrfnfrfehbzt0xnc3jenuzurf84ovjxqzkwdvdbmdhmbehkmkdnzvjndg9dmhrqqs1kzkm0vq": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmiywfbvv95cuxnds1ynhpebhjmowzhnu1iq1jwt2rvbv9dyktxd0dywglqqs1omjrrnw5xu0tgexhros1wbjy1ntzywff3ogswyw1rdlbccexuyugzwwlldvbttm5pnkoxdxm4denxrnndylfxefluz24yy1d3wwjhvkstawzsvzbub3rrltfodjhpqk5pz2xitflhy1a3mvrfnfrfehbzt0xnc3jenuzurf84ovjxqzkwdvdbmdhmbehkmkdnzvjndg9dmhrqqs1kzkm0vq",
+      "content_hash": "27399c2170fbb6570112cb4b97d42caa428482b52a2123ab735afa63a4a0a0ec",
+      "story_key": "de5a758259294f24793daa9c99359acdd79425b12a4529dec1d08b8dfc5cc2d2",
+      "status": "retry",
+      "processed_at": "2026-12-14T09:03:29.720Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "emergency",
+      "reason": "missing_or_incomplete_ai_output"
+    },
+    "url:https://news.google.com/rss/articles/cbmiswfbvv95cuxovvpwd1rkzjrrnl9rmjvvbm1vmljhsfjitnz4dgthve5im1jkwee2qxq5twr2dhvhz2ntcgvenklctjjgwmntvwz1tgffewvpx0jcbzvjvxi5vglavujfnw96mnnqzutqulq3buk3wmh0m1bqbkh0ykjys0m1b2ddbehisunrn19xx1byeljbwkxvm0psz0i2bvlzs2t4suzpznr2s0dfuenldhrkluzsswrstq": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmiswfbvv95cuxovvpwd1rkzjrrnl9rmjvvbm1vmljhsfjitnz4dgthve5im1jkwee2qxq5twr2dhvhz2ntcgvenklctjjgwmntvwz1tgffewvpx0jcbzvjvxi5vglavujfnw96mnnqzutqulq3buk3wmh0m1bqbkh0ykjys0m1b2ddbehisunrn19xx1byeljbwkxvm0psz0i2bvlzs2t4suzpznr2s0dfuenldhrkluzsswrstq",
+      "content_hash": "5794eba1a5a4313f4781f69281da03c56ec9f6bbcb3d7586c3a84ddf02459c88",
+      "story_key": "08c8dc52e1ceff4a5bea330d82c4caddcabcc1a441ea02a9f4a010a56bd64912",
+      "status": "retry",
+      "processed_at": "2026-12-14T09:03:29.720Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "emergency",
+      "reason": "missing_or_incomplete_ai_output"
+    },
+    "url:https://news.google.com/rss/articles/cbmixkfvx3lxte8xtzztlvbvsmlguupfenh4deiyrun2uwnir0vswgkwyupynfc3t1zhx1vynm9zduloq3rfnvp1vmrudwt5sda5dl9low1nb2vsythadvhpml83tv83afe": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmixkfvx3lxte8xtzztlvbvsmlguupfenh4deiyrun2uwnir0vswgkwyupynfc3t1zhx1vynm9zduloq3rfnvp1vmrudwt5sda5dl9low1nb2vsythadvhpml83tv83afe",
+      "content_hash": "c6437a80dba59c262a875462444ccd66ac7e1f8e2fe321a1c5b9cf57f359f37e",
+      "story_key": "8bb13665c00666499b7d0160e4cb6696d544a1c03b16323934a07436c432bd7e",
+      "status": "retry",
+      "processed_at": "2026-12-14T09:04:26.060Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "emergency",
+      "reason": "missing_or_incomplete_ai_output"
+    },
+    "url:https://news.google.com/rss/articles/cbmifefvx3lxte5qaud2wehtavdhbknrumlic0vhmlducek5mwdhczc2ywntvg5ucu8xnk5uslbfvlb5owfxsgs2sni4sg9iahvxr1doc2hjaxl3ckjznznemtz6stfmn2j5m3nmvwhtbxjqys1zrnbxoe1hnjj5s1jvsgqtmhe": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmifefvx3lxte5qaud2wehtavdhbknrumlic0vhmlducek5mwdhczc2ywntvg5ucu8xnk5uslbfvlb5owfxsgs2sni4sg9iahvxr1doc2hjaxl3ckjznznemtz6stfmn2j5m3nmvwhtbxjqys1zrnbxoe1hnjj5s1jvsgqtmhe",
+      "content_hash": "436319455bea2ff673c62db4cb99919b997e488b0b7423549c0122a8b4b3bb47",
+      "story_key": "b1b59ac5b33b358f7ce21c95b5dc76d5cf6a3ba773088d3b92b4fc6fe7c76b12",
+      "status": "retry",
+      "processed_at": "2026-12-14T09:04:26.060Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "emergency",
+      "reason": "missing_or_incomplete_ai_output"
+    },
     "url:https://news.google.com/rss/articles/cbmiwkfvx3lxte1cwdlmdhryrdvpmtntuhjktfl3nez5sutvrfbslutjqndheegwzmh3tlpjadjkofb3bjbynl9sved6m1zrrkutejdgt0zmm0dyyjblcutxueljuq": {
       "canonical_url": "https://news.google.com/rss/articles/cbmiwkfvx3lxte1cwdlmdhryrdvpmtntuhjktfl3nez5sutvrfbslutjqndheegwzmh3tlpjadjkofb3bjbynl9sved6m1zrrkutejdgt0zmm0dyyjblcutxueljuq",
       "content_hash": "5e969ba92bc30f82d664221afc46dd32de3efc6f2e3bb66c68fcc5a74485061a",
@@ -22684,299 +22976,7 @@
         ],
         "home_shelf_excluded": true
       }
-    },
-    "url:https://news.google.com/rss/articles/cbmi1afbvv95cuxnlvrjehz3sw9rv2tibjq0ctjmnnn5u0dvegjrlw5lofzrzmvlmet1mhf6wfq4uwk1uujhedrhmnznt2o5aenkqkxaa09ddkt1cgdmzehzr3jms29tzi1xddgtsnu0oehjqkfya0nybvk4mwixujrua1bntmhvx0facnbwb1v1swtbq0tusjjiduzbmfpns1dgdenwcnrcy3zqmfctlxuwne83u1jmtuxgeglhzurjqzj5d1bamxfrujbaovrkv09mrvfluhpfvkzinvo2bw": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmi1afbvv95cuxnlvrjehz3sw9rv2tibjq0ctjmnnn5u0dvegjrlw5lofzrzmvlmet1mhf6wfq4uwk1uujhedrhmnznt2o5aenkqkxaa09ddkt1cgdmzehzr3jms29tzi1xddgtsnu0oehjqkfya0nybvk4mwixujrua1bntmhvx0facnbwb1v1swtbq0tusjjiduzbmfpns1dgdenwcnrcy3zqmfctlxuwne83u1jmtuxgeglhzurjqzj5d1bamxfrujbaovrkv09mrvfluhpfvkzinvo2bw",
-      "content_hash": "8ec7e4e86dbfe8807d2776e63bbec9fc98451c9e0b39fd60e8fc9c82513df334",
-      "story_key": "9747ff7ab1b6eacf6bcf54e52fdf391a0af9f8276203d519bbcd89bb5f10d23e",
-      "status": "enriched",
-      "processed_at": "2026-12-14T09:02:03.744Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "",
-      "result": {
-        "tool": "NVIDIA・AI半導体",
-        "content_type": "article",
-        "expert_id": "",
-        "expert_ids": [],
-        "expert_name": "",
-        "expert_names": [],
-        "expert_role": "",
-        "expert_tier": "",
-        "platform": "",
-        "video_id": "",
-        "source_trust": "",
-        "title": "NVIDIA「B300」、中国の闇市場で270万ドルに高騰 米規制強化が背景",
-        "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNLVRjeHZ3SW9rV2tibjQ0cTJmNnN5U0dveGJrLW5lOFZRZmVlMEt1MHF6WFQ4UWk1UUJheDRhMnZNT2o5aENKQkxaa09Ddkt1cGdmZEhZR3JmS29tZi1XdDgtSnU0OEhJQkFYa0NybVk4MWIxUjRUa1BnTmhvX0FacnBwb1V1SWtBQ0tuSjJIdUZBMFpnS1dGdENwcnRCY3ZqMFctLXUwNE83U1JmTUxGeGlhZURjQzJ5d1BaMXFrUjBaOVRkV09MRVFLUHpFVkZiNVo2bw?oc=5",
-        "source_name": "디지털투데이",
-        "is_official": false,
-        "published_at": "2026-12-14T04:51:32.000Z",
-        "source_published_at": "2026-12-14T04:51:32.000Z",
-        "source_updated_at": "",
-        "source_date_status": "published",
-        "fetched_at": "2026-12-14T08:59:57.043Z",
-        "event_at": "",
-        "event_status": "継続中",
-        "event_date_precision": "unknown",
-        "story_entities": [
-          "NVIDIA",
-          "B300",
-          "米国輸出規制"
-        ],
-        "primary_entity": "NVIDIA",
-        "story_subject": "B300 AIチップの中国闇市場価格高騰",
-        "event_type": "policy",
-        "event_stage": "other",
-        "event_scope": "中国",
-        "fact_slots": [
-          {
-            "type": "price",
-            "scope": "B300チップの中国闇市場価格",
-            "value": "270万米ドル",
-            "normalized_value": "2700000USD"
-          }
-        ],
-        "new_facts": [
-          "NVIDIAのAI半導体B300が中国闇市場で1個270万ドルの高値で取引されていると報じられた",
-          "米国の対中輸出規制強化が価格急騰の背景とされる"
-        ],
-        "structured_complete": true,
-        "raw_excerpt": "米国の対中輸出規制強化を受け、NVIDIAの新型AIチップ「B300」が中国の闇市場で1個270万ドルまで値上がりしていると報じられた。",
-        "detail": "韓国メディアの報道によると、NVIDIAの新型AI半導体「B300」が中国の闇市場で1個あたり270万ドルという高値で取引されているという。AI半導体とは、人工知能の計算処理を高速で行うための専用部品のことで、B300はNVIDIAが開発した最新世代の製品にあたる。\n\n価格が急騰した背景には、米国政府が中国向けの先端半導体輸出規制をさらに強めたことがあるとされる。正規のルートで購入できなくなったため、中国の業者や企業が闇市場を通じて高値でも調達しようとしている状況が伝えられている。具体的な取引量や供給元については記事から確認できない。\n\nこの報道からは、米中間の技術規制がAI半導体の価格や流通に直接影響を与えている実態がうかがえる。日本企業にとっても、半導体の調達コストや供給網の変化を注視する必要がある話題といえる。規制の詳細な適用範囲や今後の価格推移については、現時点で続報が待たれる。",
-        "change_summary": "NVIDIAの最新AI半導体「B300」が、米国の対中輸出規制強化を受けて中国闇市場で270万ドルという異例の高値になっていると報じられた。",
-        "impact_summary": "AI半導体の国際的な価格と流通に規制が与える影響が可視化され、関連企業の調達戦略やコストに波及する可能性がある。",
-        "action_suggestion": "規制の具体的な適用範囲や今後の価格動向について、公式発表や追加報道を確認する必要がある。",
-        "importance": "B",
-        "related_categories": [
-          "半導体・インフラ",
-          "政策・行政"
-        ],
-        "enrichment_version": "ai-radar-2026-08-30-v13-core-depth"
-      }
-    },
-    "url:https://news.google.com/rss/articles/cbmiz0fvx3lxte9fnvpkqvrlruzzdjrkn1aydu01qxf4ow0tve5qs0nqoetknnplm2vlyzd1rjbsymvsaddtv2o0t0dttezcnue4ajv1qumzam0yclp5wdljqxbfukdgsxplcvfosk5rze0": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmiz0fvx3lxte9fnvpkqvrlruzzdjrkn1aydu01qxf4ow0tve5qs0nqoetknnplm2vlyzd1rjbsymvsaddtv2o0t0dttezcnue4ajv1qumzam0yclp5wdljqxbfukdgsxplcvfosk5rze0",
-      "content_hash": "2812502a53e99df1aeaafe173fe7b21834531d83ee47a1c019c34364fc7638a4",
-      "story_key": "40f030f3a2b47c707313ee0e31d1d1d4ea8705545ec855f5c1e8fa527428ccc5",
-      "status": "enriched",
-      "processed_at": "2026-12-14T09:02:03.744Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "",
-      "result": {
-        "tool": "ChatGPT / OpenAI",
-        "content_type": "article",
-        "expert_id": "",
-        "expert_ids": [],
-        "expert_name": "",
-        "expert_names": [],
-        "expert_role": "",
-        "expert_tier": "",
-        "platform": "",
-        "video_id": "",
-        "source_trust": "",
-        "title": "OpenAI、音と動きを直接理解する新モデル「GPT-6.3 Astra」を発表",
-        "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fNVpKQVRlRUZzdjRKN1AydU01QXF4OW0tVE5qS0NqOEtkNnplM2VlYzd1RjBsYmVsaDdtV2o0T0dTTEZCNUE4ajV1QUMzam0yclp5WDlJQXBfUkdGSXplcVFOSk5RZE0?oc=5",
-        "source_name": "ケータイ Watch",
-        "is_official": false,
-        "published_at": "2026-12-14T03:51:20.000Z",
-        "source_published_at": "2026-12-14T03:51:20.000Z",
-        "source_updated_at": "",
-        "source_date_status": "published",
-        "fetched_at": "2026-12-14T08:59:57.043Z",
-        "event_at": "",
-        "event_status": "発表済み",
-        "event_date_precision": "unknown",
-        "story_entities": [
-          "OpenAI",
-          "GPT-6.3 Astra"
-        ],
-        "primary_entity": "OpenAI",
-        "story_subject": "GPT-6.3 Astra",
-        "event_type": "release",
-        "event_stage": "announced",
-        "event_scope": "全世界",
-        "fact_slots": [
-          {
-            "type": "other",
-            "scope": "利用枠の拡大倍率",
-            "value": "3倍",
-            "normalized_value": "3"
-          }
-        ],
-        "new_facts": [
-          "OpenAIが音と動きを直接理解する新モデルGPT-6.3 Astraを発表した",
-          "利用できる回数の上限が従来の3倍に拡大された"
-        ],
-        "structured_complete": true,
-        "raw_excerpt": "OpenAIが音声や動きをそのまま理解できる新型AIモデル「GPT-6.3 Astra」を発表し、利用できる回数の上限を3倍に拡大した。",
-        "detail": "OpenAIが新しいAIモデル「GPT-6.3 Astra」を発表した。このモデルは音声や映像の動きを、文字に変換する前の状態のまま直接理解できる点が特徴とされる。これまでのモデルは音声をいったん文字に変換してから処理することが多かったが、Astraはその中間の変換を省いて扱えるという違いがある。\n\n発表にあわせて、ユーザーが利用できる回数の上限、いわゆる利用枠が従来の3倍に拡大されたことも明らかになった。これにより、同じ契約内容でもより多くの会話ややり取りができるようになる見込みだ。価格や対応言語、提供開始の具体的な日付など詳細は記事からは確認できない。\n\nこの発表により、音声や映像を使ったAIサービスを提供する企業や開発者にとって、選択肢が広がる可能性がある。利用者にとっては同じ料金でより多く使えるようになる点がメリットだが、具体的な提供範囲や対応端末、料金プランの詳細は今後の公式情報を確認する必要がある。",
-        "change_summary": "音声や動きを直接理解する新モデルの投入と、利用回数上限の3倍への拡大が同時に発表された。",
-        "impact_summary": "音声・映像を扱うAIアプリやサービスの開発者にとって、新たな技術選択肢と利用コストの改善が期待される。",
-        "action_suggestion": "提供開始時期や料金体系、対応言語などの詳細について、OpenAIの公式発表を確認する必要がある。",
-        "importance": "A",
-        "related_categories": [
-          "AIツール・モデル"
-        ],
-        "enrichment_version": "ai-radar-2026-08-30-v13-core-depth"
-      }
-    },
-    "url:https://news.google.com/rss/articles/cbmickfvx3lxte9wx1p5q2xjela3v3a0qxbvothsvnj6ohzid1nurv9vyzdhrnu5amtwugrxzwj3cfi3rmfvce1famlvlxa0wfrzslm4aklvd3zcyth2dvlkvdb1tfvwuvbxzzvwcgfjltftrupdx3vcof81uq": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmickfvx3lxte9wx1p5q2xjela3v3a0qxbvothsvnj6ohzid1nurv9vyzdhrnu5amtwugrxzwj3cfi3rmfvce1famlvlxa0wfrzslm4aklvd3zcyth2dvlkvdb1tfvwuvbxzzvwcgfjltftrupdx3vcof81uq",
-      "content_hash": "05437870dade5b2783618b8c02a9f830b987e33e2d1219216764f54fc7c6ea19",
-      "story_key": "7d73dda4de161d22b81bf9bf04cc238d4ddcaf24d6dbe216538ada9df03946ac",
-      "status": "rejected",
-      "processed_at": "2026-12-14T09:02:03.744Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "ai_skip: セキュリティ講座の宣伝的な告知記事のため除外"
-    },
-    "url:https://news.google.com/rss/articles/cbmiskfvx3lxtfbyy3jawwzvbvlxt2rscy1sa21wavdvv2p0txfxmvzuae02avzqlwzaewyxohrvtljwszvsmzaxzfnfuxvychlpa3nb": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmiskfvx3lxtfbyy3jawwzvbvlxt2rscy1sa21wavdvv2p0txfxmvzuae02avzqlwzaewyxohrvtljwszvsmzaxzfnfuxvychlpa3nb",
-      "content_hash": "c7b04b9a2d2ba671d8f95c4b83acce40a22554d23522851c5d2e1ec5fff21175",
-      "story_key": "67ec139d9caf0cdc6904c6f285d6cfd9e83153c693966cb6faa397b148791fbc",
-      "status": "rejected",
-      "processed_at": "2026-12-14T09:02:03.744Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "ai_skip: 具体的な事実に乏しい企業紹介リスト記事のため除外"
-    },
-    "url:https://news.google.com/rss/articles/cbmif0fvx3lxte16yw5ymkjjbknqszzrqkf3cwh2dhdbd3fit25ank53bfbatvlwd2vmr3pxbtlsyti0aty2sfd2z1lsszz6b3frr0jpoeixzgzuavlfvvbobjbhsug5m1ftt1f2sfjruwoybu9ruu5nntd0qmrbtfrsr2dwtf83bdq": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmif0fvx3lxte16yw5ymkjjbknqszzrqkf3cwh2dhdbd3fit25ank53bfbatvlwd2vmr3pxbtlsyti0aty2sfd2z1lsszz6b3frr0jpoeixzgzuavlfvvbobjbhsug5m1ftt1f2sfjruwoybu9ruu5nntd0qmrbtfrsr2dwtf83bdq",
-      "content_hash": "4d61fc1832aa217605a65fc0045b545c4b9883a9c96e4496b8bc1227a4ec965a",
-      "story_key": "7f7a0a48bf1d6d6efae9dd1533b0fc4a18b2ed54296db5c665cab7fa8fc6805d",
-      "status": "retry",
-      "processed_at": "2026-12-14T09:02:03.744Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "missing_or_incomplete_ai_output"
-    },
-    "url:https://news.google.com/rss/articles/cbmiu0fvx3lxte02ofczsjjot0vsaje5dzrdsvpsu01clwr0sgxebflinlnpmvlysktzn1rkx2dvmnfnnxvsq29py3bxa2v0r2tuvgvnb29rt0joy0w4": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmiu0fvx3lxte02ofczsjjot0vsaje5dzrdsvpsu01clwr0sgxebflinlnpmvlysktzn1rkx2dvmnfnnxvsq29py3bxa2v0r2tuvgvnb29rt0joy0w4",
-      "content_hash": "85474b715761644be36d739eec650b81dafafbb91be535353e20bf719e04b6e3",
-      "story_key": "dc2ca2e0987f14f84a0b7635d37ccb4f81faa1448f110becc1357fc856bd9a43",
-      "status": "retry",
-      "processed_at": "2026-12-14T09:02:03.744Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "missing_or_incomplete_ai_output"
-    },
-    "url:https://news.google.com/rss/articles/cbmiz0fvx3lxte1qctqxntduy1k5agjsam5dzw9wwlvpskpqrdj0ughid08wn0nkadjszwg0be5irzvmbxmxcwvttwjfbi1xn3l2dnhhcde2nkdkrwlsbgpkedixul9orhfmrgrozv9ulu0": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmiz0fvx3lxte1qctqxntduy1k5agjsam5dzw9wwlvpskpqrdj0ughid08wn0nkadjszwg0be5irzvmbxmxcwvttwjfbi1xn3l2dnhhcde2nkdkrwlsbgpkedixul9orhfmrgrozv9ulu0",
-      "content_hash": "a0d8b5d520a53a01ea8aaec30b2721cf329f9bb42807c5c6a950be7ce4c96f31",
-      "story_key": "202779b822e7bd29b7eb258ea529cbb4d0f457c5b90fcb4a55f58b06bfa6775a",
-      "status": "rejected",
-      "processed_at": "2026-12-14T09:02:08.991Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "ai_skip: タイトルのみで本文情報がなく事実を確認できない"
-    },
-    "url:https://news.google.com/rss/articles/cbmiqkfvx3lxte5lmkf6uwmxc3dnlw55q3b4zhu3zmhvs1n1dm4xodhwejfcc0v0z3e2mld6nupkb3fyz2lray05mnu0zw": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmiqkfvx3lxte5lmkf6uwmxc3dnlw55q3b4zhu3zmhvs1n1dm4xodhwejfcc0v0z3e2mld6nupkb3fyz2lray05mnu0zw",
-      "content_hash": "32540c061254e675d26ac2784193a3e27b29948688183180142579a7f1c09de0",
-      "story_key": "493af3c0c7c3dddb2861abc103323b081a724b6cb7097232e18146ee5d0f7165",
-      "status": "rejected",
-      "processed_at": "2026-12-14T09:02:08.991Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "ai_skip: タイトルのみで本文情報がなく事実を確認できない"
-    },
-    "url:https://news.google.com/rss/articles/cbmimafbvv95cuxpqle0nvrxsvvjmzjxqxlongxwnkffynrxenzqbdhsvljiwkf1be8tcmj3lupndk9qt3nqbhvtrf9vwgdiazb1mxhkqvjfmgvzx3pvavz3bmm1tvduazfimmw5wmk2ampiy2s2zm41b3jhm0x3qmljyzdjn19vwgdrrzjdwxrmwejjdi1vyzjtsmxtuny3rndmng": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmimafbvv95cuxpqle0nvrxsvvjmzjxqxlongxwnkffynrxenzqbdhsvljiwkf1be8tcmj3lupndk9qt3nqbhvtrf9vwgdiazb1mxhkqvjfmgvzx3pvavz3bmm1tvduazfimmw5wmk2ampiy2s2zm41b3jhm0x3qmljyzdjn19vwgdrrzjdwxrmwejjdi1vyzjtsmxtuny3rndmng",
-      "content_hash": "136b059128cf7a4303ad27029d19e64c26c2f2f68a45d579d4d1c188c1119755",
-      "story_key": "04ad0dd8394a957d726463a0ae61933aac49a35dc60bcc0c8fb4d0666ee5c4b7",
-      "status": "rejected",
-      "processed_at": "2026-12-14T09:03:29.720Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "emergency",
-      "reason": "ai_skip: 抜粋が短く具体的な発表内容や事実が確認できない"
-    },
-    "url:https://news.google.com/rss/articles/cbmiggfbvv95cuxpngrncuhonfq5nu03mfb5wlm5cnzrx0p2a2zxdey0s3fcnxpomm5frwz3bky0sedvvnf2cwpiyvfvtjjwchotuxblynzqt3rzlwhimtryrfg3atjssm1ytm1lwdlynw1hdzlpme1jduzitkmzovd5cvdjv1zovk5gx0f3": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmiggfbvv95cuxpngrncuhonfq5nu03mfb5wlm5cnzrx0p2a2zxdey0s3fcnxpomm5frwz3bky0sedvvnf2cwpiyvfvtjjwchotuxblynzqt3rzlwhimtryrfg3atjssm1ytm1lwdlynw1hdzlpme1jduzitkmzovd5cvdjv1zovk5gx0f3",
-      "content_hash": "dc37acd46cb513408f56e064748c88dee688b3d40bbba6fbdb15f429d4d5c299",
-      "story_key": "df0b50addd82f9ffa57169614deaa5a13288a1d93f84183fbf144bdcea23ba60",
-      "status": "retry",
-      "processed_at": "2026-12-14T09:03:29.720Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "emergency",
-      "reason": "missing_or_incomplete_ai_output"
-    },
-    "url:https://news.google.com/rss/articles/cbmihgfbvv95cuxpanjpbtbcs2t0mulzc3jqoujtder1uus3dhnmyzvovgnyrwnbuxaxajfooukycnrdv0ktauxzy09xa1nozlzvwwnjsta5rwowztj6r2xhujvgbev3evpoqndxeuprdwy1whfxr0nmbtbiywnqahz2exqtswhpsgxtdvfzyxbozw": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmihgfbvv95cuxpanjpbtbcs2t0mulzc3jqoujtder1uus3dhnmyzvovgnyrwnbuxaxajfooukycnrdv0ktauxzy09xa1nozlzvwwnjsta5rwowztj6r2xhujvgbev3evpoqndxeuprdwy1whfxr0nmbtbiywnqahz2exqtswhpsgxtdvfzyxbozw",
-      "content_hash": "07bc4c7b609305d3cb75f13fcbbda4371de0385190f9921e1508949d6be9e656",
-      "story_key": "13201251701c8dfb9da36026faa0ad7a67efadf6055ca8438abd1dabf75901a8",
-      "status": "retry",
-      "processed_at": "2026-12-14T09:03:29.720Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "emergency",
-      "reason": "missing_or_incomplete_ai_output"
-    },
-    "url:https://arxiv.org/abs/2612.17422": {
-      "canonical_url": "https://arxiv.org/abs/2612.17422",
-      "content_hash": "5726e6e4be1c443b117492de4c3cfd49881edfd9042ca104ca52da7749d452c2",
-      "story_key": "91dbdc493e797d3e71d5939a29b9ff120466a7ff124f7b6930b229d048f4561f",
-      "status": "retry",
-      "processed_at": "2026-12-14T09:03:29.720Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "emergency",
-      "reason": "missing_or_incomplete_ai_output"
-    },
-    "url:https://news.google.com/rss/articles/cbmiywfbvv95cuxnds1ynhpebhjmowzhnu1iq1jwt2rvbv9dyktxd0dywglqqs1omjrrnw5xu0tgexhros1wbjy1ntzywff3ogswyw1rdlbccexuyugzwwlldvbttm5pnkoxdxm4denxrnndylfxefluz24yy1d3wwjhvkstawzsvzbub3rrltfodjhpqk5pz2xitflhy1a3mvrfnfrfehbzt0xnc3jenuzurf84ovjxqzkwdvdbmdhmbehkmkdnzvjndg9dmhrqqs1kzkm0vq": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmiywfbvv95cuxnds1ynhpebhjmowzhnu1iq1jwt2rvbv9dyktxd0dywglqqs1omjrrnw5xu0tgexhros1wbjy1ntzywff3ogswyw1rdlbccexuyugzwwlldvbttm5pnkoxdxm4denxrnndylfxefluz24yy1d3wwjhvkstawzsvzbub3rrltfodjhpqk5pz2xitflhy1a3mvrfnfrfehbzt0xnc3jenuzurf84ovjxqzkwdvdbmdhmbehkmkdnzvjndg9dmhrqqs1kzkm0vq",
-      "content_hash": "27399c2170fbb6570112cb4b97d42caa428482b52a2123ab735afa63a4a0a0ec",
-      "story_key": "de5a758259294f24793daa9c99359acdd79425b12a4529dec1d08b8dfc5cc2d2",
-      "status": "retry",
-      "processed_at": "2026-12-14T09:03:29.720Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "emergency",
-      "reason": "missing_or_incomplete_ai_output"
-    },
-    "url:https://news.google.com/rss/articles/cbmiswfbvv95cuxovvpwd1rkzjrrnl9rmjvvbm1vmljhsfjitnz4dgthve5im1jkwee2qxq5twr2dhvhz2ntcgvenklctjjgwmntvwz1tgffewvpx0jcbzvjvxi5vglavujfnw96mnnqzutqulq3buk3wmh0m1bqbkh0ykjys0m1b2ddbehisunrn19xx1byeljbwkxvm0psz0i2bvlzs2t4suzpznr2s0dfuenldhrkluzsswrstq": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmiswfbvv95cuxovvpwd1rkzjrrnl9rmjvvbm1vmljhsfjitnz4dgthve5im1jkwee2qxq5twr2dhvhz2ntcgvenklctjjgwmntvwz1tgffewvpx0jcbzvjvxi5vglavujfnw96mnnqzutqulq3buk3wmh0m1bqbkh0ykjys0m1b2ddbehisunrn19xx1byeljbwkxvm0psz0i2bvlzs2t4suzpznr2s0dfuenldhrkluzsswrstq",
-      "content_hash": "5794eba1a5a4313f4781f69281da03c56ec9f6bbcb3d7586c3a84ddf02459c88",
-      "story_key": "08c8dc52e1ceff4a5bea330d82c4caddcabcc1a441ea02a9f4a010a56bd64912",
-      "status": "retry",
-      "processed_at": "2026-12-14T09:03:29.720Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "emergency",
-      "reason": "missing_or_incomplete_ai_output"
-    },
-    "url:https://news.google.com/rss/articles/cbmixkfvx3lxte8xtzztlvbvsmlguupfenh4deiyrun2uwnir0vswgkwyupynfc3t1zhx1vynm9zduloq3rfnvp1vmrudwt5sda5dl9low1nb2vsythadvhpml83tv83afe": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmixkfvx3lxte8xtzztlvbvsmlguupfenh4deiyrun2uwnir0vswgkwyupynfc3t1zhx1vynm9zduloq3rfnvp1vmrudwt5sda5dl9low1nb2vsythadvhpml83tv83afe",
-      "content_hash": "c6437a80dba59c262a875462444ccd66ac7e1f8e2fe321a1c5b9cf57f359f37e",
-      "story_key": "8bb13665c00666499b7d0160e4cb6696d544a1c03b16323934a07436c432bd7e",
-      "status": "retry",
-      "processed_at": "2026-12-14T09:04:26.060Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "emergency",
-      "reason": "missing_or_incomplete_ai_output"
-    },
-    "url:https://news.google.com/rss/articles/cbmifefvx3lxte5qaud2wehtavdhbknrumlic0vhmlducek5mwdhczc2ywntvg5ucu8xnk5uslbfvlb5owfxsgs2sni4sg9iahvxr1doc2hjaxl3ckjznznemtz6stfmn2j5m3nmvwhtbxjqys1zrnbxoe1hnjj5s1jvsgqtmhe": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmifefvx3lxte5qaud2wehtavdhbknrumlic0vhmlducek5mwdhczc2ywntvg5ucu8xnk5uslbfvlb5owfxsgs2sni4sg9iahvxr1doc2hjaxl3ckjznznemtz6stfmn2j5m3nmvwhtbxjqys1zrnbxoe1hnjj5s1jvsgqtmhe",
-      "content_hash": "436319455bea2ff673c62db4cb99919b997e488b0b7423549c0122a8b4b3bb47",
-      "story_key": "b1b59ac5b33b358f7ce21c95b5dc76d5cf6a3ba773088d3b92b4fc6fe7c76b12",
-      "status": "retry",
-      "processed_at": "2026-12-14T09:04:26.060Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "emergency",
-      "reason": "missing_or_incomplete_ai_output"
     }
   },
-  "updated_at": "2026-12-14T09:04:26.060Z"
+  "updated_at": "2026-12-14T09:41:55.467Z"
 }
