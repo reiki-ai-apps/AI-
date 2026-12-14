@@ -7,56 +7,60 @@
     "13:17",
     "19:17"
   ],
-  "window_start": "2026-12-13T08:42:16.203Z",
-  "window_end": "2026-12-14T01:53:38.892Z",
-  "last_window_end": "2026-12-14T01:53:38.892Z",
-  "last_checked_at": "2026-12-14T01:59:45.728Z",
-  "last_published_at": "2026-12-14T01:59:45.728Z",
-  "home_content_changed_at": "2026-12-14T01:59:45.728Z",
+  "window_start": "2026-12-14T01:53:38.892Z",
+  "window_end": "2026-12-14T08:59:57.043Z",
+  "last_window_end": "2026-12-14T08:59:57.043Z",
+  "last_checked_at": "2026-12-14T09:04:34.549Z",
+  "last_published_at": "2026-12-14T09:04:34.549Z",
+  "home_content_changed_at": "2026-12-14T09:04:34.549Z",
   "consecutive_unchanged_editions": 0,
   "consecutive_zero_candidate_editions": 0,
   "update_health": "HEALTHY",
   "update_health_reasons": [],
   "edition_status": "NEW_STORIES",
-  "candidate_count": 3,
-  "distinct_candidate_count": 3,
+  "candidate_count": 1,
+  "distinct_candidate_count": 1,
   "duplicate_candidate_count": 0,
   "duplicate_groups": [],
-  "novel_candidate_count": 3,
+  "novel_candidate_count": 1,
   "cross_edition_duplicate_count": 0,
   "cross_edition_duplicate_groups": [],
   "selected_count": 5,
   "target_selected_count": 5,
   "minimum_selected_count": 3,
-  "new_selected_count": 3,
-  "continued_selected_count": 2,
+  "new_selected_count": 1,
+  "continued_selected_count": 4,
   "tool_evolution_selected_count": 2,
   "carried_forward": false,
   "partially_carried_forward": true,
   "article_ids": [
     "article_14cf7b0e205e3543caa6",
-    "article_0cb30114c7f8c7eada0b",
+    "article_418c3536618690cdcc3a",
     "article_880675788118eb74a6e7",
-    "article_4cb9cbc821728ff05c9d",
+    "article_0cb30114c7f8c7eada0b",
     "article_8b113be188cac4ff71e6"
   ],
   "new_article_ids": [
-    "article_14cf7b0e205e3543caa6",
-    "article_0cb30114c7f8c7eada0b",
-    "article_4cb9cbc821728ff05c9d"
+    "article_418c3536618690cdcc3a"
   ],
   "continued_article_ids": [
+    "article_14cf7b0e205e3543caa6",
     "article_880675788118eb74a6e7",
+    "article_0cb30114c7f8c7eada0b",
     "article_8b113be188cac4ff71e6"
   ],
   "continuation_sources": {
+    "article_14cf7b0e205e3543caa6": "previous_edition",
     "article_880675788118eb74a6e7": "previous_edition",
+    "article_0cb30114c7f8c7eada0b": "previous_edition",
     "article_8b113be188cac4ff71e6": "previous_edition"
   },
   "daily_unique_rule": "前の日（日本時間）までにホームへ載せた記事と同じ出来事の記事は、二度とホームへ載せない",
   "edition_day_jst": "2026-12-14",
   "same_day_article_ids": [
+    "article_14cf7b0e205e3543caa6",
     "article_880675788118eb74a6e7",
+    "article_0cb30114c7f8c7eada0b",
     "article_8b113be188cac4ff71e6"
   ],
   "first_time_article_ids": [],
@@ -464,7 +468,8 @@
     "article_0cb30114c7f8c7eada0b": "2026-12-14",
     "article_880675788118eb74a6e7": "2026-12-14",
     "article_4cb9cbc821728ff05c9d": "2026-12-14",
-    "article_8b113be188cac4ff71e6": "2026-12-14"
+    "article_8b113be188cac4ff71e6": "2026-12-14",
+    "article_418c3536618690cdcc3a": "2026-12-14"
   },
   "home_shown_story_log": [
     {
@@ -2599,18 +2604,49 @@
       "selected_at": "2026-12-14T01:59:45.728Z",
       "edition_window_end": "2026-12-14T01:53:38.892Z",
       "shown_day": "2026-12-14"
+    },
+    {
+      "article_id": "article_418c3536618690cdcc3a",
+      "story_id": "story_3448fcccf6240bc793",
+      "title": "NVIDIA「B300」、中国の闇市場で270万ドルに高騰 米規制強化が背景",
+      "primary_entity": "NVIDIA",
+      "story_subject": "B300 AIチップの中国闇市場価格高騰",
+      "event_type": "policy",
+      "event_stage": "other",
+      "event_scope": "中国",
+      "story_entities": [
+        "NVIDIA",
+        "B300",
+        "米国輸出規制",
+        "nvidia",
+        "b300"
+      ],
+      "fact_slots": [
+        {
+          "type": "price",
+          "scope": "B300チップの中国闇市場価格",
+          "value": "270万米ドル",
+          "normalized_value": "2700000USD"
+        }
+      ],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-14T09:04:34.549Z",
+      "edition_window_end": "2026-12-14T08:59:57.043Z",
+      "shown_day": "2026-12-14"
     }
   ],
   "scores": {
     "article_14cf7b0e205e3543caa6": {
       "article_id": "article_14cf7b0e205e3543caa6",
-      "total": 101,
+      "total": 92,
       "breakdown": {
         "importance": 45,
         "topicality": 15,
         "scope": 3,
         "authority": 5,
-        "freshness": 9,
+        "freshness": 0,
         "tool_evolution": 24,
         "economic_only": 0,
         "penalty": 0
@@ -2623,15 +2659,15 @@
       ],
       "published_at": "2026-12-14T00:14:47.000Z"
     },
-    "article_0cb30114c7f8c7eada0b": {
-      "article_id": "article_0cb30114c7f8c7eada0b",
+    "article_418c3536618690cdcc3a": {
+      "article_id": "article_418c3536618690cdcc3a",
       "total": 64,
       "breakdown": {
         "importance": 25,
-        "topicality": 15,
+        "topicality": 20,
         "scope": 10,
         "authority": 5,
-        "freshness": 9,
+        "freshness": 4,
         "tool_evolution": 0,
         "economic_only": 0,
         "penalty": 0
@@ -2639,9 +2675,10 @@
       "reasons": [
         "重要度B",
         "主要AI企業・基盤",
-        "制度・安全への影響"
+        "制度・安全への影響",
+        "大きな製品・市場変化"
       ],
-      "published_at": "2026-12-13T23:30:00.000Z"
+      "published_at": "2026-12-14T04:51:32.000Z"
     },
     "article_880675788118eb74a6e7": {
       "article_id": "article_880675788118eb74a6e7",
@@ -2664,13 +2701,13 @@
       ],
       "published_at": "2026-12-12T23:44:33.000Z"
     },
-    "article_4cb9cbc821728ff05c9d": {
-      "article_id": "article_4cb9cbc821728ff05c9d",
-      "total": 43,
+    "article_0cb30114c7f8c7eada0b": {
+      "article_id": "article_0cb30114c7f8c7eada0b",
+      "total": 55,
       "breakdown": {
         "importance": 25,
-        "topicality": 7,
-        "scope": 6,
+        "topicality": 15,
+        "scope": 10,
         "authority": 5,
         "freshness": 0,
         "tool_evolution": 0,
@@ -2679,10 +2716,10 @@
       },
       "reasons": [
         "重要度B",
-        "重要な経営・研究体制",
-        "遅れて確認できた新着"
+        "主要AI企業・基盤",
+        "制度・安全への影響"
       ],
-      "published_at": "2026-12-12T04:08:00.000Z"
+      "published_at": "2026-12-13T23:30:00.000Z"
     },
     "article_8b113be188cac4ff71e6": {
       "article_id": "article_8b113be188cac4ff71e6",
@@ -2705,131 +2742,6 @@
     }
   },
   "recent_story_history": [
-    {
-      "article_id": "article_a6ca299a6b2d55f46e30",
-      "story_id": "story_e223fb130a35037017",
-      "title": "Meta、Hugging Faceで3Dシーン生成の無料AIモデルを公開",
-      "primary_entity": "Meta",
-      "story_subject": "3Dシーン生成AIモデル",
-      "event_type": "release",
-      "event_stage": "launched",
-      "event_scope": "Hugging Face上で全世界に無料公開",
-      "story_entities": [
-        "Meta",
-        "Hugging Face",
-        "meta",
-        "huggingface",
-        "hugging"
-      ],
-      "fact_slots": [
-        {
-          "type": "price",
-          "scope": "3Dシーン生成モデルの利用料金",
-          "value": "無料",
-          "normalized_value": "無料"
-        }
-      ],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-12-11T03:29:51.615Z",
-      "edition_window_end": "2026-12-11T03:23:30.134Z"
-    },
-    {
-      "article_id": "article_faea7edce74aac855c28",
-      "story_id": "story_c22b0880d38a645367",
-      "title": "AnthropicのダリオCEO、TIME誌『2026年パーソン・オブ・ザ・イヤー』に選出",
-      "primary_entity": "Anthropic",
-      "story_subject": "ダリオ・アモデイCEOのTIMEパーソン・オブ・ザ・イヤー選出",
-      "event_type": "other",
-      "event_stage": "announced",
-      "event_scope": "全世界",
-      "story_entities": [
-        "Anthropic",
-        "ダリオ・アモデイ",
-        "TIME誌",
-        "anthropic",
-        "ダリオアモデイ"
-      ],
-      "fact_slots": [
-        {
-          "type": "other",
-          "scope": "TIME誌表彰",
-          "value": "2026年パーソン・オブ・ザ・イヤー",
-          "normalized_value": "2026"
-        }
-      ],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-12-11T03:29:51.615Z",
-      "edition_window_end": "2026-12-11T03:23:30.134Z"
-    },
-    {
-      "article_id": "article_98348e1d204692a00b4e",
-      "story_id": "story_c2ab5fcab15a78460d",
-      "title": "Anthropic、AIによる暗号解読を禁止 ECC脆弱性報道を受け",
-      "primary_entity": "Anthropic",
-      "story_subject": "AIによる暗号解読禁止方針",
-      "event_type": "policy",
-      "event_stage": "announced",
-      "event_scope": "Anthropicの利用規約・AIモデル全般",
-      "story_entities": [
-        "Anthropic",
-        "ECC",
-        "anthropic",
-        "ecc"
-      ],
-      "fact_slots": [],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-12-11T03:29:51.615Z",
-      "edition_window_end": "2026-12-11T03:23:30.134Z"
-    },
-    {
-      "article_id": "article_4d6bbb79bedfd54aedf1",
-      "story_id": "story_219041e1fb1b61005f",
-      "title": "Huntress、ElevenLabsと提携しAI詐欺対策の研修を発表",
-      "primary_entity": "Huntress",
-      "story_subject": "ディープフェイク対策セキュリティ研修",
-      "event_type": "partnership",
-      "event_stage": "announced",
-      "event_scope": "企業向けセキュリティ研修",
-      "story_entities": [
-        "Huntress",
-        "ElevenLabs",
-        "huntress",
-        "elevenlabs"
-      ],
-      "fact_slots": [],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-12-11T03:29:51.615Z",
-      "edition_window_end": "2026-12-11T03:23:30.134Z"
-    },
-    {
-      "article_id": "article_a55b02e6423d47c52e12",
-      "story_id": "story_8c9f8903790e2f8638",
-      "title": "カナダ政府、海外諜報活動拡大と自国製AI構築を柱とする情報戦略を発表",
-      "primary_entity": "カナダ政府",
-      "story_subject": "海外諜報活動拡大と主権型AI構築の情報戦略",
-      "event_type": "policy",
-      "event_stage": "announced",
-      "event_scope": "カナダ国内・海外情報活動",
-      "story_entities": [
-        "カナダ政府",
-        "主権型AI",
-        "主権型ai"
-      ],
-      "fact_slots": [],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-12-11T03:29:51.615Z",
-      "edition_window_end": "2026-12-11T03:23:30.134Z"
-    },
     {
       "article_id": "article_2aa2344570c9dd02a9e4",
       "story_id": "story_034f980292db3eecf3",
@@ -3455,6 +3367,36 @@
       "previous_article_id": "",
       "selected_at": "2026-12-14T01:59:45.728Z",
       "edition_window_end": "2026-12-14T01:53:38.892Z"
+    },
+    {
+      "article_id": "article_418c3536618690cdcc3a",
+      "story_id": "story_3448fcccf6240bc793",
+      "title": "NVIDIA「B300」、中国の闇市場で270万ドルに高騰 米規制強化が背景",
+      "primary_entity": "NVIDIA",
+      "story_subject": "B300 AIチップの中国闇市場価格高騰",
+      "event_type": "policy",
+      "event_stage": "other",
+      "event_scope": "中国",
+      "story_entities": [
+        "NVIDIA",
+        "B300",
+        "米国輸出規制",
+        "nvidia",
+        "b300"
+      ],
+      "fact_slots": [
+        {
+          "type": "price",
+          "scope": "B300チップの中国闇市場価格",
+          "value": "270万米ドル",
+          "normalized_value": "2700000USD"
+        }
+      ],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-14T09:04:34.549Z",
+      "edition_window_end": "2026-12-14T08:59:57.043Z"
     }
   ]
 }
