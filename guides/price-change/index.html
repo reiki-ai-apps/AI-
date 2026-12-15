@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>変更前と後の金額を比べる | KIZASHI AI進化レーダー</title><meta name="description" content="同じ単位の二つの金額から差額と増減率を計算。入力した数字は端末の外に送りません。"><link rel="canonical" href="https://reiki-ai-apps.github.io/AI-/guides/price-change/">
+<link rel="stylesheet" href="../../assets/article-reader.css"><link rel="stylesheet" href="../guide.css"><script defer src="../guide.js"></script><script defer src="../../assets/visitor-tracker.js"></script></head><body><main>
+<a class="brand" href="../../"><img src="../../assets/ai-radar-icon-192.png" alt="">AI進化レーダー</a>
+<article class="hero guide"><h1>変更前と後の金額を比べる</h1>
+<p>二つの金額を同じ単位で入れると、差額と、元の金額から何％変わったかが分かります。</p>
+<div id="b300" class="price-case"><b>B300搭載サーバー1台の例（万米ドル）</b><p>5月の高値は210、12月上旬の提示額は270。差は60万米ドル、5月比で約28.6％増です。成約額やチップ1個の値段ではありません。</p><a href="https://www.bloomberg.com/news/articles/2026-12-10/nvidia-chip-prices-jump-30-in-china-black-market-after-us-curbs" target="_blank" rel="noopener noreferrer">数字の出典：Bloomberg ↗</a></div>
+<form data-price hidden><label>変更前の金額<input name="before" type="number" min="0" step="any" inputmode="decimal" placeholder="例：100"></label><label>変更後の金額<input name="after" type="number" min="0" step="any" inputmode="decimal" placeholder="例：130"></label><output aria-live="polite">二つの金額を入力してください。</output></form>
+<noscript><p>差額は「変更後 − 変更前」、変化率は「差額 ÷ 変更前 × 100」で計算できます。変更前が0なら変化率は計算できません。</p></noscript>
+</article></main></body></html>

@@ -2405,6 +2405,9 @@
 <div id="modalRoot"></div>
 
 <script id="visitorTracker" defer src="./assets/visitor-tracker.js"></script>
+<script id="readerActionAsset" src="./assets/reader-action.js" defer></script>
+<link rel="stylesheet" href="./assets/reader-end.css">
+<meta name="kizashi-reading-shelves" content="creative,visual,development,chips,security,law,commerce,marketing,research,policy,tools,business">
 <script defer src="./assets/operator-insights.js"></script>
 <script defer src="./assets/update-status.js"></script>
 <link rel="stylesheet" href="./assets/operator-insights.css">
@@ -4612,29 +4615,27 @@ function detailVisualHtml(u){
 
 /* ---- 読みモード（既定） ---- */
 function renderDetailRead(v,u,tool){
-  const expertVideo=isExpertVideo(u);
+  const saved=u.status==='try_later';
   document.getElementById('topActions').innerHTML =
-    `<button class="btn btn-primary" onclick="enterDetailEdit('${u.id}')">${icon('edit')}編集</button>`;
+    `<button class="btn" onclick="toggleWatchLater('${u.id}')">${icon(saved?'check':'plus')}${saved?'保存済み':'後で見る'}</button>
+     <button class="btn" aria-label="この記事を共有" onclick="shareArticle('${u.id}')">${icon('shuffle')}共有</button>
+     <button class="btn" onclick="enterDetailEdit('${u.id}')">${icon('edit')}編集</button>`;
   const paragraphs=(buildFriendlyExplanation(u)||String(u.detail||u.simple_explanation||u.manual_summary||u.ai_summary||u.raw_excerpt||u.raw_content||'')).split(/\n\s*\n/).map(s=>s.trim()).filter(Boolean);
   const body=Array.from(new Set(paragraphs));
-  const includeNote=text=>text&&!body.join('').includes(String(text).trim());
   const source=safeExternalUrl(u.source_url),evidence=safeExternalUrl(u.context_source_url);
-  v.innerHTML = `<div class="detail-grid"><div class="app-reader" data-reader="prose-first">
+  const reader=window.KizashiReaderAction,available=new Set((document.querySelector('meta[name="kizashi-reading-shelves"]')?.content||'').split(','));
+  const links=[{href:source,label:u.source_name||(isExpertVideo(u)?'元の動画':'元の記事')},{href:evidence,label:u.context_source_name||'解説の確認元'}];
+  const fallbackLink=links.find(l=>l.href);
+  const footer=reader?reader.footer({links,next:reader.choose(u,{available}),date:fmtDate(sourcePublishedAt(u)),qualification:/全編|公式説明と目次/.test(u.context_source_note||'')?'動画は公式の説明・目次に基づく要約です。':''}):
+    `<footer class="reader-sources" data-layout="one-next"><div class="reader-credit">提供元 ${fallbackLink?`<a href="${esc(fallbackLink.href)}" target="_blank" rel="noopener noreferrer">${esc(fallbackLink.label)}</a>`:'未登録'}</div><a class="reader-next" href="./archive/reading/#latest">次に読むニュースを新しい順に選ぶ →</a></footer>`;
+  v.innerHTML = `<div class="app-reader" data-reader="prose-first">
     <h1 class="detail-title-lg">${esc(u.title)}</h1>
     <div class="article-body">${body.map(p=>'<p>'+esc(p)+'</p>').join('')}</div>
     ${detailVisualHtml(u)}
-    ${storyFlowBlock(u)}
-    ${includeNote(u.impact_summary)?readBlock(u.id,'仕事への影響｜KIZASHIの見方',u.impact_summary,'bolt','#7c5cf6','#efeaff'):''}
-    ${includeNote(u.action_suggestion)?readBlock(u.id,'利用前の確認点',u.action_suggestion,'check','#16a34a','#e3f7ea','is-action'):''}
-    <footer class="reader-sources"><h2>出典・掲載情報</h2>
-      ${evidence?`<p><a href="${esc(evidence)}" target="_blank" rel="noopener noreferrer">${esc(u.context_source_name||'解説の確認元')} ↗</a>${u.context_source_note?' · '+esc(u.context_source_note):''}</p>`:''}
-      ${source&&source!==evidence?`<p><a href="${esc(source)}" data-source-id="${esc(u.article_id||u.id)}" onclick="trackAppEvent('source_open',{articleId:this.dataset.sourceId})" target="_blank" rel="noopener noreferrer">${expertVideo?'元の動画を見る':'元の記事を読む'}${u.source_name?'：'+esc(u.source_name):''} ↗</a></p>`:''}
-      <p>KIZASHI編集部 · ${esc(u.source_name||'')}${expertVideo&&u.expert_name?' · 発言：'+esc(u.expert_name):''} · ${esc(fmtDate(sourcePublishedAt(u)))}</p>
-    </footer>
-    <div class="detail-share-actions"><button class="btn" onclick="shareArticle('${u.id}')">${icon('shuffle')}この記事を共有</button>
-    <button class="btn" onclick="go('categories')">${icon('arrowLeft')}記事を探す</button></div>
-    ${u.memo&&u.memo.trim()?readBlock(u.id,'メモ',u.memo,'edit','#b45309','#fff2dd'):''}
-  </div><div>${detailSidebar(u,tool)}</div></div>`;
+    ${u.memo&&u.memo.trim()?readBlock(u.id,'自分のメモ',u.memo,'edit','#b45309','#fff2dd'):''}
+    ${footer}
+  </div>`;
+  for(const link of v.querySelectorAll('.reader-credit a'))if(link.href===source)link.addEventListener('click',()=>trackAppEvent('source_open',{articleId:String(u.article_id||u.id).slice(0,100)}));
 }
 
 /* ---- 編集モード ---- */
@@ -5679,6 +5680,9 @@ window.addEventListener('storage',e=>{
   try{DB._data=JSON.parse(e.newValue);}catch(_err){return;}
   renderNav();render();
 });
+document.getElementById('readerActionAsset')?.addEventListener('load',()=>{
+  if(route.name==='update-detail'&&!detailEdit)render();
+},{once:true});
 bootApp();
 
 /* ============================================================

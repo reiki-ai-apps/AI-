@@ -1,6 +1,8 @@
 import fs from "node:fs";
 import path from "node:path";
-import {articleParagraphs,extraNote,readerCss,readingPage,sourceList,upgradeArchivedReader} from "./article-reader.mjs";
+import {articleParagraphs,readerCss,readingPage,upgradeArchivedReader} from "./article-reader.mjs";
+import readerAction from "../assets/reader-action.js";
+import {clippingPage} from "./article-clipping.mjs";
 import {fileURLToPath} from "node:url";
 import {createRequire} from "node:module";
 const require=createRequire(import.meta.url);
@@ -68,26 +70,12 @@ function pageUrl(id){return `${baseUrl}articles/${encodeURIComponent(id)}/`;}
 function seoShell({title,description,canonical,body}){
   return `<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)} | AI進化レーダー</title><meta name="description" content="${esc(description)}"><link rel="canonical" href="${canonical}"><meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${canonical}"><style>:root{color-scheme:dark;font-family:system-ui,"Noto Sans JP",sans-serif;background:#050a14;color:#eef6ff}*{box-sizing:border-box}body{margin:0;background:#050a14}main{max-width:900px;margin:auto;padding:22px 16px 80px}a{color:#85e7eb}h1{font-size:clamp(26px,5vw,40px);line-height:1.4}p{line-height:1.8;color:#bed0df}.links{display:grid;gap:10px;margin-top:25px}.links a{display:block;padding:14px 16px;border:1px solid #255065;border-radius:12px;background:#0b1b2c;text-decoration:none}.links strong{display:block;color:#e9faff}.links span{display:block;margin-top:6px;font-size:13px;color:#a8bdcc;line-height:1.6}.crumb{font-size:14px;margin-bottom:26px}.date{font-size:12px;color:#a8bdcc}.intro{padding:18px;border-left:3px solid #66dce5;background:#0b1b2c;border-radius:0 10px 10px 0}</style></head><body><main>${body}</main></body></html>`;
 }
-function relatedArticles(item,id,pool,limit=3){
-  const categories=new Set(item.related_categories||[]);
-  const entity=clean(item.primary_entity||"",80).toLowerCase();
-  return pool.filter(candidate=>candidate.id!==id).map(candidate=>{
-    const shared=(candidate.item.related_categories||[]).filter(value=>categories.has(value));
-    const specific=shared.filter(value=>!["AIツール・モデル","企業・株式","その他","政策・行政","規制・法務"].includes(value));
-    const sameEntity=entity&&entity===clean(candidate.item.primary_entity||"",80).toLowerCase();
-    const sameEvent=String(item.event_type||"")===String(candidate.item.event_type||"");
-    const date=new Date(candidate.item.source_published_at||candidate.item.published_at||candidate.item.fetched_at||0).getTime()||0;
-    const score=(sameEntity?6:0)+specific.length*3+(sameEvent&&shared.length?2:0);
-    return {...candidate,score,date};
-  }).filter(candidate=>candidate.score>=3).sort((a,b)=>b.score-a.score||b.date-a.date).slice(0,limit);
-}
-function page(item,id,related=[],peers=[],topic=null){
+function page(item,id,next,peers=[],topic=null){
   const expertVideo=String(item.content_type||"").toLowerCase()==="expert_video";
   const sourceUrl=safeHttpUrl(item.source_url);
   const canonical=`${baseUrl}articles/${encodeURIComponent(id)}/`;
 
   const title=clean(item.title,120)||"AI重要ニュース";
-  const fact=reviewed[id];
 
   const description=searchDescription(item,expertVideo);
   const published=isoDate(item.editorial_published_at||item.source_published_at||item.published_at||item.fetched_at);
@@ -116,24 +104,12 @@ function page(item,id,related=[],peers=[],topic=null){
       {"@type":"ListItem",position:topic?3:2,name:title,item:canonical}
     ]
   }]};
-  const relatedHeading=expertVideo?"関連するAIニュース・専門家解説":"関連するAIニュース";
-  const relatedHtml=related.length?`<section class="related"><h2>${relatedHeading}</h2><div class="related-grid">${related.map(candidate=>{
-    const candidateTitle=clean(candidate.item.title,120)||"AI重要ニュース";
-    const candidateUrl=`${baseUrl}articles/${encodeURIComponent(candidate.id)}/`;
-    return `<a href="${candidateUrl}">${esc(candidateTitle)}</a>`;
-  }).join("")}</div></section>`:"";
   const parts=articleParagraphs(item),body=parts.map(text=>'<p>'+esc(text)+'</p>').join('');
-  const evidence=safeHttpUrl(item.context_source_url),sourceLinks=sourceList([
-    [evidence,item.context_source_name||'解説の確認元'],
-    [sourceUrl,(expertVideo?'元の動画を見る':'元の記事を読む')+(item.source_name?'：'+item.source_name:'')]
-  ]);
+  const evidence=safeHttpUrl(item.context_source_url);
+  const links=[{href:sourceUrl,label:item.source_name||(expertVideo?'元の動画':'元の記事')},{href:evidence,label:item.context_source_name||'補足資料'}];
+  const footer=readerAction.footer({links,next,date:displayDate(item.source_published_at||item.published_at||item.fetched_at),
+    editionDate:item.editorial_published_at?displayDate(published):'',editionIso:published,qualification:/全編|公式説明と目次/.test(item.context_source_note||'')?'動画は公式の説明・目次に基づく要約です。':''});
   const picture=visual?`<figure class="article-visual${visual.kind==='brand'?' is-brand':''}"><img class="article-image" src="${esc(visual.url)}" alt="${esc(visual.alt||visual.label)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.remove()"><figcaption>${esc(visual.label)}${visual.kind==='photo'?` · 写真: <a href="${esc(visual.creditUrl)}" target="_blank" rel="noopener noreferrer">${esc(visual.credit)}</a>${visual.licenseUrl?`（<a href="${esc(visual.licenseUrl)}" target="_blank" rel="noopener noreferrer">利用条件</a>）`:''}`:''}</figcaption></figure>`:'';
-  const copy=parts.join('');
-  const notes=extraNote('仕事への影響｜KIZASHIの見方',item.impact_summary,copy)+extraNote('利用前の確認点',fact?fact.next:item.action_suggestion,copy);
-  const metadata='<p class="byline">KIZASHI編集部'+(expertVideo&&item.expert_name?' · 発言：'+esc(item.expert_name):'')+' · '+esc(item.source_name||'情報元')+' '+esc(displayDate(item.source_published_at||item.published_at||item.fetched_at))+'</p>'
-    +(item.editorial_published_at?'<p class="byline">編集部掲載：<time datetime="'+esc(published)+'">'+esc(displayDate(published))+'</time></p>':'');
-  const sources=sourceLinks+(evidence&&item.context_source_note?'<p>'+esc(item.context_source_note)+'</p>':'');
-  const more=(topic?'<section><h2>この話題をもっと読む</h2><p><a href="'+baseUrl+'topics/'+topic.slug+'/">'+esc(topic.title)+'の記事一覧</a></p></section>':'')+relatedHtml+'<p class="note"><a href="'+baseUrl+'archive/">公開記事を月別に探す</a></p>';
   return `<!doctype html>
 <html lang="ja"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -150,7 +126,7 @@ function page(item,id,related=[],peers=[],topic=null){
 <script defer src="${baseUrl}assets/visitor-tracker.js"></script>
 ${readerCss}</head><body><main>
 <a class="brand" href="${baseUrl}"><img src="${baseUrl}assets/ai-radar-icon-192.png" alt="">AI進化レーダー</a>
-${readingPage({title:esc(title),body,figure:picture,notes,sources,metadata,more})}
+${readingPage({title:esc(title),body,figure:picture,footer})}
 </main></body></html>`;
 }
 
@@ -170,13 +146,21 @@ const currentEntries=valid.map(({id,item})=>archiveEntry(item,id));
 const archive=mergePublicArchive(currentEntries,previousArchive,id=>fs.existsSync(path.join(outRoot,id,"index.html")));
 const archiveById=new Map(archive.map(entry=>[entry.id,entry]));
 const activeTopics=TOPICS.map(topic=>({...topic,items:archive.filter(topic.match)})).filter(topic=>topic.items.length>=3);
+const sortDate=(a,b)=>String(b.published||'').localeCompare(String(a.published||''))||a.id.localeCompare(b.id);
+const chronological=archive.slice().sort(sortDate);
+const shelves=new Map(readerAction.groups.map(([slug,category])=>[slug,chronological.filter(e=>e.categories.includes(category))]).filter(([,items])=>new Set(items.map(e=>e.id.split('_rev_')[0])).size>=2));
+const available=new Set(shelves.keys());
+const appFile=path.join(root,'index.html'),app=fs.readFileSync(appFile,'utf8');
+const shell=app.replace(/<meta name="kizashi-reading-shelves" content="[^"]*">/u,'<meta name="kizashi-reading-shelves" content="'+[...available].join(',')+'">');
+if(shell!==app)fs.writeFileSync(appFile,shell,'utf8');
+const actionFor=(entry,canonicalId)=>readerAction.choose(entry,{available,canonicalId,hasArticle:id=>archiveById.has(id)});
 const sourceImagePeers=valid.map(entry=>entry.item);
 for(const {id,item} of valid){
   const dir=path.join(outRoot,id);
   fs.mkdirSync(dir,{recursive:true});
   const entry=archiveById.get(id);
   const topic=activeTopics.find(candidate=>candidate.match(entry));
-  fs.writeFileSync(path.join(dir,"index.html"),page(item,id,relatedArticles(item,id,valid),sourceImagePeers,topic),"utf8");
+  fs.writeFileSync(path.join(dir,"index.html"),page(item,id,actionFor(entry),sourceImagePeers,topic),"utf8");
 }
 fs.writeFileSync(manifestPath,JSON.stringify({version:1,items:archive},null,2)+"\n","utf8");
 
@@ -194,6 +178,14 @@ for(const topic of activeTopics){
 }
 
 fs.mkdirSync(archiveRoot,{recursive:true});
+const shelfUrl=baseUrl+'archive/reading/';
+const guidePaths=['guides/recording-questions/','guides/price-change/','guides/claude-code-version/'];
+const shelfSection=(slug,name,items)=>'<section class="shelf" id="'+slug+'"><h2>'+esc(name)+'</h2><div class="links">'+items.slice(0,14).map(e=>'<a href="'+pageUrl(e.id)+'"><strong>'+esc(e.title)+'</strong><span>'+esc(displayDate(e.published))+'</span></a>').join('')+'</div></section>';
+const shelfBody='<nav class="crumb"><a href="'+baseUrl+'">AI進化レーダー</a></nav><h1>日付順でニュースを読む</h1>'+
+    shelfSection('latest','新しいニュース',chronological.filter(e=>e.content_type!=='expert_video'))+
+    readerAction.groups.filter(([slug])=>shelves.has(slug)).map(([slug,,label])=>shelfSection(slug,label,shelves.get(slug))).join('');
+const shelfDir=path.join(archiveRoot,'reading');fs.mkdirSync(shelfDir,{recursive:true});
+fs.writeFileSync(path.join(shelfDir,'index.html'),seoShell({title:'日付順でニュースを読む',description:'関心のある分野の記事を日付順に読めます。',canonical:shelfUrl,body:shelfBody}).replace('</head>','<style>.shelf:target{scroll-margin-top:12px}main:has(.shelf:target) .shelf:not(:target){display:none}.shelf .links{margin-top:12px}</style></head>'),'utf8');
 const byMonth=new Map();
 for(const entry of archive){
   const month=/^\d{4}-\d{2}/.test(entry.published)?entry.published.slice(0,7):"date-unknown";
@@ -221,6 +213,7 @@ const sitemap=[
   `  <url><loc>${topicIndexUrl}</loc></url>`,
   ...activeTopics.map(topic=>`  <url><loc>${baseUrl}topics/${topic.slug}/</loc></url>`),
   `  <url><loc>${baseUrl}archive/</loc></url>`,
+  ...[shelfUrl,...guidePaths.map(p=>baseUrl+p)].map(url=>`  <url><loc>${url}</loc></url>`),
   ...monthPages.map(([month])=>`  <url><loc>${baseUrl}archive/${month}/</loc></url>`),
   ...archive.map(entry=>`  <url><loc>${pageUrl(entry.id)}</loc>${entry.lastmod?`<lastmod>${entry.lastmod.slice(0,10)}</lastmod>`:""}</url>`),
   `</urlset>`,""
@@ -231,8 +224,18 @@ for(const id of fs.readdirSync(outRoot)){
   if(!/^article_[a-z0-9_]+$/i.test(id))continue;
   const oldFile=path.join(outRoot,id,'index.html');
   if(!fs.existsSync(oldFile))continue;
-  const retained=fs.readFileSync(oldFile,'utf8'),upgraded=upgradeArchivedReader(retained);
+  const retained=fs.readFileSync(oldFile,'utf8');
+  const originalEntry=archiveById.get(id);
+  const revisionTargets=!originalEntry?archive.filter(e=>e.id.includes('_rev_')&&e.id.split('_rev_')[0]===id.split('_rev_')[0]):[];
+  const selfCanonical=retained.match(/<link rel="canonical" href="[^"]*\/articles\/(article_[\w-]+)\/">/u)?.[1];
+  const canonicalId=revisionTargets.length===1?revisionTargets[0].id:(archiveById.has(selfCanonical)?selfCanonical:id);
+  const title=retained.match(/<h1>([^<]+)<\/h1>/u)?.[1]||'';
+  const next=actionFor(originalEntry||{id,title},canonicalId);
+  const upgraded=upgradeArchivedReader(retained,{next,entry:originalEntry});
   if(upgraded!==retained)fs.writeFileSync(oldFile,upgraded,'utf8');
+  const memoDir=path.join(outRoot,id,'memo');fs.mkdirSync(memoDir,{recursive:true});
+  const memoFile=path.join(memoDir,'index.html'),memo=clippingPage(upgraded,pageUrl(id));
+  if(!fs.existsSync(memoFile)||fs.readFileSync(memoFile,'utf8')!==memo)fs.writeFileSync(memoFile,memo,'utf8');
   if(archiveById.has(id))continue;
   const successors=archive.filter(e=>e.id.includes('_rev_')&&e.id.split('_rev_')[0]===id.split('_rev_')[0]);
   if(successors.length!==1)continue;

@@ -1,10 +1,12 @@
 // アプリシェルの構成を変えたときは日付を更新する。
 // 画像などの静的アセットも network-first なので、同名差し替えは次回通信時に反映される。
-const CACHE_NAME = "ai-radar-v5-20261215-article-reader-v67";
+const CACHE_NAME = "ai-radar-v5-20261215-reader-next-v68";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./assets/article-reader.css",
+  "./assets/reader-end.css",
+  "./assets/reader-action.js",
   "./manifest.webmanifest",
   "./assets/visitor-tracker.js",
   "./assets/operator-insights.js",

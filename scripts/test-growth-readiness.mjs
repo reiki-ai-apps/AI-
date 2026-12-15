@@ -53,7 +53,7 @@ for(const id of ids){
   const body=page.match(/<\/h1>\s*<div class="article-body"[^>]*>([\s\S]*?)<\/div>/)?.[1]||'';
   if((body.match(/<p>/g)||[]).length<3||page.includes('やさしい要約で確認'))failures.push(`見出し直下に本文3段落がありません: ${id}`);
   if(!page.includes('class="brand" href="https://reiki-ai-apps.github.io/AI-/"'))failures.push(`記事からホームに戻れません: ${id}`);
-  if(!page.includes('href="https://reiki-ai-apps.github.io/AI-/archive/"'))failures.push(`記事から公開記事一覧への内部リンクがありません: ${id}`);
+  if(!page.includes('class="reader-next" href="https://reiki-ai-apps.github.io/AI-/'))failures.push(`記事を読んだ後のサイト内リンクがありません: ${id}`);
   if(!expertVideo&&item.editorial_image_url){
     const expected=`assets/story-photos/${id}.png`;
     if(item.editorial_image_url!==expected||!fs.existsSync(path.join(root,expected)))failures.push(`記事専用画像がありません: ${id}`);
