@@ -128,7 +128,7 @@
     ],
     "structured_complete": true,
     "raw_excerpt": "OrcaRouterによると、MiniMaxはDeepSeekのAPI更新から24時間以内に、新版を自社の定額プランに組み込みました。",
-    "detail": "コードを書くときにMiniMaxの定額プランを使っている人は、プラン内でDeepSeekの新版も使えるようになりました。OrcaRouterによると、MiniMaxは12月14日のDeepSeekのAPI更新から24時間以内に「V4.1 Flash 1214」を自社の環境に導入しました。\n\n定額で提供しているのはMiniMaxです。DeepSeekが自社のAPIを一律に定額制に変えたわけではありません。\n\n同じモデルを使う場合も、MiniMaxでは契約プランの利用枠、DeepSeekのAPIでは入出力の量に応じた料金が目安になります。",
+    "detail": "MiniMaxの定額プランで、コードを書くときにDeepSeekの新版を使えるようになりました。モデル名は「V4.1 Flash 1214」です。OrcaRouterによると、MiniMaxは12月14日のDeepSeekのAPI更新から24時間以内に新版を導入しました。\n\nAPIとは、自分のアプリからAIを呼び出すための窓口です。今回、定額で提供しているのはMiniMaxです。DeepSeekが自社のAPIを一律に定額制に変えたわけではありません。\n\n料金を比べるときの見方も違います。MiniMaxでは月額料金とプランに含まれる利用枠を確認します。DeepSeekのAPIを直接使うなら、送った文章と返ってきた回答の量が料金に影響します。",
     "change_summary": "OrcaRouterによると、MiniMaxはDeepSeekのAPI更新から24時間以内に、新版を自社の定額プランに組み込みました。",
     "impact_summary": "DeepSeekのAPIを直接使う場合は、利用量に応じて料金が決まります。",
     "action_suggestion": "MiniMaxのプラン別対応モデル",
@@ -178,6 +178,8 @@
     "home_edition_new_count": 5,
     "home_edition_continued_count": 0,
     "home_shelf_excluded": false,
+    "context_source_url": "https://www.minimax.io/m-plan",
+    "context_source_name": "MiniMaxのプラン別対応モデル",
     "reviewed_photo": {
       "kind": "licensed-photo",
       "alt": "画面に表示したコードの一行を指さして確認する様子。開発作業の資料写真で、MiniMaxの実画面ではありません。",
@@ -185,9 +187,7 @@
       "source": "https://www.pexels.com/photo/close-up-of-programmer-typing-code-on-laptop-36496927/",
       "license": "https://www.pexels.com/license/",
       "path": "assets/story-photos/article_6ce429c28392089c9c95-real.jpg"
-    },
-    "context_source_url": "https://www.minimax.io/m-plan",
-    "context_source_name": "MiniMaxのプラン別対応モデル"
+    }
   },
   {
     "tool": "AI政策・政府動向",
@@ -380,7 +380,7 @@
     ],
     "structured_complete": true,
     "raw_excerpt": "日本の国家サイバー統括室とOpenAIは12月15日、サイバー防御で協力する覚書に署名しました。",
-    "detail": "日本の国家サイバー統括室とOpenAIは12月15日、攻撃者がAIをどう悪用しているか、どんな弱点を狙っているかについて情報を共有する覚書に署名しました。\n\n対象はAI製品だけではありません。対策が間に合っていないソフトウェアの弱点を見つけ、分析し、修正するためにAIをどう使えるかも話し合います。\n\n両者はまず連絡窓口を決め、実務者向けの研修や試行のテーマを選びます。どの情報を誰と共有するかは、個別の取り組みごとに事前に決める仕組みです。",
+    "detail": "日本の国家サイバー統括室とOpenAIは12月15日、サイバー防御で協力する覚書に署名しました。攻撃者がAIをどう悪用し、どんな弱点を狙っているかを双方で共有する方針です。\n\n対象はAI製品だけではありません。例えば、開発元が修正を用意する前に見つかったソフトウェアの弱点です。これを「ゼロデイ脆弱性」と呼びます。対策が間に合っていないソフトウェアの弱点を見つけ、分析し、修正するためにAIをどう使えるかも話し合います。\n\n両者はまず連絡窓口を決め、実務者向けの研修や試行のテーマを選びます。試行で得た知見は、政府機関や重要なインフラを担う事業者に伝えることも想定しています。どの情報を誰と共有するかは、個別の取り組みごとに事前に決める仕組みです。",
     "change_summary": "日本の国家サイバー統括室とOpenAIは12月15日、サイバー防御で協力する覚書に署名しました。",
     "impact_summary": "AIを悪用する攻撃の動向や、修正が間に合っていない脆弱性の情報を共有する方針です。",
     "action_suggestion": "国家サイバー統括室の発表・覚書全文（PDF）",
@@ -431,6 +431,8 @@
     "home_edition_new_count": 5,
     "home_edition_continued_count": 0,
     "home_shelf_excluded": false,
+    "context_source_url": "https://www.cyber.go.jp/pdf/press/MoC_between_NCO_and_OpenAI.pdf",
+    "context_source_name": "国家サイバー統括室の発表・覚書全文（PDF）",
     "reviewed_photo": {
       "kind": "press-diagram",
       "alt": "2026年12月15日付のサイバーセキュリティ協力覚書で、OpenAIと日本の国家サイバー統括室の署名が並ぶ部分。",
@@ -438,9 +440,7 @@
       "source": "https://www.cyber.go.jp/pdf/press/MoC_between_NCO_and_OpenAI.pdf",
       "license": "https://www.cyber.go.jp/rights.html",
       "path": "assets/story-photos/article_5578ce9bd763e2de5fe2.png"
-    },
-    "context_source_url": "https://www.cyber.go.jp/pdf/press/MoC_between_NCO_and_OpenAI.pdf",
-    "context_source_name": "国家サイバー統括室の発表・覚書全文（PDF）"
+    }
   },
   {
     "tool": "DeepSeek",
@@ -491,7 +491,7 @@
     ],
     "structured_complete": true,
     "raw_excerpt": "DeepSeekは「V4.1 Flash 1214」で、AIチップに合わせて計算処理を書く能力を高めたと発表しました。",
-    "detail": "同じ計算でも、どのチップで動かすかによって効率のよい書き方は変わります。DeepSeekは新モデル「V4.1 Flash 1214」で、チップに計算を指示する短いプログラム「カーネル」を書く力を強化しました。\n\n同社が公開した評価の一つは、Ascend 950DT向けの複雑な処理をAIに書かせるテストです。モデル自体の学習には、NVIDIA製とAscendの両方を使っています。NVIDIA製の機器が不要になったという発表ではありません。\n\n利用料金については、入力と出力、利用時間帯で単価が変わります。比較対象のモデルと条件をそろえない限り、Claudeとの価格差を一律の倍率では示せません。",
+    "detail": "同じ計算でも、どのチップで動かすかによって効率のよい書き方は変わります。チップに計算を指示する短いプログラムを「カーネル」といいます。DeepSeekは新モデル「V4.1 Flash 1214」で、このカーネルを書く力を強化しました。\n\n同社が公開した評価の一つは、Ascend 950DT向けの複雑な処理をAIに書かせるテストです。モデル自体の学習には、NVIDIA製とAscendの両方を使っています。NVIDIA製の機器が不要になったという発表ではありません。\n\n利用料金については、入力と出力、利用時間帯で単価が変わります。比較対象のモデルと条件をそろえない限り、Claudeとの価格差を一律の倍率では示せません。",
     "change_summary": "DeepSeekは「V4.1 Flash 1214」で、AIチップに合わせて計算処理を書く能力を高めたと発表しました。",
     "impact_summary": "開発者が手作業で調整してきた「カーネル」と呼ばれるプログラムが対象です。",
     "action_suggestion": "DeepSeekの開発評価と発表資料",
@@ -546,6 +546,8 @@
     "home_edition_new_count": 5,
     "home_edition_continued_count": 0,
     "home_shelf_excluded": false,
+    "context_source_url": "https://api-docs.deepseek.com/news/news261214/",
+    "context_source_name": "DeepSeekの開発評価と発表資料",
     "reviewed_photo": {
       "kind": "licensed-photo",
       "alt": "東京科学大学のスーパーコンピューター「TSUBAME 4.0」のNVIDIA H100搭載部。GPUの資料写真で、DeepSeekの学習機ではありません。",
@@ -553,9 +555,7 @@
       "source": "https://commons.wikimedia.org/wiki/File:TSUBAME4.0_P5160984.jpg",
       "license": "https://creativecommons.org/licenses/by-sa/4.0/",
       "path": "assets/story-photos/article_e5f1b7c6bfd8561a5a26-real.jpg"
-    },
-    "context_source_url": "https://api-docs.deepseek.com/news/news261214/",
-    "context_source_name": "DeepSeekの開発評価と発表資料"
+    }
   },
   {
     "tool": "ChatGPT / OpenAI",
@@ -600,7 +600,7 @@
     ],
     "structured_complete": true,
     "raw_excerpt": "Mac版ChatGPTで、画面を見ながら声でクリックや文字入力を頼める「Skydive」の提供が始まりました。",
-    "detail": "Macで「この写真の編集メニューはどこ？」と聞くと、画面のどこを押せばよいかを示してくれます。OpenAIが発表した「Skydive」は、声や文字で頼むと、画面を見ながらクリックや入力も代行する機能です。\n\n操作を見ながら途中で指示を変えたり、自分で操作を引き継いだりできます。12月14日からMac版ChatGPTで順次提供が始まり、日本ではProとBusiness Premiumが対象です。\n\nOpenAIによると、利用中の画面の映像やマイク音声は保存しません。ただし、安全確認で問題が検出された場合は、指示の文字起こしや画面の要約、操作記録が残ることがあります。",
+    "detail": "Macで「この写真の編集メニューはどこ？」と聞くと、画面のどこを押せばよいかを示してくれます。OpenAIが発表した「Skydive」は、声や文字で頼むと、画面を見ながらクリックや入力も代行する機能です。\n\n操作を見ながら途中で指示を変えたり、自分で操作を引き継いだりできます。12月14日からMac版ChatGPTで順次提供が始まりました。日本ではProとBusiness Premiumが対象です。使い始めるには、Mac版を最新版に更新し、サイドバーのSkydiveアイコンを選びます。\n\nOpenAIによると、利用中の画面の映像やマイク音声は保存しません。ただし、安全確認で問題が検出された場合は、指示の文字起こしや画面の要約、操作記録が残ることがあります。",
     "change_summary": "Mac版ChatGPTで、画面を見ながら声でクリックや文字入力を頼める「Skydive」の提供が始まりました。",
     "impact_summary": "作業の途中でも指示を変えられます。",
     "action_suggestion": "OpenAIのSkydive実演・提供条件",
@@ -651,6 +651,8 @@
     "home_edition_new_count": 5,
     "home_edition_continued_count": 0,
     "home_shelf_excluded": false,
+    "context_source_url": "https://openai.com/index/meet-skydive/",
+    "context_source_name": "OpenAIのSkydive実演・提供条件",
     "reviewed_photo": {
       "kind": "licensed-photo",
       "alt": "キーボードから両手を離し、Macの前でマイクに向かって話す人。音声入力の資料写真で、Skydiveの実演ではありません。",
@@ -658,9 +660,7 @@
       "source": "https://www.pexels.com/photo/photo-of-a-woman-using-headphones-and-microphone-5399043/",
       "license": "https://www.pexels.com/license/",
       "path": "assets/story-photos/article_1a3904cc8a32757ecb9d-real.jpg"
-    },
-    "context_source_url": "https://openai.com/index/meet-skydive/",
-    "context_source_name": "OpenAIのSkydive実演・提供条件"
+    }
   },
   {
     "tool": "Kling AI",
