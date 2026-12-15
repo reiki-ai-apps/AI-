@@ -2233,9 +2233,6 @@
   .home-feed .ucard .ucard-footer{margin-top:2px}
   .home-feed .ucard .card-actions{width:100%}
   .home-feed .ucard .card-open{width:100%;min-height:39px}
-  .detail-quick-take{margin:0 0 16px;padding:15px 17px;border:1px solid rgba(74,214,227,.28);border-radius:13px;background:rgba(29,125,153,.10)}
-  .detail-quick-take b{display:block;margin-bottom:5px;color:#7ce7ec;font-size:11px}
-  .detail-quick-take p{margin:0;color:var(--text);font-size:15px;line-height:1.65}
   @media(max-width:620px){
     .radar-overview.has-daily-cover{min-height:0;padding:15px 14px 17px}
     .radar-overview.has-daily-cover .radar-orb{display:none}
@@ -2344,7 +2341,11 @@
   #frontpage-headlines{scroll-margin-top:150px}
   @media(min-width:900px){.mag-cover .overview-copy:has(.daily-cover-image){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-content:start;align-items:start}.mag-cover .radar-frontplate{grid-column:1/-1}.mag-cover .overview-copy .daily-cover-image{grid-column:1;grid-row:2/span 4}.mag-cover .overview-copy:has(.daily-cover-image)>:is(h2,p,.daily-cover-meta,.daily-cover-actions){grid-column:2}}
 </style>
-</head>
+<style>
+.reader-title-link{color:inherit;text-decoration:none}.reader-title-link:hover,.reader-title-link:focus-visible{text-decoration:underline}
+.app-reader .detail-title-lg{margin:0 0 .75em}.app-reader .article-body{font-size:clamp(17px,2vw,19px);line-height:1.85;overflow-wrap:anywhere}.app-reader .article-body p{margin:0 0 1em}
+.app-reader .reader-sources{border-top:1px solid var(--line);padding-top:16px;margin-top:24px;font-size:14px}.app-reader .reader-sources h2{font-size:16px}.app-reader .reader-sources a{display:inline-flex;align-items:center;min-height:44px}
+</style></head>
 <body>
 <div class="ai-boot" style="display:none" id="aiBoot" aria-hidden="true">
   <div class="boot-panel">
@@ -4039,7 +4040,7 @@ function openSourceArticle(id){
   trackAppEvent('source_open',{articleId:String(u.article_id||u.id||'').slice(0,100)});
 }
 function publicArticleUrl(u){
-  const articleId=String(u?.article_id||u?.id||'').trim();
+  const articleId=String(u?.article_id||(/^article_/.test(u?.id||'')?u.id:'')).trim();
   if(/^[A-Za-z0-9_-]{8,100}$/.test(articleId)){
     const appRoot=new URL('./',`${location.origin}${location.pathname}`);
     return new URL(`articles/${encodeURIComponent(articleId)}/`,appRoot).toString();
@@ -4203,7 +4204,7 @@ function expertVideoCard(u){
     ${thumbnail?`<div class="expert-video-thumb"><img src="${esc(thumbnail)}" alt="元動画のサムネイル" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentElement.remove()"></div>`:''}
     <div class="expert-video-person"><strong>${esc(u.expert_name||'専門家')}</strong><span>${esc(u.expert_role||'AIの専門家')}</span></div>
     <p class="billing-help">${isNew?'本日の新着':u.home_video_origin==='archive'?'最近の動画':u.home_video_origin==='reserve'?'初掲載':'前回の更新'} · 動画公開 ${esc(fmtDate(u.source_published_at))}</p>
-    <h3>${esc(u.title)}</h3><div class="expert-video-summary">${esc(summary)}</div>
+    <h3><a class="reader-title-link" href="${esc(publicArticleUrl(u))}">${esc(u.title)}</a></h3><div class="expert-video-summary">${esc(summary)}</div>
     <div class="expert-video-actions"><a class="btn btn-primary" href="${esc(publicArticleUrl(u))}">${icon('eye')}要点と背景</a>${u.source_url?`<button class="btn" onclick="openSourceArticle('${u.id}')">${icon('ext')}元動画を見る</button>`:''}</div>
   </article>`;
 }
@@ -4505,7 +4506,7 @@ function renderUpdates(v){
     list.forEach(u=>{
       const tool=toolById(u.tool_id);
       html+=`<tr>
-        <td><span class="row-title" onclick="go('update-detail','${u.id}')">${esc(u.title)}</span></td>
+        <td><a class="row-title" href="${esc(publicArticleUrl(u))}">${esc(u.title)}</a></td>
         <td>${contentTypeBadge(u)}</td>
         <td><span style="display:inline-flex;align-items:center;gap:7px"><span class="tool-dot" style="background:${toolColor(u.tool_id)}"></span><span style="font-size:13px;color:var(--text-soft);font-weight:600">${esc(isExpertVideo(u)?(u.expert_name||'専門家'):(tool?tool.name:'—'))}</span></span></td>
         <td>${catChips(u.related_categories,1)}</td>
@@ -4614,53 +4615,26 @@ function renderDetailRead(v,u,tool){
   const expertVideo=isExpertVideo(u);
   document.getElementById('topActions').innerHTML =
     `<button class="btn btn-primary" onclick="enterDetailEdit('${u.id}')">${icon('edit')}編集</button>`;
-  const rawText = (u.raw_excerpt||u.raw_content||'').trim();
-  const friendlyExplanation=buildFriendlyExplanation(u);
-  const quickText=String(u.manual_summary||u.ai_summary||u.raw_excerpt||u.simple_explanation||'').trim();
-  const showRaw = rawText && rawText!==friendlyExplanation; // 解説と同じ内容なら重複表示しない
-  v.innerHTML = `<button class="back-link" onclick="go('categories')">${icon('arrowLeft')}記事を探すに戻る</button>
-  <div class="detail-grid">
-    <div>
-      <div class="detail-head">
-        <div class="detail-toprow">
-          <span class="detail-tool"><span class="tool-dot" style="background:${toolColor(u.tool_id)}"></span>${esc(tool?tool.name:'')}</span>
-          ${contentTypeBadge(u)}
-          ${expertVideo?`<span class="detail-tool">${esc(u.expert_name||'専門家')}・${esc(u.expert_role||'AIの専門家')}</span>`:''}
-          ${u.relation_type==='follow_up'?`<span class="followup-badge">続報 ${storySequence(u)}</span>`:''}
-          ${u.relation_type==='correction'?`<span class="followup-badge is-correction">訂正・状況変更</span>`:''}
-          <span style="color:var(--text-mute);font-size:13px;margin-left:auto">${expertVideo?'元動画公開':'情報元掲載'} ${esc(fmtDate(sourcePublishedAt(u)))}</span>
-        </div>
-        <div class="detail-title-lg">${esc(u.title)}</div>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
-          ${catChips(u.related_categories)}
-        </div>
-      </div>
-
-      ${detailVisualHtml(u)}
-
-      ${quickText?`<div class="detail-quick-take"><b>まず、ここだけ</b><p>${esc(homeTeaser(quickText,160))}</p></div>`:''}
-
-      ${storyFlowBlock(u)}
-
-      ${friendlyExplanation?`<div class="read-block is-easy">
-        <div class="rb-head"><span class="rb-ico" style="background:#e9f9f0;color:#16a34a">${icon('eye')}</span><span class="rb-label">${expertVideo?'動画のやさしい解説':'やさしい解説'}（AIが要約）</span></div>
-        <div class="rb-body">${esc(friendlyExplanation)}</div>
-      </div>`:''}
-
-      ${safeExternalUrl(u.context_source_url)?`<div class="read-block"><div class="rb-head"><span class="rb-label">解説の確認元</span></div><div class="rb-body">${esc(u.context_source_note||'')}<br><a href="${esc(safeExternalUrl(u.context_source_url))}" target="_blank" rel="noopener noreferrer">${esc(u.context_source_name||'補足資料を読む')}</a></div></div>`:''}
-      <div class="detail-share-actions">
-        ${u.source_url?`<button class="btn btn-primary" onclick="openSourceArticle('${u.id}')" aria-label="${expertVideo?'元の動画・講演':'情報元の記事'}を外部サイトで見る">${icon('ext')}${expertVideo?'元の動画・講演を見る':'情報元の記事を読む'}</button>`:''}
-        <button class="btn" onclick="shareArticle('${u.id}')" aria-label="この${expertVideo?'解説':'記事'}を共有する">${icon('shuffle')}この${expertVideo?'解説':'記事'}を共有</button>
-      </div>
-
-      ${readBlock(u.id,expertVideo?'この動画で学べること':'何が変わったか',u.simple_explanation,'eye','#2563eb','#e7efff')}
-      ${readBlock(u.id,'仕事への影響',u.impact_summary,'bolt','#7c5cf6','#efeaff')}
-      ${readBlock(u.id,expertVideo?'次に確かめること':'次にやること',u.action_suggestion,'check','#16a34a','#e3f7ea','is-action')}
-      ${showRaw?readBlock(u.id,expertVideo?'動画説明・文字起こし抜粋':'原文抜粋',rawText,'updates','#64748b','#eef1f6','is-raw'):''}
-      ${u.memo&&u.memo.trim()?readBlock(u.id,'メモ',u.memo,'edit','#b45309','#fff2dd'):''}
-    </div>
-    <div>${detailSidebar(u,tool)}</div>
-  </div>`;
+  const paragraphs=(buildFriendlyExplanation(u)||String(u.detail||u.simple_explanation||u.manual_summary||u.ai_summary||u.raw_excerpt||u.raw_content||'')).split(/\n\s*\n/).map(s=>s.trim()).filter(Boolean);
+  const body=Array.from(new Set(paragraphs));
+  const includeNote=text=>text&&!body.join('').includes(String(text).trim());
+  const source=safeExternalUrl(u.source_url),evidence=safeExternalUrl(u.context_source_url);
+  v.innerHTML = `<div class="detail-grid"><div class="app-reader" data-reader="prose-first">
+    <h1 class="detail-title-lg">${esc(u.title)}</h1>
+    <div class="article-body">${body.map(p=>'<p>'+esc(p)+'</p>').join('')}</div>
+    ${detailVisualHtml(u)}
+    ${storyFlowBlock(u)}
+    ${includeNote(u.impact_summary)?readBlock(u.id,'仕事への影響｜KIZASHIの見方',u.impact_summary,'bolt','#7c5cf6','#efeaff'):''}
+    ${includeNote(u.action_suggestion)?readBlock(u.id,'利用前の確認点',u.action_suggestion,'check','#16a34a','#e3f7ea','is-action'):''}
+    <footer class="reader-sources"><h2>出典・掲載情報</h2>
+      ${evidence?`<p><a href="${esc(evidence)}" target="_blank" rel="noopener noreferrer">${esc(u.context_source_name||'解説の確認元')} ↗</a>${u.context_source_note?' · '+esc(u.context_source_note):''}</p>`:''}
+      ${source&&source!==evidence?`<p><a href="${esc(source)}" data-source-id="${esc(u.article_id||u.id)}" onclick="trackAppEvent('source_open',{articleId:this.dataset.sourceId})" target="_blank" rel="noopener noreferrer">${expertVideo?'元の動画を見る':'元の記事を読む'}${u.source_name?'：'+esc(u.source_name):''} ↗</a></p>`:''}
+      <p>KIZASHI編集部 · ${esc(u.source_name||'')}${expertVideo&&u.expert_name?' · 発言：'+esc(u.expert_name):''} · ${esc(fmtDate(sourcePublishedAt(u)))}</p>
+    </footer>
+    <div class="detail-share-actions"><button class="btn" onclick="shareArticle('${u.id}')">${icon('shuffle')}この記事を共有</button>
+    <button class="btn" onclick="go('categories')">${icon('arrowLeft')}記事を探す</button></div>
+    ${u.memo&&u.memo.trim()?readBlock(u.id,'メモ',u.memo,'edit','#b45309','#fff2dd'):''}
+  </div><div>${detailSidebar(u,tool)}</div></div>`;
 }
 
 /* ---- 編集モード ---- */
@@ -5130,7 +5104,7 @@ function renderTryList(v){
         <span style="display:inline-flex;align-items:center;gap:6px"><span class="tool-dot" style="background:${toolColor(u.tool_id)}"></span><span style="font-size:12.5px;font-weight:700;color:var(--text-soft)">${esc(tool?tool.name:'')}</span></span>
         <span style="margin-left:auto;font-size:12px;color:var(--text-mute)">${relDate(u.published_at)}</span>
       </div>
-      <div style="font-weight:700;font-size:15px;line-height:1.4;cursor:pointer" onclick="go('update-detail','${u.id}')">${esc(u.title)}</div>
+      <a class="reader-title-link" style="font-weight:700;font-size:15px;line-height:1.5" href="${esc(publicArticleUrl(u))}">${esc(u.title)}</a>
       <div style="font-size:13px;color:var(--text-soft);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden">${esc(u.action_suggestion||u.manual_summary||u.raw_excerpt||'')}</div>
       <div style="display:flex;gap:7px;margin-top:2px;flex-wrap:wrap">
         ${tryTab!=='try_later'?`<button class="btn btn-sm" onclick="quickStatus('${u.id}','try_later');renderTryList(document.getElementById('view'))">${icon('flask')}後で見る</button>`:''}

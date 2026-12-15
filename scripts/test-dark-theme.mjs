@@ -35,9 +35,9 @@ const checks=[
 if(!article)checks.push([false,"at least one public article exists"]);
 else{
   const articleHtml=read(path.join("articles",article.name,"index.html"));
-  checks.push([articleHtml.includes("color-scheme:dark"),"public articles use a dark reading canvas"]);
-  checks.push([articleHtml.includes("background:#081526"),"public article sections use dark surfaces"]);
-  checks.push([articleHtml.includes("background:#0b1d31"),"secondary article buttons use the original dark surface"]);
+  const css=read("assets/article-reader.css");
+  checks.push([articleHtml.includes('../../assets/article-reader.css')&&css.includes("color-scheme:dark"),"public articles load the dark reading canvas"]);
+  checks.push([css.includes("background:#081526")&&contrast("#e3ebf3","#081526")>=7,"long-form text on the dark surface has strong contrast"]);
 }
 
 const failed=checks.filter(([ok])=>!ok);

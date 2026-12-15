@@ -65,8 +65,8 @@ assert.equal(extractSourceImage(`<meta property="og:url" content="https://openai
 assert.equal(extractSourceImage(`<meta property="og:image" content="${publisher}">`,publisher),'','article page cannot be its own preview image');
 assert.match(html,/function articleMedia\(u\)/);
 assert.match(html,/function articleVisual\(u\)/);
-assert.match(html,/\$\{detailVisualHtml\(u\)\}[\s\S]*\$\{storyFlowBlock\(u\)\}/,
-  'article detail shows its own visual before the explanation');
+assert.match(html,/class="app-reader"[\s\S]*?class="article-body"[\s\S]*?\$\{detailVisualHtml\(u\)\}[\s\S]*?class="reader-sources"/,
+  'the reader gets the full article before the credited visual and sources');
 const detailVisualCode=html.slice(html.indexOf('function detailVisualHtml(u){'),html.indexOf('/* ---- 読みモード（既定） ---- */'));
 const detailVisualContext=vm.createContext({articleVisual,esc:value=>String(value).replaceAll('&','&amp;').replaceAll('"','&quot;')});
 vm.runInContext(detailVisualCode,detailVisualContext);

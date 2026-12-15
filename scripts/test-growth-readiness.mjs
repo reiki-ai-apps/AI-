@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import {publicationTextIssues} from "./publication-quality.cjs";
 import "./test-publication-quality.mjs";
+import "./test-article-reader.mjs";
 import path from "node:path";
 import {fileURLToPath} from "node:url";
 
@@ -16,7 +17,7 @@ const requireText=(body,text,label)=>{if(!body.includes(text))failures.push(labe
 for(const text of [
   '<link rel="canonical" href="https://reiki-ai-apps.github.io/AI-/"',
   'property="og:title"','name="twitter:card"','"@type":"WebSite"','function shareArticle','一般利用者向けの登録・ログイン機能はありません',
-  '詳しく読む','detail-quick-take','今回の新着${newCount?` ${newCount}件`:\'\'}を話題性・重要性で審査','前の日までに載せていない記事から選定','function trackAppEvent',
+  '詳しく読む','app-reader','今回の新着${newCount?` ${newCount}件`:\'\'}を話題性・重要性で審査','前の日までに載せていない記事から選定','function trackAppEvent',
   '興味のある情報テーマを好きなだけ選んでください','AI要約の根拠になった元の記事を、登録なしで確認できます','function renderOperator',
   'id="visitorTracker"',"data-operator-account-daily-opens",
   "String(u.article_id||'')===key",'href="${esc(publicArticleUrl(u))}"'
@@ -49,13 +50,9 @@ for(const id of ids){
   const page=fs.readFileSync(file,"utf8");
   if(!page.includes('application/ld+json')||!page.includes('BreadcrumbList')||!page.includes(`/articles/${encodeURIComponent(id)}/`))failures.push(`記事SEOが不完全です: ${id}`);
   if(!page.includes('assets/visitor-tracker.js'))failures.push(`記事閲覧が累計ユニーク閲覧者に反映されません: ${id}`);
-  const expectedCta=expertVideo
-    ?`href="https://reiki-ai-apps.github.io/AI-/">動画の内容をやさしい要約で確認</a>`
-    :`href="https://reiki-ai-apps.github.io/AI-/">AI最新ニュースをやさしい要約で確認</a>`;
-  const expectedHeading=expertVideo?"<h2>動画のやさしい解説</h2>":"<h2>やさしい解説</h2>";
-  if(!page.includes(expectedCta))failures.push(`記事から一覧への導線がありません: ${id}`);
-  if(!page.includes(expectedHeading))failures.push(`記事に内容別のやさしい解説がありません: ${id}`);
-  if((page.match(/<\/p><p>/g)||[]).length<2)failures.push(`やさしい解説の3段落が保持されていません: ${id}`);
+  const body=page.match(/<\/h1>\s*<div class="article-body"[^>]*>([\s\S]*?)<\/div>/)?.[1]||'';
+  if((body.match(/<p>/g)||[]).length<3||page.includes('やさしい要約で確認'))failures.push(`見出し直下に本文3段落がありません: ${id}`);
+  if(!page.includes('class="brand" href="https://reiki-ai-apps.github.io/AI-/"'))failures.push(`記事からホームに戻れません: ${id}`);
   if(!page.includes('href="https://reiki-ai-apps.github.io/AI-/archive/"'))failures.push(`記事から公開記事一覧への内部リンクがありません: ${id}`);
   if(!expertVideo&&item.editorial_image_url){
     const expected=`assets/story-photos/${id}.png`;

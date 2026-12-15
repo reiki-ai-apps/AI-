@@ -1,9 +1,10 @@
 // アプリシェルの構成を変えたときは日付を更新する。
 // 画像などの静的アセットも network-first なので、同名差し替えは次回通信時に反映される。
-const CACHE_NAME = "ai-radar-v5-20261205-frontpage-v66";
+const CACHE_NAME = "ai-radar-v5-20261215-article-reader-v67";
 const APP_SHELL = [
   "./",
   "./index.html",
+  "./assets/article-reader.css",
   "./manifest.webmanifest",
   "./assets/visitor-tracker.js",
   "./assets/operator-insights.js",
@@ -89,7 +90,7 @@ self.addEventListener("fetch", event => {
   // sw.js・manifest・画像などをブラウザで直接開いても、index.html の
   // キャッシュへ上書きしない。アプリ本体のURLだけをアプリシェルとして扱う。
   if (request.mode === "navigate") {
-    event.respondWith(fetch(request));
+    event.respondWith(url.pathname.startsWith(scopePath+"articles/") ? fetch(request,{cache:"no-cache"}) : fetch(request));
     return;
   }
 
