@@ -1,4 +1,44 @@
 {
+  "article_e5f1b7c6bfd8561a5a26": {
+    "title": "DeepSeek、AIチップ向けの計算コードを書く力を強化",
+    "answer": "DeepSeekは「V4.1 Flash 1214」で、AIチップに合わせて計算処理を書く能力を高めたと発表しました。",
+    "impact": "開発者が手作業で調整してきた「カーネル」と呼ばれるプログラムが対象です。",
+    "detail": "同じ計算でも、どのチップで動かすかによって効率のよい書き方は変わります。DeepSeekは新モデル「V4.1 Flash 1214」で、チップに計算を指示する短いプログラム「カーネル」を書く力を強化しました。\n\n同社が公開した評価の一つは、Ascend 950DT向けの複雑な処理をAIに書かせるテストです。モデル自体の学習には、NVIDIA製とAscendの両方を使っています。NVIDIA製の機器が不要になったという発表ではありません。\n\n利用料金については、入力と出力、利用時間帯で単価が変わります。比較対象のモデルと条件をそろえない限り、Claudeとの価格差を一律の倍率では示せません。",
+    "source": "DeepSeekの開発評価と発表資料",
+    "url": "https://api-docs.deepseek.com/news/news261214/",
+    "excerpt": "DeepSeekは「V4.1 Flash 1214」で、AIチップに合わせて計算処理を書く能力を高めたと発表しました。",
+    "next": "DeepSeekの開発評価と発表資料"
+  },
+  "article_6ce429c28392089c9c95": {
+    "title": "MiniMaxの定額プランにDeepSeekの新版「V4.1 Flash 1214」",
+    "answer": "OrcaRouterによると、MiniMaxはDeepSeekのAPI更新から24時間以内に、新版を自社の定額プランに組み込みました。",
+    "impact": "DeepSeekのAPIを直接使う場合は、利用量に応じて料金が決まります。",
+    "detail": "コードを書くときにMiniMaxの定額プランを使っている人は、プラン内でDeepSeekの新版も使えるようになりました。OrcaRouterによると、MiniMaxは12月14日のDeepSeekのAPI更新から24時間以内に「V4.1 Flash 1214」を自社の環境に導入しました。\n\n定額で提供しているのはMiniMaxです。DeepSeekが自社のAPIを一律に定額制に変えたわけではありません。\n\n同じモデルを使う場合も、MiniMaxでは契約プランの利用枠、DeepSeekのAPIでは入出力の量に応じた料金が目安になります。",
+    "source": "MiniMaxのプラン別対応モデル",
+    "url": "https://www.minimax.io/m-plan",
+    "excerpt": "OrcaRouterによると、MiniMaxはDeepSeekのAPI更新から24時間以内に、新版を自社の定額プランに組み込みました。",
+    "next": "MiniMaxのプラン別対応モデル"
+  },
+  "article_5578ce9bd763e2de5fe2": {
+    "title": "国家サイバー統括室とOpenAI、未修正の脆弱性を巡る情報共有で覚書",
+    "answer": "日本の国家サイバー統括室とOpenAIは12月15日、サイバー防御で協力する覚書に署名しました。",
+    "impact": "AIを悪用する攻撃の動向や、修正が間に合っていない脆弱性の情報を共有する方針です。",
+    "detail": "日本の国家サイバー統括室とOpenAIは12月15日、攻撃者がAIをどう悪用しているか、どんな弱点を狙っているかについて情報を共有する覚書に署名しました。\n\n対象はAI製品だけではありません。対策が間に合っていないソフトウェアの弱点を見つけ、分析し、修正するためにAIをどう使えるかも話し合います。\n\n両者はまず連絡窓口を決め、実務者向けの研修や試行のテーマを選びます。どの情報を誰と共有するかは、個別の取り組みごとに事前に決める仕組みです。",
+    "source": "国家サイバー統括室の発表・覚書全文（PDF）",
+    "url": "https://www.cyber.go.jp/pdf/press/MoC_between_NCO_and_OpenAI.pdf",
+    "excerpt": "日本の国家サイバー統括室とOpenAIは12月15日、サイバー防御で協力する覚書に署名しました。",
+    "next": "国家サイバー統括室の発表・覚書全文（PDF）"
+  },
+  "article_1a3904cc8a32757ecb9d": {
+    "title": "ChatGPTの「Skydive」、Macに話しかけてアプリを操作",
+    "answer": "Mac版ChatGPTで、画面を見ながら声でクリックや文字入力を頼める「Skydive」の提供が始まりました。",
+    "impact": "作業の途中でも指示を変えられます。",
+    "detail": "Macで「この写真の編集メニューはどこ？」と聞くと、画面のどこを押せばよいかを示してくれます。OpenAIが発表した「Skydive」は、声や文字で頼むと、画面を見ながらクリックや入力も代行する機能です。\n\n操作を見ながら途中で指示を変えたり、自分で操作を引き継いだりできます。12月14日からMac版ChatGPTで順次提供が始まり、日本ではProとBusiness Premiumが対象です。\n\nOpenAIによると、利用中の画面の映像やマイク音声は保存しません。ただし、安全確認で問題が検出された場合は、指示の文字起こしや画面の要約、操作記録が残ることがあります。",
+    "source": "OpenAIのSkydive実演・提供条件",
+    "url": "https://openai.com/index/meet-skydive/",
+    "excerpt": "Mac版ChatGPTで、画面を見ながら声でクリックや文字入力を頼める「Skydive」の提供が始まりました。",
+    "next": "OpenAIのSkydive実演・提供条件"
+  },
   "article_14cf7b0e205e3543caa6": {
     "title":"OpenAI、動画と音を読み取る「GPT-6.3 Astra」を公開　3プランで利用枠が3倍に",
     "excerpt":"録画の動きと音を一緒に分析できる新モデルです。Plus・Pro・Businessでは、同じプランで使える枠が前モデルの3倍になります。",
