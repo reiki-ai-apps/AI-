@@ -22379,6 +22379,128 @@
       "lane": "emergency",
       "reason": "ai_skip: 抜粋がタイトル繰り返しのみで具体的事実が確認できない"
     },
+    "url:https://news.google.com/rss/articles/cbmixkfvx3lxte9yr3p2emtlsnhavjzyqxjnynrlsnj1wmhin3vqn2tpofi3nfjjdhywbe1faxhduzaznzzurjzqtxa5b1dfdhfkwmzbq3dzulu3skjhx3c1wvlhtwtpmxc": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmixkfvx3lxte9yr3p2emtlsnhavjzyqxjnynrlsnj1wmhin3vqn2tpofi3nfjjdhywbe1faxhduzaznzzurjzqtxa5b1dfdhfkwmzbq3dzulu3skjhx3c1wvlhtwtpmxc",
+      "content_hash": "45d0fb95a16b6d2b8d415d6038beb6e998ad9f765dadec1d295dae206f383a11",
+      "story_key": "c8b0340a1b9ccc4d2d4063a9c4245ad03db44fcedaeb52b5d315af35d7f4c72a",
+      "status": "rejected",
+      "processed_at": "2026-12-16T04:46:18.293Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "expert",
+      "reason": "ai_skip: 講演内容の具体的発言や論点が確認できない"
+    },
+    "url:https://news.google.com/rss/articles/cbmiakfvx3lxtfboykdzyjlimwloq0njturzwjjiy2hcwmj4m2dswe9cznjqzgnfmmtrvgvktmlzehryyjfpsnfmckznlwxddklqauntathtu2xevvnyy19sy3pnvudveuvgr045em8wyw5hnke": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmiakfvx3lxtfboykdzyjlimwloq0njturzwjjiy2hcwmj4m2dswe9cznjqzgnfmmtrvgvktmlzehryyjfpsnfmckznlwxddklqauntathtu2xevvnyy19sy3pnvudveuvgr045em8wyw5hnke",
+      "content_hash": "55d4eb0f075b7e9a0a922aeb4f7e2769cadcb3a1b8e04590defcea49a9e30469",
+      "story_key": "5f4087a78856fe9b4340b907548049dbdd9e7a66fca73e9cbc91f97ab7a8d5f5",
+      "status": "rejected",
+      "processed_at": "2026-12-16T04:46:18.293Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "expert",
+      "reason": "ai_skip: セミナー集客の宣伝記事で内容が確認できない"
+    },
+    "url:https://www.youtube.com/watch?v=-w4zygbrm8e": {
+      "canonical_url": "https://www.youtube.com/watch?v=-w4zygbrm8e",
+      "content_hash": "1c0ecb3e80c3d6878da8b693b2e51d16a6cdeaadea917cd1450458969d47f9ec",
+      "story_key": "360bc39383d59c8a5e639c852edc55756d0678f3bce73731a71297810429e91c",
+      "status": "enriched",
+      "processed_at": "2026-12-16T04:46:48.600Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "expert",
+      "reason": "",
+      "result": {
+        "tool": "専門家動画・発言",
+        "content_type": "expert_video",
+        "expert_id": "tomohiro-ikeda",
+        "expert_ids": [
+          "tomohiro-ikeda"
+        ],
+        "expert_name": "池田朋弘（いけとも）",
+        "expert_names": [
+          "池田朋弘（いけとも）"
+        ],
+        "expert_role": "生成AIの仕事への活用を教える解説者",
+        "expert_tier": "practical_ai_educator",
+        "platform": "YouTube",
+        "video_id": "-W4zYGbRm8E",
+        "source_trust": "primary",
+        "title": "複数AIを一括管理するツール「Orca」の使い方解説動画",
+        "source_url": "https://www.youtube.com/watch?v=-W4zYGbRm8E",
+        "source_name": "いけともch",
+        "is_official": true,
+        "published_at": "2026-12-09T11:00:06.000Z",
+        "source_published_at": "2026-12-09T11:00:06.000Z",
+        "source_updated_at": "",
+        "source_date_status": "published",
+        "fetched_at": "2026-12-16T04:44:55.697Z",
+        "event_at": "",
+        "event_status": "継続中",
+        "event_date_precision": "unknown",
+        "story_entities": [
+          "Orca",
+          "Claude Code",
+          "Codex"
+        ],
+        "primary_entity": "池田朋弘",
+        "story_subject": "AIエージェント管理ツールOrcaの使い方",
+        "event_type": "other",
+        "event_stage": "other",
+        "event_scope": "個人・業務利用向けデスクトップ環境",
+        "fact_slots": [],
+        "new_facts": [
+          "Orcaは無料で複数のAIツールを一画面から管理できる",
+          "動画内でOrca Botsやスマホ連携、Mac miniでの常時稼働も紹介された"
+        ],
+        "structured_complete": true,
+        "raw_excerpt": "池田朋弘氏が、Claude・Codex・Geminiを一画面で管理できる無料ツール「Orca」の導入と使い分け方法を解説した。",
+        "detail": "池田朋弘さんが動画でOrcaというツールの使い方を解説した。OrcaはClaude、Codex、Geminiなど複数のAIを一つの画面で管理できる無料ツールだ。これまでは複数のAIを別々の画面で起動して使う必要があった。\n\n動画ではOrcaの導入手順やAIツールの追加方法を画面で実演している。作業内容や利用できる回数の残りに応じてAIを自動で切り替える仕組みを紹介した。得意な作業ごとにAIを使い分けることで、無駄なく仕事を進められる。\n\n非エンジニアでも複数のAIを一元管理できるようになる。スマホとの連携やMac miniでの常時稼働といった応用例も紹介された。Orca自体の料金体系や対応環境の詳細は動画内で明言されていない。",
+        "change_summary": "複数のAIツールを一つの画面からまとめて操作し、得意分野や利用枠に応じて自動的に使い分けられる点が新しい。",
+        "impact_summary": "非エンジニアでも複数のAIを効率よく併用できるようになり、作業の振り分けにかかる手間が減る可能性がある。",
+        "action_suggestion": "Orcaの公式リポジトリ（GitHub）で最新の導入方法を確認でき、12月13日に実践ハンズオンが予定されている。",
+        "importance": "B",
+        "related_categories": [
+          "AIツール・モデル",
+          "アプリ開発・自動化"
+        ],
+        "enrichment_version": "ai-radar-2026-08-30-v13-core-depth"
+      }
+    },
+    "url:https://news.google.com/rss/articles/cbmir0fvx3lxtfazrwjczwoxde5aou1gymvfm3jxvllqtflpa3zqwvv3m2houdhfujvuumjywjb3qkppds1ybvjkrll2umtkv0rf": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmir0fvx3lxtfazrwjczwoxde5aou1gymvfm3jxvllqtflpa3zqwvv3m2houdhfujvuumjywjb3qkppds1ybvjkrll2umtkv0rf",
+      "content_hash": "ddb2fde88576e532d1028a84fbf340ee3eb1473160e68c5a39a066d9918af6a0",
+      "story_key": "cb12395b89d15375f28f886f64149a9a15bf716b2789e082b9a496adcd8cfc02",
+      "status": "rejected",
+      "processed_at": "2026-12-16T04:46:48.600Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "expert",
+      "reason": "ai_skip: 登壇告知のみで具体的な発言内容や主張が確認できない"
+    },
+    "url:https://news.google.com/rss/articles/cbmirkfvx3lxte02r1dpwgxhvny2c3rvyxrgovlrsvy4wglhbdzkakxpx1q5etdmbi1tvnham1dpnxbrbhjknjrilwrpyjzgeue": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmirkfvx3lxte02r1dpwgxhvny2c3rvyxrgovlrsvy4wglhbdzkakxpx1q5etdmbi1tvnham1dpnxbrbhjknjrilwrpyjzgeue",
+      "content_hash": "345faf044a990f0c169ecb544478e567662eeff1af1e9e70397dc3628e7221fc",
+      "story_key": "3adea2cf6746ed15caf54a7ea641ca0e158b165e8a0181c5584721bee47cbcc4",
+      "status": "rejected",
+      "processed_at": "2026-12-16T04:46:50.823Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "expert",
+      "reason": "ai_skip: 反応まとめのみで具体的な主張や内容が確認できない"
+    },
+    "url:https://openai.com/index/dynamic-weird-machine-programming": {
+      "canonical_url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "content_hash": "d6c80b75d61b3f6d9bd0ad67f7b62319c0ff8af1bb9474ce70ff99a1f3d4acf0",
+      "story_key": "1aa5790f1a535d048200aab182af77851923beb77cea15c73144f34cbb7fcd62",
+      "status": "retry",
+      "processed_at": "2026-12-16T04:47:19.621Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "emergency",
+      "reason": "missing_or_incomplete_ai_output"
+    },
     "url:https://news.google.com/rss/articles/cbmiiafbvv95cuxpyld5sudrchu5ampimem2ofnnnuzmugtvtxrhcnjqrm51yuxoy3zfr2ywu1hlchnxohvvmtjcnujhmmu2wlduc21fnfppmgzzqmtot1nqbmjawgzfuhdnc2itzk5fmtroqjzszxz3exgwnnzlylbisudmrddpr0nta1hhdfljcm9v": {
       "canonical_url": "https://news.google.com/rss/articles/cbmiiafbvv95cuxpyld5sudrchu5ampimem2ofnnnuzmugtvtxrhcnjqrm51yuxoy3zfr2ywu1hlchnxohvvmtjcnujhmmu2wlduc21fnfppmgzzqmtot1nqbmjawgzfuhdnc2itzk5fmtroqjzszxz3exgwnnzlylbisudmrddpr0nta1hhdfljcm9v",
       "content_hash": "67be59b894750c3c08bd2cbf786fa6b77879a1b6bbbf947396f5dcb85c9bf3d6",
@@ -23097,129 +23219,7 @@
         ],
         "home_shelf_excluded": true
       }
-    },
-    "url:https://news.google.com/rss/articles/cbmixkfvx3lxte9yr3p2emtlsnhavjzyqxjnynrlsnj1wmhin3vqn2tpofi3nfjjdhywbe1faxhduzaznzzurjzqtxa5b1dfdhfkwmzbq3dzulu3skjhx3c1wvlhtwtpmxc": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmixkfvx3lxte9yr3p2emtlsnhavjzyqxjnynrlsnj1wmhin3vqn2tpofi3nfjjdhywbe1faxhduzaznzzurjzqtxa5b1dfdhfkwmzbq3dzulu3skjhx3c1wvlhtwtpmxc",
-      "content_hash": "45d0fb95a16b6d2b8d415d6038beb6e998ad9f765dadec1d295dae206f383a11",
-      "story_key": "c8b0340a1b9ccc4d2d4063a9c4245ad03db44fcedaeb52b5d315af35d7f4c72a",
-      "status": "rejected",
-      "processed_at": "2026-12-16T04:46:18.293Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "expert",
-      "reason": "ai_skip: 講演内容の具体的発言や論点が確認できない"
-    },
-    "url:https://news.google.com/rss/articles/cbmiakfvx3lxtfboykdzyjlimwloq0njturzwjjiy2hcwmj4m2dswe9cznjqzgnfmmtrvgvktmlzehryyjfpsnfmckznlwxddklqauntathtu2xevvnyy19sy3pnvudveuvgr045em8wyw5hnke": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmiakfvx3lxtfboykdzyjlimwloq0njturzwjjiy2hcwmj4m2dswe9cznjqzgnfmmtrvgvktmlzehryyjfpsnfmckznlwxddklqauntathtu2xevvnyy19sy3pnvudveuvgr045em8wyw5hnke",
-      "content_hash": "55d4eb0f075b7e9a0a922aeb4f7e2769cadcb3a1b8e04590defcea49a9e30469",
-      "story_key": "5f4087a78856fe9b4340b907548049dbdd9e7a66fca73e9cbc91f97ab7a8d5f5",
-      "status": "rejected",
-      "processed_at": "2026-12-16T04:46:18.293Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "expert",
-      "reason": "ai_skip: セミナー集客の宣伝記事で内容が確認できない"
-    },
-    "url:https://www.youtube.com/watch?v=-w4zygbrm8e": {
-      "canonical_url": "https://www.youtube.com/watch?v=-w4zygbrm8e",
-      "content_hash": "1c0ecb3e80c3d6878da8b693b2e51d16a6cdeaadea917cd1450458969d47f9ec",
-      "story_key": "360bc39383d59c8a5e639c852edc55756d0678f3bce73731a71297810429e91c",
-      "status": "enriched",
-      "processed_at": "2026-12-16T04:46:48.600Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "expert",
-      "reason": "",
-      "result": {
-        "tool": "専門家動画・発言",
-        "content_type": "expert_video",
-        "expert_id": "tomohiro-ikeda",
-        "expert_ids": [
-          "tomohiro-ikeda"
-        ],
-        "expert_name": "池田朋弘（いけとも）",
-        "expert_names": [
-          "池田朋弘（いけとも）"
-        ],
-        "expert_role": "生成AIの仕事への活用を教える解説者",
-        "expert_tier": "practical_ai_educator",
-        "platform": "YouTube",
-        "video_id": "-W4zYGbRm8E",
-        "source_trust": "primary",
-        "title": "複数AIを一括管理するツール「Orca」の使い方解説動画",
-        "source_url": "https://www.youtube.com/watch?v=-W4zYGbRm8E",
-        "source_name": "いけともch",
-        "is_official": true,
-        "published_at": "2026-12-09T11:00:06.000Z",
-        "source_published_at": "2026-12-09T11:00:06.000Z",
-        "source_updated_at": "",
-        "source_date_status": "published",
-        "fetched_at": "2026-12-16T04:44:55.697Z",
-        "event_at": "",
-        "event_status": "継続中",
-        "event_date_precision": "unknown",
-        "story_entities": [
-          "Orca",
-          "Claude Code",
-          "Codex"
-        ],
-        "primary_entity": "池田朋弘",
-        "story_subject": "AIエージェント管理ツールOrcaの使い方",
-        "event_type": "other",
-        "event_stage": "other",
-        "event_scope": "個人・業務利用向けデスクトップ環境",
-        "fact_slots": [],
-        "new_facts": [
-          "Orcaは無料で複数のAIツールを一画面から管理できる",
-          "動画内でOrca Botsやスマホ連携、Mac miniでの常時稼働も紹介された"
-        ],
-        "structured_complete": true,
-        "raw_excerpt": "池田朋弘氏が、Claude・Codex・Geminiを一画面で管理できる無料ツール「Orca」の導入と使い分け方法を解説した。",
-        "detail": "池田朋弘さんが動画でOrcaというツールの使い方を解説した。OrcaはClaude、Codex、Geminiなど複数のAIを一つの画面で管理できる無料ツールだ。これまでは複数のAIを別々の画面で起動して使う必要があった。\n\n動画ではOrcaの導入手順やAIツールの追加方法を画面で実演している。作業内容や利用できる回数の残りに応じてAIを自動で切り替える仕組みを紹介した。得意な作業ごとにAIを使い分けることで、無駄なく仕事を進められる。\n\n非エンジニアでも複数のAIを一元管理できるようになる。スマホとの連携やMac miniでの常時稼働といった応用例も紹介された。Orca自体の料金体系や対応環境の詳細は動画内で明言されていない。",
-        "change_summary": "複数のAIツールを一つの画面からまとめて操作し、得意分野や利用枠に応じて自動的に使い分けられる点が新しい。",
-        "impact_summary": "非エンジニアでも複数のAIを効率よく併用できるようになり、作業の振り分けにかかる手間が減る可能性がある。",
-        "action_suggestion": "Orcaの公式リポジトリ（GitHub）で最新の導入方法を確認でき、12月13日に実践ハンズオンが予定されている。",
-        "importance": "B",
-        "related_categories": [
-          "AIツール・モデル",
-          "アプリ開発・自動化"
-        ],
-        "enrichment_version": "ai-radar-2026-08-30-v13-core-depth"
-      }
-    },
-    "url:https://news.google.com/rss/articles/cbmir0fvx3lxtfazrwjczwoxde5aou1gymvfm3jxvllqtflpa3zqwvv3m2houdhfujvuumjywjb3qkppds1ybvjkrll2umtkv0rf": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmir0fvx3lxtfazrwjczwoxde5aou1gymvfm3jxvllqtflpa3zqwvv3m2houdhfujvuumjywjb3qkppds1ybvjkrll2umtkv0rf",
-      "content_hash": "ddb2fde88576e532d1028a84fbf340ee3eb1473160e68c5a39a066d9918af6a0",
-      "story_key": "cb12395b89d15375f28f886f64149a9a15bf716b2789e082b9a496adcd8cfc02",
-      "status": "rejected",
-      "processed_at": "2026-12-16T04:46:48.600Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "expert",
-      "reason": "ai_skip: 登壇告知のみで具体的な発言内容や主張が確認できない"
-    },
-    "url:https://news.google.com/rss/articles/cbmirkfvx3lxte02r1dpwgxhvny2c3rvyxrgovlrsvy4wglhbdzkakxpx1q5etdmbi1tvnham1dpnxbrbhjknjrilwrpyjzgeue": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmirkfvx3lxte02r1dpwgxhvny2c3rvyxrgovlrsvy4wglhbdzkakxpx1q5etdmbi1tvnham1dpnxbrbhjknjrilwrpyjzgeue",
-      "content_hash": "345faf044a990f0c169ecb544478e567662eeff1af1e9e70397dc3628e7221fc",
-      "story_key": "3adea2cf6746ed15caf54a7ea641ca0e158b165e8a0181c5584721bee47cbcc4",
-      "status": "rejected",
-      "processed_at": "2026-12-16T04:46:50.823Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "expert",
-      "reason": "ai_skip: 反応まとめのみで具体的な主張や内容が確認できない"
-    },
-    "url:https://openai.com/index/dynamic-weird-machine-programming": {
-      "canonical_url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "content_hash": "d6c80b75d61b3f6d9bd0ad67f7b62319c0ff8af1bb9474ce70ff99a1f3d4acf0",
-      "story_key": "1aa5790f1a535d048200aab182af77851923beb77cea15c73144f34cbb7fcd62",
-      "status": "retry",
-      "processed_at": "2026-12-16T04:47:19.621Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "emergency",
-      "reason": "missing_or_incomplete_ai_output"
     }
   },
-  "updated_at": "2026-12-16T04:47:19.622Z"
+  "updated_at": "2026-12-16T06:15:20.493Z"
 }
