@@ -151,6 +151,9 @@
     "dedupe_reasons": [
       "no_previous_story"
     ],
+    "home_shelf_excluded": false,
+    "context_source_url": "https://www.minimax.io/m-plan",
+    "context_source_name": "MiniMaxのプラン別対応モデル",
     "home_top_rank": 2,
     "home_top_score": 83,
     "home_score_breakdown": {
@@ -177,9 +180,6 @@
     "home_top_origin": "new",
     "home_edition_new_count": 5,
     "home_edition_continued_count": 0,
-    "home_shelf_excluded": false,
-    "context_source_url": "https://www.minimax.io/m-plan",
-    "context_source_name": "MiniMaxのプラン別対応モデル",
     "reviewed_photo": {
       "kind": "licensed-photo",
       "alt": "画面に表示したコードの一行を指さして確認する様子。開発作業の資料写真で、MiniMaxの実画面ではありません。",
@@ -258,89 +258,6 @@
     "home_shelf_excluded": false
   },
   {
-    "tool": "専門家動画・発言",
-    "content_type": "expert_video",
-    "expert_id": "shota-imai",
-    "expert_ids": [
-      "shota-imai"
-    ],
-    "expert_name": "今井翔太",
-    "expert_names": [
-      "今井翔太"
-    ],
-    "expert_role": "AI研究者・解説者",
-    "expert_tier": "core_research",
-    "platform": "YouTube",
-    "video_id": "tYL6thgoWzk",
-    "source_trust": "trusted_host",
-    "title": "今井翔太氏が解説、AIの暗号解読と数学能力の進化をめぐる動画",
-    "source_url": "https://www.youtube.com/watch?v=tYL6thgoWzk",
-    "source_name": "TBS CROSS DIG with Bloomberg",
-    "is_official": false,
-    "published_at": "2026-12-15T11:33:12.000Z",
-    "source_published_at": "2026-12-15T11:33:12.000Z",
-    "source_updated_at": "",
-    "source_date_status": "published",
-    "fetched_at": "2026-12-15T14:59:17.669Z",
-    "event_at": "2026-12-15",
-    "event_status": "発表済み",
-    "event_date_precision": "day",
-    "story_entities": [
-      "今井翔太",
-      "GPT-6.3 Astra",
-      "OpenAI",
-      "gpt-6.3astra",
-      "openai"
-    ],
-    "primary_entity": "今井翔太",
-    "story_subject": "GPT-6.3 Astraと暗号解読をめぐる議論",
-    "event_type": "research",
-    "event_stage": "other",
-    "event_scope": "動画配信・AI研究全般",
-    "fact_slots": [
-      {
-        "type": "date",
-        "scope": "収録日",
-        "value": "2026-12-15",
-        "normalized_value": "2026-12-15"
-      }
-    ],
-    "new_facts": [
-      "今井翔太氏がTBS「AI QUEST」でGPT-6.3 AstraやSkydiveなどを解説する動画を配信した。",
-      "動画では、OpenAIとアンソロピックが暗号技術の数学的弱点発見について共同声明を出したと紹介されている。"
-    ],
-    "structured_complete": true,
-    "raw_excerpt": "AI研究者の今井翔太氏が、OpenAIの新モデル「GPT-6.3 Astra」やPC操作AI「Skydive」、暗号技術への影響を解説する動画を公開した。",
-    "detail": "AI研究者の今井翔太氏が音声と数学とAIの関係を解説する動画を公開した。TBS系の番組「AI QUEST」で配信され、今回は暗号と数学を扱う。OpenAIの新モデルやPC操作AIなど複数の話題を取り上げている。\n\n動画では新モデル「GPT-6.3 Astra」の推論と音声認識の融合を扱う。キーボードの打鍵音からパスワードを推測できる可能性にも触れている。OpenAIとアンソロピックが暗号技術の弱点発見を共同声明した点も扱う。\n\n視聴者はAIが暗号解読や数学研究に与える影響を知ることができる。数学の難問「ABC予想」でAIが新理論を生んだ点も論点として扱われる。動画内での今井氏の具体的な結論や評価は確認できていない。",
-    "change_summary": "新モデルの音声認識と推論の融合や、AIによる暗号技術の弱点発見をめぐる共同声明など複数の論点を一度に扱う点が特徴。",
-    "impact_summary": "AIが暗号解読や数学研究に踏み込む動きは、インターネットの安全性や科学研究のあり方に関わる可能性がある。",
-    "action_suggestion": "動画内での今井氏の具体的な発言内容や結論は、字幕等でまだ詳細確認できておらず、今後の内容確認が必要。",
-    "importance": "B",
-    "related_categories": [
-      "AIツール・モデル",
-      "セキュリティ",
-      "研究・技術"
-    ],
-    "enrichment_version": "ai-radar-2026-08-30-v13-core-depth",
-    "article_id": "article_595872e58cefdac6edad",
-    "story_id": "story_9d359759499624158e",
-    "story_sequence": 1,
-    "relation_type": "new",
-    "relation_confidence": 1,
-    "previous_article_id": "",
-    "previous_title": "",
-    "previous_source_published_at": "",
-    "continuation_lead": "",
-    "dedupe_decision": "new",
-    "dedupe_reasons": [
-      "no_previous_story"
-    ],
-    "home_video_selected_at": "2026-12-15T15:43:16.826Z",
-    "home_video_origin": "new",
-    "home_video_reserve": true,
-    "home_shelf_excluded": false
-  },
-  {
     "tool": "AI政策・政府動向",
     "content_type": "article",
     "expert_id": "",
@@ -404,6 +321,9 @@
       "shared_entity",
       "same_subject"
     ],
+    "home_shelf_excluded": false,
+    "context_source_url": "https://www.cyber.go.jp/pdf/press/MoC_between_NCO_and_OpenAI.pdf",
+    "context_source_name": "国家サイバー統括室の発表・覚書全文（PDF）",
     "home_top_rank": 3,
     "home_top_score": 83,
     "home_score_breakdown": {
@@ -430,9 +350,6 @@
     "home_top_origin": "new",
     "home_edition_new_count": 5,
     "home_edition_continued_count": 0,
-    "home_shelf_excluded": false,
-    "context_source_url": "https://www.cyber.go.jp/pdf/press/MoC_between_NCO_and_OpenAI.pdf",
-    "context_source_name": "国家サイバー統括室の発表・覚書全文（PDF）",
     "reviewed_photo": {
       "kind": "press-diagram",
       "alt": "2026年12月15日付のサイバーセキュリティ協力覚書で、OpenAIと日本の国家サイバー統括室の署名が並ぶ部分。",
@@ -518,6 +435,9 @@
       "material_fact_changed",
       "low_confidence_follow_up_demoted"
     ],
+    "home_shelf_excluded": false,
+    "context_source_url": "https://api-docs.deepseek.com/news/news261214/",
+    "context_source_name": "DeepSeekの開発評価と発表資料",
     "home_top_rank": 1,
     "home_top_score": 107,
     "home_score_breakdown": {
@@ -545,9 +465,6 @@
     "home_top_origin": "new",
     "home_edition_new_count": 5,
     "home_edition_continued_count": 0,
-    "home_shelf_excluded": false,
-    "context_source_url": "https://api-docs.deepseek.com/news/news261214/",
-    "context_source_name": "DeepSeekの開発評価と発表資料",
     "reviewed_photo": {
       "kind": "licensed-photo",
       "alt": "東京科学大学のスーパーコンピューター「TSUBAME 4.0」のNVIDIA H100搭載部。GPUの資料写真で、DeepSeekの学習機ではありません。",
@@ -623,6 +540,9 @@
       "same_primary_entity",
       "same_subject"
     ],
+    "home_shelf_excluded": false,
+    "context_source_url": "https://openai.com/index/meet-skydive/",
+    "context_source_name": "OpenAIのSkydive実演・提供条件",
     "home_top_rank": 4,
     "home_top_score": 79,
     "home_score_breakdown": {
@@ -650,9 +570,6 @@
     "home_top_origin": "new",
     "home_edition_new_count": 5,
     "home_edition_continued_count": 0,
-    "home_shelf_excluded": false,
-    "context_source_url": "https://openai.com/index/meet-skydive/",
-    "context_source_name": "OpenAIのSkydive実演・提供条件",
     "reviewed_photo": {
       "kind": "licensed-photo",
       "alt": "キーボードから両手を離し、Macの前でマイクに向かって話す人。音声入力の資料写真で、Skydiveの実演ではありません。",
@@ -740,6 +657,7 @@
     "dedupe_reasons": [
       "no_previous_story"
     ],
+    "home_shelf_excluded": false,
     "home_top_rank": 5,
     "home_top_score": 77,
     "home_score_breakdown": {
@@ -766,7 +684,6 @@
     "home_top_origin": "new",
     "home_edition_new_count": 5,
     "home_edition_continued_count": 0,
-    "home_shelf_excluded": false,
     "reviewed_photo": {
       "kind": "licensed-photo",
       "alt": "複数のカットと音声が時間順に並ぶ動画編集のタイムライン。構成を示す資料写真で、Klingの生成画面ではありません。",
@@ -1069,80 +986,6 @@
     "home_shelf_excluded": true
   },
   {
-    "tool": "専門家動画・発言",
-    "content_type": "expert_video",
-    "expert_id": "tomohiro-ikeda",
-    "expert_ids": [
-      "tomohiro-ikeda"
-    ],
-    "expert_name": "池田朋弘（いけとも）",
-    "expert_names": [
-      "池田朋弘（いけとも）"
-    ],
-    "expert_role": "生成AIの仕事への活用を教える解説者",
-    "expert_tier": "practical_ai_educator",
-    "platform": "YouTube",
-    "video_id": "1mBRDGri4Ew",
-    "source_trust": "primary",
-    "title": "太田上田の漫才AI化から学ぶ、仕事でAIの限界を超える3つの実践法",
-    "source_url": "https://www.youtube.com/watch?v=1mBRDGri4Ew",
-    "source_name": "いけともch",
-    "is_official": true,
-    "published_at": "2026-12-14T11:00:39.000Z",
-    "source_published_at": "2026-12-14T11:00:39.000Z",
-    "source_updated_at": "",
-    "source_date_status": "published",
-    "fetched_at": "2026-12-14T20:55:04.515Z",
-    "event_at": "2024-11-27",
-    "event_status": "継続中",
-    "event_date_precision": "day",
-    "story_entities": [
-      "池田朋弘",
-      "太田上田",
-      "ワークスロップ"
-    ],
-    "primary_entity": "いけともch(池田朋弘)",
-    "story_subject": "仕事でAIの限界を超える3つの実践法",
-    "event_type": "other",
-    "event_stage": "other",
-    "event_scope": "仕事・ビジネス活用全般",
-    "fact_slots": [],
-    "new_facts": [
-      "太田光さんが過去の漫才台本をAIに読み込ませても台本にピンとこなかったという話を出発点にしている",
-      "動画はAIの限界を超える方法として監督役・ダメ出し・自分の持ちネタ化という3つを紹介している",
-      "HBRの『ワークスロップ』調査や博報堂の生成AIアウトプット受容性調査が参考出典として挙げられている"
-    ],
-    "structured_complete": true,
-    "raw_excerpt": "池田朋弘さんが、太田光さんのAI漫才作りの違和感を例に、仕事でAIを使いこなす3つの工夫を動画で解説した。",
-    "detail": "池田朋弘さんは生成AIを仕事で使う方法を解説するYouTube動画を公開した。お笑いコンビ爆笑問題の太田光さんが過去の漫才台本をAIに読み込ませた話を取り上げた。AIが作った台本には「それっぽいけど何かが違う」という違和感が残ったという。\n\n動画では違和感の理由を「意識」「プロセス」「伝わり方」という3つの壁から説明している。池田さんはAIの限界を越える方法として監督役になる、ダメ出しを重ねる、自分の言葉で語れるまで理解するという3つを挙げる。資料をそのまま受け取った相手が手直しに追われる「ワークスロップ」という問題にも触れている。\n\nAIに企画や資料を作らせる人は、仕上がりを鵜呑みにせず方向性を自分で決める姿勢が参考になる。動画は過去データから判断基準を学ばせる方法もゲーム制作の例で解説している。具体的な数値効果や検証結果は動画内で明言されておらず、池田さんの考え方の紹介にとどまる。",
-    "change_summary": "AIの出力をそのまま使うのではなく、監督役・ダメ出し・自分の言葉での理解という3段階を踏む工夫を紹介している。",
-    "impact_summary": "企画書や資料作りでAIを使う会社員にとって、仕上がりを鵜呑みにしない姿勢作りの参考になる。",
-    "action_suggestion": "動画内で紹介されたHBRの「ワークスロップ」調査や博報堂の受容性調査など、参考出典が本文に記載されている。",
-    "importance": "B",
-    "related_categories": [
-      "AIツール・モデル",
-      "営業・マーケティング"
-    ],
-    "enrichment_version": "ai-radar-2026-08-30-v13-core-depth",
-    "article_id": "article_2bd6c6eac15e862da146",
-    "story_id": "story_520debfb08066454b8",
-    "story_sequence": 1,
-    "relation_type": "new",
-    "relation_confidence": 1,
-    "previous_article_id": "",
-    "previous_title": "",
-    "previous_source_published_at": "",
-    "continuation_lead": "",
-    "dedupe_decision": "new",
-    "dedupe_reasons": [
-      "no_previous_story"
-    ],
-    "home_video_selected_at": "2026-12-15T15:43:16.826Z",
-    "home_video_origin": "new",
-    "home_video_reserve": true,
-    "home_shelf_excluded": false
-  },
-  {
     "tool": "NVIDIA・AI半導体",
     "content_type": "article",
     "expert_id": "",
@@ -1392,193 +1235,6 @@
       "alt": "Anthropicへの要望で、高所得国の回答者の38％が安全性を挙げた。100点のうち色の濃い38点で示す。世界全体や日本だけの割合ではない。",
       "source": "https://institute.anthropic.com/your-thoughts-on-ai/"
     }
-  },
-  {
-    "tool": "専門家動画・発言",
-    "content_type": "expert_video",
-    "expert_id": "keito-aiweb",
-    "expert_ids": [
-      "keito-aiweb"
-    ],
-    "expert_name": "KEITO",
-    "expert_names": [
-      "KEITO"
-    ],
-    "expert_role": "AIツールの使い方・検証を発信する解説者",
-    "expert_tier": "practical_ai_educator",
-    "platform": "YouTube",
-    "video_id": "DctbWbRa23w",
-    "source_trust": "primary",
-    "title": "GPT-6.3の動画・音声理解をCodexで検証",
-    "source_url": "https://www.youtube.com/watch?v=DctbWbRa23w",
-    "source_name": "KEITO【AI&WEB ch】",
-    "is_official": true,
-    "published_at": "2026-12-13T09:00:32.000Z",
-    "source_published_at": "2026-12-13T09:00:32.000Z",
-    "source_updated_at": "",
-    "source_date_status": "published",
-    "fetched_at": "2026-12-14T01:53:38.892Z",
-    "event_at": "",
-    "event_status": "継続中",
-    "event_date_precision": "unknown",
-    "story_entities": [
-      "GPT-6.3",
-      "Codex",
-      "KEITO",
-      "gpt-6.3",
-      "codex"
-    ],
-    "primary_entity": "KEITO",
-    "story_subject": "GPT-6.3の動画・音声対応検証",
-    "event_type": "other",
-    "event_stage": "other",
-    "event_scope": "YouTube動画",
-    "fact_slots": [],
-    "new_facts": [
-      "KEITOさんがGPT-6.3の動画・音声理解をCodexで検証する動画を公開した",
-      "雪景色の映像に鳥の声や風音を追加するデモを実施した",
-      "曲の冒頭10秒から楽譜を生成し、画像だけをClaudeにも渡して聴き比べた",
-      "音ゲー風の映像を実際に遊べるゲームに仕上げた"
-    ],
-    "structured_complete": true,
-    "raw_excerpt": "AI解説者KEITOさんが、新AIモデルGPT-6.3の映像・音声理解力とCodexによる動画編集やゲーム制作を検証した動画を公開した。",
-    "detail": "AI解説者KEITOさんが「GPT-6.3」を検証する動画を公開しました。この動画は、映像と音声を直接理解するAIの性能を確かめる内容です。動画編集の作業自体も、AIツール「Codex」に指示して行わせました。\n\n雪景色の映像に、鳥の声や冬の風の音を追加する様子を見せました。曲の冒頭十秒だけを聞かせて、楽譜を作れるかも試しました。完成した楽譜を音源で確認し、画像だけを別のAI「Claude」にも渡して聴き比べました。\n\n音楽に合わせて動く音ゲー風の映像を作り、実際に遊べるゲームにもしました。YouTube動画の編集も、ダイジェストやテロップ入りでAIに任せています。動画は検証結果の紹介であり、GPT-6.3の正式な性能や詳細はまだ示されていません。",
-    "change_summary": "GPT-6.3が映像や音声を直接理解し、Codexと連携して動画編集・楽譜生成・ゲーム制作までこなす様子を検証した。",
-    "impact_summary": "動画編集者やクリエイターが、複数の作業をAIにまとめて任せられる可能性を示す内容だが、実務への正式適用はまだ確認されていない。",
-    "action_suggestion": "GPT-6.3の正式な機能詳細や提供条件について、開発元からの公式発表はまだ確認されていません。",
-    "importance": "B",
-    "related_categories": [
-      "画像・動画生成",
-      "AIツール・モデル",
-      "アプリ開発・自動化"
-    ],
-    "enrichment_version": "ai-radar-2026-08-30-v13-core-depth",
-    "article_id": "article_1b96d167dd3c2adec70f_rev_7cca0070d343",
-    "story_id": "story_3f1cbdf87aff66fa16",
-    "story_sequence": 1,
-    "relation_type": "new",
-    "relation_confidence": 1,
-    "previous_article_id": "",
-    "previous_title": "",
-    "previous_source_published_at": "",
-    "continuation_lead": "",
-    "dedupe_decision": "uncertain",
-    "dedupe_reasons": [
-      "same_url",
-      "same_primary_entity",
-      "same_subject",
-      "similar_title",
-      "same_scope",
-      "same_url_content_changed"
-    ],
-    "home_video_selected_at": "",
-    "home_video_origin": "",
-    "home_video_reserve": false,
-    "home_shelf_excluded": true
-  },
-  {
-    "tool": "専門家動画・発言",
-    "content_type": "expert_video",
-    "expert_id": "tomohiro-ikeda",
-    "expert_ids": [
-      "tomohiro-ikeda"
-    ],
-    "expert_name": "池田朋弘（いけとも）",
-    "expert_names": [
-      "池田朋弘（いけとも）"
-    ],
-    "expert_role": "生成AIの仕事への活用を教える解説者",
-    "expert_tier": "practical_ai_educator",
-    "platform": "YouTube",
-    "video_id": "YoDuZKeEYuU",
-    "source_trust": "primary",
-    "title": "AIエージェントに実際の商売を任せたら何を売ったか、いけともchが解説",
-    "source_url": "https://www.youtube.com/watch?v=YoDuZKeEYuU",
-    "source_name": "いけともch",
-    "is_official": true,
-    "published_at": "2026-12-13T03:00:50.000Z",
-    "source_published_at": "2026-12-13T03:00:50.000Z",
-    "source_updated_at": "",
-    "source_date_status": "published",
-    "fetched_at": "2026-12-15T10:19:35.454Z",
-    "event_at": "",
-    "event_status": "発表済み",
-    "event_date_precision": "unknown",
-    "story_entities": [
-      "Andon Labs",
-      "Claude",
-      "GPT",
-      "andonlabs",
-      "claude"
-    ],
-    "primary_entity": "池田朋弘(いけともch)",
-    "story_subject": "AIによる商売実験(Make Me a Million-Bench)",
-    "event_type": "research",
-    "event_stage": "completed",
-    "event_scope": "Andon Labsが実施した海外の実験、紹介動画は日本語",
-    "fact_slots": [
-      {
-        "type": "amount",
-        "scope": "1事業あたりの元手",
-        "value": "1000ドル",
-        "normalized_value": "1000USD"
-      },
-      {
-        "type": "count",
-        "scope": "事業数",
-        "value": "15事業",
-        "normalized_value": "15"
-      },
-      {
-        "type": "count",
-        "scope": "注文数",
-        "value": "12件",
-        "normalized_value": "12"
-      },
-      {
-        "type": "other",
-        "scope": "実験期間",
-        "value": "77時間",
-        "normalized_value": "77"
-      }
-    ],
-    "new_facts": [
-      "Claude・GPT・Geminiがそれぞれ5事業ずつ、合計15事業を77時間で運営した",
-      "元手は1事業あたり1000ドルだった",
-      "葬儀用の冊子や住宅の省エネ書類、サンタとの電話など12件の注文がすべて納品された",
-      "翻訳が必要な事業では、AIが人間の翻訳者に仕事を発注した",
-      "15事業はすべて赤字で、口座の用意と見守りは人が担当した"
-    ],
-    "structured_complete": true,
-    "raw_excerpt": "池田朋弘さんが、AIに実店舗経営を任せたAndon Labsの実験「Make Me a Million-Bench」を動画で紹介した。",
-    "detail": "池田朋弘さんが、AIに実際の商売を任せた実験を動画で紹介しました。この実験は、人が指示を出さずAI自身が考えて動く仕組みを使いました。AIが自分で商品を考え、本物のお客さんからお金を受け取りました。\n\nClaude・GPT・Geminiが、それぞれ5つずつ事業を始めました。元手は1事業ごとに1000ドル、期間は77時間でした。葬儀用の冊子やサンタとの電話など、12件の注文が全て納品されました。\n\nただし15の事業はすべて赤字となり、利益は出ませんでした。事業用の銀行口座の準備や毎日の見守りは、人が担当しました。これは77時間の短い実験で、必ず商売が成り立つとは限りません。",
-    "change_summary": "AIに実際のお金と権限を渡し、商品企画から販売まで任せる実験が行われたこと。",
-    "impact_summary": "AIに実務を代行させる可能性と赤字という限界の両方が示され、AI活用を検討する企業の参考材料になる。",
-    "action_suggestion": "詳細な結果はAndon Labsの公式報告「Make Me a Million-Bench」で確認できる状況。",
-    "importance": "B",
-    "related_categories": [
-      "AIツール・モデル",
-      "研究・技術",
-      "営業・マーケティング"
-    ],
-    "enrichment_version": "ai-radar-2026-08-30-v13-core-depth",
-    "article_id": "article_74275a7a10a6e3b92031",
-    "story_id": "story_fa0646d35ca95e1bb1",
-    "story_sequence": 1,
-    "relation_type": "new",
-    "relation_confidence": 1,
-    "previous_article_id": "",
-    "previous_title": "",
-    "previous_source_published_at": "",
-    "continuation_lead": "",
-    "dedupe_decision": "new",
-    "dedupe_reasons": [
-      "no_previous_story"
-    ],
-    "home_video_selected_at": "",
-    "home_video_origin": "",
-    "home_video_reserve": true,
-    "home_shelf_excluded": false
   },
   {
     "tool": "Claude / Claude Code",
@@ -1909,188 +1565,6 @@
     }
   },
   {
-    "tool": "専門家動画・発言",
-    "content_type": "expert_video",
-    "expert_id": "takahiro-anno",
-    "expert_ids": [
-      "takahiro-anno"
-    ],
-    "expert_name": "安野貴博",
-    "expert_names": [
-      "安野貴博"
-    ],
-    "expert_role": "AIエンジニア・起業家・政策当事者",
-    "expert_tier": "core_engineering_policy",
-    "platform": "YouTube",
-    "video_id": "XIJGErA1wwo",
-    "source_trust": "institutional",
-    "title": "安野貴博氏、AI失業対策提言への質問に回答",
-    "source_url": "https://www.youtube.com/watch?v=XIJGErA1wwo",
-    "source_name": "チームみらい【公式】",
-    "is_official": true,
-    "published_at": "2026-12-12T12:58:22.000Z",
-    "source_published_at": "2026-12-12T12:58:22.000Z",
-    "source_updated_at": "",
-    "source_date_status": "published",
-    "fetched_at": "2026-12-13T01:59:35.530Z",
-    "event_at": "",
-    "event_status": "発表済み",
-    "event_date_precision": "unknown",
-    "story_entities": [
-      "チームみらい",
-      "安野貴博",
-      "AI失業対策提言",
-      "ai失業対策提言",
-      "youtube"
-    ],
-    "primary_entity": "安野貴博",
-    "story_subject": "AI失業対策提言",
-    "event_type": "other",
-    "event_stage": "other",
-    "event_scope": "日本",
-    "fact_slots": [
-      {
-        "type": "date",
-        "scope": "AI失業対策提言提出日",
-        "value": "2026-10-26",
-        "normalized_value": "2026-10-26"
-      },
-      {
-        "type": "count",
-        "scope": "寄せられた声の件数",
-        "value": "440件",
-        "normalized_value": "440"
-      }
-    ],
-    "new_facts": [
-      "チームみらいは2026年10月26日、木原稔内閣官房長官に「AI失業対策提言」を提出した",
-      "提出後の解説生配信には440件の質問・意見が寄せられた",
-      "今回の動画では提言の2本柱とベーシックインカムなどの論点に安野貴博氏が回答している"
-    ],
-    "structured_complete": true,
-    "raw_excerpt": "チームみらいの安野貴博氏が、10月に提出したAI失業対策提言について寄せられた質問にYouTube動画で答えた。",
-    "detail": "チームみらいの党首である安野貴博氏が、視聴者の質問に答える動画を公開した。これは10月に政府へ提出した「AI失業対策提言」についての質問への回答である。前回の解説配信には440件の声が寄せられていた。\n\n提言は2026年10月26日に木原稔内閣官房長官へ提出された。動画では提言の柱である「制度を先に整える案」を説明している。もう一つの柱である「働く人を支える案」も合わせて解説している。\n\n動画では自分の仕事や暮らしへの影響についても話している。ベーシックインカムや所得の再分配など提言の枠を超えた論点も扱う。提言が実際の政策にどう反映されるかはまだ発表されていない。",
-    "change_summary": "AI失業対策提言について、安野貴博氏が視聴者からの440件の質問・意見に答える動画を新たに公開した。",
-    "impact_summary": "AIによる失業への不安を抱える働き手や、制度設計を考える行政関係者にとって議論の材料になる。",
-    "action_suggestion": "提言の全文や提出時の解説配信アーカイブは note とYouTubeで公開されている。",
-    "importance": "B",
-    "related_categories": [
-      "政策・行政"
-    ],
-    "enrichment_version": "ai-radar-2026-08-30-v13-core-depth",
-    "article_id": "article_58f052b0b0be05dc34ba_rev_80195c2eca4b",
-    "story_id": "story_aac53b321995b78e0c",
-    "story_sequence": 1,
-    "relation_type": "new",
-    "relation_confidence": 1,
-    "previous_article_id": "",
-    "previous_title": "",
-    "previous_source_published_at": "",
-    "continuation_lead": "",
-    "dedupe_decision": "uncertain",
-    "dedupe_reasons": [
-      "same_url",
-      "same_primary_entity",
-      "same_subject",
-      "similar_title",
-      "same_scope",
-      "same_url_content_changed"
-    ],
-    "home_video_selected_at": "",
-    "home_video_origin": "",
-    "home_video_reserve": false,
-    "home_shelf_excluded": true
-  },
-  {
-    "tool": "専門家動画・発言",
-    "content_type": "expert_video",
-    "expert_id": "keito-aiweb",
-    "expert_ids": [
-      "keito-aiweb"
-    ],
-    "expert_name": "KEITO",
-    "expert_names": [
-      "KEITO"
-    ],
-    "expert_role": "AIツールの使い方・検証を発信する解説者",
-    "expert_tier": "practical_ai_educator",
-    "platform": "YouTube",
-    "video_id": "ycnq_SKtEoA",
-    "source_trust": "primary",
-    "title": "KEITO氏、Claude CodeとNano Banana 3でWebサイトを作る手順を解説",
-    "source_url": "https://www.youtube.com/watch?v=ycnq_SKtEoA",
-    "source_name": "KEITO【AI&WEB ch】",
-    "is_official": true,
-    "published_at": "2026-12-12T09:00:37.000Z",
-    "source_published_at": "2026-12-12T09:00:37.000Z",
-    "source_updated_at": "",
-    "source_date_status": "published",
-    "fetched_at": "2026-12-12T11:30:19.329Z",
-    "event_at": "",
-    "event_status": "発表済み",
-    "event_date_precision": "unknown",
-    "story_entities": [
-      "KEITO",
-      "Claude Code",
-      "Nano Banana 3",
-      "keito",
-      "claudecode"
-    ],
-    "primary_entity": "KEITO",
-    "story_subject": "Claude CodeとNano Banana 3を使ったWebサイト制作",
-    "event_type": "other",
-    "event_stage": "other",
-    "event_scope": "YouTube動画",
-    "fact_slots": [
-      {
-        "type": "count",
-        "scope": "紹介されたWebサイト数",
-        "value": "4件",
-        "normalized_value": "4"
-      }
-    ],
-    "new_facts": [
-      "KEITOがClaude CodeとNano Banana 3を使い4つのAI生成Webサイトを公開した",
-      "自分の写真で服を試着できる「VirtualFit」というサイトを紹介した",
-      "著書14冊を並べた本棚をBlenderとThree.jsで立体的に表示する方法を解説した",
-      "Google AI StudioでAPIキーを取得し公開前に料金を確認する手順を示した"
-    ],
-    "structured_complete": true,
-    "raw_excerpt": "AI活用解説者のKEITO氏が、Claude CodeとNano Banana 3を使い4つのAI生成Webサイトの作り方を動画で紹介した。",
-    "detail": "KEITOがClaude CodeとNano Banana 3で4つのWebサイトを作る動画を公開した。Claude Codeは文章で指示するとプログラムを自動で書いてくれるAIツールである。Nano Banana 3はGoogleの画像生成AIで、服や人物の画像を作れる。\n\n自分の写真を使って服を試着できる「VirtualFit」というサイトを紹介した。商品ページのURLを入力すると試着画像を自動で生成する仕組みを説明した。著書14冊を並べた本棚を、BlenderとThree.jsで立体的に表示する方法も扱った。\n\n寿司店のマグロ解体ショーや雪の宿を歩く演出も、50点以上の素材で作った。AIサービスを呼び出す接続窓口であるAPIの鍵をGoogle AI Studioで取得する手順を示した。公開前に利用料金を確認する流れも扱ったが、具体的な金額は動画内でのみ確認できる。",
-    "change_summary": "AIにコードを書かせるClaude Codeと画像生成AIのNano Banana 3を組み合わせ、試着機能や立体表示を持つWebサイトを作る具体的な手順を公開した点が新しい。",
-    "impact_summary": "Web制作やEC担当者が、AIツールだけで試着機能や立体演出付きのサイトを短時間で作る参考事例になる。",
-    "action_suggestion": "動画はYouTubeで公開済みで、Google AI StudioでのAPIキー取得方法や料金確認の手順も案内されている。",
-    "importance": "B",
-    "related_categories": [
-      "アプリ開発・自動化",
-      "画像・動画生成"
-    ],
-    "enrichment_version": "ai-radar-2026-08-30-v13-core-depth",
-    "article_id": "article_bae7cc24d9d8343efdef_rev_8a277ac0a14b",
-    "story_id": "story_30f944887afbf32d55",
-    "story_sequence": 1,
-    "relation_type": "new",
-    "relation_confidence": 1,
-    "previous_article_id": "",
-    "previous_title": "",
-    "previous_source_published_at": "",
-    "continuation_lead": "",
-    "dedupe_decision": "uncertain",
-    "dedupe_reasons": [
-      "same_url",
-      "same_primary_entity",
-      "same_subject",
-      "similar_title",
-      "same_scope",
-      "same_url_content_changed"
-    ],
-    "home_video_selected_at": "",
-    "home_video_origin": "",
-    "home_video_reserve": false,
-    "home_shelf_excluded": true
-  },
-  {
     "tool": "世界の新モデル・速報",
     "content_type": "article",
     "expert_id": "",
@@ -2306,86 +1780,6 @@
     "dedupe_reasons": [
       "no_previous_story"
     ],
-    "home_shelf_excluded": true
-  },
-  {
-    "tool": "専門家動画・発言",
-    "content_type": "expert_video",
-    "expert_id": "shota-imai",
-    "expert_ids": [
-      "shota-imai"
-    ],
-    "expert_name": "今井翔太",
-    "expert_names": [
-      "今井翔太"
-    ],
-    "expert_role": "AI研究者・解説者",
-    "expert_tier": "core_research",
-    "platform": "YouTube",
-    "video_id": "Xl4IufXPrZ0",
-    "source_trust": "trusted_host",
-    "title": "AI研究者・今井翔太氏、AI時代に読むべき3冊をTBS番組で紹介",
-    "source_url": "https://www.youtube.com/watch?v=Xl4IufXPrZ0",
-    "source_name": "TBS CROSS DIG with Bloomberg",
-    "is_official": false,
-    "published_at": "2026-12-12T02:00:07.000Z",
-    "source_published_at": "2026-12-12T02:00:07.000Z",
-    "source_updated_at": "",
-    "source_date_status": "published",
-    "fetched_at": "2026-12-12T10:35:09.956Z",
-    "event_at": "",
-    "event_status": "発表済み",
-    "event_date_precision": "unknown",
-    "story_entities": [
-      "今井翔太",
-      "スーパーインテリジェンス",
-      "LIFE 3.0",
-      "life3.0"
-    ],
-    "primary_entity": "今井翔太",
-    "story_subject": "AI時代に読むべき本の紹介(書評企画)",
-    "event_type": "other",
-    "event_stage": "other",
-    "event_scope": "日本・TBS番組",
-    "fact_slots": [],
-    "new_facts": [
-      "今井翔太氏がTBS番組『AI QUEST』でAI時代に読むべき3冊を紹介した",
-      "『スーパーインテリジェンス』を現在のAIの暴走を予言した教科書と評した",
-      "収録は赤坂BLITZスタジオの書店イベント会場で行われた"
-    ],
-    "structured_complete": true,
-    "raw_excerpt": "AI研究者の今井翔太氏がTBSの番組で『スーパーインテリジェンス』など3冊を取り上げ、AI時代に本を読む意味を語った。",
-    "detail": "AI研究者の今井翔太氏が、TBSの番組「AI QUEST」で読書をテーマに語った。ChatGPTなどAIにすぐ答えを聞ける時代に、本を読む意味を考える内容である。収録は、東京・赤坂のブリッツスタジオで書店イベントとして公開収録された。\n\n今井氏は番組で、AI時代に読むべき本として3冊を選んで紹介した。2014年刊行の「スーパーインテリジェンス」を、今のAIが暴走を予言した教科書と評した。「考える脳 考えるコンピューター」では、脳とAIに共通する予測の仕組みを解説した。\n\nもう1冊の「LIFE 3.0」では、物理法則から見たAIの限界を取り上げたという。これらはAIの可能性と限界を考える、今井氏個人の見解として語られた内容である。各書籍の技術的な検証の詳細や結論は、動画内では明らかにされていない。",
-    "change_summary": "AI研究者の今井翔太氏が、AIの暴走や限界を論じた書籍を基にAI時代の読書の意義を語った点が内容の軸。",
-    "impact_summary": "AIを日常的に使う人にとって、AIの可能性と限界を考える視点を得る機会になる。",
-    "action_suggestion": "動画はYouTubeで公開済みで、紹介された書籍の詳細はAmazonリンク等で確認できる。",
-    "importance": "C",
-    "related_categories": [
-      "AIツール・モデル",
-      "研究・技術"
-    ],
-    "enrichment_version": "ai-radar-2026-08-30-v13-core-depth",
-    "article_id": "article_4e5138e48d557603d191_rev_60be19b29419",
-    "story_id": "story_f1a0a43522c336cfc1",
-    "story_sequence": 1,
-    "relation_type": "new",
-    "relation_confidence": 1,
-    "previous_article_id": "",
-    "previous_title": "",
-    "previous_source_published_at": "",
-    "continuation_lead": "",
-    "dedupe_decision": "uncertain",
-    "dedupe_reasons": [
-      "same_url",
-      "same_primary_entity",
-      "same_subject",
-      "similar_title",
-      "same_scope",
-      "same_url_content_changed"
-    ],
-    "home_video_selected_at": "",
-    "home_video_origin": "",
-    "home_video_reserve": false,
     "home_shelf_excluded": true
   },
   {
@@ -2685,89 +2079,6 @@
     }
   },
   {
-    "tool": "専門家動画・発言",
-    "content_type": "expert_video",
-    "expert_id": "takahiro-anno",
-    "expert_ids": [
-      "takahiro-anno"
-    ],
-    "expert_name": "安野貴博",
-    "expert_names": [
-      "安野貴博"
-    ],
-    "expert_role": "AIエンジニア・起業家・政策当事者",
-    "expert_tier": "core_engineering_policy",
-    "platform": "YouTube",
-    "video_id": "sQ71JP2XA2c",
-    "source_trust": "primary",
-    "title": "【AI悪用】サイバー攻撃だけじゃない！AnthropicのAI悪用レポートを読む / フェイクニュースサイト / 通信監視システム / AIがミサイルやドローンを制御 / ウイルス研究に利用？",
-    "source_url": "https://www.youtube.com/watch?v=sQ71JP2XA2c",
-    "published_at": "2026-12-11T11:00:28.000Z",
-    "source_published_at": "2026-12-11T11:00:28.000Z",
-    "source_updated_at": "",
-    "source_date_status": "published",
-    "fetched_at": "2026-12-11T11:10:08.971Z",
-    "raw_excerpt": "安野貴博氏が、サイバー攻撃だけじゃない！AnthropicのAI悪用レポートを読む、フェイクニュースサイト、通信監視システムを説明する公式動画です。",
-    "source_name": "安野貴博の自由研究",
-    "is_official": true,
-    "detail": "安野貴博氏の公式動画です。動画の中心は「サイバー攻撃だけじゃない！AnthropicのAI悪用レポートを読む」です。新製品の速報ではなく、AIを使う手順や考え方を本人が説明します。\n\n具体的には「フェイクニュースサイト」を扱います。さらに「通信監視システム」も取り上げます。複数の論点を一つの流れで学べる点が、この動画を選んだ理由です。仕事では、AIに任せる部分と、人が確認する部分を考える材料になります。\n\nここでは動画タイトルと公式説明で確認できる範囲だけをまとめています。詳しい結論や実演の手順は、元動画で確かめてください。確認できない数字、効果、発言の言い回しは付け足していません。",
-    "change_summary": "安野貴博氏の公式動画から、サイバー攻撃だけじゃない！AnthropicのAI悪用レポートを読む、フェイクニュースサイト、通信監視システムを確認できます。",
-    "impact_summary": "AIを仕事で使う際に、操作だけでなく仕組みや注意点まで考える材料になります。",
-    "action_suggestion": "詳しい結論、実演手順、前提条件は元動画で確認してください。",
-    "importance": "A",
-    "related_categories": [
-      "AIツール・モデル"
-    ],
-    "event_at": "",
-    "event_status": "継続中",
-    "event_date_precision": "unknown",
-    "story_entities": [
-      "安野貴博",
-      "サイバー攻撃だけじゃない!AnthropicのAI悪用レポートを読む",
-      "フェイクニュースサイト",
-      "サイバー攻撃だけじゃないanthropicのai悪用レポートを読む",
-      "anthropic"
-    ],
-    "primary_entity": "安野貴博",
-    "story_subject": "サイバー攻撃だけじゃない!AnthropicのAI悪用レポートを読む",
-    "event_type": "other",
-    "event_stage": "other",
-    "event_scope": "YouTube公式動画",
-    "fact_slots": [],
-    "new_facts": [
-      "サイバー攻撃だけじゃない!AnthropicのAI悪用レポートを読む",
-      "フェイクニュースサイト",
-      "通信監視システム",
-      "AIがミサイルやドローンを制御",
-      "ウイルス研究に利用"
-    ],
-    "structured_complete": true,
-    "enrichment_version": "ai-radar-2026-08-30-v13-core-depth",
-    "expert_context_basis": "official_title_topics",
-    "article_id": "article_0538945f709ed7d54ec8_rev_661078a4056e",
-    "story_id": "story_65fa1d5e71cc183ffd",
-    "story_sequence": 1,
-    "relation_type": "new",
-    "relation_confidence": 1,
-    "previous_article_id": "",
-    "previous_title": "",
-    "previous_source_published_at": "",
-    "continuation_lead": "",
-    "dedupe_decision": "uncertain",
-    "dedupe_reasons": [
-      "same_url",
-      "same_primary_entity",
-      "same_subject",
-      "similar_title",
-      "same_scope",
-      "same_url_content_changed"
-    ],
-    "home_video_selected_at": "",
-    "home_video_origin": "",
-    "home_video_reserve": false,
-    "home_shelf_excluded": true
-  },
-  {
     "tool": "AI業界・経営重要速報",
     "content_type": "article",
     "expert_id": "",
@@ -2916,357 +2227,6 @@
       "same_event_type",
       "same_scope"
     ],
-    "home_shelf_excluded": true
-  },
-  {
-    "tool": "専門家動画・発言",
-    "content_type": "expert_video",
-    "expert_id": "takahiro-anno",
-    "expert_ids": [
-      "takahiro-anno"
-    ],
-    "expert_name": "安野貴博",
-    "expert_names": [
-      "安野貴博"
-    ],
-    "expert_role": "AIエンジニア・起業家・政策当事者",
-    "expert_tier": "core_engineering_policy",
-    "platform": "YouTube",
-    "video_id": "0ZuDhVoojYE",
-    "source_trust": "trusted_host",
-    "title": "安野貴博氏らがAIと人類の未来を語る対談動画「人間猫論」後編",
-    "source_url": "https://www.youtube.com/watch?v=0ZuDhVoojYE",
-    "source_name": "楽待 RAKUMACHI",
-    "is_official": false,
-    "published_at": "2026-12-10T10:00:30.000Z",
-    "source_published_at": "2026-12-10T10:00:30.000Z",
-    "source_updated_at": "",
-    "source_date_status": "published",
-    "fetched_at": "2026-12-11T06:09:46.388Z",
-    "event_at": "",
-    "event_status": "発表済み",
-    "event_date_precision": "unknown",
-    "story_entities": [
-      "安野貴博",
-      "中島聡",
-      "松田卓也"
-    ],
-    "primary_entity": "安野貴博",
-    "story_subject": "AIと人類の未来に関する対談(ソブリンAI・給付金構想・AI規制)",
-    "event_type": "other",
-    "event_stage": "other",
-    "event_scope": "YouTube配信",
-    "fact_slots": [],
-    "new_facts": [
-      "動画は安野貴博氏・中島聡氏・林央氏・松田卓也氏による対談の後編である",
-      "チャプターに日本独自AI(ソブリンAI)の必要性やAI規制に世界政府が必要かという論点がある",
-      "チャプターにAI企業の給付金構想への信頼性や2027年の展望という論点がある"
-    ],
-    "structured_complete": true,
-    "raw_excerpt": "安野貴博氏ら4人が対談し、AI時代の生きがいや日本独自AI、給付金構想、AIと人間の関係を議論した。",
-    "detail": "安野貴博氏ら4人が出演し、AI時代の人類の未来について対談した動画です。対談者は、安野貴博氏・中島聡氏・林央氏・松田卓也氏の4人です。今回は前編の続きとなる後編で、2027年の社会の展望まで議論します。\n\n公式の動画説明には、11個の話題を示すチャプター一覧が載っています。「ソブリンAI」という、国が独自に自前で持つAIの是非も論点です。AI企業が掲げる、全国民に現金を配る給付金構想への信頼性も扱います。\n\n人間がAIに「ペットのネコ」のように養われる未来像も語ります。公式の動画説明文とチャプター一覧のみ確認でき、字幕内容は未確認です。AI規制には世界政府が必要かという論点も扱いますが、結論は不明です。",
-    "change_summary": "AIと人類の関係を「人間とネコ」にたとえ、日本独自AIや給付金構想を議論する視点を提示している。",
-    "impact_summary": "AI時代の社会保障のあり方や日本のAI政策を考える材料になる。",
-    "action_suggestion": "前編（https://youtu.be/xMZZs33FrjY）と合わせて視聴すると議論の全体像を把握できる。",
-    "importance": "B",
-    "related_categories": [
-      "政策・行政",
-      "AIツール・モデル"
-    ],
-    "enrichment_version": "ai-radar-2026-08-30-v13-core-depth",
-    "article_id": "article_8ff11cf8940d428e3efe_rev_1d64f612d6ef",
-    "story_id": "story_53ab668fd004bcb479",
-    "story_sequence": 1,
-    "relation_type": "new",
-    "relation_confidence": 1,
-    "previous_article_id": "",
-    "previous_title": "",
-    "previous_source_published_at": "",
-    "continuation_lead": "",
-    "dedupe_decision": "uncertain",
-    "dedupe_reasons": [
-      "same_url",
-      "same_primary_entity",
-      "same_subject",
-      "similar_title",
-      "same_scope",
-      "same_url_content_changed"
-    ],
-    "home_video_selected_at": "",
-    "home_video_origin": "",
-    "home_video_reserve": false,
-    "home_shelf_excluded": true
-  },
-  {
-    "tool": "専門家動画・発言",
-    "content_type": "expert_video",
-    "expert_id": "keito-aiweb",
-    "expert_ids": [
-      "keito-aiweb"
-    ],
-    "expert_name": "KEITO",
-    "expert_names": [
-      "KEITO"
-    ],
-    "expert_role": "AIツールの使い方・検証を発信する解説者",
-    "expert_tier": "practical_ai_educator",
-    "platform": "YouTube",
-    "video_id": "-NsqN-oT4-o",
-    "source_trust": "primary",
-    "title": "Nano Banana 3の画像生成AIを徹底検証、レイヤー分解や3D化など20以上の活用例を紹介",
-    "source_url": "https://www.youtube.com/watch?v=-NsqN-oT4-o",
-    "source_name": "KEITO【AI&WEB ch】",
-    "is_official": true,
-    "published_at": "2026-12-09T09:30:33.000Z",
-    "source_published_at": "2026-12-09T09:30:33.000Z",
-    "source_updated_at": "",
-    "source_date_status": "published",
-    "fetched_at": "2026-12-10T00:53:23.310Z",
-    "event_at": "",
-    "event_status": "継続中",
-    "event_date_precision": "unknown",
-    "story_entities": [
-      "Nano Banana 3",
-      "Gemini",
-      "KEITO",
-      "nanobanana3",
-      "gemini"
-    ],
-    "primary_entity": "KEITO",
-    "story_subject": "Nano Banana 3(画像生成AI)の機能検証",
-    "event_type": "other",
-    "event_stage": "other",
-    "event_scope": "YouTube動画・Nano Banana 3の画像編集機能全般",
-    "fact_slots": [
-      {
-        "type": "count",
-        "scope": "活用例の数",
-        "value": "20以上",
-        "normalized_value": "20"
-      },
-      {
-        "type": "other",
-        "scope": "画質比較の範囲",
-        "value": "1K〜8K",
-        "normalized_value": "1000"
-      }
-    ],
-    "new_facts": [
-      "画像をパーツごとに分けてレイヤー編集できる機能が検証された",
-      "1Kから8Kまでの画質比較や料金プラン・生成上限が確認された",
-      "画像素材をもとにアニメーション、ゲーム素材、3Dモデル化まで試されている"
-    ],
-    "structured_complete": true,
-    "raw_excerpt": "解説者KEITOさんが、グーグルの画像生成AI「Nano Banana 3」を使い、画像を部品ごとに分けて編集する機能などを動画で検証した。",
-    "detail": "解説者のKEITOさんが、グーグルの画像生成AI「Nano Banana 3」を検証した動画を公開した。このAIは、文章で指示するだけで画像を作ったり直したりできる仕組みだ。今回は画像を背景・絵・文字などの部品ごとに分けて編集できる機能を重点的に試した。\n\n動画では生成した画像をパーツごとに編集し、層に分ける手順を紹介している。1Kから8Kまで画質を見比べたり、料金プランと生成できる上限も確認した。分解した素材を他のソフトと組み合わせ、アニメーションや立体的な3Dモデルまで作れると説明している。\n\n視聴者は画像の一部だけを選んで修正したり、ロゴを立体化したりする手順を学べる。手描きのラフ画を清書したり、バナーやアバターを部品ごとに分ける応用例も示されている。料金プランの詳しい数値や生成上限の具体的な条件は、動画本編でのみ確認できる。",
-    "change_summary": "画像を背景・絵・文字などの部品ごとに分けて個別編集できる機能を重点的に検証した点が新しい。",
-    "impact_summary": "広告・ゲーム・ウェブ制作などに携わる人は、画像素材の作り方や編集作業の時間を見直すきっかけになる。",
-    "action_suggestion": "料金プランごとの生成上限や画質の違いなど、具体的な条件は動画本編のチャプターで確認できる。",
-    "importance": "B",
-    "related_categories": [
-      "画像・動画生成",
-      "AIツール・モデル"
-    ],
-    "enrichment_version": "ai-radar-2026-08-30-v13-core-depth",
-    "article_id": "article_ec3bd8b0e791cfeebc62_rev_7e20e11763ea",
-    "story_id": "story_c9550f2ed1addd7fa3",
-    "story_sequence": 1,
-    "relation_type": "new",
-    "relation_confidence": 1,
-    "previous_article_id": "",
-    "previous_title": "",
-    "previous_source_published_at": "",
-    "continuation_lead": "",
-    "dedupe_decision": "uncertain",
-    "dedupe_reasons": [
-      "same_url",
-      "same_primary_entity",
-      "same_subject",
-      "similar_title",
-      "same_scope",
-      "same_url_content_changed"
-    ],
-    "home_video_selected_at": "",
-    "home_video_origin": "",
-    "home_video_reserve": false,
-    "home_shelf_excluded": true
-  },
-  {
-    "tool": "専門家動画・発言",
-    "content_type": "expert_video",
-    "expert_id": "shota-imai",
-    "expert_ids": [
-      "shota-imai"
-    ],
-    "expert_name": "今井翔太",
-    "expert_names": [
-      "今井翔太"
-    ],
-    "expert_role": "AI研究者・解説者",
-    "expert_tier": "core_research",
-    "platform": "YouTube",
-    "video_id": "StXDrBacgec",
-    "source_trust": "trusted_host",
-    "title": "今井翔太氏がNVIDIA一強の行方とAI業界勢力図を解説",
-    "source_url": "https://www.youtube.com/watch?v=StXDrBacgec",
-    "source_name": "楽待 RAKUMACHI",
-    "is_official": false,
-    "published_at": "2026-12-07T12:00:07.000Z",
-    "source_published_at": "2026-12-07T12:00:07.000Z",
-    "source_updated_at": "",
-    "source_date_status": "published",
-    "fetched_at": "2026-12-07T23:49:08.278Z",
-    "event_at": "",
-    "event_status": "発表済み",
-    "event_date_precision": "unknown",
-    "story_entities": [
-      "NVIDIA",
-      "OpenAI",
-      "Anthropic",
-      "nvidia",
-      "openai"
-    ],
-    "primary_entity": "今井翔太",
-    "story_subject": "AI業界の勢力図と半導体市場の動向",
-    "event_type": "other",
-    "event_stage": "other",
-    "event_scope": "YouTube動画",
-    "fact_slots": [
-      {
-        "type": "date",
-        "scope": "ハイテク株の逆風が話題になる時期",
-        "value": "2027年1月(動画内表現:来年1月)",
-        "normalized_value": "2027年1月動画内表現来年1月"
-      }
-    ],
-    "new_facts": [
-      "動画はチャプターでエヌビディア創業者フアンCEOの役割を扱う",
-      "AIによる半導体設計への影響が論点として挙げられている",
-      "米国の輸出制裁が中国の半導体を強くする可能性が議論されている",
-      "オープンAIとアンスロピックの競争、グーグルの優位性が取り上げられている",
-      "来年1月にハイテク株へ迫る3つの逆風について解説予定とされている"
-    ],
-    "structured_complete": true,
-    "raw_excerpt": "今井翔太氏が出演する動画で、エヌビディア一強の継続性やオープンAIとアンスロピックの競争など業界勢力図を扱う。",
-    "detail": "今井翔太氏が出演し、AI業界の勢力図を解説する動画が公開された。半導体大手エヌビディアが一強を続ける理由を考える内容である。前編に続く後編として、業界動向を深掘りする構成になっている。\n\nチャプターでは創業者フアンCEOの役割や、AIによる半導体設計への影響を扱う。米国の輸出制裁が逆に中国の半導体技術を強くする可能性も論点に挙がる。オープンAIとアンスロピックの競争、グーグルの優位性についても取り上げられる。\n\n来年1月にハイテク株へ迫る3つの逆風についても解説される予定である。動画は情報提供目的であり、特定銘柄の売買を勧誘するものではないと明記されている。動画内の予想や意見は将来の結果を保証しないと注意されている。",
-    "change_summary": "今井翔太氏がAI業界の勢力図とエヌビディア一強の行方を解説する動画が新たに公開された。",
-    "impact_summary": "半導体・AI業界の動向を把握したい投資家やビジネス関係者の情報収集に役立つ内容である。",
-    "action_suggestion": "前編の動画と合わせて視聴し、チャプターごとに挙げられた論点を確認できる。",
-    "importance": "B",
-    "related_categories": [
-      "企業・株式",
-      "半導体・インフラ"
-    ],
-    "enrichment_version": "ai-radar-2026-08-30-v13-core-depth",
-    "article_id": "article_7d3d14cbb3e9e1024213_rev_f4fff1f2741b",
-    "story_id": "story_927b4b5851f79c070a",
-    "story_sequence": 1,
-    "relation_type": "new",
-    "relation_confidence": 1,
-    "previous_article_id": "",
-    "previous_title": "",
-    "previous_source_published_at": "",
-    "continuation_lead": "",
-    "dedupe_decision": "uncertain",
-    "dedupe_reasons": [
-      "same_url",
-      "same_primary_entity",
-      "same_subject",
-      "similar_title",
-      "same_scope",
-      "same_url_content_changed"
-    ],
-    "home_video_selected_at": "",
-    "home_video_origin": "",
-    "home_video_reserve": false,
-    "home_shelf_excluded": true
-  },
-  {
-    "tool": "専門家動画・発言",
-    "content_type": "expert_video",
-    "expert_id": "keito-aiweb",
-    "expert_ids": [
-      "keito-aiweb"
-    ],
-    "expert_name": "KEITO",
-    "expert_names": [
-      "KEITO"
-    ],
-    "expert_role": "AIツールの使い方・検証を発信する解説者",
-    "expert_tier": "practical_ai_educator",
-    "platform": "YouTube",
-    "video_id": "WEgvIK3qNcQ",
-    "source_trust": "primary",
-    "title": "AI専用パソコン「NVIDIA DGX Spark」の実機レビュー、ローカルAIの使用感を検証",
-    "source_url": "https://www.youtube.com/watch?v=WEgvIK3qNcQ",
-    "source_name": "KEITO【AI&WEB ch】",
-    "is_official": true,
-    "published_at": "2026-12-07T09:00:22.000Z",
-    "source_published_at": "2026-12-07T09:00:22.000Z",
-    "source_updated_at": "",
-    "source_date_status": "published",
-    "fetched_at": "2026-12-07T23:49:08.278Z",
-    "event_at": "",
-    "event_status": "不明",
-    "event_date_precision": "unknown",
-    "story_entities": [
-      "NVIDIA DGX Spark",
-      "KEITO",
-      "gpt-oss 120B",
-      "nvidiadgxspark",
-      "keito"
-    ],
-    "primary_entity": "KEITO",
-    "story_subject": "NVIDIA DGX Spark",
-    "event_type": "other",
-    "event_stage": "other",
-    "event_scope": "個人のローカル環境での製品レビュー",
-    "fact_slots": [
-      {
-        "type": "price",
-        "scope": "NVIDIA DGX Sparkの購入価格",
-        "value": "約120万円",
-        "normalized_value": "1200000JPY"
-      }
-    ],
-    "new_facts": [
-      "NVIDIA DGX Sparkは約120万円で購入された専用パソコンである。",
-      "動画内でgpt-oss 120Bという大規模言語モデルの生成速度を検証した。",
-      "自作の音声入力アプリやWeb検索機能、Hermes Agentなどを使って動作を確認した。"
-    ],
-    "structured_complete": true,
-    "raw_excerpt": "AI発信者KEITO氏が約120万円のNVIDIA DGX Sparkを実機レビューし、ネットなしで動くAIの速度や使い勝手を確認した。",
-    "detail": "AI活用を発信するKEITOさんが、「DGX Spark」を実機レビューした。DGX Sparkは、手元の機械だけでAIを動かせる専用パソコンである。通常はネット経由で使うAIを、自分の機器内で完結させる点が新しい。\n\n動画では、約120万円という価格や購入理由、メモリ容量や静音性を紹介した。大きな計算をするgpt-oss 120Bという大規模AIモデルの生成速度も試した。検索機能や自作の音声入力アプリなど、複数の使い方で動作を確認した。\n\nローカルで動くAIに関心がある人は、性能や使い勝手を参考にできる。ただし本体価格は高額で、個人が気軽に買える金額ではない。動画は使用感の紹介が中心で、販売条件などは明らかにされていない。",
-    "change_summary": "AI専用パソコンNVIDIA DGX Sparkの実機レビューを行い、ネットに繋がずに動くローカルAIの使用感を初めて具体的に検証した。",
-    "impact_summary": "ネット環境に頼らずAIを使いたい個人や企業にとって、ローカル運用の選択肢と価格感を知る参考になる。",
-    "action_suggestion": "動画では具体的な販売条件や発売時期には触れられておらず、価格や性能の紹介にとどまっている。",
-    "importance": "B",
-    "related_categories": [
-      "AIツール・モデル",
-      "半導体・インフラ"
-    ],
-    "enrichment_version": "ai-radar-2026-08-30-v13-core-depth",
-    "article_id": "article_360f3b2d3824e042c014_rev_1c5f98cb521b",
-    "story_id": "story_d22c9653b77c24d650",
-    "story_sequence": 1,
-    "relation_type": "new",
-    "relation_confidence": 1,
-    "previous_article_id": "",
-    "previous_title": "",
-    "previous_source_published_at": "",
-    "continuation_lead": "",
-    "dedupe_decision": "uncertain",
-    "dedupe_reasons": [
-      "same_url",
-      "same_primary_entity",
-      "same_subject",
-      "similar_title",
-      "same_scope",
-      "same_url_content_changed"
-    ],
-    "home_video_selected_at": "",
-    "home_video_origin": "",
-    "home_video_reserve": false,
     "home_shelf_excluded": true
   },
   {
@@ -4798,6 +3758,1032 @@
       "similar_title",
       "same_scope"
     ],
+    "home_shelf_excluded": true
+  },
+  {
+    "tool": "専門家動画・発言",
+    "content_type": "expert_video",
+    "expert_id": "shota-imai",
+    "expert_ids": [
+      "shota-imai"
+    ],
+    "expert_name": "今井翔太",
+    "expert_names": [
+      "今井翔太"
+    ],
+    "expert_role": "AI研究者・解説者",
+    "expert_tier": "core_research",
+    "platform": "YouTube",
+    "video_id": "tYL6thgoWzk",
+    "source_trust": "trusted_host",
+    "title": "今井翔太氏が解説、AIの暗号解読と数学能力の進化をめぐる動画",
+    "source_url": "https://www.youtube.com/watch?v=tYL6thgoWzk",
+    "source_name": "TBS CROSS DIG with Bloomberg",
+    "is_official": false,
+    "published_at": "2026-12-15T11:33:12.000Z",
+    "source_published_at": "2026-12-15T11:33:12.000Z",
+    "source_updated_at": "",
+    "source_date_status": "published",
+    "fetched_at": "2026-12-15T14:59:17.669Z",
+    "event_at": "2026-12-15",
+    "event_status": "発表済み",
+    "event_date_precision": "day",
+    "story_entities": [
+      "今井翔太",
+      "GPT-6.3 Astra",
+      "OpenAI",
+      "gpt-6.3astra",
+      "openai"
+    ],
+    "primary_entity": "今井翔太",
+    "story_subject": "GPT-6.3 Astraと暗号解読をめぐる議論",
+    "event_type": "research",
+    "event_stage": "other",
+    "event_scope": "動画配信・AI研究全般",
+    "fact_slots": [
+      {
+        "type": "date",
+        "scope": "収録日",
+        "value": "2026-12-15",
+        "normalized_value": "2026-12-15"
+      }
+    ],
+    "new_facts": [
+      "今井翔太氏がTBS「AI QUEST」でGPT-6.3 AstraやSkydiveなどを解説する動画を配信した。",
+      "動画では、OpenAIとアンソロピックが暗号技術の数学的弱点発見について共同声明を出したと紹介されている。"
+    ],
+    "structured_complete": true,
+    "raw_excerpt": "AI研究者の今井翔太氏が、OpenAIの新モデル「GPT-6.3 Astra」やPC操作AI「Skydive」、暗号技術への影響を解説する動画を公開した。",
+    "detail": "AI研究者の今井翔太氏が音声と数学とAIの関係を解説する動画を公開した。TBS系の番組「AI QUEST」で配信され、今回は暗号と数学を扱う。OpenAIの新モデルやPC操作AIなど複数の話題を取り上げている。\n\n動画では新モデル「GPT-6.3 Astra」の推論と音声認識の融合を扱う。キーボードの打鍵音からパスワードを推測できる可能性にも触れている。OpenAIとアンソロピックが暗号技術の弱点発見を共同声明した点も扱う。\n\n視聴者はAIが暗号解読や数学研究に与える影響を知ることができる。数学の難問「ABC予想」でAIが新理論を生んだ点も論点として扱われる。動画内での今井氏の具体的な結論や評価は確認できていない。",
+    "change_summary": "新モデルの音声認識と推論の融合や、AIによる暗号技術の弱点発見をめぐる共同声明など複数の論点を一度に扱う点が特徴。",
+    "impact_summary": "AIが暗号解読や数学研究に踏み込む動きは、インターネットの安全性や科学研究のあり方に関わる可能性がある。",
+    "action_suggestion": "動画内での今井氏の具体的な発言内容や結論は、字幕等でまだ詳細確認できておらず、今後の内容確認が必要。",
+    "importance": "B",
+    "related_categories": [
+      "AIツール・モデル",
+      "セキュリティ",
+      "研究・技術"
+    ],
+    "enrichment_version": "ai-radar-2026-08-30-v13-core-depth",
+    "article_id": "article_595872e58cefdac6edad_rev_3f0ed311ec54",
+    "story_id": "story_9d359759499624158e",
+    "story_sequence": 1,
+    "relation_type": "new",
+    "relation_confidence": 1,
+    "previous_article_id": "",
+    "previous_title": "",
+    "previous_source_published_at": "",
+    "continuation_lead": "",
+    "dedupe_decision": "uncertain",
+    "dedupe_reasons": [
+      "same_url",
+      "same_primary_entity",
+      "same_subject",
+      "same_event_type",
+      "similar_title",
+      "same_scope",
+      "same_url_content_changed"
+    ],
+    "home_video_selected_at": "2026-12-15T15:43:16.826Z",
+    "home_video_origin": "new",
+    "home_video_reserve": true,
+    "home_shelf_excluded": false
+  },
+  {
+    "tool": "専門家動画・発言",
+    "content_type": "expert_video",
+    "expert_id": "tomohiro-ikeda",
+    "expert_ids": [
+      "tomohiro-ikeda"
+    ],
+    "expert_name": "池田朋弘（いけとも）",
+    "expert_names": [
+      "池田朋弘（いけとも）"
+    ],
+    "expert_role": "生成AIの仕事への活用を教える解説者",
+    "expert_tier": "practical_ai_educator",
+    "platform": "YouTube",
+    "video_id": "1mBRDGri4Ew",
+    "source_trust": "primary",
+    "title": "太田上田の漫才AI化から学ぶ、仕事でAIの限界を超える3つの実践法",
+    "source_url": "https://www.youtube.com/watch?v=1mBRDGri4Ew",
+    "source_name": "いけともch",
+    "is_official": true,
+    "published_at": "2026-12-14T11:00:39.000Z",
+    "source_published_at": "2026-12-14T11:00:39.000Z",
+    "source_updated_at": "",
+    "source_date_status": "published",
+    "fetched_at": "2026-12-14T20:55:04.515Z",
+    "event_at": "2024-11-27",
+    "event_status": "継続中",
+    "event_date_precision": "day",
+    "story_entities": [
+      "池田朋弘",
+      "太田上田",
+      "ワークスロップ"
+    ],
+    "primary_entity": "いけともch(池田朋弘)",
+    "story_subject": "仕事でAIの限界を超える3つの実践法",
+    "event_type": "other",
+    "event_stage": "other",
+    "event_scope": "仕事・ビジネス活用全般",
+    "fact_slots": [],
+    "new_facts": [
+      "太田光さんが過去の漫才台本をAIに読み込ませても台本にピンとこなかったという話を出発点にしている",
+      "動画はAIの限界を超える方法として監督役・ダメ出し・自分の持ちネタ化という3つを紹介している",
+      "HBRの『ワークスロップ』調査や博報堂の生成AIアウトプット受容性調査が参考出典として挙げられている"
+    ],
+    "structured_complete": true,
+    "raw_excerpt": "池田朋弘さんが、太田光さんのAI漫才作りの違和感を例に、仕事でAIを使いこなす3つの工夫を動画で解説した。",
+    "detail": "池田朋弘さんは生成AIを仕事で使う方法を解説するYouTube動画を公開した。お笑いコンビ爆笑問題の太田光さんが過去の漫才台本をAIに読み込ませた話を取り上げた。AIが作った台本には「それっぽいけど何かが違う」という違和感が残ったという。\n\n動画では違和感の理由を「意識」「プロセス」「伝わり方」という3つの壁から説明している。池田さんはAIの限界を越える方法として監督役になる、ダメ出しを重ねる、自分の言葉で語れるまで理解するという3つを挙げる。資料をそのまま受け取った相手が手直しに追われる「ワークスロップ」という問題にも触れている。\n\nAIに企画や資料を作らせる人は、仕上がりを鵜呑みにせず方向性を自分で決める姿勢が参考になる。動画は過去データから判断基準を学ばせる方法もゲーム制作の例で解説している。具体的な数値効果や検証結果は動画内で明言されておらず、池田さんの考え方の紹介にとどまる。",
+    "change_summary": "AIの出力をそのまま使うのではなく、監督役・ダメ出し・自分の言葉での理解という3段階を踏む工夫を紹介している。",
+    "impact_summary": "企画書や資料作りでAIを使う会社員にとって、仕上がりを鵜呑みにしない姿勢作りの参考になる。",
+    "action_suggestion": "動画内で紹介されたHBRの「ワークスロップ」調査や博報堂の受容性調査など、参考出典が本文に記載されている。",
+    "importance": "B",
+    "related_categories": [
+      "AIツール・モデル",
+      "営業・マーケティング"
+    ],
+    "enrichment_version": "ai-radar-2026-08-30-v13-core-depth",
+    "article_id": "article_2bd6c6eac15e862da146_rev_b6f2f755216b",
+    "story_id": "story_520debfb08066454b8",
+    "story_sequence": 1,
+    "relation_type": "new",
+    "relation_confidence": 1,
+    "previous_article_id": "",
+    "previous_title": "",
+    "previous_source_published_at": "",
+    "continuation_lead": "",
+    "dedupe_decision": "uncertain",
+    "dedupe_reasons": [
+      "same_url",
+      "same_primary_entity",
+      "same_subject",
+      "similar_title",
+      "same_scope",
+      "same_url_content_changed"
+    ],
+    "home_video_selected_at": "2026-12-15T15:43:16.826Z",
+    "home_video_origin": "new",
+    "home_video_reserve": true,
+    "home_shelf_excluded": false
+  },
+  {
+    "tool": "専門家動画・発言",
+    "content_type": "expert_video",
+    "expert_id": "keito-aiweb",
+    "expert_ids": [
+      "keito-aiweb"
+    ],
+    "expert_name": "KEITO",
+    "expert_names": [
+      "KEITO"
+    ],
+    "expert_role": "AIツールの使い方・検証を発信する解説者",
+    "expert_tier": "practical_ai_educator",
+    "platform": "YouTube",
+    "video_id": "DctbWbRa23w",
+    "source_trust": "primary",
+    "title": "GPT-6.3の動画・音声理解をCodexで検証",
+    "source_url": "https://www.youtube.com/watch?v=DctbWbRa23w",
+    "source_name": "KEITO【AI&WEB ch】",
+    "is_official": true,
+    "published_at": "2026-12-13T09:00:32.000Z",
+    "source_published_at": "2026-12-13T09:00:32.000Z",
+    "source_updated_at": "",
+    "source_date_status": "published",
+    "fetched_at": "2026-12-14T01:53:38.892Z",
+    "event_at": "",
+    "event_status": "継続中",
+    "event_date_precision": "unknown",
+    "story_entities": [
+      "GPT-6.3",
+      "Codex",
+      "KEITO",
+      "gpt-6.3",
+      "codex"
+    ],
+    "primary_entity": "KEITO",
+    "story_subject": "GPT-6.3の動画・音声対応検証",
+    "event_type": "other",
+    "event_stage": "other",
+    "event_scope": "YouTube動画",
+    "fact_slots": [],
+    "new_facts": [
+      "KEITOさんがGPT-6.3の動画・音声理解をCodexで検証する動画を公開した",
+      "雪景色の映像に鳥の声や風音を追加するデモを実施した",
+      "曲の冒頭10秒から楽譜を生成し、画像だけをClaudeにも渡して聴き比べた",
+      "音ゲー風の映像を実際に遊べるゲームに仕上げた"
+    ],
+    "structured_complete": true,
+    "raw_excerpt": "AI解説者KEITOさんが、新AIモデルGPT-6.3の映像・音声理解力とCodexによる動画編集やゲーム制作を検証した動画を公開した。",
+    "detail": "AI解説者KEITOさんが「GPT-6.3」を検証する動画を公開しました。この動画は、映像と音声を直接理解するAIの性能を確かめる内容です。動画編集の作業自体も、AIツール「Codex」に指示して行わせました。\n\n雪景色の映像に、鳥の声や冬の風の音を追加する様子を見せました。曲の冒頭十秒だけを聞かせて、楽譜を作れるかも試しました。完成した楽譜を音源で確認し、画像だけを別のAI「Claude」にも渡して聴き比べました。\n\n音楽に合わせて動く音ゲー風の映像を作り、実際に遊べるゲームにもしました。YouTube動画の編集も、ダイジェストやテロップ入りでAIに任せています。動画は検証結果の紹介であり、GPT-6.3の正式な性能や詳細はまだ示されていません。",
+    "change_summary": "GPT-6.3が映像や音声を直接理解し、Codexと連携して動画編集・楽譜生成・ゲーム制作までこなす様子を検証した。",
+    "impact_summary": "動画編集者やクリエイターが、複数の作業をAIにまとめて任せられる可能性を示す内容だが、実務への正式適用はまだ確認されていない。",
+    "action_suggestion": "GPT-6.3の正式な機能詳細や提供条件について、開発元からの公式発表はまだ確認されていません。",
+    "importance": "B",
+    "related_categories": [
+      "画像・動画生成",
+      "AIツール・モデル",
+      "アプリ開発・自動化"
+    ],
+    "enrichment_version": "ai-radar-2026-08-30-v13-core-depth",
+    "article_id": "article_1b96d167dd3c2adec70f_rev_7cca0070d343",
+    "story_id": "story_3f1cbdf87aff66fa16",
+    "story_sequence": 1,
+    "relation_type": "new",
+    "relation_confidence": 1,
+    "previous_article_id": "",
+    "previous_title": "",
+    "previous_source_published_at": "",
+    "continuation_lead": "",
+    "dedupe_decision": "uncertain",
+    "dedupe_reasons": [
+      "same_url",
+      "same_primary_entity",
+      "same_subject",
+      "similar_title",
+      "same_scope",
+      "same_url_content_changed"
+    ],
+    "home_video_selected_at": "",
+    "home_video_origin": "",
+    "home_video_reserve": false,
+    "home_shelf_excluded": true
+  },
+  {
+    "tool": "専門家動画・発言",
+    "content_type": "expert_video",
+    "expert_id": "takahiro-anno",
+    "expert_ids": [
+      "takahiro-anno"
+    ],
+    "expert_name": "安野貴博",
+    "expert_names": [
+      "安野貴博"
+    ],
+    "expert_role": "AIエンジニア・起業家・政策当事者",
+    "expert_tier": "core_engineering_policy",
+    "platform": "YouTube",
+    "video_id": "XIJGErA1wwo",
+    "source_trust": "institutional",
+    "title": "安野貴博氏、AI失業対策提言への質問に回答",
+    "source_url": "https://www.youtube.com/watch?v=XIJGErA1wwo",
+    "source_name": "チームみらい【公式】",
+    "is_official": true,
+    "published_at": "2026-12-12T12:58:22.000Z",
+    "source_published_at": "2026-12-12T12:58:22.000Z",
+    "source_updated_at": "",
+    "source_date_status": "published",
+    "fetched_at": "2026-12-13T01:59:35.530Z",
+    "event_at": "",
+    "event_status": "発表済み",
+    "event_date_precision": "unknown",
+    "story_entities": [
+      "チームみらい",
+      "安野貴博",
+      "AI失業対策提言",
+      "ai失業対策提言",
+      "youtube"
+    ],
+    "primary_entity": "安野貴博",
+    "story_subject": "AI失業対策提言",
+    "event_type": "other",
+    "event_stage": "other",
+    "event_scope": "日本",
+    "fact_slots": [
+      {
+        "type": "date",
+        "scope": "AI失業対策提言提出日",
+        "value": "2026-10-26",
+        "normalized_value": "2026-10-26"
+      },
+      {
+        "type": "count",
+        "scope": "寄せられた声の件数",
+        "value": "440件",
+        "normalized_value": "440"
+      }
+    ],
+    "new_facts": [
+      "チームみらいは2026年10月26日、木原稔内閣官房長官に「AI失業対策提言」を提出した",
+      "提出後の解説生配信には440件の質問・意見が寄せられた",
+      "今回の動画では提言の2本柱とベーシックインカムなどの論点に安野貴博氏が回答している"
+    ],
+    "structured_complete": true,
+    "raw_excerpt": "チームみらいの安野貴博氏が、10月に提出したAI失業対策提言について寄せられた質問にYouTube動画で答えた。",
+    "detail": "チームみらいの党首である安野貴博氏が、視聴者の質問に答える動画を公開した。これは10月に政府へ提出した「AI失業対策提言」についての質問への回答である。前回の解説配信には440件の声が寄せられていた。\n\n提言は2026年10月26日に木原稔内閣官房長官へ提出された。動画では提言の柱である「制度を先に整える案」を説明している。もう一つの柱である「働く人を支える案」も合わせて解説している。\n\n動画では自分の仕事や暮らしへの影響についても話している。ベーシックインカムや所得の再分配など提言の枠を超えた論点も扱う。提言が実際の政策にどう反映されるかはまだ発表されていない。",
+    "change_summary": "AI失業対策提言について、安野貴博氏が視聴者からの440件の質問・意見に答える動画を新たに公開した。",
+    "impact_summary": "AIによる失業への不安を抱える働き手や、制度設計を考える行政関係者にとって議論の材料になる。",
+    "action_suggestion": "提言の全文や提出時の解説配信アーカイブは note とYouTubeで公開されている。",
+    "importance": "B",
+    "related_categories": [
+      "政策・行政"
+    ],
+    "enrichment_version": "ai-radar-2026-08-30-v13-core-depth",
+    "article_id": "article_58f052b0b0be05dc34ba_rev_80195c2eca4b",
+    "story_id": "story_aac53b321995b78e0c",
+    "story_sequence": 1,
+    "relation_type": "new",
+    "relation_confidence": 1,
+    "previous_article_id": "",
+    "previous_title": "",
+    "previous_source_published_at": "",
+    "continuation_lead": "",
+    "dedupe_decision": "uncertain",
+    "dedupe_reasons": [
+      "same_url",
+      "same_primary_entity",
+      "same_subject",
+      "similar_title",
+      "same_scope",
+      "same_url_content_changed"
+    ],
+    "home_video_selected_at": "",
+    "home_video_origin": "",
+    "home_video_reserve": false,
+    "home_shelf_excluded": true
+  },
+  {
+    "tool": "専門家動画・発言",
+    "content_type": "expert_video",
+    "expert_id": "keito-aiweb",
+    "expert_ids": [
+      "keito-aiweb"
+    ],
+    "expert_name": "KEITO",
+    "expert_names": [
+      "KEITO"
+    ],
+    "expert_role": "AIツールの使い方・検証を発信する解説者",
+    "expert_tier": "practical_ai_educator",
+    "platform": "YouTube",
+    "video_id": "ycnq_SKtEoA",
+    "source_trust": "primary",
+    "title": "KEITO氏、Claude CodeとNano Banana 3でWebサイトを作る手順を解説",
+    "source_url": "https://www.youtube.com/watch?v=ycnq_SKtEoA",
+    "source_name": "KEITO【AI&WEB ch】",
+    "is_official": true,
+    "published_at": "2026-12-12T09:00:37.000Z",
+    "source_published_at": "2026-12-12T09:00:37.000Z",
+    "source_updated_at": "",
+    "source_date_status": "published",
+    "fetched_at": "2026-12-12T11:30:19.329Z",
+    "event_at": "",
+    "event_status": "発表済み",
+    "event_date_precision": "unknown",
+    "story_entities": [
+      "KEITO",
+      "Claude Code",
+      "Nano Banana 3",
+      "keito",
+      "claudecode"
+    ],
+    "primary_entity": "KEITO",
+    "story_subject": "Claude CodeとNano Banana 3を使ったWebサイト制作",
+    "event_type": "other",
+    "event_stage": "other",
+    "event_scope": "YouTube動画",
+    "fact_slots": [
+      {
+        "type": "count",
+        "scope": "紹介されたWebサイト数",
+        "value": "4件",
+        "normalized_value": "4"
+      }
+    ],
+    "new_facts": [
+      "KEITOがClaude CodeとNano Banana 3を使い4つのAI生成Webサイトを公開した",
+      "自分の写真で服を試着できる「VirtualFit」というサイトを紹介した",
+      "著書14冊を並べた本棚をBlenderとThree.jsで立体的に表示する方法を解説した",
+      "Google AI StudioでAPIキーを取得し公開前に料金を確認する手順を示した"
+    ],
+    "structured_complete": true,
+    "raw_excerpt": "AI活用解説者のKEITO氏が、Claude CodeとNano Banana 3を使い4つのAI生成Webサイトの作り方を動画で紹介した。",
+    "detail": "KEITOがClaude CodeとNano Banana 3で4つのWebサイトを作る動画を公開した。Claude Codeは文章で指示するとプログラムを自動で書いてくれるAIツールである。Nano Banana 3はGoogleの画像生成AIで、服や人物の画像を作れる。\n\n自分の写真を使って服を試着できる「VirtualFit」というサイトを紹介した。商品ページのURLを入力すると試着画像を自動で生成する仕組みを説明した。著書14冊を並べた本棚を、BlenderとThree.jsで立体的に表示する方法も扱った。\n\n寿司店のマグロ解体ショーや雪の宿を歩く演出も、50点以上の素材で作った。AIサービスを呼び出す接続窓口であるAPIの鍵をGoogle AI Studioで取得する手順を示した。公開前に利用料金を確認する流れも扱ったが、具体的な金額は動画内でのみ確認できる。",
+    "change_summary": "AIにコードを書かせるClaude Codeと画像生成AIのNano Banana 3を組み合わせ、試着機能や立体表示を持つWebサイトを作る具体的な手順を公開した点が新しい。",
+    "impact_summary": "Web制作やEC担当者が、AIツールだけで試着機能や立体演出付きのサイトを短時間で作る参考事例になる。",
+    "action_suggestion": "動画はYouTubeで公開済みで、Google AI StudioでのAPIキー取得方法や料金確認の手順も案内されている。",
+    "importance": "B",
+    "related_categories": [
+      "アプリ開発・自動化",
+      "画像・動画生成"
+    ],
+    "enrichment_version": "ai-radar-2026-08-30-v13-core-depth",
+    "article_id": "article_bae7cc24d9d8343efdef_rev_8a277ac0a14b",
+    "story_id": "story_30f944887afbf32d55",
+    "story_sequence": 1,
+    "relation_type": "new",
+    "relation_confidence": 1,
+    "previous_article_id": "",
+    "previous_title": "",
+    "previous_source_published_at": "",
+    "continuation_lead": "",
+    "dedupe_decision": "uncertain",
+    "dedupe_reasons": [
+      "same_url",
+      "same_primary_entity",
+      "same_subject",
+      "similar_title",
+      "same_scope",
+      "same_url_content_changed"
+    ],
+    "home_video_selected_at": "",
+    "home_video_origin": "",
+    "home_video_reserve": false,
+    "home_shelf_excluded": true
+  },
+  {
+    "tool": "専門家動画・発言",
+    "content_type": "expert_video",
+    "expert_id": "shota-imai",
+    "expert_ids": [
+      "shota-imai"
+    ],
+    "expert_name": "今井翔太",
+    "expert_names": [
+      "今井翔太"
+    ],
+    "expert_role": "AI研究者・解説者",
+    "expert_tier": "core_research",
+    "platform": "YouTube",
+    "video_id": "Xl4IufXPrZ0",
+    "source_trust": "trusted_host",
+    "title": "AI研究者・今井翔太氏、AI時代に読むべき3冊をTBS番組で紹介",
+    "source_url": "https://www.youtube.com/watch?v=Xl4IufXPrZ0",
+    "source_name": "TBS CROSS DIG with Bloomberg",
+    "is_official": false,
+    "published_at": "2026-12-12T02:00:07.000Z",
+    "source_published_at": "2026-12-12T02:00:07.000Z",
+    "source_updated_at": "",
+    "source_date_status": "published",
+    "fetched_at": "2026-12-12T10:35:09.956Z",
+    "event_at": "",
+    "event_status": "発表済み",
+    "event_date_precision": "unknown",
+    "story_entities": [
+      "今井翔太",
+      "スーパーインテリジェンス",
+      "LIFE 3.0",
+      "life3.0"
+    ],
+    "primary_entity": "今井翔太",
+    "story_subject": "AI時代に読むべき本の紹介(書評企画)",
+    "event_type": "other",
+    "event_stage": "other",
+    "event_scope": "日本・TBS番組",
+    "fact_slots": [],
+    "new_facts": [
+      "今井翔太氏がTBS番組『AI QUEST』でAI時代に読むべき3冊を紹介した",
+      "『スーパーインテリジェンス』を現在のAIの暴走を予言した教科書と評した",
+      "収録は赤坂BLITZスタジオの書店イベント会場で行われた"
+    ],
+    "structured_complete": true,
+    "raw_excerpt": "AI研究者の今井翔太氏がTBSの番組で『スーパーインテリジェンス』など3冊を取り上げ、AI時代に本を読む意味を語った。",
+    "detail": "AI研究者の今井翔太氏が、TBSの番組「AI QUEST」で読書をテーマに語った。ChatGPTなどAIにすぐ答えを聞ける時代に、本を読む意味を考える内容である。収録は、東京・赤坂のブリッツスタジオで書店イベントとして公開収録された。\n\n今井氏は番組で、AI時代に読むべき本として3冊を選んで紹介した。2014年刊行の「スーパーインテリジェンス」を、今のAIが暴走を予言した教科書と評した。「考える脳 考えるコンピューター」では、脳とAIに共通する予測の仕組みを解説した。\n\nもう1冊の「LIFE 3.0」では、物理法則から見たAIの限界を取り上げたという。これらはAIの可能性と限界を考える、今井氏個人の見解として語られた内容である。各書籍の技術的な検証の詳細や結論は、動画内では明らかにされていない。",
+    "change_summary": "AI研究者の今井翔太氏が、AIの暴走や限界を論じた書籍を基にAI時代の読書の意義を語った点が内容の軸。",
+    "impact_summary": "AIを日常的に使う人にとって、AIの可能性と限界を考える視点を得る機会になる。",
+    "action_suggestion": "動画はYouTubeで公開済みで、紹介された書籍の詳細はAmazonリンク等で確認できる。",
+    "importance": "C",
+    "related_categories": [
+      "AIツール・モデル",
+      "研究・技術"
+    ],
+    "enrichment_version": "ai-radar-2026-08-30-v13-core-depth",
+    "article_id": "article_4e5138e48d557603d191_rev_60be19b29419",
+    "story_id": "story_f1a0a43522c336cfc1",
+    "story_sequence": 1,
+    "relation_type": "new",
+    "relation_confidence": 1,
+    "previous_article_id": "",
+    "previous_title": "",
+    "previous_source_published_at": "",
+    "continuation_lead": "",
+    "dedupe_decision": "uncertain",
+    "dedupe_reasons": [
+      "same_url",
+      "same_primary_entity",
+      "same_subject",
+      "similar_title",
+      "same_scope",
+      "same_url_content_changed"
+    ],
+    "home_video_selected_at": "",
+    "home_video_origin": "",
+    "home_video_reserve": false,
+    "home_shelf_excluded": true
+  },
+  {
+    "tool": "専門家動画・発言",
+    "content_type": "expert_video",
+    "expert_id": "takahiro-anno",
+    "expert_ids": [
+      "takahiro-anno"
+    ],
+    "expert_name": "安野貴博",
+    "expert_names": [
+      "安野貴博"
+    ],
+    "expert_role": "AIエンジニア・起業家・政策当事者",
+    "expert_tier": "core_engineering_policy",
+    "platform": "YouTube",
+    "video_id": "sQ71JP2XA2c",
+    "source_trust": "primary",
+    "title": "【AI悪用】サイバー攻撃だけじゃない！AnthropicのAI悪用レポートを読む / フェイクニュースサイト / 通信監視システム / AIがミサイルやドローンを制御 / ウイルス研究に利用？",
+    "source_url": "https://www.youtube.com/watch?v=sQ71JP2XA2c",
+    "published_at": "2026-12-11T11:00:28.000Z",
+    "source_published_at": "2026-12-11T11:00:28.000Z",
+    "source_updated_at": "",
+    "source_date_status": "published",
+    "fetched_at": "2026-12-11T11:10:08.971Z",
+    "raw_excerpt": "安野貴博氏が、サイバー攻撃だけじゃない！AnthropicのAI悪用レポートを読む、フェイクニュースサイト、通信監視システムを説明する公式動画です。",
+    "source_name": "安野貴博の自由研究",
+    "is_official": true,
+    "detail": "安野貴博氏の公式動画です。動画の中心は「サイバー攻撃だけじゃない！AnthropicのAI悪用レポートを読む」です。新製品の速報ではなく、AIを使う手順や考え方を本人が説明します。\n\n具体的には「フェイクニュースサイト」を扱います。さらに「通信監視システム」も取り上げます。複数の論点を一つの流れで学べる点が、この動画を選んだ理由です。仕事では、AIに任せる部分と、人が確認する部分を考える材料になります。\n\nここでは動画タイトルと公式説明で確認できる範囲だけをまとめています。詳しい結論や実演の手順は、元動画で確かめてください。確認できない数字、効果、発言の言い回しは付け足していません。",
+    "change_summary": "安野貴博氏の公式動画から、サイバー攻撃だけじゃない！AnthropicのAI悪用レポートを読む、フェイクニュースサイト、通信監視システムを確認できます。",
+    "impact_summary": "AIを仕事で使う際に、操作だけでなく仕組みや注意点まで考える材料になります。",
+    "action_suggestion": "詳しい結論、実演手順、前提条件は元動画で確認してください。",
+    "importance": "A",
+    "related_categories": [
+      "AIツール・モデル"
+    ],
+    "event_at": "",
+    "event_status": "継続中",
+    "event_date_precision": "unknown",
+    "story_entities": [
+      "安野貴博",
+      "サイバー攻撃だけじゃない!AnthropicのAI悪用レポートを読む",
+      "フェイクニュースサイト",
+      "サイバー攻撃だけじゃないanthropicのai悪用レポートを読む",
+      "anthropic"
+    ],
+    "primary_entity": "安野貴博",
+    "story_subject": "サイバー攻撃だけじゃない!AnthropicのAI悪用レポートを読む",
+    "event_type": "other",
+    "event_stage": "other",
+    "event_scope": "YouTube公式動画",
+    "fact_slots": [],
+    "new_facts": [
+      "サイバー攻撃だけじゃない!AnthropicのAI悪用レポートを読む",
+      "フェイクニュースサイト",
+      "通信監視システム",
+      "AIがミサイルやドローンを制御",
+      "ウイルス研究に利用"
+    ],
+    "structured_complete": true,
+    "enrichment_version": "ai-radar-2026-08-30-v13-core-depth",
+    "expert_context_basis": "official_title_topics",
+    "article_id": "article_0538945f709ed7d54ec8_rev_661078a4056e",
+    "story_id": "story_65fa1d5e71cc183ffd",
+    "story_sequence": 1,
+    "relation_type": "new",
+    "relation_confidence": 1,
+    "previous_article_id": "",
+    "previous_title": "",
+    "previous_source_published_at": "",
+    "continuation_lead": "",
+    "dedupe_decision": "uncertain",
+    "dedupe_reasons": [
+      "same_url",
+      "same_primary_entity",
+      "same_subject",
+      "similar_title",
+      "same_scope",
+      "same_url_content_changed"
+    ],
+    "home_video_selected_at": "",
+    "home_video_origin": "",
+    "home_video_reserve": false,
+    "home_shelf_excluded": true
+  },
+  {
+    "tool": "専門家動画・発言",
+    "content_type": "expert_video",
+    "expert_id": "takahiro-anno",
+    "expert_ids": [
+      "takahiro-anno"
+    ],
+    "expert_name": "安野貴博",
+    "expert_names": [
+      "安野貴博"
+    ],
+    "expert_role": "AIエンジニア・起業家・政策当事者",
+    "expert_tier": "core_engineering_policy",
+    "platform": "YouTube",
+    "video_id": "0ZuDhVoojYE",
+    "source_trust": "trusted_host",
+    "title": "安野貴博氏らがAIと人類の未来を語る対談動画「人間猫論」後編",
+    "source_url": "https://www.youtube.com/watch?v=0ZuDhVoojYE",
+    "source_name": "楽待 RAKUMACHI",
+    "is_official": false,
+    "published_at": "2026-12-10T10:00:30.000Z",
+    "source_published_at": "2026-12-10T10:00:30.000Z",
+    "source_updated_at": "",
+    "source_date_status": "published",
+    "fetched_at": "2026-12-11T06:09:46.388Z",
+    "event_at": "",
+    "event_status": "発表済み",
+    "event_date_precision": "unknown",
+    "story_entities": [
+      "安野貴博",
+      "中島聡",
+      "松田卓也"
+    ],
+    "primary_entity": "安野貴博",
+    "story_subject": "AIと人類の未来に関する対談(ソブリンAI・給付金構想・AI規制)",
+    "event_type": "other",
+    "event_stage": "other",
+    "event_scope": "YouTube配信",
+    "fact_slots": [],
+    "new_facts": [
+      "動画は安野貴博氏・中島聡氏・林央氏・松田卓也氏による対談の後編である",
+      "チャプターに日本独自AI(ソブリンAI)の必要性やAI規制に世界政府が必要かという論点がある",
+      "チャプターにAI企業の給付金構想への信頼性や2027年の展望という論点がある"
+    ],
+    "structured_complete": true,
+    "raw_excerpt": "安野貴博氏ら4人が対談し、AI時代の生きがいや日本独自AI、給付金構想、AIと人間の関係を議論した。",
+    "detail": "安野貴博氏ら4人が出演し、AI時代の人類の未来について対談した動画です。対談者は、安野貴博氏・中島聡氏・林央氏・松田卓也氏の4人です。今回は前編の続きとなる後編で、2027年の社会の展望まで議論します。\n\n公式の動画説明には、11個の話題を示すチャプター一覧が載っています。「ソブリンAI」という、国が独自に自前で持つAIの是非も論点です。AI企業が掲げる、全国民に現金を配る給付金構想への信頼性も扱います。\n\n人間がAIに「ペットのネコ」のように養われる未来像も語ります。公式の動画説明文とチャプター一覧のみ確認でき、字幕内容は未確認です。AI規制には世界政府が必要かという論点も扱いますが、結論は不明です。",
+    "change_summary": "AIと人類の関係を「人間とネコ」にたとえ、日本独自AIや給付金構想を議論する視点を提示している。",
+    "impact_summary": "AI時代の社会保障のあり方や日本のAI政策を考える材料になる。",
+    "action_suggestion": "前編（https://youtu.be/xMZZs33FrjY）と合わせて視聴すると議論の全体像を把握できる。",
+    "importance": "B",
+    "related_categories": [
+      "政策・行政",
+      "AIツール・モデル"
+    ],
+    "enrichment_version": "ai-radar-2026-08-30-v13-core-depth",
+    "article_id": "article_8ff11cf8940d428e3efe_rev_1d64f612d6ef",
+    "story_id": "story_53ab668fd004bcb479",
+    "story_sequence": 1,
+    "relation_type": "new",
+    "relation_confidence": 1,
+    "previous_article_id": "",
+    "previous_title": "",
+    "previous_source_published_at": "",
+    "continuation_lead": "",
+    "dedupe_decision": "uncertain",
+    "dedupe_reasons": [
+      "same_url",
+      "same_primary_entity",
+      "same_subject",
+      "similar_title",
+      "same_scope",
+      "same_url_content_changed"
+    ],
+    "home_video_selected_at": "",
+    "home_video_origin": "",
+    "home_video_reserve": false,
+    "home_shelf_excluded": true
+  },
+  {
+    "tool": "専門家動画・発言",
+    "content_type": "expert_video",
+    "expert_id": "keito-aiweb",
+    "expert_ids": [
+      "keito-aiweb"
+    ],
+    "expert_name": "KEITO",
+    "expert_names": [
+      "KEITO"
+    ],
+    "expert_role": "AIツールの使い方・検証を発信する解説者",
+    "expert_tier": "practical_ai_educator",
+    "platform": "YouTube",
+    "video_id": "-NsqN-oT4-o",
+    "source_trust": "primary",
+    "title": "Nano Banana 3の画像生成AIを徹底検証、レイヤー分解や3D化など20以上の活用例を紹介",
+    "source_url": "https://www.youtube.com/watch?v=-NsqN-oT4-o",
+    "source_name": "KEITO【AI&WEB ch】",
+    "is_official": true,
+    "published_at": "2026-12-09T09:30:33.000Z",
+    "source_published_at": "2026-12-09T09:30:33.000Z",
+    "source_updated_at": "",
+    "source_date_status": "published",
+    "fetched_at": "2026-12-10T00:53:23.310Z",
+    "event_at": "",
+    "event_status": "継続中",
+    "event_date_precision": "unknown",
+    "story_entities": [
+      "Nano Banana 3",
+      "Gemini",
+      "KEITO",
+      "nanobanana3",
+      "gemini"
+    ],
+    "primary_entity": "KEITO",
+    "story_subject": "Nano Banana 3(画像生成AI)の機能検証",
+    "event_type": "other",
+    "event_stage": "other",
+    "event_scope": "YouTube動画・Nano Banana 3の画像編集機能全般",
+    "fact_slots": [
+      {
+        "type": "count",
+        "scope": "活用例の数",
+        "value": "20以上",
+        "normalized_value": "20"
+      },
+      {
+        "type": "other",
+        "scope": "画質比較の範囲",
+        "value": "1K〜8K",
+        "normalized_value": "1000"
+      }
+    ],
+    "new_facts": [
+      "画像をパーツごとに分けてレイヤー編集できる機能が検証された",
+      "1Kから8Kまでの画質比較や料金プラン・生成上限が確認された",
+      "画像素材をもとにアニメーション、ゲーム素材、3Dモデル化まで試されている"
+    ],
+    "structured_complete": true,
+    "raw_excerpt": "解説者KEITOさんが、グーグルの画像生成AI「Nano Banana 3」を使い、画像を部品ごとに分けて編集する機能などを動画で検証した。",
+    "detail": "解説者のKEITOさんが、グーグルの画像生成AI「Nano Banana 3」を検証した動画を公開した。このAIは、文章で指示するだけで画像を作ったり直したりできる仕組みだ。今回は画像を背景・絵・文字などの部品ごとに分けて編集できる機能を重点的に試した。\n\n動画では生成した画像をパーツごとに編集し、層に分ける手順を紹介している。1Kから8Kまで画質を見比べたり、料金プランと生成できる上限も確認した。分解した素材を他のソフトと組み合わせ、アニメーションや立体的な3Dモデルまで作れると説明している。\n\n視聴者は画像の一部だけを選んで修正したり、ロゴを立体化したりする手順を学べる。手描きのラフ画を清書したり、バナーやアバターを部品ごとに分ける応用例も示されている。料金プランの詳しい数値や生成上限の具体的な条件は、動画本編でのみ確認できる。",
+    "change_summary": "画像を背景・絵・文字などの部品ごとに分けて個別編集できる機能を重点的に検証した点が新しい。",
+    "impact_summary": "広告・ゲーム・ウェブ制作などに携わる人は、画像素材の作り方や編集作業の時間を見直すきっかけになる。",
+    "action_suggestion": "料金プランごとの生成上限や画質の違いなど、具体的な条件は動画本編のチャプターで確認できる。",
+    "importance": "B",
+    "related_categories": [
+      "画像・動画生成",
+      "AIツール・モデル"
+    ],
+    "enrichment_version": "ai-radar-2026-08-30-v13-core-depth",
+    "article_id": "article_ec3bd8b0e791cfeebc62_rev_7e20e11763ea",
+    "story_id": "story_c9550f2ed1addd7fa3",
+    "story_sequence": 1,
+    "relation_type": "new",
+    "relation_confidence": 1,
+    "previous_article_id": "",
+    "previous_title": "",
+    "previous_source_published_at": "",
+    "continuation_lead": "",
+    "dedupe_decision": "uncertain",
+    "dedupe_reasons": [
+      "same_url",
+      "same_primary_entity",
+      "same_subject",
+      "similar_title",
+      "same_scope",
+      "same_url_content_changed"
+    ],
+    "home_video_selected_at": "",
+    "home_video_origin": "",
+    "home_video_reserve": false,
+    "home_shelf_excluded": true
+  },
+  {
+    "tool": "専門家動画・発言",
+    "content_type": "expert_video",
+    "expert_id": "takahiro-anno",
+    "expert_ids": [
+      "takahiro-anno"
+    ],
+    "expert_name": "安野貴博",
+    "expert_names": [
+      "安野貴博"
+    ],
+    "expert_role": "AIエンジニア・起業家・政策当事者",
+    "expert_tier": "core_engineering_policy",
+    "platform": "YouTube",
+    "video_id": "mpmr2aFbeA4",
+    "source_trust": "institutional",
+    "title": "チームみらい安野貴博氏らが政治家の話し方とAI時代の国家戦略を語る",
+    "source_url": "https://www.youtube.com/watch?v=mpmr2aFbeA4",
+    "source_name": "チームみらい【公式】",
+    "is_official": true,
+    "published_at": "2026-12-08T13:00:20.000Z",
+    "source_published_at": "2026-12-08T13:00:20.000Z",
+    "source_updated_at": "",
+    "source_date_status": "published",
+    "fetched_at": "2026-12-08T21:56:24.302Z",
+    "event_at": "",
+    "event_status": "発表済み",
+    "event_date_precision": "unknown",
+    "story_entities": [
+      "チームみらい",
+      "安野貴博",
+      "野村高文"
+    ],
+    "primary_entity": "安野貴博",
+    "story_subject": "AI政策・デジタル民主主義",
+    "event_type": "other",
+    "event_stage": "other",
+    "event_scope": "日本",
+    "fact_slots": [],
+    "new_facts": [
+      "番組ではAI革命が産業革命を上回るという論点が扱われる",
+      "デジタル民主主義や素早い合意形成の仕組みが論点として挙げられている",
+      "AIによるサイバー攻撃や大量失業の可能性、AI時代の規制改革も話題に含まれる"
+    ],
+    "structured_complete": true,
+    "raw_excerpt": "チームみらいの安野貴博氏と石井玄氏が、野村高文氏をゲストに政治家の喋り方論やAI時代の日本戦略を語る番組を配信した。",
+    "detail": "安野貴博氏と石井玄氏が、ポッドキャストプロデューサーの野村高文氏をゲストに招いた。番組は野村氏の疑問に二人が答える逆インタビュー形式で進む。前半は政治家の話し方や印象について語り合う内容である。\n\n後半の論点として、AI革命が産業革命を上回るという話題が扱われる。デジタル民主主義や素早い合意形成の仕組みについても取り上げられる。AIによるサイバー攻撃や大量失業の可能性、AI時代の規制改革も論点に含まれる。\n\nチームみらいはAIを活用した政治参加の発信を行う政党である。この動画は音声番組の映像版であり、詳しい結論は本編で確認が必要である。具体的な政策提案の中身は、この動画だけでは明らかになっていない。",
+    "change_summary": "AI政策当事者である安野貴博氏が、政治家の話し方論からAI時代の国家戦略まで語る内容が公開された。",
+    "impact_summary": "AI政策やデジタル民主主義への関心がある人にとって、政治とAIの接点を考える材料になる。",
+    "action_suggestion": "番組本編（ポッドキャスト）で、AI革命やデジタル民主主義に関する具体的な発言内容を確認できる。",
+    "importance": "B",
+    "related_categories": [
+      "政策・行政",
+      "AIツール・モデル"
+    ],
+    "enrichment_version": "ai-radar-2026-08-30-v13-core-depth",
+    "article_id": "article_3ac1b7c8d0078ef2f344_rev_294ea7bb50dd",
+    "story_id": "story_2b6fe2a1b4ac318025",
+    "story_sequence": 1,
+    "relation_type": "new",
+    "relation_confidence": 1,
+    "previous_article_id": "",
+    "previous_title": "",
+    "previous_source_published_at": "",
+    "continuation_lead": "",
+    "dedupe_decision": "uncertain",
+    "dedupe_reasons": [
+      "same_url",
+      "same_primary_entity",
+      "same_subject",
+      "similar_title",
+      "same_scope",
+      "same_url_content_changed"
+    ],
+    "home_video_selected_at": "",
+    "home_video_origin": "",
+    "home_video_reserve": false,
+    "home_shelf_excluded": true
+  },
+  {
+    "tool": "専門家動画・発言",
+    "content_type": "expert_video",
+    "expert_id": "shota-imai",
+    "expert_ids": [
+      "shota-imai"
+    ],
+    "expert_name": "今井翔太",
+    "expert_names": [
+      "今井翔太"
+    ],
+    "expert_role": "AI研究者・解説者",
+    "expert_tier": "core_research",
+    "platform": "YouTube",
+    "video_id": "StXDrBacgec",
+    "source_trust": "trusted_host",
+    "title": "今井翔太氏がNVIDIA一強の行方とAI業界勢力図を解説",
+    "source_url": "https://www.youtube.com/watch?v=StXDrBacgec",
+    "source_name": "楽待 RAKUMACHI",
+    "is_official": false,
+    "published_at": "2026-12-07T12:00:07.000Z",
+    "source_published_at": "2026-12-07T12:00:07.000Z",
+    "source_updated_at": "",
+    "source_date_status": "published",
+    "fetched_at": "2026-12-07T23:49:08.278Z",
+    "event_at": "",
+    "event_status": "発表済み",
+    "event_date_precision": "unknown",
+    "story_entities": [
+      "NVIDIA",
+      "OpenAI",
+      "Anthropic",
+      "nvidia",
+      "openai"
+    ],
+    "primary_entity": "今井翔太",
+    "story_subject": "AI業界の勢力図と半導体市場の動向",
+    "event_type": "other",
+    "event_stage": "other",
+    "event_scope": "YouTube動画",
+    "fact_slots": [
+      {
+        "type": "date",
+        "scope": "ハイテク株の逆風が話題になる時期",
+        "value": "2027年1月(動画内表現:来年1月)",
+        "normalized_value": "2027年1月動画内表現来年1月"
+      }
+    ],
+    "new_facts": [
+      "動画はチャプターでエヌビディア創業者フアンCEOの役割を扱う",
+      "AIによる半導体設計への影響が論点として挙げられている",
+      "米国の輸出制裁が中国の半導体を強くする可能性が議論されている",
+      "オープンAIとアンスロピックの競争、グーグルの優位性が取り上げられている",
+      "来年1月にハイテク株へ迫る3つの逆風について解説予定とされている"
+    ],
+    "structured_complete": true,
+    "raw_excerpt": "今井翔太氏が出演する動画で、エヌビディア一強の継続性やオープンAIとアンスロピックの競争など業界勢力図を扱う。",
+    "detail": "今井翔太氏が出演し、AI業界の勢力図を解説する動画が公開された。半導体大手エヌビディアが一強を続ける理由を考える内容である。前編に続く後編として、業界動向を深掘りする構成になっている。\n\nチャプターでは創業者フアンCEOの役割や、AIによる半導体設計への影響を扱う。米国の輸出制裁が逆に中国の半導体技術を強くする可能性も論点に挙がる。オープンAIとアンスロピックの競争、グーグルの優位性についても取り上げられる。\n\n来年1月にハイテク株へ迫る3つの逆風についても解説される予定である。動画は情報提供目的であり、特定銘柄の売買を勧誘するものではないと明記されている。動画内の予想や意見は将来の結果を保証しないと注意されている。",
+    "change_summary": "今井翔太氏がAI業界の勢力図とエヌビディア一強の行方を解説する動画が新たに公開された。",
+    "impact_summary": "半導体・AI業界の動向を把握したい投資家やビジネス関係者の情報収集に役立つ内容である。",
+    "action_suggestion": "前編の動画と合わせて視聴し、チャプターごとに挙げられた論点を確認できる。",
+    "importance": "B",
+    "related_categories": [
+      "企業・株式",
+      "半導体・インフラ"
+    ],
+    "enrichment_version": "ai-radar-2026-08-30-v13-core-depth",
+    "article_id": "article_7d3d14cbb3e9e1024213_rev_f4fff1f2741b",
+    "story_id": "story_927b4b5851f79c070a",
+    "story_sequence": 1,
+    "relation_type": "new",
+    "relation_confidence": 1,
+    "previous_article_id": "",
+    "previous_title": "",
+    "previous_source_published_at": "",
+    "continuation_lead": "",
+    "dedupe_decision": "uncertain",
+    "dedupe_reasons": [
+      "same_url",
+      "same_primary_entity",
+      "same_subject",
+      "similar_title",
+      "same_scope",
+      "same_url_content_changed"
+    ],
+    "home_video_selected_at": "",
+    "home_video_origin": "",
+    "home_video_reserve": false,
+    "home_shelf_excluded": true
+  },
+  {
+    "tool": "専門家動画・発言",
+    "content_type": "expert_video",
+    "expert_id": "keito-aiweb",
+    "expert_ids": [
+      "keito-aiweb"
+    ],
+    "expert_name": "KEITO",
+    "expert_names": [
+      "KEITO"
+    ],
+    "expert_role": "AIツールの使い方・検証を発信する解説者",
+    "expert_tier": "practical_ai_educator",
+    "platform": "YouTube",
+    "video_id": "WEgvIK3qNcQ",
+    "source_trust": "primary",
+    "title": "AI専用パソコン「NVIDIA DGX Spark」の実機レビュー、ローカルAIの使用感を検証",
+    "source_url": "https://www.youtube.com/watch?v=WEgvIK3qNcQ",
+    "source_name": "KEITO【AI&WEB ch】",
+    "is_official": true,
+    "published_at": "2026-12-07T09:00:22.000Z",
+    "source_published_at": "2026-12-07T09:00:22.000Z",
+    "source_updated_at": "",
+    "source_date_status": "published",
+    "fetched_at": "2026-12-07T23:49:08.278Z",
+    "event_at": "",
+    "event_status": "不明",
+    "event_date_precision": "unknown",
+    "story_entities": [
+      "NVIDIA DGX Spark",
+      "KEITO",
+      "gpt-oss 120B",
+      "nvidiadgxspark",
+      "keito"
+    ],
+    "primary_entity": "KEITO",
+    "story_subject": "NVIDIA DGX Spark",
+    "event_type": "other",
+    "event_stage": "other",
+    "event_scope": "個人のローカル環境での製品レビュー",
+    "fact_slots": [
+      {
+        "type": "price",
+        "scope": "NVIDIA DGX Sparkの購入価格",
+        "value": "約120万円",
+        "normalized_value": "1200000JPY"
+      }
+    ],
+    "new_facts": [
+      "NVIDIA DGX Sparkは約120万円で購入された専用パソコンである。",
+      "動画内でgpt-oss 120Bという大規模言語モデルの生成速度を検証した。",
+      "自作の音声入力アプリやWeb検索機能、Hermes Agentなどを使って動作を確認した。"
+    ],
+    "structured_complete": true,
+    "raw_excerpt": "AI発信者KEITO氏が約120万円のNVIDIA DGX Sparkを実機レビューし、ネットなしで動くAIの速度や使い勝手を確認した。",
+    "detail": "AI活用を発信するKEITOさんが、「DGX Spark」を実機レビューした。DGX Sparkは、手元の機械だけでAIを動かせる専用パソコンである。通常はネット経由で使うAIを、自分の機器内で完結させる点が新しい。\n\n動画では、約120万円という価格や購入理由、メモリ容量や静音性を紹介した。大きな計算をするgpt-oss 120Bという大規模AIモデルの生成速度も試した。検索機能や自作の音声入力アプリなど、複数の使い方で動作を確認した。\n\nローカルで動くAIに関心がある人は、性能や使い勝手を参考にできる。ただし本体価格は高額で、個人が気軽に買える金額ではない。動画は使用感の紹介が中心で、販売条件などは明らかにされていない。",
+    "change_summary": "AI専用パソコンNVIDIA DGX Sparkの実機レビューを行い、ネットに繋がずに動くローカルAIの使用感を初めて具体的に検証した。",
+    "impact_summary": "ネット環境に頼らずAIを使いたい個人や企業にとって、ローカル運用の選択肢と価格感を知る参考になる。",
+    "action_suggestion": "動画では具体的な販売条件や発売時期には触れられておらず、価格や性能の紹介にとどまっている。",
+    "importance": "B",
+    "related_categories": [
+      "AIツール・モデル",
+      "半導体・インフラ"
+    ],
+    "enrichment_version": "ai-radar-2026-08-30-v13-core-depth",
+    "article_id": "article_360f3b2d3824e042c014_rev_1c5f98cb521b",
+    "story_id": "story_d22c9653b77c24d650",
+    "story_sequence": 1,
+    "relation_type": "new",
+    "relation_confidence": 1,
+    "previous_article_id": "",
+    "previous_title": "",
+    "previous_source_published_at": "",
+    "continuation_lead": "",
+    "dedupe_decision": "uncertain",
+    "dedupe_reasons": [
+      "same_url",
+      "same_primary_entity",
+      "same_subject",
+      "similar_title",
+      "same_scope",
+      "same_url_content_changed"
+    ],
+    "home_video_selected_at": "",
+    "home_video_origin": "",
+    "home_video_reserve": false,
     "home_shelf_excluded": true
   }
 ]
