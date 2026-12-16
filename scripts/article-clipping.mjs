@@ -1,4 +1,19 @@
 import {escapeHtml as esc} from './article-reader.mjs';
+
+// Finalize all revision links before deriving the memo, including on the first
+// build after a revision. An existing notice may point to an older revision.
+export function articleWithMemo(html,url,revisionUrl){
+  if(revisionUrl){
+    const target=esc(revisionUrl);
+    const notice='<p class="revision-notice"><a href="'+target+'">改訂版の記事を読む</a>（このページは旧版です）</p>';
+    html=html.replace(/<link rel="canonical" href="[^"]+">/,()=>'<link rel="canonical" href="'+target+'">')
+      .replace(/<meta property="og:url" content="[^"]+">/,()=>'<meta property="og:url" content="'+target+'">')
+      .replace(/<p class="revision-notice">[\s\S]*?<\/p>/gu,'')
+      .replace('<article class="hero" data-reader="prose-first">',tag=>notice+tag);
+  }
+  return {html,memo:clippingPage(html,url)};
+}
+
 const decode=s=>s.replace(/<[^>]+>/gu,'').replace(/&(amp|lt|gt|quot|#39);/gu,(_,key)=>({amp:'&',lt:'<',gt:'>',quot:'"', '#39':"'"}[key])).trim();
 // Render a small, noindex utility, not another news story. The original text
 // and attribution are available with JS off, including for archived editions.
