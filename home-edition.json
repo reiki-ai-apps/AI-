@@ -7,49 +7,51 @@
     "13:17",
     "19:17"
   ],
-  "window_start": "2026-12-16T19:55:14.745Z",
-  "window_end": "2026-12-17T01:26:52.491Z",
-  "last_window_end": "2026-12-17T01:26:52.491Z",
-  "last_checked_at": "2026-12-17T01:31:43.028Z",
-  "last_published_at": "2026-12-17T01:31:43.028Z",
-  "home_content_changed_at": "2026-12-17T01:31:43.028Z",
+  "window_start": "2026-12-17T01:26:52.491Z",
+  "window_end": "2026-12-17T10:58:38.178Z",
+  "last_window_end": "2026-12-17T10:58:38.178Z",
+  "last_checked_at": "2026-12-17T10:59:28.632Z",
+  "last_published_at": "2026-12-17T10:59:28.632Z",
+  "home_content_changed_at": "2026-12-17T10:59:28.632Z",
   "consecutive_unchanged_editions": 0,
-  "consecutive_zero_candidate_editions": 0,
-  "update_health": "HEALTHY",
-  "update_health_reasons": [],
-  "edition_status": "NEW_STORIES",
-  "candidate_count": 1,
-  "distinct_candidate_count": 1,
+  "consecutive_zero_candidate_editions": 1,
+  "update_health": "DEGRADED",
+  "update_health_reasons": [
+    "今回の新着掲載は0件です。前の日までに載せた記事は出さず、今日まだ載せていない記事だけを表示しています"
+  ],
+  "edition_status": "NO_NEW_STORIES",
+  "candidate_count": 0,
+  "distinct_candidate_count": 0,
   "duplicate_candidate_count": 0,
   "duplicate_groups": [],
-  "novel_candidate_count": 1,
+  "novel_candidate_count": 0,
   "cross_edition_duplicate_count": 0,
   "cross_edition_duplicate_groups": [],
   "selected_count": 5,
   "target_selected_count": 5,
   "minimum_selected_count": 3,
-  "new_selected_count": 1,
-  "continued_selected_count": 4,
+  "new_selected_count": 0,
+  "continued_selected_count": 5,
   "tool_evolution_selected_count": 3,
-  "carried_forward": false,
-  "partially_carried_forward": true,
+  "carried_forward": true,
+  "partially_carried_forward": false,
   "article_ids": [
     "article_0944572f000ba7f5e3ef",
-    "article_427b0cb531bb4ae2d782",
     "article_7f4569c59fdf11824ad5",
-    "article_4d9ce05e0a32f94e8eda",
-    "article_0320a65f83fd239e2955"
+    "article_0320a65f83fd239e2955",
+    "article_427b0cb531bb4ae2d782",
+    "article_4d9ce05e0a32f94e8eda"
   ],
-  "new_article_ids": [
-    "article_0944572f000ba7f5e3ef"
-  ],
+  "new_article_ids": [],
   "continued_article_ids": [
+    "article_0944572f000ba7f5e3ef",
     "article_7f4569c59fdf11824ad5",
     "article_0320a65f83fd239e2955",
     "article_427b0cb531bb4ae2d782",
     "article_4d9ce05e0a32f94e8eda"
   ],
   "continuation_sources": {
+    "article_0944572f000ba7f5e3ef": "previous_edition",
     "article_7f4569c59fdf11824ad5": "previous_edition",
     "article_0320a65f83fd239e2955": "previous_edition",
     "article_427b0cb531bb4ae2d782": "previous_edition",
@@ -58,6 +60,7 @@
   "daily_unique_rule": "前の日（日本時間）までにホームへ載せた記事と同じ出来事の記事は、二度とホームへ載せない",
   "edition_day_jst": "2026-12-17",
   "same_day_article_ids": [
+    "article_0944572f000ba7f5e3ef",
     "article_7f4569c59fdf11824ad5",
     "article_0320a65f83fd239e2955",
     "article_427b0cb531bb4ae2d782",
@@ -65,7 +68,7 @@
   ],
   "first_time_article_ids": [],
   "repeated_from_previous_day_ids": [],
-  "blocked_previous_day_count": 29,
+  "blocked_previous_day_count": 28,
   "home_shown_days": {
     "article_730c1e906529abdc4a62": "2026-10-24",
     "article_4363ed6a8a73c54c0dca": "2026-10-24",
@@ -2574,13 +2577,13 @@
   "scores": {
     "article_0944572f000ba7f5e3ef": {
       "article_id": "article_0944572f000ba7f5e3ef",
-      "total": 81,
+      "total": 72,
       "breakdown": {
         "importance": 25,
         "topicality": 15,
         "scope": 3,
         "authority": 5,
-        "freshness": 9,
+        "freshness": 0,
         "tool_evolution": 24,
         "economic_only": 0,
         "penalty": 0
@@ -2592,27 +2595,6 @@
         "AIツールの新機能・実践価値"
       ],
       "published_at": "2026-12-17T00:41:24.000Z"
-    },
-    "article_427b0cb531bb4ae2d782": {
-      "article_id": "article_427b0cb531bb4ae2d782",
-      "total": 80,
-      "breakdown": {
-        "importance": 45,
-        "topicality": 20,
-        "scope": 10,
-        "authority": 5,
-        "freshness": 0,
-        "tool_evolution": 0,
-        "economic_only": 0,
-        "penalty": 0
-      },
-      "reasons": [
-        "重要度A",
-        "主要AI企業・基盤",
-        "制度・安全への影響",
-        "大きな製品・市場変化"
-      ],
-      "published_at": "2026-12-16T19:05:00.000Z"
     },
     "article_7f4569c59fdf11824ad5": {
       "article_id": "article_7f4569c59fdf11824ad5",
@@ -2635,25 +2617,6 @@
       ],
       "published_at": "2026-12-15T06:42:42.000Z"
     },
-    "article_4d9ce05e0a32f94e8eda": {
-      "article_id": "article_4d9ce05e0a32f94e8eda",
-      "total": 70,
-      "breakdown": {
-        "importance": 45,
-        "topicality": 10,
-        "scope": 10,
-        "authority": 5,
-        "freshness": 0,
-        "tool_evolution": 0,
-        "economic_only": 0,
-        "penalty": 0
-      },
-      "reasons": [
-        "重要度A",
-        "制度・安全への影響"
-      ],
-      "published_at": "2026-12-16T13:53:05.000Z"
-    },
     "article_0320a65f83fd239e2955": {
       "article_id": "article_0320a65f83fd239e2955",
       "total": 67,
@@ -2673,191 +2636,49 @@
         "AIツールの新機能・実践価値"
       ],
       "published_at": "2026-12-15T14:00:00.000Z"
+    },
+    "article_427b0cb531bb4ae2d782": {
+      "article_id": "article_427b0cb531bb4ae2d782",
+      "total": 80,
+      "breakdown": {
+        "importance": 45,
+        "topicality": 20,
+        "scope": 10,
+        "authority": 5,
+        "freshness": 0,
+        "tool_evolution": 0,
+        "economic_only": 0,
+        "penalty": 0
+      },
+      "reasons": [
+        "重要度A",
+        "主要AI企業・基盤",
+        "制度・安全への影響",
+        "大きな製品・市場変化"
+      ],
+      "published_at": "2026-12-16T19:05:00.000Z"
+    },
+    "article_4d9ce05e0a32f94e8eda": {
+      "article_id": "article_4d9ce05e0a32f94e8eda",
+      "total": 70,
+      "breakdown": {
+        "importance": 45,
+        "topicality": 10,
+        "scope": 10,
+        "authority": 5,
+        "freshness": 0,
+        "tool_evolution": 0,
+        "economic_only": 0,
+        "penalty": 0
+      },
+      "reasons": [
+        "重要度A",
+        "制度・安全への影響"
+      ],
+      "published_at": "2026-12-16T13:53:05.000Z"
     }
   },
   "recent_story_history": [
-    {
-      "article_id": "article_14cf7b0e205e3543caa6",
-      "story_id": "story_a0f6f9f5bd85451391",
-      "title": "OpenAIが動画・音声を直接理解する新モデル「GPT-6.3 Astra」公開、ChatGPT有料プラン利用枠3倍に",
-      "primary_entity": "OpenAI",
-      "story_subject": "GPT-6.3 Astra",
-      "event_type": "release",
-      "event_stage": "launched",
-      "event_scope": "ChatGPT有料プラン",
-      "story_entities": [
-        "OpenAI",
-        "ChatGPT",
-        "GPT-6.3 Astra",
-        "openai",
-        "chatgpt"
-      ],
-      "fact_slots": [
-        {
-          "type": "version",
-          "scope": "新モデル名",
-          "value": "GPT-6.3 Astra",
-          "normalized_value": "gpt6.3astra"
-        },
-        {
-          "type": "other",
-          "scope": "ChatGPT有料プラン利用枠",
-          "value": "従来比3倍",
-          "normalized_value": "3"
-        }
-      ],
-      "relation_type": "new",
-      "dedupe_decision": "uncertain",
-      "previous_article_id": "",
-      "selected_at": "2026-12-14T01:59:45.728Z",
-      "edition_window_end": "2026-12-14T01:53:38.892Z"
-    },
-    {
-      "article_id": "article_0cb30114c7f8c7eada0b",
-      "story_id": "story_fe30ba07408ea38ee0",
-      "title": "Anthropic調査、約49万人が「安全なAI開発」を最多の要望に選ぶ 日本は約33%",
-      "primary_entity": "Anthropic",
-      "story_subject": "AI利用者調査",
-      "event_type": "research",
-      "event_stage": "completed",
-      "event_scope": "世界・日本",
-      "story_entities": [
-        "Anthropic",
-        "Claude",
-        "anthropic",
-        "claude"
-      ],
-      "fact_slots": [
-        {
-          "type": "count",
-          "scope": "調査対象人数",
-          "value": "約49万人",
-          "normalized_value": "490000"
-        },
-        {
-          "type": "other",
-          "scope": "日本の回答割合",
-          "value": "約33%",
-          "normalized_value": "33%"
-        }
-      ],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-12-14T01:59:45.728Z",
-      "edition_window_end": "2026-12-14T01:53:38.892Z"
-    },
-    {
-      "article_id": "article_880675788118eb74a6e7",
-      "story_id": "story_6c38377a2ced86d781",
-      "title": "Claude Codeがバージョン2.1.346に更新、macOSとLinuxの安全実行環境を変更",
-      "primary_entity": "Anthropic",
-      "story_subject": "Claude Code 2.1.346",
-      "event_type": "release",
-      "event_stage": "launched",
-      "event_scope": "macOS・Linux",
-      "story_entities": [
-        "Claude Code",
-        "Anthropic",
-        "claudecode",
-        "anthropic",
-        "claude"
-      ],
-      "fact_slots": [
-        {
-          "type": "version",
-          "scope": "Claude Code",
-          "value": "2.1.346",
-          "normalized_value": "2.1.346"
-        }
-      ],
-      "relation_type": "new",
-      "dedupe_decision": "uncertain",
-      "previous_article_id": "",
-      "selected_at": "2026-12-14T01:59:45.728Z",
-      "edition_window_end": "2026-12-14T01:53:38.892Z"
-    },
-    {
-      "article_id": "article_4cb9cbc821728ff05c9d",
-      "story_id": "story_9efa390cf9e8193f16",
-      "title": "Canvaのキャメロン・アダムス氏、AIデザインには600億点のデザイン資産が鍵と指摘",
-      "primary_entity": "Canva",
-      "story_subject": "CanvaのAIデザイン生成における学習データ戦略",
-      "event_type": "other",
-      "event_stage": "other",
-      "event_scope": "Canvaのデザインツール全般",
-      "story_entities": [
-        "Canva",
-        "キャメロン・アダムス",
-        "canva",
-        "キャメロンアダムス"
-      ],
-      "fact_slots": [
-        {
-          "type": "count",
-          "scope": "Canvaのデザイン資産数",
-          "value": "600億点",
-          "normalized_value": "60000000000"
-        }
-      ],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-12-14T01:59:45.728Z",
-      "edition_window_end": "2026-12-14T01:53:38.892Z"
-    },
-    {
-      "article_id": "article_8b113be188cac4ff71e6",
-      "story_id": "story_666f13dc19982ca170",
-      "title": "Canva、AI基盤を刷新しデザイン支援AI「Cora」を発表",
-      "primary_entity": "Canva",
-      "story_subject": "Cora(AIデザインアシスタント)",
-      "event_type": "release",
-      "event_stage": "announced",
-      "event_scope": "Canva全体",
-      "story_entities": [
-        "Canva",
-        "Cora",
-        "canva",
-        "cora"
-      ],
-      "fact_slots": [],
-      "relation_type": "new",
-      "dedupe_decision": "uncertain",
-      "previous_article_id": "",
-      "selected_at": "2026-12-14T01:59:45.728Z",
-      "edition_window_end": "2026-12-14T01:53:38.892Z"
-    },
-    {
-      "article_id": "article_418c3536618690cdcc3a",
-      "story_id": "story_3448fcccf6240bc793",
-      "title": "NVIDIA「B300」、中国の闇市場で270万ドルに高騰 米規制強化が背景",
-      "primary_entity": "NVIDIA",
-      "story_subject": "B300 AIチップの中国闇市場価格高騰",
-      "event_type": "policy",
-      "event_stage": "other",
-      "event_scope": "中国",
-      "story_entities": [
-        "NVIDIA",
-        "B300",
-        "米国輸出規制",
-        "nvidia",
-        "b300"
-      ],
-      "fact_slots": [
-        {
-          "type": "price",
-          "scope": "B300チップの中国闇市場価格",
-          "value": "270万米ドル",
-          "normalized_value": "2700000USD"
-        }
-      ],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-12-14T09:04:34.549Z",
-      "edition_window_end": "2026-12-14T08:59:57.043Z"
-    },
     {
       "article_id": "article_e5f1b7c6bfd8561a5a26",
       "story_id": "story_8a2e2a1471ac23740d",
