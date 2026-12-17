@@ -7,61 +7,65 @@
     "13:17",
     "19:17"
   ],
-  "window_start": "2026-12-15T15:43:16.826Z",
-  "window_end": "2026-12-16T19:55:14.745Z",
-  "last_window_end": "2026-12-16T19:55:14.745Z",
-  "last_checked_at": "2026-12-16T20:00:59.719Z",
-  "last_published_at": "2026-12-16T20:00:59.719Z",
-  "home_content_changed_at": "2026-12-16T20:00:59.719Z",
+  "window_start": "2026-12-16T19:55:14.745Z",
+  "window_end": "2026-12-17T01:26:52.491Z",
+  "last_window_end": "2026-12-17T01:26:52.491Z",
+  "last_checked_at": "2026-12-17T01:31:43.028Z",
+  "last_published_at": "2026-12-17T01:31:43.028Z",
+  "home_content_changed_at": "2026-12-17T01:31:43.028Z",
   "consecutive_unchanged_editions": 0,
   "consecutive_zero_candidate_editions": 0,
   "update_health": "HEALTHY",
   "update_health_reasons": [],
   "edition_status": "NEW_STORIES",
-  "candidate_count": 3,
-  "distinct_candidate_count": 3,
+  "candidate_count": 1,
+  "distinct_candidate_count": 1,
   "duplicate_candidate_count": 0,
   "duplicate_groups": [],
-  "novel_candidate_count": 3,
+  "novel_candidate_count": 1,
   "cross_edition_duplicate_count": 0,
   "cross_edition_duplicate_groups": [],
   "selected_count": 5,
   "target_selected_count": 5,
   "minimum_selected_count": 3,
-  "new_selected_count": 3,
-  "continued_selected_count": 2,
-  "tool_evolution_selected_count": 2,
+  "new_selected_count": 1,
+  "continued_selected_count": 4,
+  "tool_evolution_selected_count": 3,
   "carried_forward": false,
   "partially_carried_forward": true,
   "article_ids": [
+    "article_0944572f000ba7f5e3ef",
     "article_427b0cb531bb4ae2d782",
-    "article_4d9ce05e0a32f94e8eda",
     "article_7f4569c59fdf11824ad5",
-    "article_0320a65f83fd239e2955",
-    "article_f1f7c8bd30fbd4e52f13"
+    "article_4d9ce05e0a32f94e8eda",
+    "article_0320a65f83fd239e2955"
   ],
   "new_article_ids": [
-    "article_427b0cb531bb4ae2d782",
-    "article_4d9ce05e0a32f94e8eda",
-    "article_f1f7c8bd30fbd4e52f13"
+    "article_0944572f000ba7f5e3ef"
   ],
   "continued_article_ids": [
     "article_7f4569c59fdf11824ad5",
-    "article_0320a65f83fd239e2955"
+    "article_0320a65f83fd239e2955",
+    "article_427b0cb531bb4ae2d782",
+    "article_4d9ce05e0a32f94e8eda"
   ],
   "continuation_sources": {
     "article_7f4569c59fdf11824ad5": "previous_edition",
-    "article_0320a65f83fd239e2955": "previous_edition"
+    "article_0320a65f83fd239e2955": "previous_edition",
+    "article_427b0cb531bb4ae2d782": "previous_edition",
+    "article_4d9ce05e0a32f94e8eda": "previous_edition"
   },
   "daily_unique_rule": "前の日（日本時間）までにホームへ載せた記事と同じ出来事の記事は、二度とホームへ載せない",
   "edition_day_jst": "2026-12-17",
   "same_day_article_ids": [
     "article_7f4569c59fdf11824ad5",
-    "article_0320a65f83fd239e2955"
+    "article_0320a65f83fd239e2955",
+    "article_427b0cb531bb4ae2d782",
+    "article_4d9ce05e0a32f94e8eda"
   ],
   "first_time_article_ids": [],
   "repeated_from_previous_day_ids": [],
-  "blocked_previous_day_count": 30,
+  "blocked_previous_day_count": 29,
   "home_shown_days": {
     "article_730c1e906529abdc4a62": "2026-10-24",
     "article_4363ed6a8a73c54c0dca": "2026-10-24",
@@ -475,7 +479,8 @@
     "article_4d9ce05e0a32f94e8eda": "2026-12-17",
     "article_7f4569c59fdf11824ad5": "2026-12-17",
     "article_0320a65f83fd239e2955": "2026-12-17",
-    "article_f1f7c8bd30fbd4e52f13": "2026-12-17"
+    "article_f1f7c8bd30fbd4e52f13": "2026-12-17",
+    "article_0944572f000ba7f5e3ef": "2026-12-17"
   },
   "home_shown_story_log": [
     {
@@ -2533,18 +2538,70 @@
       "selected_at": "2026-12-16T20:00:59.719Z",
       "edition_window_end": "2026-12-16T19:55:14.745Z",
       "shown_day": "2026-12-17"
+    },
+    {
+      "article_id": "article_0944572f000ba7f5e3ef",
+      "story_id": "story_c8c910241771625c2d",
+      "title": "MetaのAIエージェント「Muse」のWindows版、Microsoft Storeで無料公開",
+      "primary_entity": "Meta",
+      "story_subject": "Muse(Windows版)",
+      "event_type": "release",
+      "event_stage": "launched",
+      "event_scope": "Windows/Microsoft Store",
+      "story_entities": [
+        "Meta",
+        "Muse",
+        "Microsoft Store",
+        "meta",
+        "muse"
+      ],
+      "fact_slots": [
+        {
+          "type": "availability",
+          "scope": "Muse Windows版の提供",
+          "value": "Microsoft Storeで無料公開",
+          "normalized_value": "microsoftstoreで無料公開"
+        }
+      ],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-17T01:31:43.028Z",
+      "edition_window_end": "2026-12-17T01:26:52.491Z",
+      "shown_day": "2026-12-17"
     }
   ],
   "scores": {
+    "article_0944572f000ba7f5e3ef": {
+      "article_id": "article_0944572f000ba7f5e3ef",
+      "total": 81,
+      "breakdown": {
+        "importance": 25,
+        "topicality": 15,
+        "scope": 3,
+        "authority": 5,
+        "freshness": 9,
+        "tool_evolution": 24,
+        "economic_only": 0,
+        "penalty": 0
+      },
+      "reasons": [
+        "重要度B",
+        "主要AI企業・基盤",
+        "大きな製品・市場変化",
+        "AIツールの新機能・実践価値"
+      ],
+      "published_at": "2026-12-17T00:41:24.000Z"
+    },
     "article_427b0cb531bb4ae2d782": {
       "article_id": "article_427b0cb531bb4ae2d782",
-      "total": 90,
+      "total": 80,
       "breakdown": {
         "importance": 45,
         "topicality": 20,
         "scope": 10,
         "authority": 5,
-        "freshness": 10,
+        "freshness": 0,
         "tool_evolution": 0,
         "economic_only": 0,
         "penalty": 0
@@ -2556,25 +2613,6 @@
         "大きな製品・市場変化"
       ],
       "published_at": "2026-12-16T19:05:00.000Z"
-    },
-    "article_4d9ce05e0a32f94e8eda": {
-      "article_id": "article_4d9ce05e0a32f94e8eda",
-      "total": 78,
-      "breakdown": {
-        "importance": 45,
-        "topicality": 10,
-        "scope": 10,
-        "authority": 5,
-        "freshness": 8,
-        "tool_evolution": 0,
-        "economic_only": 0,
-        "penalty": 0
-      },
-      "reasons": [
-        "重要度A",
-        "制度・安全への影響"
-      ],
-      "published_at": "2026-12-16T13:53:05.000Z"
     },
     "article_7f4569c59fdf11824ad5": {
       "article_id": "article_7f4569c59fdf11824ad5",
@@ -2597,6 +2635,25 @@
       ],
       "published_at": "2026-12-15T06:42:42.000Z"
     },
+    "article_4d9ce05e0a32f94e8eda": {
+      "article_id": "article_4d9ce05e0a32f94e8eda",
+      "total": 70,
+      "breakdown": {
+        "importance": 45,
+        "topicality": 10,
+        "scope": 10,
+        "authority": 5,
+        "freshness": 0,
+        "tool_evolution": 0,
+        "economic_only": 0,
+        "penalty": 0
+      },
+      "reasons": [
+        "重要度A",
+        "制度・安全への影響"
+      ],
+      "published_at": "2026-12-16T13:53:05.000Z"
+    },
     "article_0320a65f83fd239e2955": {
       "article_id": "article_0320a65f83fd239e2955",
       "total": 67,
@@ -2616,25 +2673,6 @@
         "AIツールの新機能・実践価値"
       ],
       "published_at": "2026-12-15T14:00:00.000Z"
-    },
-    "article_f1f7c8bd30fbd4e52f13": {
-      "article_id": "article_f1f7c8bd30fbd4e52f13",
-      "total": 52,
-      "breakdown": {
-        "importance": 25,
-        "topicality": 7,
-        "scope": 6,
-        "authority": 5,
-        "freshness": 9,
-        "tool_evolution": 0,
-        "economic_only": 0,
-        "penalty": 0
-      },
-      "reasons": [
-        "重要度B",
-        "重要な経営・研究体制"
-      ],
-      "published_at": "2026-12-16T17:41:37.000Z"
     }
   },
   "recent_story_history": [
@@ -3091,6 +3129,36 @@
       "previous_article_id": "",
       "selected_at": "2026-12-16T20:00:59.719Z",
       "edition_window_end": "2026-12-16T19:55:14.745Z"
+    },
+    {
+      "article_id": "article_0944572f000ba7f5e3ef",
+      "story_id": "story_c8c910241771625c2d",
+      "title": "MetaのAIエージェント「Muse」のWindows版、Microsoft Storeで無料公開",
+      "primary_entity": "Meta",
+      "story_subject": "Muse(Windows版)",
+      "event_type": "release",
+      "event_stage": "launched",
+      "event_scope": "Windows/Microsoft Store",
+      "story_entities": [
+        "Meta",
+        "Muse",
+        "Microsoft Store",
+        "meta",
+        "muse"
+      ],
+      "fact_slots": [
+        {
+          "type": "availability",
+          "scope": "Muse Windows版の提供",
+          "value": "Microsoft Storeで無料公開",
+          "normalized_value": "microsoftstoreで無料公開"
+        }
+      ],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-17T01:31:43.028Z",
+      "edition_window_end": "2026-12-17T01:26:52.491Z"
     }
   ]
 }

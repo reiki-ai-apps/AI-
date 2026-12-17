@@ -2,6 +2,55 @@
   "version": 1,
   "items": [
     {
+      "article_id": "article_0944572f000ba7f5e3ef",
+      "story_id": "story_c8c910241771625c2d",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 1,
+      "title": "MetaのAIエージェント「Muse」のWindows版、Microsoft Storeで無料公開",
+      "source_published_at": "2026-12-17T00:41:24.000Z",
+      "published_at": "2026-12-17T00:41:24.000Z",
+      "fetched_at": "2026-12-17T01:26:52.491Z",
+      "event_at": "",
+      "event_status": "発表済み",
+      "raw_excerpt": "Metaが開発したAIエージェント「Muse」のWindows版がMicrosoft Storeで無料公開され、予約や買い物の代行を支払い承認制で行う。",
+      "source_name": "au Webポータル",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LQ2t4R1o2S1FTYldZY1VSX2g3Um02MW95UXVkeW96cHhTTDBPdU13SGlINzZnTzgzVEtzNUI0MHlpbWRsSHhKbTJUZDEwNk5ScGhjN2p1TWVCY2JGcDM2WVZrSFJrUXVZMXJSMXFR?oc=5",
+      "story_entities": [
+        "Meta",
+        "Muse",
+        "Microsoft Store",
+        "meta",
+        "muse"
+      ],
+      "primary_entity": "Meta",
+      "story_subject": "Muse(Windows版)",
+      "event_type": "release",
+      "event_stage": "launched",
+      "event_scope": "Windows/Microsoft Store",
+      "fact_slots": [
+        {
+          "type": "availability",
+          "scope": "Muse Windows版の提供",
+          "value": "Microsoft Storeで無料公開",
+          "normalized_value": "microsoftstoreで無料公開"
+        }
+      ],
+      "structured_complete": true,
+      "dedupe_decision": "new",
+      "dedupe_reasons": [
+        "no_previous_story"
+      ],
+      "change_summary": "MuseのWindows版が新たにMicrosoft Storeで無料公開された。",
+      "detail": "Metaが、ユーザーに代わって作業をこなすAIエージェント「Muse」のWindows版をMicrosoft Storeで無料公開した。AIエージェントとは、指示を受けて予約や買い物などの作業を自動でこなすソフトのことを指す。これまで他の環境向けだったが、今回新たにWindowsパソコンでも使えるようになった点が以前との違いである。\n\nMuseは予約や買い物の代行ができる機能を持つ。ただし支払いが発生する場面では、その都度ユーザーが承認する仕組みになっている。AIが勝手にお金を使ってしまう心配を減らすための仕組みであり、安全に代行機能を使える点が重要とされる。\n\nWindowsパソコンを使う人は、日常の予約や買い物の手間をAIに任せられる可能性が広がる。ただし支払い前の確認は必須で、完全な自動化ではない点に注意が必要である。提供地域や料金体系など、記事からはこれ以上の詳細は確認できない。",
+      "new_facts": [
+        "MetaのAIエージェント「Muse」のWindows版がMicrosoft Storeで無料公開された",
+        "Museは予約や買い物の代行ができる",
+        "支払いはユーザーの承認制になっている"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
       "article_id": "article_427b0cb531bb4ae2d782",
       "story_id": "story_3d6c4e032c8c9e353a",
       "story_sequence": 1,
@@ -1097,9 +1146,14 @@
         }
       ],
       "structured_complete": true,
-      "dedupe_decision": "new",
+      "dedupe_decision": "uncertain",
       "dedupe_reasons": [
-        "no_previous_story"
+        "same_url",
+        "same_primary_entity",
+        "same_subject",
+        "same_event_type",
+        "same_scope",
+        "same_url_content_changed"
       ],
       "change_summary": "12月上旬の提示額はB300搭載サーバー1台につき最大270万ドルでした。チップ1個の価格でも、確認された成約額でもありません。",
       "detail": "中国の非公式市場で12月上旬、NVIDIAの半導体「B300」を積んだサーバーが、1台270万ドルで売りに出されました。Bloombergが確認したのは、売り手が出した二つの案内です。この金額はチップ1個の値段ではなく、半導体を組み込んだコンピューター一式の提示額です。\n\n関係者が5月に見た高値は1台210万ドルでした。今回の提示額はそこから60万ドル高く、約3割の上昇です。購入は少なくとも32台からという条件が付いていました。\n\nこの数字が示すのは、輸出規制が続くなかでの特定の売り出し事例です。NVIDIAが定価を3割上げたわけではありません。また、この条件で実際に何台が売れたかや、中国市場全体がいくらで取引しているかは、この二つの案内からは分かりません。",
@@ -1167,7 +1221,7 @@
       "story_id": "story_a0f6f9f5bd85451391",
       "story_sequence": 1,
       "relation_type": "new",
-      "relation_confidence": 0.8246153846153846,
+      "relation_confidence": 1,
       "title": "OpenAI、動画と音を読み取る「GPT-6.3 Astra」を公開　3プランで利用枠が3倍に",
       "source_published_at": "2026-12-14T00:14:47.000Z",
       "published_at": "2026-12-14T00:14:47.000Z",
@@ -1206,11 +1260,12 @@
       "structured_complete": true,
       "dedupe_decision": "uncertain",
       "dedupe_reasons": [
+        "same_url",
         "same_primary_entity",
         "same_subject",
         "same_event_type",
-        "stage_changed",
-        "low_confidence_follow_up_demoted"
+        "same_scope",
+        "same_url_content_changed"
       ],
       "change_summary": "GPT-6.3 Astraは映像の動きと音を一緒に読み取れます。ChatGPT WorkとCodexで順次利用できます。",
       "detail": "動画のどの場面で、何の音がしたのか。OpenAIが発表した「GPT-6.3 Astra」は、録画を静止画に切り分けたり、音声を文字に起こしたりしなくても、映像と音を一緒に読み取れます。\n\n違いが分かるのは、OpenAIが公開したテニスの実演です。モデルに見せたのは、選手の後ろから描いたAI生成のラリー映像。打球音とボールの動きを手がかりに、どこで弾み、ネットのどのあたりを越えたかを別の角度から再現しました。\n\n音声・動画の分析はChatGPT WorkとCodexで順次提供されます。Plus・Pro・Businessでは、同じプランで新モデルを使える枠がGPT-6.2 Astraの3倍になります。添付できる動画の長さが3倍になる、という意味ではありません。",
@@ -1723,6 +1778,46 @@
         "Microsoftが AIの安全性確保に向けた5つの提言を含むホワイトペーパーを公開した",
         "Anthropicがサイバーセーフガードを拡充し、利用規約を更新した",
         "Anthropicは暗号解読へのAI利用を禁止した"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
+      "article_id": "article_eeeb9dd10d4520a9e9e0",
+      "story_id": "story_6046c904d33d25a22a",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 1,
+      "title": "安野貴博氏とクロサカタツヤ氏がAIバブル崩壊を討論",
+      "source_published_at": "2026-12-12T19:55:00.000Z",
+      "published_at": "2026-12-12T19:55:00.000Z",
+      "fetched_at": "2026-12-16T21:25:48.607Z",
+      "event_at": "",
+      "event_status": "発表済み",
+      "raw_excerpt": "チームみらい代表の安野貴博氏と著者クロサカタツヤ氏が対談し、AIバブル崩壊の形や若手への影響を議論した。",
+      "source_name": "ダイヤモンド・オンライン",
+      "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0zZ1dHMUpSMFpWc0ktOF94cTcxSDRGN1Vhc3pTZ1NNU2JRbUU0bzduYkVsSjBDWkhhR0E5MU4zdzFCaVdSZzJwM2xTNnE?oc=5",
+      "story_entities": [
+        "安野貴博",
+        "クロサカタツヤ",
+        "AIバブル",
+        "aiバブル"
+      ],
+      "primary_entity": "安野貴博",
+      "story_subject": "AIバブル崩壊についての対談",
+      "event_type": "other",
+      "event_stage": "other",
+      "event_scope": "Web動画配信",
+      "fact_slots": [],
+      "structured_complete": true,
+      "dedupe_decision": "new",
+      "dedupe_reasons": [
+        "no_previous_story"
+      ],
+      "change_summary": "安野貴博氏とクロサカタツヤ氏がAIバブル崩壊の形や若手への影響を議論する対談動画。",
+      "detail": "チームみらいの代表を務める安野貴博氏とクロサカタツヤ氏が対談を行った。対談のテーマはAIバブル崩壊が起きるならどんな形かというものだった。AIに仕事を奪われる若手はどうすべきかという助言も話し合われた。\n\nクロサカ氏は著書『AIバブルの不都合な真実』を執筆した著者として参加した。この対談はダイヤモンド・オンラインの連載企画における後編にあたる。ただし実際にどんな結論が出たのかは本文からは確認できていない。\n\n若手の社会人やAI業界で働く人にとって参考になりそうな議論といえる。発言内容の詳細な中身や具体的な予測は本文には示されていない。動画本編を実際に視聴すれば両者の具体的な見解を詳しく知ることができる。",
+      "new_facts": [
+        "安野貴博氏とクロサカタツヤ氏がAIバブル崩壊をテーマに対談した",
+        "対談はダイヤモンド・オンラインの連載の後編として公開された"
       ],
       "event_date_precision": "unknown"
     },
@@ -4893,6 +4988,46 @@
         "番組ではAI革命が産業革命を上回るという論点が扱われる",
         "デジタル民主主義や素早い合意形成の仕組みが論点として挙げられている",
         "AIによるサイバー攻撃や大量失業の可能性、AI時代の規制改革も話題に含まれる"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
+      "article_id": "article_42203c1c28c0fce1e586",
+      "story_id": "story_a3a07f054afb8d3c9e",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 1,
+      "title": "落合陽一氏が長岡市で講演、AIで自由なものづくりを呼びかけ",
+      "source_published_at": "2026-12-08T08:00:00.000Z",
+      "published_at": "2026-12-08T08:00:00.000Z",
+      "fetched_at": "2026-12-16T21:25:48.607Z",
+      "event_at": "",
+      "event_status": "発表済み",
+      "raw_excerpt": "メディアアーティストの落合陽一氏が新潟県長岡市で講演し、AIを使えば誰でも好きなものを自由に作れると地方での活用を語った。",
+      "source_name": "47NEWS",
+      "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mbFVvc3E0dE1MR3NIanFsMGd3cWxwWmQzMDF1U25ZNzhHUlpjbUdFTGVQc0FZOG9BT0treTA3MEM4ZkFDamZEWE44cw?oc=5",
+      "story_entities": [
+        "落合陽一",
+        "長岡市",
+        "AI活用",
+        "ai活用"
+      ],
+      "primary_entity": "落合陽一",
+      "story_subject": "長岡市講演会でのAI活用トーク",
+      "event_type": "other",
+      "event_stage": "other",
+      "event_scope": "新潟県長岡市",
+      "fact_slots": [],
+      "structured_complete": true,
+      "dedupe_decision": "new",
+      "dedupe_reasons": [
+        "no_previous_story"
+      ],
+      "change_summary": "落合陽一氏が長岡市で講演し、AIによる自由な創作を地方活用の文脈で語った。",
+      "detail": "メディアアーティストとして活動する落合陽一氏が新潟県長岡市で講演会を開いた。AIを使えば自分の好きな「もの」を自由自在に作り出せると呼びかけた。地方でのAI活用や今後の社会への展望について講演で詳しく語ったという。\n\n講演の様子は地元メディアである47NEWSによって詳しく報じられた。具体的にどんな道具や作品を使った事例を示したかは記事に書かれていない。そのため実際の発言内容や具体的な事例は本文から確認できていない。\n\n地方に住む住民や自治体がAI活用のヒントを得る機会になり得る。ただし講演の詳しい中身や質疑応答の内容はまだ不明なままである。今後続報が出れば具体的な活用法がより詳しく分かると見られる。",
+      "new_facts": [
+        "落合陽一氏が新潟県長岡市で講演会を開いた",
+        "AIを使えば自由にものを作り出せると語った"
       ],
       "event_date_precision": "unknown"
     },
