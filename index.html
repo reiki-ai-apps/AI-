@@ -3860,7 +3860,7 @@ function renderSignature(){
       planUpdates.length,
       planUpdates.filter(u=>!isArticleRead(u)).length,
       planUpdates.filter(u=>u.status==='try_later').length,
-      getUpdates().filter(u=>Number(u.home_top_rank)>0).map(u=>`${u.article_id||u.id}:${u.home_top_rank}:${u.home_selected_at||''}:${u.home_top_origin||''}`).sort().join(','),
+      getUpdates().filter(u=>Number(u.home_top_rank)>0).map(u=>`${u.article_id||u.id}:${u.home_top_rank}:${u.home_selected_at||''}:${u.home_top_origin||''}:${u.reviewed_photo?.path||u.editorial_image_url||''}:${u.home_image_backup?.alt||''}`).sort().join(','),
       planUpdates.filter(isExpertVideo).map(u=>`${u.article_id||u.id}:${u.expert_id||''}:${u.published_at||''}:${u.home_video_selected_at||''}:${u.home_video_origin||''}:${!!u.home_video_reserve}`).sort().join(',')
     ].join('|');
   }catch(_e){return 'sig-'+Date.now();}
@@ -3964,6 +3964,21 @@ function articleMedia(u){
     return source.protocol==='https:'&&image!==u.source_url&&official.includes(source.hostname)&&
       u.source_image_page_url===u.source_url?image:'';
   }catch{return '';}
+}
+function backupAttrs(item){
+  const b=item.home_image_backup;
+  if(!b?.alt||!b.svg||!/^[-A-Za-z0-9+/=]+$/.test(b.svg))return 'onerror="this.parentElement.remove()"';
+  return 'data-backup="'+esc(b.svg)+'" data-backup-alt="'+esc(b.alt)+'" onerror="showStoryMap(this)"';
+}
+function showStoryMap(img){
+  img.onerror=null;
+  const parent=img.parentElement;
+  parent.dataset.visual='diagram';
+  const caption=document.createElement(parent.tagName==='FIGURE'?'figcaption':'span');
+  caption.textContent='編集部の解説図（実画面ではありません）';
+  parent.replaceChildren(img,caption);
+  img.alt=img.dataset.backupAlt;
+  img.src='data:image/svg+xml;base64,'+img.dataset.backup;
 }
 function articleVisual(u){
   if(u?.article_id==='article_5c58aa701197d9563eef')return {kind:'diagram',url:'./assets/story-visuals/5c58aa701197d9563eef-evidence.png',label:'公式READMEの抜粋・強調：DeepSeek',alt:'DeepInferの公式READMEで対応機器としてHuawei Ascend 950 NPUsが記載されている箇所。'};
@@ -4134,7 +4149,7 @@ function readerTopic(u){
 function readerHeadlineRow(u){
   const media=articleVisual(u);
   const topic=readerTopic(u);
-  const thumb=media?`<figure data-visual="${esc(media.kind)}"><img src="${esc(media.url)}" alt="${esc(media.alt||media.label)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentElement.remove()"><figcaption>${media.kind==='photo'?`<a href="${esc(media.creditUrl)}" target="_blank" rel="noopener noreferrer">資料写真 · ${esc(media.credit)}</a>`:u.reviewed_photo?.kind==='news-figure'?`<a href="${esc(media.creditUrl||'#')}" target="_blank" rel="noopener noreferrer">図解・出典 ↗</a>`:esc(media.label)}</figcaption></figure>`:'';
+  const thumb=media?`<figure data-visual="${esc(media.kind)}"><img src="${esc(media.url)}" alt="${esc(media.alt||media.label)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" ${backupAttrs(u)}><figcaption>${media.kind==='photo'?`<a href="${esc(media.creditUrl)}" target="_blank" rel="noopener noreferrer">資料写真 · ${esc(media.credit)}</a>`:u.reviewed_photo?.kind==='news-figure'?`<a href="${esc(media.creditUrl||'#')}" target="_blank" rel="noopener noreferrer">図解・出典 ↗</a>`:esc(media.label)}</figcaption></figure>`:'';
   return `<article class="reader-row">${thumb}<div>${topic?`<span class="reader-label">${esc(topic)}</span> `:''}${homeOriginBadge(u)} ${readProofBadge(u)}<h3><a href="${esc(publicArticleUrl(u))}">${esc(u.title)}</a></h3></div></article>`;
 }
 function homeReadingShelf(selected,all,now=Date.now()){
@@ -4250,7 +4265,7 @@ function renderHome(v){
     :`今回の新着${newCount?` ${newCount}件`:''}を話題性・重要性で審査`;
   const coverCopy=cover?`
       <header class="radar-frontplate" aria-label="今日の注目ニュース"><div><small>KIZASHI ／ ${selectedAt?esc(fmtDate(selectedAt))+" 選定":"AI NEWS"}</small><strong>ニュースの一面</strong></div>${list.length>1?'<button type="button" onclick="document.getElementById(\'frontpage-headlines\')?.focus()">見出し一覧 ↓</button>':''}</header>
-      ${coverVisual?`<div class="daily-cover-image${coverVisual.kind==='brand'?' is-brand':''}" data-visual="${esc(coverVisual.kind)}"><img src="${esc(coverVisual.url)}" alt="${esc(coverVisual.alt||coverVisual.label)}" decoding="async" fetchpriority="high" referrerpolicy="no-referrer" onerror="this.parentElement.remove()">${coverVisual.kind==='photo'?`<a href="${esc(coverVisual.creditUrl)}" target="_blank" rel="noopener noreferrer" title="${esc(coverVisual.label)} · ${esc(coverVisual.credit)}">資料写真 · ${esc(coverVisual.credit)}</a>`:`<span>${esc(coverVisual.label)}</span>`}</div>`:''}
+      ${coverVisual?`<div class="daily-cover-image${coverVisual.kind==='brand'?' is-brand':''}" data-visual="${esc(coverVisual.kind)}"><img src="${esc(coverVisual.url)}" alt="${esc(coverVisual.alt||coverVisual.label)}" decoding="async" fetchpriority="high" referrerpolicy="no-referrer" ${backupAttrs(cover)}>${coverVisual.kind==='photo'?`<a href="${esc(coverVisual.creditUrl)}" target="_blank" rel="noopener noreferrer" title="${esc(coverVisual.label)} · ${esc(coverVisual.credit)}">資料写真 · ${esc(coverVisual.credit)}</a>`:`<span>${esc(coverVisual.label)}</span>`}</div>`:''}
       <h2><a href="${esc(publicArticleUrl(cover))}">${esc(coverTitle)}</a></h2>
       <p>${esc(coverSummary)}</p>
       <div class="daily-cover-meta">${homeOriginBadge(cover)}${readProofBadge(cover)}<span class="daily-cover-source">${esc(cover.source_name||coverTool?.name||'確認中')}・${esc(sourcePublishedLabel(cover))}</span></div>
@@ -4610,7 +4625,7 @@ function detailVisualHtml(u){
     :visual.kind==='editorial'?'AI制作のイメージ画像です。実際の場面の写真ではありません。'
     :visual.kind==='source'?`情報元の記事画像です。出典: <a href="${esc(u.source_url)}" target="_blank" rel="noopener noreferrer">${esc(u.source_name||'元記事')}</a>`
     :esc(visual.label);
-  return `<figure class="detail-visual"><img src="${esc(visual.url)}" alt="${esc(visual.alt||visual.label)}" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>${caption}</figcaption></figure>`;
+  return `<figure class="detail-visual"><img src="${esc(visual.url)}" alt="${esc(visual.alt||visual.label)}" decoding="async" referrerpolicy="no-referrer" ${backupAttrs(u)}><figcaption>${caption}</figcaption></figure>`;
 }
 
 /* ---- 読みモード（既定） ---- */
@@ -5355,6 +5370,7 @@ function patchPublishedArticleFields(target,it,tool){
     editorial_image_url:String(it.editorial_image_url||''),
     editorial_image_alt:String(it.editorial_image_alt||''),
     reviewed_photo:it.reviewed_photo||null,
+    home_image_backup:it.home_image_backup||null,
     commons_image_url:safeExternalUrl(it.commons_image_url),
     commons_image_page_url:safeExternalUrl(it.commons_image_page_url),
     commons_image_license_url:safeExternalUrl(it.commons_image_license_url),
@@ -5463,6 +5479,7 @@ async function performDataSync(renderChanges,allowPrune){
         editorial_image_url:String(it.editorial_image_url||''),
         editorial_image_alt:String(it.editorial_image_alt||''),
         reviewed_photo:it.reviewed_photo||null,
+        home_image_backup:it.home_image_backup||null,
         commons_image_url:safeExternalUrl(it.commons_image_url),
         commons_image_page_url:safeExternalUrl(it.commons_image_page_url),
         commons_image_license_url:safeExternalUrl(it.commons_image_license_url),

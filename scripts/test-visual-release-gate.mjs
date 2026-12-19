@@ -18,6 +18,12 @@ console.log('Atomic edition: five required, no missing, duplicate or outdated as
 const day='2026-12-07',ed={...e,edition_day_jst:day},queued={...q,edition:day,pending:[{article_id:'e'}]},prior={edition_day_jst:'2026-12-06',home_content_changed_at:'2026-12-06T10:00:00Z'};
 const partial=x=>x.article_id==='e'?null:v(x),early=Date.parse(day+'T06:00:00+09:00'),late=early+3*3600000;
 assert.equal(decide(ed,items,queued,prior,early,partial),false);
-assert.equal(decide(ed,items,queued,prior,late,partial),true);
+assert.equal(decide(ed,items,queued,prior,late,partial),false);
+assert.equal(decide(ed,items,queued,{...prior,home_content_changed_at:'2026-12-01T00:00:00Z'},late,partial),false);
+const full={...queued,pending:[]};
+assert.ok(decide(ed,items,full,prior,early,v));
+assert.ok(!decide(ed,items,full,prior,late,partial));
+assert.ok(!decide(ed,items,full,{...prior,home_shown_days:{a:'2026-12-01'}},late,v));
+assert.ok(!decide(ed,items,full,{...prior,article_ids:['b']},late,v));
 assert.equal(decide(ed,items,queued,{...prior,article_ids:['b']},late,partial),false);
 assert.equal(decide(ed,items,queued,prior,late,x=>x.article_id==='e'?null:{url:'duplicate'}),false);

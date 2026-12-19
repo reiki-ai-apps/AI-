@@ -4,6 +4,12 @@ const REVIEW_VERSION='subject-v1';
 const COMMONS_FIELDS=['commons_image_url','commons_image_page_url','commons_image_license',
   'commons_image_license_url','commons_image_credit','commons_image_subject','commons_image_review_version'];
 const SUBJECTS=[
+  {person:true,name:'Elon Musk',pattern:/Elon Musk|イーロン[・ ]?マスク|マスク氏.{0,20}Grok/i,filename:/\belon[ _-]+musk\b/i},
+  {person:true,name:'Sam Altman',pattern:/Sam Altman|サム[・ ]?アルトマン/i,filename:/\bsam[ _-]+altman\b/i},
+  {person:true,name:'Dario Amodei',pattern:/Dario Amodei|ダリオ[・ ]?アモデイ/i,filename:/\bdario[ _-]+amodei\b/i},
+  {person:true,name:'Jensen Huang',pattern:/Jensen Huang|ジェンスン[・ ]?フアン/i,filename:/\bjensen[ _-]+huang\b/i},
+  {person:true,name:'Sundar Pichai',pattern:/Sundar Pichai|スンダー[・ ]?ピチャイ/i,filename:/\bsundar[ _-]+pichai\b/i},
+  {person:true,name:'Satya Nadella',pattern:/Satya Nadella|サティア[・ ]?ナデラ/i,filename:/\bsatya[ _-]+nadella\b/i},
   {name:'Runway AI',pattern:/\brunway\b/i,filename:/\b(?:runway[ _-]?(?:ai|ml|gen[ _-]?\d)|runwayml)\b/i},
   {name:'Anthropic',pattern:/\banthropic\b/i,filename:/\banthropic\b/i},
   {name:'NVIDIA',pattern:/\bnvidia\b|エヌビディア/i,filename:/\bnvidia\b/i},
@@ -19,6 +25,8 @@ const BAD_FILE=/\b(?:logo|icon|symbol|wordmark|banner|flag|seal|emblem|avatar|pl
 const PRODUCTS=[/\bCanva Craft\b/i,/\bDecisions API\b/i,/\bGemini 4 Argon\b/i,/\bClaude Duet\b/i,/\bCodex\b/i];
 const OTHER_PRODUCTS=/\b(?:Codex|Gemini|Claude|Canva Craft|Decisions API)\b/i;
 function subjectFor(item){
+  const named=SUBJECTS.find(s=>s.person&&s.pattern.test(item?.title||''));
+  if(named)return named;
   const primary=String(item?.primary_entity||'');
   const primaryMatch=SUBJECTS.find(subject=>subject.pattern.test(primary));
   if(primaryMatch)return primaryMatch;

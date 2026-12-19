@@ -69,7 +69,7 @@ assert.match(html,/class="app-reader"[\s\S]*?class="article-body"[\s\S]*?\$\{det
   'the reader gets the full article before the credited visual and sources');
 const detailVisualCode=html.slice(html.indexOf('function detailVisualHtml(u){'),html.indexOf('/* ---- 読みモード（既定） ---- */'));
 const detailVisualContext=vm.createContext({articleVisual,esc:value=>String(value).replaceAll('&','&amp;').replaceAll('"','&quot;')});
-vm.runInContext(detailVisualCode,detailVisualContext);
+vm.runInContext(html.slice(html.indexOf('function backupAttrs('),html.indexOf('function articleVisual(u)'))+detailVisualCode,detailVisualContext);
 const detailPublisher=detailVisualContext.detailVisualHtml({...item,source_name:'OpenAI'});
 assert.match(detailPublisher,/情報元の記事画像です。出典:/);
 assert.match(detailPublisher,/https:\/\/openai\.com\/index\/test-article/);

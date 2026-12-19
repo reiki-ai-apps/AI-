@@ -1,5 +1,10 @@
 import assert from 'node:assert/strict';
 import {figure} from './inline-story-figure.mjs';
+import {storyMap} from './story-map.mjs';
+const maps=['音声会話の改善','コードの生成','安全性の調査','画像の検索','アプリの競争規制'].map(story_subject=>storyMap({story_subject,primary_entity:'Test',title:'更新'}));
+assert.equal(new Set(maps.map(f=>f.svg)).size,5);
+assert.ok(maps.every(f=>f.alt&&f.svg.includes('<path')));
+assert.doesNotMatch(storyMap({title:'<script>alert(1)</script>'}).svg,/<script/i);
 assert.equal(figure({title:'新モデル発表',change_summary:'新しい機能を公開'}),null);
 assert.equal(figure({change_summary:'普及率が180%から20%',source_url:'https://example.com'}),null);
 const comparative=figure({change_summary:'採用率が20%から40%に',source_url:'https://example.com'});

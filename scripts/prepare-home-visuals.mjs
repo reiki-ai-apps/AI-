@@ -2,14 +2,24 @@
 // tag or company-name match as proof of relevance and permission.
 import fs from 'node:fs';
 import {figure} from './inline-story-figure.mjs';
+import {storyMap} from './story-map.mjs';
 import {createRequire} from 'node:module';
 import {createHash} from 'node:crypto';
 const require=createRequire(import.meta.url);
-const {articleVisual}=require('./source-image.cjs');
+const {articleVisual,httpUrl}=require('./source-image.cjs');
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8')),write=(p,o)=>fs.writeFileSync(p,JSON.stringify(o,null,2)+'\n');
 const items=read('data.json'),edition=read('home-edition.json'),review=read('assets/story-photos/reviewed.json'),pending=[],seen=new Set();
 const video=read('.expert-video-state.json'),day=edition.edition_day_jst;
+const digest=bytes=>createHash('sha256').update(bytes).digest('hex');
+const history=new Set(),pastSources=new Set(),rejected=new Set(process.argv.slice(2));
+for(const [key,r] of Object.entries(review)){
+  if(edition.article_ids.includes(key)||!/^article_[\w-]+$/.test(key))continue;
+  if(r.source)pastSources.add(r.source);
+  const file='assets/story-photos/'+key+(r.kind==='licensed-photo'?'-real.jpg':'.png');
+  if(fs.existsSync(file))history.add(digest(fs.readFileSync(file)));
+}
 for(const x of items){
+  if(!edition.article_ids.includes(x.article_id))delete x.home_image_backup;
   const isVideo=x.content_type==='expert_video';
   const shown=isVideo?video.video_shown_days?.[x.video_id||x.source_url]:edition.home_shown_days?.[x.article_id];
   const fetched=Date.parse(x.fetched_at);
@@ -24,36 +34,40 @@ for(const id of edition.article_ids){
     const f=require('./verified-reader-facts.json')[id];
     Object.assign(item,{title:f.title,change_summary:f.answer,detail:f.detail,raw_excerpt:f.answer,impact_summary:f.impact,action_suggestion:f.next,story_subject:'B300搭載サーバーの提示額',new_facts:[f.answer],fact_slots:[{type:'price',scope:'B300搭載サーバー1台の最大提示額',value:'270万米ドル',normalized_value:'2700000USD'}]});
   }
-  const r=review[id],file='assets/story-photos/'+id+'.png';
-  const approvedSource=r?.kind==='source'&&r.url&&r.url===item.source_image_url&&r.license&&r.evidence;
+  // Rebuild the binding from reviewed assets, never trust fields left over from another run.
   delete item.reviewed_photo;
-  if(r?.kind==='press-diagram'&&r.alt&&r.credit&&/^https:\/\//.test(r.source)&&/^https:\/\//.test(r.license)){
-    const bytes=fs.readFileSync(file),hash=createHash('sha256').update(bytes).digest('hex');
-    if(!bytes.subarray(0,8).equals(Buffer.from('89504e470d0a1a0a','hex'))||seen.has(hash))throw Error('Invalid press diagram '+id);
-    seen.add(hash);item.reviewed_photo={...r,path:file};
-  }
-  if(r?.kind==='licensed-photo'&&r.alt&&r.credit&&/^https:\/\//.test(r.source)&&/^https:\/\//.test(r.license)){
-    const path='assets/story-photos/'+id+'-real.jpg';
-    const bytes=fs.readFileSync(path),hash=createHash('sha256').update(bytes).digest('hex');
-    if(bytes.readUInt16BE(0)!==0xffd8||seen.has(hash))throw Error('Invalid or duplicated real photograph '+id);
-    seen.add(hash);item.reviewed_photo={...r,path};
-    delete item.editorial_image_url;delete item.editorial_image_alt;
-  }
-  if(!approvedSource){delete item.source_image_url;delete item.source_image_page_url;}
+  delete item.editorial_image_url;
+  delete item.editorial_image_alt;
+  delete item.source_image_url;
+  delete item.source_image_page_url;
   for(const key of Object.keys(item))if(key.startsWith('commons_image_'))delete item[key];
-  if(r?.kind==='editorial'&&r.alt&&fs.existsSync(file)){
-    const bytes=fs.readFileSync(file),hash=createHash('sha256').update(bytes).digest('hex');
-    if(!bytes.subarray(0,8).equals(Buffer.from('89504e470d0a1a0a','hex'))||seen.has(hash))throw Error('Invalid or duplicate PNG '+id);
-    seen.add(hash);item.editorial_image_url=file;item.editorial_image_alt=r.alt;
+  const facts=require('./verified-reader-facts.json')[id];
+  const story=facts?{...item,title:facts.title,change_summary:facts.answer,story_subject:facts.subject||item.story_subject}:item;
+  const f=figure(story)||storyMap(story);
+  if(!f)throw Error('Missing subject for '+id);
+  // Keep one small offline backup with this story, including when the primary is a photo.
+  item.home_image_backup={alt:f.alt,svg:Buffer.from(f.svg).toString('base64')};
+  const r=review[id];
+  if(r?.alt && ['press-diagram','licensed-photo','editorial'].includes(r.kind)){
+    const photo=r.kind==='licensed-photo',path='assets/story-photos/'+id+(photo?'-real.jpg':'.png');
+    const bytes=fs.existsSync(path)?fs.readFileSync(path):null;
+    const valid=bytes?.length>100 && (photo
+      ? bytes.readUInt16BE(0)===0xffd8 && bytes.readUInt16BE(bytes.length-2)===0xffd9
+      : bytes.subarray(0,8).equals(Buffer.from('89504e470d0a1a0a','hex')) && bytes.subarray(-8,-4).toString()==='IEND');
+    const hash=valid&&digest(bytes);
+    const rights=r.kind==='editorial'||(r.credit&&httpUrl(r.source)&&httpUrl(r.license));
+    if(valid&&rights&&!seen.has(hash)&&!history.has(hash)&&!pastSources.has(r.source)&&!rejected.has(id)){
+      seen.add(hash);
+      if(r.kind==='editorial')Object.assign(item,{editorial_image_url:path,editorial_image_alt:r.alt});
+      else {item.reviewed_photo={...r,path};pastSources.add(r.source);}
+    }else console.warn('Using local figure instead of invalid, unavailable or repeated image:',id);
   }
-  const visual=articleVisual(item,items);
-  if(!visual||!(approvedSource||(visual.kind==='photo'&&item.reviewed_photo)||visual.kind==='diagram'||(visual.kind==='editorial'&&item.editorial_image_alt))){
-    const f=figure(item),path='assets/story-photos/'+id+'-brief.svg';
-    if(!f){pending.push({article_id:id,title:item.title,change:item.change_summary,source:item.source_url});continue;}
+  if(!articleVisual(item,items)){
+    const path='assets/story-photos/'+id+'-brief.svg';
     fs.writeFileSync(path,f.svg);
     item.reviewed_photo={kind:'news-figure',path,credit:'KIZASHI編集部',alt:f.alt,source:f.source};
-    if(!articleVisual(item,items))throw Error('Missing generated visual for '+id);
   }
+  if(!articleVisual(item,items))throw Error('No visual after repair: '+id);
 }
 write('data.json',items);
 write('home-image-queue.json',{edition:edition.edition_day_jst,total:edition.article_ids.length,pending,

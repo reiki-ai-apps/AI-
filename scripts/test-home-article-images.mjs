@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import {createHash} from 'node:crypto';
 import {createRequire} from 'node:module';
 const require=createRequire(import.meta.url);
 const {articleVisual}=require('./source-image.cjs');
@@ -67,7 +68,22 @@ assert.throws(()=>audit([runwayFixture],{article_ids:[runwayFixture.article_id]}
 const items=JSON.parse(fs.readFileSync(new URL('../data.json',import.meta.url),'utf8'));
 const edition=JSON.parse(fs.readFileSync(new URL('../home-edition.json',import.meta.url),'utf8'));
 const {covered,total}=audit(items,edition);
-console.log(`Home imagery: ${covered}/${total} approved topical visuals (not necessarily photos of the reported event); missing images are reported, not fabricated.`);
+assert.equal(total,5,'Exactly five ranked headlines required');
+assert.equal(covered,5,'Refusing to publish a text-only headline');
+const fingerprints=new Set();
+for(const id of edition.article_ids){
+  const item=items.find(x=>x.article_id===id);
+  const visual=articleVisual(item,items);
+  const url=new URL(visual.url);
+  assert.equal(url.origin,'https://reiki-ai-apps.github.io');
+  assert.ok(url.pathname.startsWith('/AI-/assets/'));
+  const bytes=fs.readFileSync(new URL('..'+url.pathname.slice(4),import.meta.url));
+  assert.ok(bytes.length>100&&visual.alt&&item.home_image_backup?.svg,'Missing caption, bytes or offline visual: '+id);
+  const hash=createHash('sha256').update(bytes).digest('hex');
+  assert.ok(!fingerprints.has(hash),'Duplicated file contents: '+id);
+  fingerprints.add(hash);
+}
+console.log(`Home imagery: ${covered}/${total} distinct visuals`);
 const queued=JSON.parse(fs.readFileSync(new URL('../home-image-queue.json',import.meta.url),'utf8')).pending;
 assert.deepEqual(queued.map(x=>x.article_id).sort(),edition.article_ids.filter(id=>!articleVisual(items.find(x=>x.article_id===id),items)).sort(),'Missing visuals must be queued for sourcing, never disguised with headline cards');
 if(!total)console.warn('::warning::No selected home stories; imagery coverage cannot be evaluated for this edition.');
