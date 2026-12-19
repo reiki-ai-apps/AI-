@@ -7,12 +7,12 @@
     "13:17",
     "19:17"
   ],
-  "window_start": "2026-12-19T10:03:08.006Z",
-  "window_end": "2026-12-19T15:27:47.160Z",
-  "last_window_end": "2026-12-19T15:27:47.160Z",
-  "last_checked_at": "2026-12-19T15:31:22.351Z",
-  "last_published_at": "2026-12-19T15:31:22.351Z",
-  "home_content_changed_at": "2026-12-19T15:31:22.351Z",
+  "window_start": "2026-12-19T15:27:47.160Z",
+  "window_end": "2026-12-19T23:09:14.008Z",
+  "last_window_end": "2026-12-19T23:09:14.008Z",
+  "last_checked_at": "2026-12-19T23:14:47.130Z",
+  "last_published_at": "2026-12-19T23:14:47.130Z",
+  "home_content_changed_at": "2026-12-19T23:14:47.130Z",
   "consecutive_unchanged_editions": 0,
   "consecutive_zero_candidate_editions": 0,
   "update_health": "HEALTHY",
@@ -30,38 +30,38 @@
   "minimum_selected_count": 3,
   "new_selected_count": 3,
   "continued_selected_count": 2,
-  "tool_evolution_selected_count": 1,
+  "tool_evolution_selected_count": 2,
   "carried_forward": false,
   "partially_carried_forward": true,
   "article_ids": [
+    "article_380353be1f6a44b390f1",
+    "article_196a62d396afde5cc43c",
     "article_fe241b00ece581cdfad3",
-    "article_0496f6685fce0ba62ecd",
-    "article_64a81ad18dfe7b72551e",
-    "article_30c412e9791e97805b2f",
-    "article_4b95635246a065d25cbf"
+    "article_7cf04bcdebd41a052f73",
+    "article_64a81ad18dfe7b72551e"
   ],
   "new_article_ids": [
-    "article_fe241b00ece581cdfad3",
-    "article_0496f6685fce0ba62ecd",
-    "article_4b95635246a065d25cbf"
+    "article_380353be1f6a44b390f1",
+    "article_196a62d396afde5cc43c",
+    "article_7cf04bcdebd41a052f73"
   ],
   "continued_article_ids": [
-    "article_64a81ad18dfe7b72551e",
-    "article_30c412e9791e97805b2f"
+    "article_fe241b00ece581cdfad3",
+    "article_64a81ad18dfe7b72551e"
   ],
   "continuation_sources": {
-    "article_64a81ad18dfe7b72551e": "previous_edition",
-    "article_30c412e9791e97805b2f": "previous_edition"
+    "article_fe241b00ece581cdfad3": "previous_edition",
+    "article_64a81ad18dfe7b72551e": "previous_edition"
   },
   "daily_unique_rule": "前の日（日本時間）までにホームへ載せた記事と同じ出来事の記事は、二度とホームへ載せない",
   "edition_day_jst": "2026-12-20",
   "same_day_article_ids": [
-    "article_64a81ad18dfe7b72551e",
-    "article_30c412e9791e97805b2f"
+    "article_fe241b00ece581cdfad3",
+    "article_64a81ad18dfe7b72551e"
   ],
   "first_time_article_ids": [],
   "repeated_from_previous_day_ids": [],
-  "blocked_previous_day_count": 32,
+  "blocked_previous_day_count": 31,
   "home_shown_days": {
     "article_730c1e906529abdc4a62": "2026-10-24",
     "article_4363ed6a8a73c54c0dca": "2026-10-24",
@@ -493,7 +493,10 @@
     "article_0496f6685fce0ba62ecd": "2026-12-20",
     "article_64a81ad18dfe7b72551e": "2026-12-20",
     "article_30c412e9791e97805b2f": "2026-12-20",
-    "article_4b95635246a065d25cbf": "2026-12-20"
+    "article_4b95635246a065d25cbf": "2026-12-20",
+    "article_380353be1f6a44b390f1": "2026-12-20",
+    "article_196a62d396afde5cc43c": "2026-12-20",
+    "article_7cf04bcdebd41a052f73": "2026-12-20"
   },
   "home_shown_story_log": [
     {
@@ -2731,18 +2734,149 @@
       "selected_at": "2026-12-19T15:31:22.351Z",
       "edition_window_end": "2026-12-19T15:27:47.160Z",
       "shown_day": "2026-12-20"
+    },
+    {
+      "article_id": "article_380353be1f6a44b390f1",
+      "story_id": "story_741bbd34ff4998f099",
+      "title": "Canva、専門AIエージェント10種以上を統合した「Cora」を提供開始",
+      "primary_entity": "Canva",
+      "story_subject": "Cora",
+      "event_type": "release",
+      "event_stage": "launched",
+      "event_scope": "Canvaビジュアルツールキット全般",
+      "story_entities": [
+        "Canva",
+        "Cora",
+        "canva",
+        "cora"
+      ],
+      "fact_slots": [
+        {
+          "type": "count",
+          "scope": "統合された専門エージェント数",
+          "value": "10種類以上",
+          "normalized_value": "10"
+        },
+        {
+          "type": "amount",
+          "scope": "提供コスト削減率",
+          "value": "90%以上",
+          "normalized_value": "90%"
+        }
+      ],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-19T23:14:47.130Z",
+      "edition_window_end": "2026-12-19T23:09:14.008Z",
+      "shown_day": "2026-12-20"
+    },
+    {
+      "article_id": "article_196a62d396afde5cc43c",
+      "story_id": "story_e6c5abf58dfae317cc",
+      "title": "ラピダスとAI開発「ノエトラ」に政府が27年度予算で1兆9000億円計上へ",
+      "primary_entity": "日本政府",
+      "story_subject": "ラピダス・ノエトラへの27年度予算計上",
+      "event_type": "policy",
+      "event_stage": "proposed",
+      "event_scope": "日本国内・27年度予算案",
+      "story_entities": [
+        "ラピダス",
+        "ノエトラ",
+        "日本政府"
+      ],
+      "fact_slots": [
+        {
+          "type": "amount",
+          "scope": "ラピダス・ノエトラ向け27年度予算",
+          "value": "1兆9000億円",
+          "normalized_value": "1000000000000JPY"
+        }
+      ],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-19T23:14:47.130Z",
+      "edition_window_end": "2026-12-19T23:09:14.008Z",
+      "shown_day": "2026-12-20"
+    },
+    {
+      "article_id": "article_7cf04bcdebd41a052f73",
+      "story_id": "story_e9e479a7f0081da11d",
+      "title": "Google、新音声AI「Gemini Live Duplex 1」発表 話しながら聞くことが可能に",
+      "primary_entity": "Google",
+      "story_subject": "Gemini Live Duplex 1",
+      "event_type": "release",
+      "event_stage": "announced",
+      "event_scope": "音声AI機能",
+      "story_entities": [
+        "Google",
+        "Gemini Live Duplex 1",
+        "google",
+        "geminiliveduplex1",
+        "google-gemini"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-19T23:14:47.130Z",
+      "edition_window_end": "2026-12-19T23:09:14.008Z",
+      "shown_day": "2026-12-20"
     }
   ],
   "scores": {
+    "article_380353be1f6a44b390f1": {
+      "article_id": "article_380353be1f6a44b390f1",
+      "total": 90,
+      "breakdown": {
+        "importance": 45,
+        "topicality": 10,
+        "scope": 6,
+        "authority": 5,
+        "freshness": 0,
+        "tool_evolution": 24,
+        "economic_only": 0,
+        "penalty": 0
+      },
+      "reasons": [
+        "重要度A",
+        "大きな製品・市場変化",
+        "遅れて確認できた新着",
+        "AIツールの新機能・実践価値"
+      ],
+      "published_at": "2026-12-19T00:42:55.000Z"
+    },
+    "article_196a62d396afde5cc43c": {
+      "article_id": "article_196a62d396afde5cc43c",
+      "total": 80,
+      "breakdown": {
+        "importance": 45,
+        "topicality": 20,
+        "scope": 10,
+        "authority": 5,
+        "freshness": 0,
+        "tool_evolution": 0,
+        "economic_only": 0,
+        "penalty": 0
+      },
+      "reasons": [
+        "重要度A",
+        "制度・安全への影響",
+        "大きな製品・市場変化",
+        "遅れて確認できた新着"
+      ],
+      "published_at": "2026-12-19T06:00:00.000Z"
+    },
     "article_fe241b00ece581cdfad3": {
       "article_id": "article_fe241b00ece581cdfad3",
-      "total": 83,
+      "total": 79,
       "breakdown": {
         "importance": 25,
         "topicality": 15,
         "scope": 10,
         "authority": 5,
-        "freshness": 4,
+        "freshness": 0,
         "tool_evolution": 24,
         "economic_only": 0,
         "penalty": 0
@@ -2755,15 +2889,15 @@
       ],
       "published_at": "2026-12-19T11:57:36.000Z"
     },
-    "article_0496f6685fce0ba62ecd": {
-      "article_id": "article_0496f6685fce0ba62ecd",
-      "total": 61,
+    "article_7cf04bcdebd41a052f73": {
+      "article_id": "article_7cf04bcdebd41a052f73",
+      "total": 69,
       "breakdown": {
         "importance": 45,
-        "topicality": 5,
-        "scope": 6,
+        "topicality": 15,
+        "scope": 3,
         "authority": 5,
-        "freshness": 0,
+        "freshness": 1,
         "tool_evolution": 0,
         "economic_only": 0,
         "penalty": 0
@@ -2771,9 +2905,9 @@
       "reasons": [
         "重要度A",
         "主要AI企業・基盤",
-        "遅れて確認できた新着"
+        "大きな製品・市場変化"
       ],
-      "published_at": "2026-12-19T09:25:19.000Z"
+      "published_at": "2026-12-19T16:12:03.000Z"
     },
     "article_64a81ad18dfe7b72551e": {
       "article_id": "article_64a81ad18dfe7b72551e",
@@ -2793,174 +2927,9 @@
         "制度・安全への影響"
       ],
       "published_at": "2026-12-18T08:16:00.000Z"
-    },
-    "article_30c412e9791e97805b2f": {
-      "article_id": "article_30c412e9791e97805b2f",
-      "total": 51,
-      "breakdown": {
-        "importance": 25,
-        "topicality": 15,
-        "scope": 6,
-        "authority": 5,
-        "freshness": 0,
-        "tool_evolution": 0,
-        "economic_only": 0,
-        "penalty": 0
-      },
-      "reasons": [
-        "重要度B",
-        "主要AI企業・基盤",
-        "大きな製品・市場変化"
-      ],
-      "published_at": "2026-12-17T03:29:48.000Z"
-    },
-    "article_4b95635246a065d25cbf": {
-      "article_id": "article_4b95635246a065d25cbf",
-      "total": 36,
-      "breakdown": {
-        "importance": 25,
-        "topicality": 0,
-        "scope": 6,
-        "authority": 5,
-        "freshness": 0,
-        "tool_evolution": 0,
-        "economic_only": 0,
-        "penalty": 0
-      },
-      "reasons": [
-        "重要度B",
-        "遅れて確認できた新着"
-      ],
-      "published_at": "2026-12-18T16:10:00.000Z"
     }
   },
   "recent_story_history": [
-    {
-      "article_id": "article_427b0cb531bb4ae2d782",
-      "story_id": "story_3d6c4e032c8c9e353a",
-      "title": "中国軍、エヌビディア製AI半導体への需要なお強いと報道",
-      "primary_entity": "NVIDIA",
-      "story_subject": "中国軍によるエヌビディア製AI半導体の需要",
-      "event_type": "policy",
-      "event_stage": "other",
-      "event_scope": "中国・米国間の輸出規制",
-      "story_entities": [
-        "NVIDIA",
-        "中国軍",
-        "半導体輸出規制",
-        "nvidia"
-      ],
-      "fact_slots": [],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-12-16T20:00:59.719Z",
-      "edition_window_end": "2026-12-16T19:55:14.745Z"
-    },
-    {
-      "article_id": "article_4d9ce05e0a32f94e8eda",
-      "story_id": "story_5bf1922d42a0d3e690",
-      "title": "米下院議員、汎用AIモデルに免許制を課す「FAIR法案」提出へ",
-      "primary_entity": "Landsman議員",
-      "story_subject": "FAIR法案(汎用AIモデルの免許制)",
-      "event_type": "policy",
-      "event_stage": "proposed",
-      "event_scope": "米国",
-      "story_entities": [
-        "Landsman議員",
-        "FAIR法案",
-        "landsman議員",
-        "fair法案",
-        "fair"
-      ],
-      "fact_slots": [],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-12-16T20:00:59.719Z",
-      "edition_window_end": "2026-12-16T19:55:14.745Z"
-    },
-    {
-      "article_id": "article_7f4569c59fdf11824ad5",
-      "story_id": "story_6e70d2d8c5c8ac34a3",
-      "title": "OpenAI、音声操作対応の新macOSアプリ「Skydive」を発表",
-      "primary_entity": "OpenAI",
-      "story_subject": "Skydive(macOS向けChatGPT音声操作アプリ)",
-      "event_type": "release",
-      "event_stage": "announced",
-      "event_scope": "macOS",
-      "story_entities": [
-        "OpenAI",
-        "ChatGPT",
-        "Skydive",
-        "openai",
-        "chatgpt"
-      ],
-      "fact_slots": [
-        {
-          "type": "other",
-          "scope": "操作速度の向上倍率",
-          "value": "17倍",
-          "normalized_value": "17"
-        }
-      ],
-      "relation_type": "new",
-      "dedupe_decision": "uncertain",
-      "previous_article_id": "",
-      "selected_at": "2026-12-16T20:00:59.719Z",
-      "edition_window_end": "2026-12-16T19:55:14.745Z"
-    },
-    {
-      "article_id": "article_0320a65f83fd239e2955",
-      "story_id": "story_071e98bf3782d55660",
-      "title": "Canva、画像・動画・音声生成AIモデル22種を新機能「Dream Lab」に追加と報道",
-      "primary_entity": "Canva",
-      "story_subject": "Dream Lab",
-      "event_type": "release",
-      "event_stage": "announced",
-      "event_scope": "Canva Dream Lab",
-      "story_entities": [
-        "Canva",
-        "Dream Lab",
-        "canva",
-        "dreamlab",
-        "dream"
-      ],
-      "fact_slots": [
-        {
-          "type": "count",
-          "scope": "Dream Labに追加されたAIモデル数",
-          "value": "22種類",
-          "normalized_value": "22"
-        }
-      ],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-12-16T20:00:59.719Z",
-      "edition_window_end": "2026-12-16T19:55:14.745Z"
-    },
-    {
-      "article_id": "article_f1f7c8bd30fbd4e52f13",
-      "story_id": "story_3d0fa2133defee81f0",
-      "title": "元シスコCEO、「AI企業の半数は5年以内に失敗」と警告",
-      "primary_entity": "元シスコCEO",
-      "story_subject": "AI企業の淘汰予測",
-      "event_type": "other",
-      "event_stage": "other",
-      "event_scope": "AI業界全般",
-      "story_entities": [
-        "シスコ",
-        "AI企業",
-        "ai企業"
-      ],
-      "fact_slots": [],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-12-16T20:00:59.719Z",
-      "edition_window_end": "2026-12-16T19:55:14.745Z"
-    },
     {
       "article_id": "article_0944572f000ba7f5e3ef",
       "story_id": "story_c8c910241771625c2d",
@@ -3415,6 +3384,92 @@
       "previous_article_id": "",
       "selected_at": "2026-12-19T15:31:22.351Z",
       "edition_window_end": "2026-12-19T15:27:47.160Z"
+    },
+    {
+      "article_id": "article_380353be1f6a44b390f1",
+      "story_id": "story_741bbd34ff4998f099",
+      "title": "Canva、専門AIエージェント10種以上を統合した「Cora」を提供開始",
+      "primary_entity": "Canva",
+      "story_subject": "Cora",
+      "event_type": "release",
+      "event_stage": "launched",
+      "event_scope": "Canvaビジュアルツールキット全般",
+      "story_entities": [
+        "Canva",
+        "Cora",
+        "canva",
+        "cora"
+      ],
+      "fact_slots": [
+        {
+          "type": "count",
+          "scope": "統合された専門エージェント数",
+          "value": "10種類以上",
+          "normalized_value": "10"
+        },
+        {
+          "type": "amount",
+          "scope": "提供コスト削減率",
+          "value": "90%以上",
+          "normalized_value": "90%"
+        }
+      ],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-19T23:14:47.130Z",
+      "edition_window_end": "2026-12-19T23:09:14.008Z"
+    },
+    {
+      "article_id": "article_196a62d396afde5cc43c",
+      "story_id": "story_e6c5abf58dfae317cc",
+      "title": "ラピダスとAI開発「ノエトラ」に政府が27年度予算で1兆9000億円計上へ",
+      "primary_entity": "日本政府",
+      "story_subject": "ラピダス・ノエトラへの27年度予算計上",
+      "event_type": "policy",
+      "event_stage": "proposed",
+      "event_scope": "日本国内・27年度予算案",
+      "story_entities": [
+        "ラピダス",
+        "ノエトラ",
+        "日本政府"
+      ],
+      "fact_slots": [
+        {
+          "type": "amount",
+          "scope": "ラピダス・ノエトラ向け27年度予算",
+          "value": "1兆9000億円",
+          "normalized_value": "1000000000000JPY"
+        }
+      ],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-19T23:14:47.130Z",
+      "edition_window_end": "2026-12-19T23:09:14.008Z"
+    },
+    {
+      "article_id": "article_7cf04bcdebd41a052f73",
+      "story_id": "story_e9e479a7f0081da11d",
+      "title": "Google、新音声AI「Gemini Live Duplex 1」発表 話しながら聞くことが可能に",
+      "primary_entity": "Google",
+      "story_subject": "Gemini Live Duplex 1",
+      "event_type": "release",
+      "event_stage": "announced",
+      "event_scope": "音声AI機能",
+      "story_entities": [
+        "Google",
+        "Gemini Live Duplex 1",
+        "google",
+        "geminiliveduplex1",
+        "google-gemini"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-19T23:14:47.130Z",
+      "edition_window_end": "2026-12-19T23:09:14.008Z"
     }
   ]
 }
