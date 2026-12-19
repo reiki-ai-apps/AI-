@@ -1,6 +1,19 @@
 import assert from 'node:assert/strict';
 import {figure} from './inline-story-figure.mjs';
-import {storyMap} from './story-map.mjs';
+import {storyMap,structure} from './story-map.mjs';
+const used=new Set(),old=new Set();
+for(let day=0;day<2;day++){
+  used.clear();
+  for(let i=0;i<5;i++){
+    const art=storyMap({title:'同じ分野の新モデル'+i,primary_entity:'会社'+i,published_at:'2026-12-19T10:0'+i+':00Z'},used,old);
+    assert.ok(art);
+    const key=structure(art.svg);
+    assert.ok(!old.has(key));
+    assert.equal(structure(art.svg.replaceAll('会社','別の社名').replace(/#[0-9a-f]{6}/gi,'#aa33ee')),key);
+    old.add(key);
+  }
+  assert.equal(used.size,5);
+}
 const maps=['音声会話の改善','コードの生成','安全性の調査','画像の検索','アプリの競争規制'].map(story_subject=>storyMap({story_subject,primary_entity:'Test',title:'更新'}));
 assert.equal(new Set(maps.map(f=>f.svg)).size,5);
 assert.ok(maps.every(f=>f.alt&&f.svg.includes('<path')));

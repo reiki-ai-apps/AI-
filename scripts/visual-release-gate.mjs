@@ -3,18 +3,27 @@ import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import {createRequire} from 'node:module';
 import {pathToFileURL} from 'node:url';
+import {structure} from './story-map.mjs';
 const require=createRequire(import.meta.url);
 const {articleVisual}=require('./source-image.cjs');
 export function ready(edition,items,queue,visual=articleVisual){
   const ids=edition.article_ids||[];
   if(ids.length!==5||new Set(ids).size!==5||queue.edition!==edition.edition_day_jst||
     queue.total!==ids.length||!Array.isArray(queue.pending)||queue.pending.length)return false;
-  const urls=new Set();
+  const urls=new Set(),layouts=new Set(),shapes=new Set();
   return ids.every((id,i)=>{
     const item=items.find(x=>x.article_id===id);
     if(!item||Number(item.home_top_rank)!==i+1)return false;
     const v=visual(item,items);
     if(!v?.url||urls.has(v.url))return false;
+    if(visual===articleVisual){
+      const svg=Buffer.from(item.home_image_backup?.svg||'','base64').toString();
+      const layout=svg.match(/data-layout="([^"]+)"/)?.[1]||'comparison';
+      if(!svg.includes('<svg')||layouts.has(layout)||shapes.has(structure(svg)))return false;
+      if(item.reviewed_photo?.kind==='news-figure'&&fs.readFileSync(item.reviewed_photo.path,'utf8')!==svg)return false;
+      layouts.add(layout);
+      shapes.add(structure(svg));
+    }
     urls.add(v.url);return true;
   });
 }

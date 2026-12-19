@@ -41,28 +41,65 @@ const angles=[
   [/アプリ開発|アプリを作/,'app','アプリ開発'],[/連携|統合|提携|接続/,'link','連携'],
   [/発表|報告|公開|調査/,'document','公表情報'],[/更新|改善|追加|アップデート/,'update','変更点']
 ];
-export function storyMap(item){
+// A layout is reserved once per edition, even when the file name, label or colour differs.
+export function structure(svg) {
+  return svg.replace(/<(title|text|desc)\b[^>]*>[\s\S]*?<\/\1>/gi,'')
+    .replace(/\s+(?:fill|stroke|color|data-layout|id)="[^"]*"/gi,'').replace(/\s+/g,'');
+}
+
+export function storyMap(item, used=new Set(), previous=new Set()){
   const subject=clean(item.story_subject)||clean(item.title);
-  const entity=clean(item.primary_entity)||clean(item.source_name);
   if(!subject)return null;
   const focus=subject+' '+clean(item.title);
-  const [,a,noun]=subjects.find(([r])=>r.test(focus))||[/./,'model','対象'];
-  const [,b,aspect]=angles.find(([r,k])=>a!==k&&r.test(focus))||[/./,a==='document'?'search':'document','話題'];
-  const field=entity&&entity!==subject?entity:noun;
-  const alt='記事の関係図：'+field+'と'+subject+'（'+aspect+'）';
-  const draw=(k,x,color)=>'<g transform="translate('+x+' 50)"><circle cx="50" cy="50" r="64" fill="white"/><path d="'+glyph[k]+'" stroke="'+color+'" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" fill="none"/></g>';
-  // An undirected link never infers a release, endorsement, causal impact or numeric trend.
-  const bg={law:'#fae1c1',shield:'#d2e8fe',price:'#f8ebac',app:'#d8f3d4',switch:'#e5def9',link:'#c1eee9'}[b]||'#eaf3f5';
-  const versions=[...new Set(focus.match(/\b\d+\.\d+(?:\.\d+)?\b/g)||[])];
-  const art=versions.length===2 && /更新|バージョン|公開|予告/.test(focus)
-    ? '<path d="M92 143H468" stroke="#16675c" stroke-width="6"/>'+versions.map((v,i)=>{
-        const x=144+272*i;
-        return '<circle cx="'+x+'" cy="143" r="15" fill="#16675c"/>'+text(x,107,v,54)+text(x,207,i?aspect:shorten(field,9),28);
-      }).join('')
-    : '<path d="M161 100H399" stroke="#6997a0" stroke-width="5" stroke-dasharray="9 10"/><circle cx="280" cy="100" r="11" fill="#08776d"/>'+
-      draw(a,89,'#136386')+draw(b,371,'#ae4c2a')+text(139,211,shorten(field,9),26)+text(421,211,aspect,28);
-  const svg='<svg xmlns="http://www.w3.org/2000/svg" width="560" height="360" viewBox="0 0 560 360" font-family="system-ui,sans-serif"><title>'+xml(alt)+'</title>'+
-    '<rect width="560" height="360" fill="'+bg+'"/>'+art+
-    '<path d="M32 237H528" stroke="#a6c4ca" stroke-width="2"/>'+text(280,304,shorten(subject,16),30)+'</svg>';
-  return {svg,alt,source:item.source_url};
+  const [,a,noun]=subjects.find(([r])=>r.test(focus))||[/./,'model','AI'];
+  const [,b,aspect]=angles.find(([r,k])=>a!==k&&r.test(focus))||[/./,a==='document'?'search':'document','概要'];
+  const entity=clean(item.primary_entity)||noun;
+  const icon=(k,x,y,size,color='#163752')=>`<path transform="translate(${x} ${y}) scale(${size/100})" d="${glyph[k]}" stroke="${color}" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none"/>`;
+  const variants=[];
+  // Depict the object or action, not a fabricated UI or an unverified metric.
+  if(a==='code')variants.push(['coding','#102339','ソースコード',
+    '<path d="M80 62h180M80 222h144M136 116h115M136 168h70" stroke="#66dbc6" stroke-width="20" stroke-linecap="round"/>'+icon('code',290,39,190,'#ffc773')]);
+  if(/警告|懸念|リスク/.test(focus))variants.push(['warning','#fff2cc','リスクへの警告',
+    '<path d="M280 18L422 247H138Z" fill="#c04124"/><path d="M280 98v60m0 43v1" stroke="white" stroke-width="27" stroke-linecap="round"/>']);
+  if(/車載|自動車|運転|テスラ/.test(focus)&&/Grok|会話|音声/.test(focus))variants.push(['car','#bce9ed','車内と音声波形',
+    '<path d="M0 140Q280 84 560 140V255H0Z" fill="#376178"/><circle cx="151" cy="152" r="91" fill="none" stroke="#152639" stroke-width="24"/><path d="M63 134L151 165 240 134M151 165V238" stroke="#152639" stroke-width="30"/>'+icon('sound',310,15,200,'#112334')]);
+  if(/スマホ|スマートフォン|Android|iPhone/i.test(focus))variants.push(['mobile','#deecfa','スマホと'+aspect,
+    '<rect x="200" y="15" width="160" height="245" rx="27" stroke="#21394b" stroke-width="14" fill="white"/><path d="M249 233h62" stroke="#21394b" stroke-width="9"/>'+icon(b,220,65,120)]);
+  if(/請求|決済|支払|日本円/.test(focus+' '+clean(item.detail)))variants.push(['billing','#ede6fa','請求明細と費用',
+    '<path d="M88 22H310V250L271 226 232 250 193 226 154 250 116 226 88 250Z" fill="white"/><path d="M116 74H272M116 118H246M116 162H210" stroke="#534780" stroke-width="16"/>'+icon('price',277,61,197,'#8d3728')]);
+  // Different reading directions and silhouettes for stories from the same beat.
+  const label=noun+'・'+aspect;
+  variants.push(
+    ['focus','#d6f0ea',label,'<circle cx="291" cy="132" r="124" fill="white"/>'+icon(a,186,26,210)+icon(b,375,145,113,'#a13721')],
+    ['split','#fae3ce',label,'<path d="M0 0H320L229 265H0Z" fill="#173c56"/>'+icon(a,33,24,204,'white')+icon(b,331,50,157)],
+    ['lens','#edecff',label,icon(a,82,16,235)+'<circle cx="363" cy="108" r="86" stroke="#903958" stroke-width="17" fill="white"/><path d="M421 172L497 246" stroke="#903958" stroke-width="27"/>'+icon(b,303,48,120)],
+    ['stack','#ffeaca',label,'<path d="M45 97L233 16 421 97 233 178Z" fill="white"/><path d="M45 146L233 227 421 146" stroke="#835631" stroke-width="21" fill="none"/>'+icon(a,169,30,126)+icon(b,388,122,137)],
+    ['frame','#184343',label,'<path d="M48 113V38H149M406 213H510V132" stroke="#7cc3b7" stroke-width="21" fill="none"/>'+icon(b,85,100,135,'#ffcc81')+icon(a,217,7,236,'white')]
+  );
+  // If older editions exhausted a subject pair, encode a second real fact:
+  // where the source publication falls on the JST day. Never invent a trend.
+  const stamp=Date.parse(item.source_published_at||item.published_at);
+  if(Number.isFinite(stamp)){
+    const date=new Date(stamp+9*3600000);
+    const minute=date.getUTCHours()*60+date.getUTCMinutes();
+    const clock=date.toISOString().slice(11,16);
+    const when='元記事 '+clock;
+    for(const [layout,bg,,art] of [...variants]){
+      if(used.has(layout))continue;
+      const x=42+476*minute/1440;
+      variants.push([layout,bg,when,'<g transform="translate(55 0) scale(.8)">'+art+'</g>'+
+        '<path d="M42 242H518" stroke="#888" stroke-width="9"/><circle cx="'+x+'" cy="242" r="16" fill="#f14d25" stroke="white" stroke-width="4"/>']);
+    }
+  }
+  for(const [layout,bg,caption,art] of variants){
+    if(used.has(layout))continue;
+    const alt=caption+'：'+subject;
+    const svg='<svg xmlns="http://www.w3.org/2000/svg" width="560" height="360" viewBox="0 0 560 360" font-family="system-ui,sans-serif" data-layout="'+layout+'"><title>'+xml(alt)+'</title>'+
+      '<rect width="560" height="360" fill="'+bg+'"/>'+art+
+      '<rect y="268" width="560" height="92" fill="white"/>'+text(280,328,shorten(entity,7)+' · '+shorten(caption,10),27)+'</svg>';
+    if(previous.has(structure(svg)))continue;
+    used.add(layout);
+    return {svg,alt,source:item.source_url};
+  }
+  return null;
 }

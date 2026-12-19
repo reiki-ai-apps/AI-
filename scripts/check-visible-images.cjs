@@ -11,6 +11,32 @@ const width=Number(process.env.READER_WIDTH||390);
 const fileFor=u=>path.resolve(root,decodeURIComponent(u.pathname.slice(5))+(u.pathname.endsWith('/')?'index.html':''));
 const content=url=>new URL(url,base);
 const opts={executablePath:process.env.CHROME_BIN||'/usr/bin/google-chrome'};
+// Use the decoded pixels, not the file name, JPEG metadata or resolution.
+// Run only against the local release candidate: no production traffic for archive files.
+async function pixels(url){
+  const img=new Image();img.src=url;
+  try{
+    await img.decode();
+    if(img.naturalWidth<100||img.naturalHeight<90)return null;
+    const c=document.createElement('canvas');
+    c.width=c.height=256;
+    const g=c.getContext('2d');
+    g.imageSmoothingQuality='high';
+    g.drawImage(img,0,0,256,256);
+    const data=g.getImageData(0,0,256,256).data;
+    // Average each 16px square so browser downsampling and JPEG ringing
+    // do not move individual high-contrast pixels across the threshold.
+    const bins=new Array(256).fill(0);
+    for(let y=0;y<256;y++)for(let x=0;x<256;x++){
+      const i=(y*256+x)*4;
+      bins[(y>>4)*16+(x>>4)]+=3*data[i]+6*data[i+1]+data[i+2];
+    }
+    return bins.map(v=>Math.round(v/2560));
+  }catch{return null;}
+}
+function samePhoto(a,b){
+  return a.reduce((sum,v,i)=>sum+(v-b[i])**2,0)<=a.length*64;
+}
 async function inspect(fig,id,expected) {
   const img=fig.locator('img').first();
   await img.scrollIntoViewIfNeeded();
@@ -71,14 +97,27 @@ async function run(){
       // A truncated or corrupt JPEG can have a valid header. Repair only the failed IDs, once.
       const bad=[];
       await page.goto(base+'robots.txt');
+      const prior=[];
+      const stored=fs.readdirSync(path.join(root,'assets/story-photos'));
+      const archive=stored.filter(name=>/\.(png|jpe?g)$/i.test(name)&&
+        !ids.some(id=>name===id+'-real.jpg'||name===id+'.png'));
+      for(const name of archive){
+        const signature=await page.evaluate(pixels,base+'assets/story-photos/'+encodeURIComponent(name));
+        if(signature)prior.push({name,signature});
+      }
+      console.log('Compared with previous local photos:',prior.length,'/',archive.length);
+      if(archive.length&&!prior.length)throw Error('Unable to decode archive for comparison');
       for(const id of ids){
         const src=articleVisual(find(id),items)?.url;
         if(!src||!src.startsWith(base+'assets/'))throw Error('Non-local or missing asset: '+id);
-        const valid=await page.evaluate(async url=>{
-          const i=new Image();i.src=url;
-          try{await i.decode();return i.naturalWidth>=100&&i.naturalHeight>=90;}catch{return false;}
-        },src);
-        if(!valid)bad.push(id);
+        const signature=await page.evaluate(pixels,src);
+        if(!signature){bad.push(id);continue;}
+        if(find(id).reviewed_photo?.kind==='news-figure')continue;
+        const duplicate=prior.find(p=>samePhoto(p.signature,signature));
+        if(duplicate){
+          console.warn('Reused picture:',id,duplicate.name);
+          bad.push(id);
+        }else prior.push({name:id,signature});
       }
       if(bad.length){
         execFileSync(process.execPath,['scripts/prepare-home-visuals.mjs',...bad],{cwd:root,stdio:'inherit'});

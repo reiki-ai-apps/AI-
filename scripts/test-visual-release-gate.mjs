@@ -1,6 +1,16 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {ready,decide} from './visual-release-gate.mjs';
+const read=file=>JSON.parse(fs.readFileSync(file,'utf8'));
+const actual=read('home-edition.json'),feed=read('data.json'),queue=read('home-image-queue.json');
+if(ready(actual,feed,queue)){
+  const [first,second]=actual.article_ids.map(id=>feed.find(it=>it.article_id===id));
+  const copy=Buffer.from(first.home_image_backup.svg,'base64').toString()
+    .replace(/<text[^>]*>.*?<\/text>/g,'<text>社名だけ変更</text>').replace(/#[0-9a-f]{6}/ig,'#ffeedd')
+    .replace(/data-layout="[^"]*"/,'data-layout="renamed"');
+  second.home_image_backup.svg=Buffer.from(copy).toString('base64');
+  assert.ok(!ready(actual,feed,queue),'Renamed or recolored artwork is not a different image');
+}
 const ids=['a','b','c','d','e'], e={edition_day_jst:'today',article_ids:ids}, q={edition:'today',total:5,pending:[]};
 const items=ids.map((article_id,i)=>({article_id,home_top_rank:i+1,url:article_id})),v=x=>({url:x.url});
 assert.ok(ready(e,items,q,v));

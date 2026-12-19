@@ -2,7 +2,7 @@
 // tag or company-name match as proof of relevance and permission.
 import fs from 'node:fs';
 import {figure} from './inline-story-figure.mjs';
-import {storyMap} from './story-map.mjs';
+import {storyMap,structure} from './story-map.mjs';
 import {createRequire} from 'node:module';
 import {createHash} from 'node:crypto';
 const require=createRequire(import.meta.url);
@@ -12,6 +12,11 @@ const items=read('data.json'),edition=read('home-edition.json'),review=read('ass
 const video=read('.expert-video-state.json'),day=edition.edition_day_jst;
 const digest=bytes=>createHash('sha256').update(bytes).digest('hex');
 const history=new Set(),pastSources=new Set(),rejected=new Set(process.argv.slice(2));
+const layouts=new Set(),artwork=new Set();
+for(const file of fs.readdirSync('assets/story-photos')){
+  if(!file.endsWith('-brief.svg')||edition.article_ids.includes(file.slice(0,-10)))continue;
+  artwork.add(structure(fs.readFileSync('assets/story-photos/'+file,'utf8')));
+}
 for(const [key,r] of Object.entries(review)){
   if(edition.article_ids.includes(key)||!/^article_[\w-]+$/.test(key))continue;
   if(r.source)pastSources.add(r.source);
@@ -43,8 +48,12 @@ for(const id of edition.article_ids){
   for(const key of Object.keys(item))if(key.startsWith('commons_image_'))delete item[key];
   const facts=require('./verified-reader-facts.json')[id];
   const story=facts?{...item,title:facts.title,change_summary:facts.answer,story_subject:facts.subject||item.story_subject}:item;
-  const f=figure(story)||storyMap(story);
+  let f=figure(story);
+  if(f&&(artwork.has(structure(f.svg))||layouts.has('comparison')))f=null;
+  if(f)layouts.add('comparison');
+  else f=storyMap(story,layouts,artwork);
   if(!f)throw Error('Missing subject for '+id);
+  artwork.add(structure(f.svg));
   // Keep one small offline backup with this story, including when the primary is a photo.
   item.home_image_backup={alt:f.alt,svg:Buffer.from(f.svg).toString('base64')};
   const r=review[id];
