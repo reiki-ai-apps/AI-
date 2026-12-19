@@ -252,9 +252,12 @@ jobs:
         if: steps.build_data.outcome == 'success'
         id: visual_release
         run: node scripts/visual-release-gate.mjs --stage
-      - name: explain independent news and image status
+      - name: prepare mobile verification
         if: steps.visual_release.outputs.ready == 'true'
-        run: node -e "const q=require('./home-image-queue.json'); console.log('Publish news now; outstanding image jobs:',q.pending.length)"
+        run: |
+          npm install --prefix "$RUNNER_TEMP/image-check" --no-fund --no-audit --ignore-scripts --no-save playwright-core@1.56.1
+          echo "NODE_PATH=$RUNNER_TEMP/image-check/node_modules" >> "$GITHUB_ENV"
+          echo "CHROME_BIN=$(command -v google-chrome)" >> "$GITHUB_ENV"
 
       - name: package unpublished candidate
         if: steps.visual_release.outputs.ready == 'false'
@@ -281,6 +284,9 @@ jobs:
           node scripts/visual-release-gate.mjs
           node scripts/test-public-archive.mjs
           node scripts/build-public-articles.mjs
+          node scripts/check-visible-images.cjs --repair
+          READER_WIDTH=360 node scripts/check-visible-images.cjs --disconnect
+          node scripts/visual-release-gate.mjs
           node scripts/test-home-article-images.mjs
           node scripts/test-edition-publishing.mjs
           node scripts/test-expert-video-coverage.mjs

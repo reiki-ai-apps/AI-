@@ -3,7 +3,8 @@ on:
   schedule:
     - cron: '37 */4 * * *'
   workflow_dispatch:
-permissions: {}
+permissions:
+  contents: read
 jobs:
   verify:
     runs-on: ubuntu-latest
@@ -17,3 +18,10 @@ jobs:
           if(!Number.isFinite(age)||age<0||age>=86400000)throw Error('Stale or invalid public edition: '+timestamp);
           console.log('Public content last changed:',timestamp);
           NODE
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Verify five public images and credits on mobile
+        run: |
+          npm install --prefix "$RUNNER_TEMP/image-check" --no-fund --no-audit --ignore-scripts --no-save playwright-core@1.56.1
+          NODE_PATH="$RUNNER_TEMP/image-check/node_modules" CHROME_BIN="$(command -v google-chrome)" node scripts/check-visible-images.cjs --live
