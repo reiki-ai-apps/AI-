@@ -22212,7 +22212,92 @@
         ],
         "home_shelf_excluded": true
       }
+    },
+    "url:https://www.youtube.com/watch?v=mmep2srb9cm": {
+      "canonical_url": "https://www.youtube.com/watch?v=mmep2srb9cm",
+      "content_hash": "0d483116c73a4d839bfed278b71bd36c4631f6edd2903220905c026e398d7a45",
+      "story_key": "67a1b40a6174412ff3d6ad0cb06fe06e6b022b1d981438ddbdcb86740df536e9",
+      "status": "rejected",
+      "processed_at": "2026-12-19T10:04:20.488Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "expert",
+      "reason": "ai_skip: 具体的な使用ツールや論点が本文から確認できない"
+    },
+    "url:https://news.google.com/rss/articles/cbmiwafbvv95cuxpmep5zlzvcgj2mhkyrnd2us1ym282cc03swe0t3rswuvnwwpgzdn5tenss25it05fevdhwxbrwhpmcmoztmg3umrjvuf4ovdsvkjpcdlwzhrwv3zhthlfoxq0r2hzq1pscxhdy0nzbjnpzwnpwlppru9irffbrvjvdg5zykttq0ppnxk0rtdvs0fjn2nmevjhsgnpevbbwvfpadncu1zpzmhpbvvlnvppetbnmgz0rzh3qnratgpuws0": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmiwafbvv95cuxpmep5zlzvcgj2mhkyrnd2us1ym282cc03swe0t3rswuvnwwpgzdn5tenss25it05fevdhwxbrwhpmcmoztmg3umrjvuf4ovdsvkjpcdlwzhrwv3zhthlfoxq0r2hzq1pscxhdy0nzbjnpzwnpwlppru9irffbrvjvdg5zykttq0ppnxk0rtdvs0fjn2nmevjhsgnpevbbwvfpadncu1zpzmhpbvvlnvppetbnmgz0rzh3qnratgpuws0",
+      "content_hash": "590cd7891f730ed3e388b6774943240d0525a523c1a9d9d39ab9eff8bf747f23",
+      "story_key": "3a645406c9924101785875028ded9ed34a9255b6d0ab3811604d4a0c598dff43",
+      "status": "enriched",
+      "processed_at": "2026-12-19T10:05:37.108Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "emergency",
+      "reason": "",
+      "result": {
+        "tool": "世界の新モデル・速報",
+        "content_type": "article",
+        "expert_id": "",
+        "expert_ids": [],
+        "expert_name": "",
+        "expert_names": [],
+        "expert_role": "",
+        "expert_tier": "",
+        "platform": "",
+        "video_id": "",
+        "source_trust": "",
+        "title": "メタ、WhatsAppでの競合AIアシスタント制限を巡り政府から説明要求へ",
+        "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMEp5ZlZVcGJ2MHkyRnd2US1yM282cC03SWE0T3RSWUVnWWpGZDN5TENsS25IT05FeVdhWXBRWHpmcmozTmg3UmRjVUF4OVdSVkJPcDlwZHRwV3ZhTHlfOXQ0R2hzQ1pScXhDY0NzbjNPZWNpWlppRU9iRFFBRVJvdG5zYkttQ0ppNXk0RTdVS0FjN2NMeVJhSGNpeVBBWVFPaDNCU1ZPZmhpbVVlNVppeTBnMGZ0Rzh3QnRaTGpuWS0?oc=5",
+        "source_name": "Bold News",
+        "is_official": false,
+        "published_at": "2026-12-19T07:09:36.000Z",
+        "source_published_at": "2026-12-19T07:09:36.000Z",
+        "source_updated_at": "",
+        "source_date_status": "published",
+        "fetched_at": "2026-12-19T10:03:08.006Z",
+        "event_at": "",
+        "event_status": "不明",
+        "event_date_precision": "unknown",
+        "story_entities": [
+          "Meta",
+          "WhatsApp",
+          "Muse"
+        ],
+        "primary_entity": "Meta",
+        "story_subject": "WhatsAppにおける競合AIアシスタント制限問題",
+        "event_type": "policy",
+        "event_stage": "investigating",
+        "event_scope": "WhatsApp",
+        "fact_slots": [],
+        "new_facts": [
+          "政府がメタにWhatsApp上の競合AIアシスタント制限について説明を求める方針であることが明らかになった。",
+          "メタは自社AIアシスタント『Muse』をWhatsAppに導入している。"
+        ],
+        "structured_complete": true,
+        "raw_excerpt": "メタが自社AIアシスタント『Muse』投入後にWhatsApp上で競合AIアシスタントを制限しているとして、政府がメタに説明を求める方針であることが分かった。",
+        "detail": "政府が、メタに対しWhatsApp上での競合AIアシスタント制限について説明を求める方針だと分かった。メタは自社のAIチャットボット『Muse』をWhatsAppに導入した後、他社のAIアシスタントが使いにくくなったと指摘されている。こうした動きが問題視されるのは今回が初めてで、以前は大きく取り上げられてこなかった論点だ。\n\n記事では具体的にどの国の政府か、制限の内容、Museがどんなサービスかは明らかにされていない。分かっているのは、メタが自社のAIアシスタントを優先し、競合サービスの利用を制限しているとされる点だ。大手の通信アプリを運営する企業が自社AIを優遇する動きは、利用者の選択肢を狭める恐れがあるため注目されている。\n\nもし制限が事実であれば、WhatsAppを仕事や生活で使う人が選べるAIアシスタントの種類に影響が出る可能性がある。ただし現時点では政府の正式な見解やメタ側の説明は示されておらず、詳細は不明だ。今後、政府の発表やメタの対応が明らかになるか注目される。",
+        "change_summary": "メタのWhatsAppにおける競合AIアシスタント制限に対し、政府が説明を求める方針であることが新たに判明した。",
+        "impact_summary": "WhatsAppを業務や生活で使う人にとって、利用できるAIアシスタントの選択肢が制限される可能性がある。",
+        "action_suggestion": "政府の正式な調査内容やメタ側の対応について、今後の発表を確認する必要がある。",
+        "importance": "B",
+        "related_categories": [
+          "規制・法務",
+          "企業・株式"
+        ],
+        "enrichment_version": "ai-radar-2026-08-30-v13-core-depth"
+      }
+    },
+    "url:https://news.google.com/rss/articles/cbmic0fvx3lxtfbiemo4yzayyjfqdgvfyvuyzfz6eenyvgdcyjnrqtzqvxrrdflrbgzwwnpnnuj0zgt4m0rfzhd6thjuuu1srm1nrexax2jrn0rrbhc4ngvuymhhdli3u09blxfendetzjfgvdjwnlcxrglhlue": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmic0fvx3lxtfbiemo4yzayyjfqdgvfyvuyzfz6eenyvgdcyjnrqtzqvxrrdflrbgzwwnpnnuj0zgt4m0rfzhd6thjuuu1srm1nrexax2jrn0rrbhc4ngvuymhhdli3u09blxfendetzjfgvdjwnlcxrglhlue",
+      "content_hash": "797d614a85af4368f6282a228c2ae019e8776e67c5bf10d1d67231b6b8e0af2b",
+      "story_key": "0928b9165bf43fc899b485fc109788edba312ec8066bbf0e45477e0822ae4237",
+      "status": "retry",
+      "processed_at": "2026-12-19T10:05:37.108Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "emergency",
+      "reason": "missing_or_incomplete_ai_output"
     }
   },
-  "updated_at": "2026-12-19T06:58:57.017Z"
+  "updated_at": "2026-12-19T10:05:37.108Z"
 }
