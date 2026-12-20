@@ -7,61 +7,63 @@
     "13:17",
     "19:17"
   ],
-  "window_start": "2026-12-20T10:09:33.813Z",
-  "window_end": "2026-12-20T17:30:13.680Z",
-  "last_window_end": "2026-12-20T17:30:13.680Z",
-  "last_checked_at": "2026-12-20T17:36:05.113Z",
-  "last_published_at": "2026-12-20T17:36:05.113Z",
-  "home_content_changed_at": "2026-12-20T17:36:05.113Z",
+  "window_start": "2026-12-20T17:30:13.680Z",
+  "window_end": "2026-12-20T23:39:50.546Z",
+  "last_window_end": "2026-12-20T23:39:50.546Z",
+  "last_checked_at": "2026-12-20T23:47:14.666Z",
+  "last_published_at": "2026-12-20T23:47:14.666Z",
+  "home_content_changed_at": "2026-12-20T23:47:14.666Z",
   "consecutive_unchanged_editions": 0,
   "consecutive_zero_candidate_editions": 0,
   "update_health": "HEALTHY",
   "update_health_reasons": [],
   "edition_status": "NEW_STORIES",
-  "candidate_count": 8,
-  "distinct_candidate_count": 7,
-  "duplicate_candidate_count": 1,
-  "duplicate_groups": [
-    {
-      "representative_id": "article_7064a071463022a52d1f",
-      "duplicate_ids": [
-        "article_dfafada88e2681cfbed5"
-      ]
-    }
-  ],
-  "novel_candidate_count": 7,
+  "candidate_count": 2,
+  "distinct_candidate_count": 2,
+  "duplicate_candidate_count": 0,
+  "duplicate_groups": [],
+  "novel_candidate_count": 2,
   "cross_edition_duplicate_count": 0,
   "cross_edition_duplicate_groups": [],
   "selected_count": 5,
   "target_selected_count": 5,
   "minimum_selected_count": 3,
-  "new_selected_count": 5,
-  "continued_selected_count": 0,
-  "tool_evolution_selected_count": 1,
+  "new_selected_count": 2,
+  "continued_selected_count": 3,
+  "tool_evolution_selected_count": 2,
   "carried_forward": false,
-  "partially_carried_forward": false,
+  "partially_carried_forward": true,
   "article_ids": [
+    "article_8c8cec99ba05edca7738",
     "article_abbfac8640e154206004",
-    "article_7064a071463022a52d1f",
     "article_295486fd0149288d0002",
-    "article_0160ecb84fc7268bb0cd",
-    "article_88192a27796327261355"
+    "article_dfafada88e2681cfbed5",
+    "article_a3d9291a46522a8196d6"
   ],
   "new_article_ids": [
-    "article_abbfac8640e154206004",
-    "article_7064a071463022a52d1f",
-    "article_295486fd0149288d0002",
-    "article_0160ecb84fc7268bb0cd",
-    "article_88192a27796327261355"
+    "article_8c8cec99ba05edca7738",
+    "article_a3d9291a46522a8196d6"
   ],
-  "continued_article_ids": [],
-  "continuation_sources": {},
+  "continued_article_ids": [
+    "article_295486fd0149288d0002",
+    "article_dfafada88e2681cfbed5",
+    "article_abbfac8640e154206004"
+  ],
+  "continuation_sources": {
+    "article_295486fd0149288d0002": "previous_edition",
+    "article_dfafada88e2681cfbed5": "previous_edition",
+    "article_abbfac8640e154206004": "previous_edition"
+  },
   "daily_unique_rule": "前の日（日本時間）までにホームへ載せた記事と同じ出来事の記事は、二度とホームへ載せない",
   "edition_day_jst": "2026-12-21",
-  "same_day_article_ids": [],
+  "same_day_article_ids": [
+    "article_295486fd0149288d0002",
+    "article_dfafada88e2681cfbed5",
+    "article_abbfac8640e154206004"
+  ],
   "first_time_article_ids": [],
   "repeated_from_previous_day_ids": [],
-  "blocked_previous_day_count": 31,
+  "blocked_previous_day_count": 29,
   "home_shown_days": {
     "article_730c1e906529abdc4a62": "2026-10-24",
     "article_4363ed6a8a73c54c0dca": "2026-10-24",
@@ -504,7 +506,10 @@
     "article_7064a071463022a52d1f": "2026-12-21",
     "article_295486fd0149288d0002": "2026-12-21",
     "article_0160ecb84fc7268bb0cd": "2026-12-21",
-    "article_88192a27796327261355": "2026-12-21"
+    "article_88192a27796327261355": "2026-12-21",
+    "article_8c8cec99ba05edca7738": "2026-12-21",
+    "article_dfafada88e2681cfbed5": "2026-12-21",
+    "article_a3d9291a46522a8196d6": "2026-12-21"
   },
   "home_shown_story_log": [
     {
@@ -3052,18 +3057,115 @@
       "selected_at": "2026-12-20T17:36:05.113Z",
       "edition_window_end": "2026-12-20T17:30:13.680Z",
       "shown_day": "2026-12-21"
+    },
+    {
+      "article_id": "article_8c8cec99ba05edca7738",
+      "story_id": "story_bdc35f74a082b8a33f",
+      "title": "AI半導体需要、2027年も拡大続くか イビデン社長はパッケージ基板需要の年率20%増を予想",
+      "primary_entity": "イビデン",
+      "story_subject": "AI半導体・パッケージ基板需要",
+      "event_type": "other",
+      "event_stage": "other",
+      "event_scope": "日本、世界",
+      "story_entities": [
+        "イビデン",
+        "エヌビディア",
+        "AI半導体",
+        "ai半導体"
+      ],
+      "fact_slots": [
+        {
+          "type": "amount",
+          "scope": "パッケージ基板需要の年間増加率予想(2027年)",
+          "value": "前年比20%増",
+          "normalized_value": "20%"
+        }
+      ],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-20T23:47:14.666Z",
+      "edition_window_end": "2026-12-20T23:39:50.546Z",
+      "shown_day": "2026-12-21"
+    },
+    {
+      "article_id": "article_dfafada88e2681cfbed5",
+      "story_id": "story_8b30bade5e80d2afa6",
+      "title": "Google Geminiに3Dモデルやシミュレーションを作成できる新機能",
+      "primary_entity": "Google",
+      "story_subject": "Geminiの3Dモデル・シミュレーション生成機能",
+      "event_type": "release",
+      "event_stage": "announced",
+      "event_scope": "Gemini",
+      "story_entities": [
+        "Google",
+        "Gemini",
+        "google",
+        "gemini",
+        "google-gemini"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-20T23:47:14.666Z",
+      "edition_window_end": "2026-12-20T23:39:50.546Z",
+      "shown_day": "2026-12-21"
+    },
+    {
+      "article_id": "article_a3d9291a46522a8196d6",
+      "story_id": "story_a65c8820491f24b89a",
+      "title": "今週のAIツールまとめ Meta新モデルとKling 4.5 Preview、PixVerse V7、Seedance 2.6が登場",
+      "primary_entity": "Meta",
+      "story_subject": "週刊AIツールまとめ",
+      "event_type": "release",
+      "event_stage": "other",
+      "event_scope": "全世界",
+      "story_entities": [
+        "Meta",
+        "Kling 4.5 Preview",
+        "PixVerse V7",
+        "meta",
+        "kling4.5preview"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-20T23:47:14.666Z",
+      "edition_window_end": "2026-12-20T23:39:50.546Z",
+      "shown_day": "2026-12-21"
     }
   ],
   "scores": {
+    "article_8c8cec99ba05edca7738": {
+      "article_id": "article_8c8cec99ba05edca7738",
+      "total": 75,
+      "breakdown": {
+        "importance": 45,
+        "topicality": 10,
+        "scope": 10,
+        "authority": 5,
+        "freshness": 5,
+        "tool_evolution": 0,
+        "economic_only": 0,
+        "penalty": 0
+      },
+      "reasons": [
+        "重要度A",
+        "大きな製品・市場変化"
+      ],
+      "published_at": "2026-12-20T20:30:00.000Z"
+    },
     "article_abbfac8640e154206004": {
       "article_id": "article_abbfac8640e154206004",
-      "total": 79,
+      "total": 76,
       "breakdown": {
         "importance": 45,
         "topicality": 20,
         "scope": 6,
         "authority": 5,
-        "freshness": 3,
+        "freshness": 0,
         "tool_evolution": 0,
         "economic_only": 0,
         "penalty": 0
@@ -3075,26 +3177,6 @@
         "大きな製品・市場変化"
       ],
       "published_at": "2026-12-20T12:10:42.000Z"
-    },
-    "article_7064a071463022a52d1f": {
-      "article_id": "article_7064a071463022a52d1f",
-      "total": 78,
-      "breakdown": {
-        "importance": 45,
-        "topicality": 15,
-        "scope": 3,
-        "authority": 5,
-        "freshness": 10,
-        "tool_evolution": 0,
-        "economic_only": 0,
-        "penalty": 0
-      },
-      "reasons": [
-        "重要度A",
-        "主要AI企業・基盤",
-        "大きな製品・市場変化"
-      ],
-      "published_at": "2026-12-20T17:21:02.000Z"
     },
     "article_295486fd0149288d0002": {
       "article_id": "article_295486fd0149288d0002",
@@ -3113,33 +3195,33 @@
         "重要度B",
         "主要AI企業・基盤",
         "大きな製品・市場変化",
-        "遅れて確認できた新着",
         "AIツールの新機能・実践価値"
       ],
       "published_at": "2026-12-20T05:56:00.000Z"
     },
-    "article_0160ecb84fc7268bb0cd": {
-      "article_id": "article_0160ecb84fc7268bb0cd",
-      "total": 55,
+    "article_dfafada88e2681cfbed5": {
+      "article_id": "article_dfafada88e2681cfbed5",
+      "total": 72,
       "breakdown": {
         "importance": 25,
-        "topicality": 12,
-        "scope": 6,
+        "topicality": 15,
+        "scope": 3,
         "authority": 5,
-        "freshness": 7,
-        "tool_evolution": 0,
+        "freshness": 0,
+        "tool_evolution": 24,
         "economic_only": 0,
         "penalty": 0
       },
       "reasons": [
         "重要度B",
         "主要AI企業・基盤",
-        "重要な経営・研究体制"
+        "大きな製品・市場変化",
+        "AIツールの新機能・実践価値"
       ],
-      "published_at": "2026-12-20T15:09:20.000Z"
+      "published_at": "2026-12-19T17:31:01.000Z"
     },
-    "article_88192a27796327261355": {
-      "article_id": "article_88192a27796327261355",
+    "article_a3d9291a46522a8196d6": {
+      "article_id": "article_a3d9291a46522a8196d6",
       "total": 55,
       "breakdown": {
         "importance": 25,
@@ -3157,7 +3239,7 @@
         "大きな製品・市場変化",
         "遅れて確認できた新着"
       ],
-      "published_at": "2026-12-19T23:53:22.000Z"
+      "published_at": "2026-12-20T03:14:53.000Z"
     }
   },
   "recent_story_history": [
@@ -3884,6 +3966,81 @@
       "previous_article_id": "",
       "selected_at": "2026-12-20T17:36:05.113Z",
       "edition_window_end": "2026-12-20T17:30:13.680Z"
+    },
+    {
+      "article_id": "article_8c8cec99ba05edca7738",
+      "story_id": "story_bdc35f74a082b8a33f",
+      "title": "AI半導体需要、2027年も拡大続くか イビデン社長はパッケージ基板需要の年率20%増を予想",
+      "primary_entity": "イビデン",
+      "story_subject": "AI半導体・パッケージ基板需要",
+      "event_type": "other",
+      "event_stage": "other",
+      "event_scope": "日本、世界",
+      "story_entities": [
+        "イビデン",
+        "エヌビディア",
+        "AI半導体",
+        "ai半導体"
+      ],
+      "fact_slots": [
+        {
+          "type": "amount",
+          "scope": "パッケージ基板需要の年間増加率予想(2027年)",
+          "value": "前年比20%増",
+          "normalized_value": "20%"
+        }
+      ],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-20T23:47:14.666Z",
+      "edition_window_end": "2026-12-20T23:39:50.546Z"
+    },
+    {
+      "article_id": "article_dfafada88e2681cfbed5",
+      "story_id": "story_8b30bade5e80d2afa6",
+      "title": "Google Geminiに3Dモデルやシミュレーションを作成できる新機能",
+      "primary_entity": "Google",
+      "story_subject": "Geminiの3Dモデル・シミュレーション生成機能",
+      "event_type": "release",
+      "event_stage": "announced",
+      "event_scope": "Gemini",
+      "story_entities": [
+        "Google",
+        "Gemini",
+        "google",
+        "gemini",
+        "google-gemini"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-20T23:47:14.666Z",
+      "edition_window_end": "2026-12-20T23:39:50.546Z"
+    },
+    {
+      "article_id": "article_a3d9291a46522a8196d6",
+      "story_id": "story_a65c8820491f24b89a",
+      "title": "今週のAIツールまとめ Meta新モデルとKling 4.5 Preview、PixVerse V7、Seedance 2.6が登場",
+      "primary_entity": "Meta",
+      "story_subject": "週刊AIツールまとめ",
+      "event_type": "release",
+      "event_stage": "other",
+      "event_scope": "全世界",
+      "story_entities": [
+        "Meta",
+        "Kling 4.5 Preview",
+        "PixVerse V7",
+        "meta",
+        "kling4.5preview"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-20T23:47:14.666Z",
+      "edition_window_end": "2026-12-20T23:39:50.546Z"
     }
   ]
 }
