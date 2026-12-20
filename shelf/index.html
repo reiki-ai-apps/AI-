@@ -71,7 +71,8 @@ const $=s=>document.querySelector(s),esc=v=>String(v??'').replace(/[&<>'"]/g,c=>
 const copy=v=>typeof globalThis.structuredClone==='function'?globalThis.structuredClone(v):JSON.parse(JSON.stringify(v));
 const id=()=>globalThis.crypto?.randomUUID?.()||`task-${Date.now()}-${Math.random().toString(16).slice(2)}`;
 const pad=n=>String(n).padStart(2,'0'),dateKey=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`,todayKey=()=>dateKey(new Date());
-const state={tab:'today',month:new Date(new Date().getFullYear(),new Date().getMonth(),1),selectedDate:todayKey(),tasks:[],holidays:{},modal:null};
+const initialTab=new URLSearchParams(location.search).get('view')==='calendar'?'calendar':'today';
+const state={tab:initialTab,month:new Date(new Date().getFullYear(),new Date().getMonth(),1),selectedDate:todayKey(),tasks:[],holidays:{},modal:null};
 
 function alarmValueParts(value){const m=String(value||'').match(/^日時指定\|(\d{4}-\d{2}-\d{2})T(\d{2}:\d{2})$/);return m?{date:m[1],time:m[2]}:null}
 function normalize(raw){if(!raw||typeof raw!=='object')return null;const t=copy(raw),hasCalendarDate=Object.prototype.hasOwnProperty.call(raw,'calendarDate');t.id=String(t.id||id());t.title=String(t.title||t.name||'名称未設定');const rawCategory=String(t.category||t.group||'u');t.category=CATS[rawCategory]?rawCategory:(Object.entries(CATS).find(([,cat])=>cat.label===rawCategory)?.[0]||'u');t.memo=String(t.memo||t.description||'');t.status=String(t.status||'active');t.due=t.due?String(t.due).slice(0,10):null;t.alarm=t.alarm?String(t.alarm):'なし';t.alarm2=t.alarm2?String(t.alarm2):'なし';t.calendarDate=hasCalendarDate?(raw.calendarDate?String(raw.calendarDate).slice(0,10):null):(t.due||alarmValueParts(t.alarm)?.date||t.resumeDate||null);t.createdAt=Number(t.createdAt||Date.now());t.updatedAt=Math.min(Number(t.updatedAt||t.createdAt),Date.now()+60000);return t}
