@@ -19,7 +19,7 @@ for(const [pattern,label] of [
   [/一般利用者向けの登録・ログイン機能はありません/,"operator entry clearly says it is not public registration"],
   [/data-operator-account-visitors/,"unique visitor field remains on the detailed operator page"],
   [/data-operator-account-daily-opens/,"daily open field remains on the detailed operator page"],
-  [/badge\.innerHTML='<span>今日のアクセス者 <strong data-operator-daily-visitors/,"top badge shows today's unique browsers"],
+  [/badge\.innerHTML='<span>今日の推定読者 <strong data-operator-daily-visitors/,"top badge shows today's unique browsers"],
   [/const needsLogin=!isOperator&&knownOperatorBrowser\(\)/,"previously verified operator browser gets a login path when signed out"],
   [/if\(!isOperator\)\{[\s\S]*?updateOperatorLoginBadge\(desktopBadge\)[\s\S]*?return;/,"logged-out badge shows login only, never cached private counts"],
   [/id="mobileOperatorMetrics" class="operator-metrics" hidden/,"mobile operator metrics keep a permanent mount"],

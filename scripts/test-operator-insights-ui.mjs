@@ -3,6 +3,7 @@ import vm from 'node:vm';
 import assert from 'node:assert/strict';
 const source=fs.readFileSync(new URL('../assets/operator-insights.js',import.meta.url),'utf8');
 const sample=period=>({version:1,timezone:'Asia/Tokyo',period,from:'2026-09-11',through:'2026-09-17',as_of:'2026-09-17T01:00:00Z',
+  excluded:{automated:81,pending:2,legacy_browsers:1,unidentified_opens:0},
   totals:{opens:25,unique_browsers:8},summary:{opens:12,unique_browsers:5,new_browsers:2,returning_browsers:3,unknown_opens:4},
   daily:[{day:'2026-09-17',opens:12,unique_browsers:5,new_browsers:2,returning_browsers:3,unknown_opens:4}],
   sources:[{source:'youtube',opens:12,unique_browsers:5}],hourly:Array.from({length:24},(_,hour)=>({hour,opens:hour===10?12:0}))});
@@ -28,6 +29,8 @@ function setup(){
 }
 {
   const b=setup();b.mount();await settle();assert.match(b.host.innerHTML,/YouTube/);assert.match(b.host.innerHTML,/再訪/);
+  assert.match(b.host.innerHTML,/推定読者 5 ブラウザー/);
+  assert.match(b.host.innerHTML,/自動巡回の疑い 81 ／ 判定保留 2/);
   b.elements['[data-export]'].onclick();assert.equal(b.clicks(),1);assert.match(await b.blob().text(),/時間帯/);
   b.setResult({error:{code:'PGRST202'}});b.elements['[data-reload]'].onclick();await settle();assert.match(b.host.innerHTML,/SQLが未適用/);
   b.setResult({error:{message:'offline'}});b.elements['[data-reload]'].onclick();await settle();assert.match(b.host.innerHTML,/前回確認値/);
@@ -95,7 +98,7 @@ function setup(){
   const html=fs.readFileSync(new URL('../index.html',import.meta.url),'utf8');
   const operator=html.slice(html.indexOf('function renderOperator(v)'),html.indexOf('function exportUpdatesCsv'));
   assert.ok(operator.indexOf('id="operatorInsights"')<operator.indexOf('id="operatorBenefitTitle"'),'source breakdown appears before older account details');
-  assert.ok(html.includes('今日のアクセス者 <strong data-operator-daily-visitors'),'the operator badge prioritizes today’s identified browsers');
+  assert.ok(html.includes('今日の推定読者 <strong data-operator-daily-visitors'),'the operator badge prioritizes today’s identified browsers');
   assert.equal((operator.match(/id="operatorInsights"/g)||[]).length,1,'no duplicate mounts or timers');
 }
 {

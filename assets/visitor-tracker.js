@@ -15,6 +15,24 @@
   let active=false,started=false,inFlight=null,retryTimer=null,failures=0;
   let identityOverride=null;
   let hashPromise=null,v2RetryAt=0,firstOpening=true;
+  let currentOpen=null;
+  async function sendEvidence(item){
+    if(!item?.hash||item.sent||(!item.interacted&&!item.automated)||excluded()||!isPublicPage())return;
+    item.sent=true;
+    try{
+      item.sent=await rpc('mark_reader_signal',{p_event_id:item.id,p_visitor_key_hash:item.hash,
+        p_automated:!!item.automated})===true;
+    }catch{item.sent=false;} // Retry on the next gesture or reconnect, never replay an open.
+  }
+  function noteReader(event){
+    const item=currentOpen;
+    if(!event.isTrusted||!active||document.visibilityState==='hidden'||!item||item.automated||item.sent||excluded()||!isPublicPage())return;
+    if(!item.interacted){
+      item.interacted=true;
+      if(!item.acked){memory.set(item.id,item);put(PREFIX+item.id,JSON.stringify(item));}
+    }
+    void sendEvidence(item);
+  }
   function get(key){try{return localStorage.getItem(key);}catch{return null;}}
   function put(key,value){try{localStorage.setItem(key,value);return true;}catch{return false;}}
   function object(value){try{return JSON.parse(value||'null');}catch{return null;}}
@@ -110,6 +128,9 @@
           try{acknowledged=await rpc('record_app_open_v3',{...payload,p_campaign:item.campaign||'',p_landing:item.landing||''});}
           catch(error){if(error.status!==404)throw error;acknowledged=await rpc('record_app_open_v2',payload);}
           if(acknowledged!==true)throw new Error('opening not acknowledged');
+          const evidence=currentOpen?.id===item.id?currentOpen:memory.get(item.id)||item;
+          evidence.acked=true;evidence.hash=hash;
+          void sendEvidence(evidence);
           forget(item.id);continue;
         }catch(error){
           // Only a missing function warrants legacy fallback, not an arbitrary server error.
@@ -148,6 +169,8 @@
     if(!isPublicPage()||excluded()){if(excluded())excludeBrowser();return;}
     const item={id:crypto.randomUUID(),createdAt:Date.now(),source:firstOpening?sourceGroup():'direct_unknown',
       page:/\/(articles|guides)\//.test(location.pathname)?'article':'app',...campaignContext(firstOpening)};
+    item.automated=window.navigator?.webdriver===true;
+    currentOpen=item;
     firstOpening=false;
     memory.set(item.id,item);put(PREFIX+item.id,JSON.stringify(item));
     void flush();
@@ -190,9 +213,12 @@
   function start(){
     if(started)return;started=true;
     document.addEventListener('visibilitychange',visibility);
+    for(const name of ['pointerdown','touchstart','keydown','wheel','click']){
+      document.addEventListener(name,noteReader,{capture:true,passive:true});
+    }
     window.addEventListener('pagehide',()=>{active=false;});
     window.addEventListener('pageshow',onVisible);
-    window.addEventListener('online',()=>{failures=0;void flush();});
+    window.addEventListener('online',()=>{failures=0;void flush();void sendEvidence(currentOpen);});
     window.addEventListener('focus',()=>{void flush();}); // focus alone never increments
     window.addEventListener('storage',event=>{if(event.key===EXCLUDED&&excluded())excludeBrowser();});
     onVisible();

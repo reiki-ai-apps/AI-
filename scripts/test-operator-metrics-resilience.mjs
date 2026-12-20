@@ -6,8 +6,8 @@ const html=fs.readFileSync(new URL('../index.html',import.meta.url),'utf8');
 const section=(start,end)=>html.slice(html.indexOf(start),html.indexOf(end));
 const code=section('async function operatorRpc(name,params){','function updateOperatorMetricsBadge(');
 const refresh=section('async function refreshOperatorMetrics(){','function startOperatorMetricsRefresh(){');
-const cacheKey='ai_radar_operator_metrics_snapshot_v1';
-const report=(day,uniqueVisitors,dailyUniqueBrowsers,dailyOpens,unknownOpens=0)=>({version:1,period:'today',timezone:'Asia/Tokyo',from:day,
+const cacheKey='ai_radar_operator_metrics_snapshot_v2';
+const report=(day,uniqueVisitors,dailyUniqueBrowsers,dailyOpens,unknownOpens=0)=>({version:1,filter_version:1,period:'today',timezone:'Asia/Tokyo',from:day,
   totals:{unique_browsers:uniqueVisitors},summary:{unique_browsers:dailyUniqueBrowsers,opens:dailyOpens,unknown_opens:unknownOpens}});
 function setup(){
   let now=Date.parse('2026-09-11T14:59:59Z'),id=0;
@@ -115,7 +115,7 @@ function setup(){
   vm.runInContext(section('function updateOperatorMetricsBadge(','function stopOperatorMetricsRefresh(){'),ctx);
   ctx.renderOperatorMetrics();
   assert.equal(elements.get('mobileOperatorMetricsSlot').hidden,false,'verified operator sees the mobile counter');
-  assert.match(elements.get('mobileOperatorMetrics').innerHTML,/今日のアクセス者/);
+  assert.match(elements.get('mobileOperatorMetrics').innerHTML,/今日の推定読者/);
   assert.equal(elements.get('mobileOperatorMetrics').fields.get('[data-operator-daily-visitors]').textContent,'4');
   state.subscription=null;storage.set('ai_radar_exclude_operator_browser_v1','1');ctx.renderOperatorMetrics();
   assert.match(elements.get('mobileOperatorMetrics').innerHTML,/ログイン/,'signed-out operator sees a login path');

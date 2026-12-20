@@ -83,12 +83,21 @@
     const max=Math.max(1,...data.hourly.map(x=>x.opens));
     return '<div class="insights-hours" aria-label="時間帯ごとのアクセス">'+data.hourly.map(x=>'<div class="insights-hour" title="'+x.hour+'時台：'+x.opens+'回"><div><i style="height:'+Math.round(x.opens/max*100)+'%"></i></div><small>'+(x.hour%3===0?x.hour:'')+'</small></div>').join('')+'</div>';
   }
+  function readerBreakdown(){
+    const x=data?.excluded;
+    if(!x)return '';
+    return '<h4>推定読者 '+count(data.summary.unique_browsers)+' ブラウザー</h4>'+
+      '<p>集計から除外：自動巡回の疑い '+count(x.automated)+' ／ 判定保留 '+count(x.pending)+' ブラウザー</p>'+
+      '<p>タップなどの操作があったブラウザーを重複なく数えます。操作のない閲覧は保留です。実人数とは異なります。'+
+      (x.legacy_browsers?'変更前の記録から巡回の疑いを除いた推定値を含みます。':'')+
+      (x.unidentified_opens?'識別できない閲覧 '+count(x.unidentified_opens)+' 回も除外しています。':'')+'</p>';
+  }
   function paint(message=''){
     if(!host?.isConnected||!permitted()){reset();return;}
     host.innerHTML='<h3>どこから見に来た？</h3><p>日本時間で集計。期間を変えると、日ごとの記録や累計も確認できます。</p>'+
       '<div class="insights-controls"><label>期間 <select aria-label="分析の集計期間">'+Object.entries(periods).map(([v,l])=>'<option value="'+v+'"'+(v===period?' selected':'')+'>'+l+'</option>').join('')+'</select></label><button class="btn" data-reload>再取得</button><button class="btn" data-export'+(!data?' disabled':'')+'>集計CSV</button></div>'+
       '<p role="status" class="insights-status">'+esc(message||(data?'最終確認：'+stamp():'集計を取得しています…'))+'</p>'+
-      (data?'<p>'+esc(data.from)+' 〜 '+esc(data.through)+'</p>':'')+attributionStatus()+campaignLinks()+trafficCards()+
+      (data?'<p>'+esc(data.from)+' 〜 '+esc(data.through)+'</p>':'')+readerBreakdown()+attributionStatus()+campaignLinks()+trafficCards()+
       campaignReport()+(data?'<details class="insights-help"><summary>流入元を詳しく見る</summary>'+table(['流入元','開いた回数','ユニーク'],data.sources.map(x=>[sources[x.source],x.opens,x.unique_browsers]))+'</details>'+
         '<h4>'+esc(periods[period])+'の利用状況</h4><div class="operator-metric-grid">'+
         [['開かれた回数',data.summary.opens,'回'],['ユニーク',data.summary.unique_browsers,'ブラウザー'],['初めて来た',data.summary.new_browsers,'ブラウザー'],['以前にも来た',data.summary.returning_browsers,'ブラウザー'],['累計の開かれた回数',data.totals.opens,'回'],['累計ユニーク',data.totals.unique_browsers,'ブラウザー']].map(([l,n,u])=>'<div class="operator-metric-card"><span>'+esc(l)+'</span><strong>'+count(n)+'</strong><small>'+u+'</small></div>').join('')+'</div>'+

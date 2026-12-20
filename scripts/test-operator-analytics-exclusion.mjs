@@ -31,7 +31,7 @@ function browser(options={}){
   const setTimeout=(fn,ms)=>{const id=++serial;timers.set(id,{fn,ms});return id;};
   const clearTimeout=id=>timers.delete(id);
   const document={visibilityState:options.hidden?'hidden':'visible',referrer:options.referrer||'',addEventListener:listen('document')};
-  const window={addEventListener:listen('window')};
+  const window={addEventListener:listen('window'),navigator:{webdriver:!!options.webdriver}};
   const ctx={window,document,localStorage,crypto:webcrypto,TextEncoder,Uint8Array,AbortController,URL,
     setTimeout,clearTimeout,location:{href:'https://reiki-ai-apps.github.io/AI-/',hostname:'reiki-ai-apps.github.io',pathname:'/AI-/',hash:'',...options.location},
     fetch:async(url,request)=>{
@@ -59,6 +59,22 @@ function browser(options={}){
   };
   return {options,storage,calls,timers,opens,uniques,ctx,settle,emit,visible,fire,
     queue:()=>[...storage.keys()].filter(k=>k.startsWith(prefix))};
+}
+for(const early of [true,false]){
+  const b=browser();
+  const signals=()=>b.calls.filter(x=>x.name==='mark_reader_signal');
+  if(!early)await b.settle();
+  b.emit('document','click',{isTrusted:false});assert.equal(signals().length,0);
+  b.emit('document','pointerdown',{isTrusted:true});await b.settle();
+  b.emit('document','click',{isTrusted:true});await b.settle();
+  const open=b.calls.find(x=>x.name==='record_app_open_v3').body;
+  assert.equal(b.opens.size,1);assert.equal(signals().length,1);
+  assert.deepEqual(signals()[0].body,{p_event_id:open.p_event_id,p_visitor_key_hash:open.p_visitor_key_hash,p_automated:false});
+}
+{
+  const b=browser({webdriver:true});await b.settle();
+  b.emit('document','wheel',{isTrusted:true});await b.settle();
+  assert.deepEqual(b.calls.filter(x=>x.name==='mark_reader_signal').map(x=>x.body.p_automated),[true]);
 }
 
 for(const [label,options,expected] of [
