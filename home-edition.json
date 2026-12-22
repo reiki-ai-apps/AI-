@@ -7,61 +7,73 @@
     "13:17",
     "19:17"
   ],
-  "window_start": "2026-12-21T11:50:34.104Z",
-  "window_end": "2026-12-21T21:17:16.617Z",
-  "last_window_end": "2026-12-21T21:17:16.617Z",
-  "last_checked_at": "2026-12-21T21:22:32.321Z",
-  "last_published_at": "2026-12-21T21:22:32.321Z",
-  "home_content_changed_at": "2026-12-21T21:22:32.321Z",
+  "window_start": "2026-12-21T21:17:16.617Z",
+  "window_end": "2026-12-22T02:12:09.558Z",
+  "last_window_end": "2026-12-22T02:12:09.558Z",
+  "last_checked_at": "2026-12-22T02:17:41.358Z",
+  "last_published_at": "2026-12-22T02:17:41.358Z",
+  "home_content_changed_at": "2026-12-22T02:17:41.358Z",
   "consecutive_unchanged_editions": 0,
   "consecutive_zero_candidate_editions": 0,
   "update_health": "HEALTHY",
   "update_health_reasons": [],
   "edition_status": "NEW_STORIES",
-  "candidate_count": 3,
-  "distinct_candidate_count": 3,
-  "duplicate_candidate_count": 0,
-  "duplicate_groups": [],
-  "novel_candidate_count": 3,
-  "cross_edition_duplicate_count": 0,
-  "cross_edition_duplicate_groups": [],
+  "candidate_count": 6,
+  "distinct_candidate_count": 5,
+  "duplicate_candidate_count": 1,
+  "duplicate_groups": [
+    {
+      "representative_id": "article_af3943c3fec2828bcccd",
+      "duplicate_ids": [
+        "article_db5484be0451d976b7d0"
+      ]
+    }
+  ],
+  "novel_candidate_count": 4,
+  "cross_edition_duplicate_count": 1,
+  "cross_edition_duplicate_groups": [
+    {
+      "representative_id": "article_0734f3c9f23618f3af75",
+      "duplicate_ids": [
+        "article_af3943c3fec2828bcccd"
+      ]
+    }
+  ],
   "selected_count": 5,
   "target_selected_count": 5,
   "minimum_selected_count": 3,
-  "new_selected_count": 3,
-  "continued_selected_count": 2,
+  "new_selected_count": 4,
+  "continued_selected_count": 1,
   "tool_evolution_selected_count": 2,
   "carried_forward": false,
   "partially_carried_forward": true,
   "article_ids": [
+    "article_fed621c57e080fe46d54",
+    "article_d9de0dbf4fbb4220d3cc",
     "article_0734f3c9f23618f3af75",
-    "article_b78dfe3445352c4a2b4b",
-    "article_eb0ca5cde1a1c682d783",
-    "article_09a8d5cb24880ff8baa2",
-    "article_35ac3b7f028eb1fec40f"
+    "article_581bdb882979e57c5418",
+    "article_b77b3e819ce116b3d519"
   ],
   "new_article_ids": [
-    "article_0734f3c9f23618f3af75",
-    "article_b78dfe3445352c4a2b4b",
-    "article_eb0ca5cde1a1c682d783"
+    "article_fed621c57e080fe46d54",
+    "article_d9de0dbf4fbb4220d3cc",
+    "article_581bdb882979e57c5418",
+    "article_b77b3e819ce116b3d519"
   ],
   "continued_article_ids": [
-    "article_09a8d5cb24880ff8baa2",
-    "article_35ac3b7f028eb1fec40f"
+    "article_0734f3c9f23618f3af75"
   ],
   "continuation_sources": {
-    "article_09a8d5cb24880ff8baa2": "previous_edition",
-    "article_35ac3b7f028eb1fec40f": "previous_edition"
+    "article_0734f3c9f23618f3af75": "previous_edition"
   },
   "daily_unique_rule": "前の日（日本時間）までにホームへ載せた記事と同じ出来事の記事は、二度とホームへ載せない",
   "edition_day_jst": "2026-12-22",
   "same_day_article_ids": [
-    "article_09a8d5cb24880ff8baa2",
-    "article_35ac3b7f028eb1fec40f"
+    "article_0734f3c9f23618f3af75"
   ],
   "first_time_article_ids": [],
   "repeated_from_previous_day_ids": [],
-  "blocked_previous_day_count": 34,
+  "blocked_previous_day_count": 28,
   "home_shown_days": {
     "article_730c1e906529abdc4a62": "2026-10-24",
     "article_4363ed6a8a73c54c0dca": "2026-10-24",
@@ -512,7 +524,11 @@
     "article_b78dfe3445352c4a2b4b": "2026-12-22",
     "article_eb0ca5cde1a1c682d783": "2026-12-22",
     "article_09a8d5cb24880ff8baa2": "2026-12-22",
-    "article_35ac3b7f028eb1fec40f": "2026-12-22"
+    "article_35ac3b7f028eb1fec40f": "2026-12-22",
+    "article_fed621c57e080fe46d54": "2026-12-22",
+    "article_d9de0dbf4fbb4220d3cc": "2026-12-22",
+    "article_581bdb882979e57c5418": "2026-12-22",
+    "article_b77b3e819ce116b3d519": "2026-12-22"
   },
   "home_shown_story_log": [
     {
@@ -3166,16 +3182,112 @@
       "selected_at": "2026-12-21T21:22:32.321Z",
       "edition_window_end": "2026-12-21T21:17:16.617Z",
       "shown_day": "2026-12-22"
+    },
+    {
+      "article_id": "article_fed621c57e080fe46d54",
+      "story_id": "story_09c739f2f69da11965",
+      "title": "Cloudbase、攻撃成立判定AIのPrivateベータ版提供開始",
+      "primary_entity": "Cloudbase",
+      "story_subject": "攻撃成立判定AI",
+      "event_type": "release",
+      "event_stage": "beta",
+      "event_scope": "Private β(限定ユーザー向け)",
+      "story_entities": [
+        "Cloudbase",
+        "攻撃成立判定AI",
+        "cloudbase",
+        "攻撃成立判定ai",
+        "private"
+      ],
+      "fact_slots": [
+        {
+          "type": "availability",
+          "scope": "攻撃成立判定AI",
+          "value": "Private β版",
+          "normalized_value": "privateβ版"
+        }
+      ],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-22T02:17:41.358Z",
+      "edition_window_end": "2026-12-22T02:12:09.558Z",
+      "shown_day": "2026-12-22"
+    },
+    {
+      "article_id": "article_d9de0dbf4fbb4220d3cc",
+      "story_id": "story_e606c0361f2e4a87f9",
+      "title": "半導体輸出規制強化法案、米議会を通過 日本企業にも影響",
+      "primary_entity": "米議会",
+      "story_subject": "半導体輸出規制強化法案",
+      "event_type": "policy",
+      "event_stage": "approved",
+      "event_scope": "米国・日本企業",
+      "story_entities": [
+        "米議会",
+        "半導体輸出規制"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-22T02:17:41.358Z",
+      "edition_window_end": "2026-12-22T02:12:09.558Z",
+      "shown_day": "2026-12-22"
+    },
+    {
+      "article_id": "article_581bdb882979e57c5418",
+      "story_id": "story_86de9608ff0098fd90",
+      "title": "エヌビディアのAI半導体、中国流出の実態 台湾メーカーが懸念する最大リスクとは",
+      "primary_entity": "エヌビディア",
+      "story_subject": "AI半導体の中国流出問題",
+      "event_type": "security",
+      "event_stage": "other",
+      "event_scope": "台湾・中国間の半導体流通",
+      "story_entities": [
+        "エヌビディア",
+        "台湾半導体メーカー"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-22T02:17:41.358Z",
+      "edition_window_end": "2026-12-22T02:12:09.558Z",
+      "shown_day": "2026-12-22"
+    },
+    {
+      "article_id": "article_b77b3e819ce116b3d519",
+      "story_id": "story_a38beb3cf1da0b929b",
+      "title": "グーグルの上級AIエンジニアが退社、『AIのチェルノブイリ』になると警告",
+      "primary_entity": "Google",
+      "story_subject": "AIエンジニアの退社と安全性警告",
+      "event_type": "other",
+      "event_stage": "other",
+      "event_scope": "Googleの社内体制",
+      "story_entities": [
+        "Google",
+        "AI Chernobyl",
+        "google",
+        "aichernobyl"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-22T02:17:41.358Z",
+      "edition_window_end": "2026-12-22T02:12:09.558Z",
+      "shown_day": "2026-12-22"
     }
   ],
   "scores": {
-    "article_0734f3c9f23618f3af75": {
-      "article_id": "article_0734f3c9f23618f3af75",
-      "total": 101,
+    "article_fed621c57e080fe46d54": {
+      "article_id": "article_fed621c57e080fe46d54",
+      "total": 89,
       "breakdown": {
-        "importance": 45,
-        "topicality": 15,
-        "scope": 3,
+        "importance": 25,
+        "topicality": 20,
+        "scope": 6,
         "authority": 5,
         "freshness": 9,
         "tool_evolution": 24,
@@ -3183,15 +3295,35 @@
         "penalty": 0
       },
       "reasons": [
-        "重要度A",
-        "主要AI企業・基盤",
+        "重要度B",
+        "制度・安全への影響",
         "大きな製品・市場変化",
         "AIツールの新機能・実践価値"
       ],
-      "published_at": "2026-12-21T20:15:11.000Z"
+      "published_at": "2026-12-22T01:30:20.000Z"
     },
-    "article_b78dfe3445352c4a2b4b": {
-      "article_id": "article_b78dfe3445352c4a2b4b",
+    "article_d9de0dbf4fbb4220d3cc": {
+      "article_id": "article_d9de0dbf4fbb4220d3cc",
+      "total": 85,
+      "breakdown": {
+        "importance": 45,
+        "topicality": 20,
+        "scope": 10,
+        "authority": 5,
+        "freshness": 5,
+        "tool_evolution": 0,
+        "economic_only": 0,
+        "penalty": 0
+      },
+      "reasons": [
+        "重要度A",
+        "制度・安全への影響",
+        "大きな製品・市場変化"
+      ],
+      "published_at": "2026-12-21T23:46:00.000Z"
+    },
+    "article_0734f3c9f23618f3af75": {
+      "article_id": "article_0734f3c9f23618f3af75",
       "total": 92,
       "breakdown": {
         "importance": 45,
@@ -3207,195 +3339,52 @@
         "重要度A",
         "主要AI企業・基盤",
         "大きな製品・市場変化",
-        "遅れて確認できた新着",
         "AIツールの新機能・実践価値"
       ],
-      "published_at": "2026-12-21T07:04:45.000Z"
+      "published_at": "2026-12-21T20:15:11.000Z"
     },
-    "article_eb0ca5cde1a1c682d783": {
-      "article_id": "article_eb0ca5cde1a1c682d783",
-      "total": 53,
+    "article_581bdb882979e57c5418": {
+      "article_id": "article_581bdb882979e57c5418",
+      "total": 82,
       "breakdown": {
-        "importance": 25,
-        "topicality": 5,
-        "scope": 10,
-        "authority": 5,
-        "freshness": 8,
-        "tool_evolution": 0,
-        "economic_only": 0,
-        "penalty": 0
-      },
-      "reasons": [
-        "重要度B",
-        "主要AI企業・基盤"
-      ],
-      "published_at": "2026-12-21T19:36:10.000Z"
-    },
-    "article_09a8d5cb24880ff8baa2": {
-      "article_id": "article_09a8d5cb24880ff8baa2",
-      "total": 53,
-      "breakdown": {
-        "importance": 25,
+        "importance": 45,
         "topicality": 20,
-        "scope": 3,
+        "scope": 6,
         "authority": 5,
-        "freshness": 0,
+        "freshness": 6,
         "tool_evolution": 0,
         "economic_only": 0,
         "penalty": 0
       },
       "reasons": [
-        "重要度B",
+        "重要度A",
         "制度・安全への影響",
         "大きな製品・市場変化"
       ],
-      "published_at": "2026-12-19T08:02:08.000Z"
+      "published_at": "2026-12-22T00:13:00.000Z"
     },
-    "article_35ac3b7f028eb1fec40f": {
-      "article_id": "article_35ac3b7f028eb1fec40f",
-      "total": 36,
+    "article_b77b3e819ce116b3d519": {
+      "article_id": "article_b77b3e819ce116b3d519",
+      "total": 80,
       "breakdown": {
-        "importance": 10,
+        "importance": 45,
         "topicality": 15,
         "scope": 6,
         "authority": 5,
-        "freshness": 0,
+        "freshness": 9,
         "tool_evolution": 0,
         "economic_only": 0,
         "penalty": 0
       },
       "reasons": [
-        "重要度C",
+        "重要度A",
         "主要AI企業・基盤",
-        "大きな製品・市場変化"
+        "制度・安全への影響"
       ],
-      "published_at": "2026-12-20T11:22:24.000Z"
+      "published_at": "2026-12-22T01:37:58.000Z"
     }
   },
   "recent_story_history": [
-    {
-      "article_id": "article_f484a95d90b7a3753785",
-      "story_id": "story_c5dd7116fd70f42ba8",
-      "title": "マスク氏、Grok 4.8を来週公開へ 4.9は3〜4週間後に投入予告",
-      "primary_entity": "xAI",
-      "story_subject": "Grok 4.8/4.9",
-      "event_type": "release",
-      "event_stage": "planned",
-      "event_scope": "全世界",
-      "story_entities": [
-        "Grok",
-        "xAI",
-        "イーロン・マスク",
-        "grok",
-        "xai"
-      ],
-      "fact_slots": [
-        {
-          "type": "version",
-          "scope": "Grok",
-          "value": "4.8(来週公開予定)",
-          "normalized_value": "4.8来週公開予定"
-        },
-        {
-          "type": "version",
-          "scope": "Grok",
-          "value": "4.9(約3〜4週間後公開予定)",
-          "normalized_value": "4.9約34週間後公開予定"
-        }
-      ],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-12-18T23:50:37.960Z",
-      "edition_window_end": "2026-12-18T23:44:49.251Z"
-    },
-    {
-      "article_id": "article_1ef5ceb4eb3057925f31",
-      "story_id": "story_32390af6046f8bee21",
-      "title": "FAA内部告発者、AIによる経路設定システムが飛行安全を脅かすと主張",
-      "primary_entity": "FAA",
-      "story_subject": "AIによる飛行経路設定システム",
-      "event_type": "policy",
-      "event_stage": "investigating",
-      "event_scope": "米国・航空管制",
-      "story_entities": [
-        "FAA",
-        "AI経路設定システム",
-        "faa",
-        "ai経路設定システム"
-      ],
-      "fact_slots": [],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-12-18T23:50:37.960Z",
-      "edition_window_end": "2026-12-18T23:44:49.251Z"
-    },
-    {
-      "article_id": "article_2947f401f93955124804",
-      "story_id": "story_62f3f1b57b3b62c066",
-      "title": "Canvaに写真へのAI機能オンオフ切り替え機能が追加",
-      "primary_entity": "Canva",
-      "story_subject": "Canvaの写真向けAI機能切り替え設定",
-      "event_type": "release",
-      "event_stage": "announced",
-      "event_scope": "不明",
-      "story_entities": [
-        "Canva",
-        "canva"
-      ],
-      "fact_slots": [],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-12-18T23:50:37.960Z",
-      "edition_window_end": "2026-12-18T23:44:49.251Z"
-    },
-    {
-      "article_id": "article_318bf6e0fcc4e3f7fa58",
-      "story_id": "story_dccdc68315496b0a83",
-      "title": "Googleが音声AI「Gemini Live」の最大級アップグレードを発表",
-      "primary_entity": "Google",
-      "story_subject": "Gemini Liveの大型アップデート",
-      "event_type": "release",
-      "event_stage": "announced",
-      "event_scope": "不明",
-      "story_entities": [
-        "Google",
-        "Gemini Live",
-        "google",
-        "geminilive",
-        "google-gemini"
-      ],
-      "fact_slots": [],
-      "relation_type": "new",
-      "dedupe_decision": "uncertain",
-      "previous_article_id": "",
-      "selected_at": "2026-12-18T23:50:37.960Z",
-      "edition_window_end": "2026-12-18T23:44:49.251Z"
-    },
-    {
-      "article_id": "article_5745a0968394af19000f",
-      "story_id": "story_4a142927df750fbd0c",
-      "title": "LTS、生成AI活用を支援する統制型プラットフォーム「スマデブ！」を企業向けに提供開始",
-      "primary_entity": "LTS",
-      "story_subject": "生成AI市民開発プラットフォーム「スマデブ!」",
-      "event_type": "release",
-      "event_stage": "launched",
-      "event_scope": "企業向け(日本)",
-      "story_entities": [
-        "LTS",
-        "スマデブ!",
-        "lts",
-        "スマデブ"
-      ],
-      "fact_slots": [],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-12-18T23:50:37.960Z",
-      "edition_window_end": "2026-12-18T23:44:49.251Z"
-    },
     {
       "article_id": "article_7b80a57dd1622035ea9d",
       "story_id": "story_25798b74772c0b58c3",
@@ -4067,6 +4056,98 @@
       "previous_article_id": "",
       "selected_at": "2026-12-21T21:22:32.321Z",
       "edition_window_end": "2026-12-21T21:17:16.617Z"
+    },
+    {
+      "article_id": "article_fed621c57e080fe46d54",
+      "story_id": "story_09c739f2f69da11965",
+      "title": "Cloudbase、攻撃成立判定AIのPrivateベータ版提供開始",
+      "primary_entity": "Cloudbase",
+      "story_subject": "攻撃成立判定AI",
+      "event_type": "release",
+      "event_stage": "beta",
+      "event_scope": "Private β(限定ユーザー向け)",
+      "story_entities": [
+        "Cloudbase",
+        "攻撃成立判定AI",
+        "cloudbase",
+        "攻撃成立判定ai",
+        "private"
+      ],
+      "fact_slots": [
+        {
+          "type": "availability",
+          "scope": "攻撃成立判定AI",
+          "value": "Private β版",
+          "normalized_value": "privateβ版"
+        }
+      ],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-22T02:17:41.358Z",
+      "edition_window_end": "2026-12-22T02:12:09.558Z"
+    },
+    {
+      "article_id": "article_d9de0dbf4fbb4220d3cc",
+      "story_id": "story_e606c0361f2e4a87f9",
+      "title": "半導体輸出規制強化法案、米議会を通過 日本企業にも影響",
+      "primary_entity": "米議会",
+      "story_subject": "半導体輸出規制強化法案",
+      "event_type": "policy",
+      "event_stage": "approved",
+      "event_scope": "米国・日本企業",
+      "story_entities": [
+        "米議会",
+        "半導体輸出規制"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-22T02:17:41.358Z",
+      "edition_window_end": "2026-12-22T02:12:09.558Z"
+    },
+    {
+      "article_id": "article_581bdb882979e57c5418",
+      "story_id": "story_86de9608ff0098fd90",
+      "title": "エヌビディアのAI半導体、中国流出の実態 台湾メーカーが懸念する最大リスクとは",
+      "primary_entity": "エヌビディア",
+      "story_subject": "AI半導体の中国流出問題",
+      "event_type": "security",
+      "event_stage": "other",
+      "event_scope": "台湾・中国間の半導体流通",
+      "story_entities": [
+        "エヌビディア",
+        "台湾半導体メーカー"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-22T02:17:41.358Z",
+      "edition_window_end": "2026-12-22T02:12:09.558Z"
+    },
+    {
+      "article_id": "article_b77b3e819ce116b3d519",
+      "story_id": "story_a38beb3cf1da0b929b",
+      "title": "グーグルの上級AIエンジニアが退社、『AIのチェルノブイリ』になると警告",
+      "primary_entity": "Google",
+      "story_subject": "AIエンジニアの退社と安全性警告",
+      "event_type": "other",
+      "event_stage": "other",
+      "event_scope": "Googleの社内体制",
+      "story_entities": [
+        "Google",
+        "AI Chernobyl",
+        "google",
+        "aichernobyl"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-22T02:17:41.358Z",
+      "edition_window_end": "2026-12-22T02:12:09.558Z"
     }
   ]
 }
