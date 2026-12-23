@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import {createHash} from 'node:crypto';
 import {createRequire} from 'node:module';
 const require=createRequire(import.meta.url),{commonsImage}=require('./source-image.cjs');
-const {subjectFor}=require('./article-image-policy.cjs');
+const {exactPhoto}=require('./article-image-policy.cjs');
 const items=require('../data.json'),edition=require('../home-edition.json'),reg=require('../assets/story-photos/reviewed.json');
 const dir='assets/story-photos/',sources=new Set(Object.values(reg).map(r=>r.source)), hash=b=>createHash('sha256').update(b).digest('hex');
 const hashes=new Set(fs.readdirSync(dir).filter(f=>/\.(jpg|png)$/i.test(f)).map(f=>hash(fs.readFileSync(dir+f))));
@@ -12,13 +12,7 @@ for(const id of edition.article_ids){
  const it=items.find(x=>x.article_id===id); if(!it||reg[id]||!/^article_[\w-]+$/.test(id))continue;
  const p=commonsImage(it,items);if(!p||sources.has(p.creditUrl)||!p.credit||p.credit==='Wikimedia Commons')continue;
  const file=decodeURIComponent(new URL(p.creditUrl).pathname).replace(/_/g,' ');
- if(/cartoon|parody|caricature|illustration|generated|collage|montage|drawing/i.test(file))continue;
- // Require a distinguishing model/person name, not just an organization in a filename.
- const tokens=it.title.match(/(?:[A-Z][a-z]+\s+[A-Z][a-z]+|[A-Z]{1,6}[- ]?\d{2,4}[A-Za-z]*|[A-Za-z]+\s+\d+(?:\.\d+)+)/g)||[];
- const subject=subjectFor(it);
- if(subject?.person)tokens.push(subject.name);
- if(!tokens.some(t=>file.toLowerCase().includes(t.toLowerCase()))||!/\.jpe?g$/i.test(file))continue;
- if(!/^https:\/\/creativecommons\.org\/(licenses\/by(?:-sa)?\/[234]\.0|publicdomain\/(zero|mark)\/1\.0)\/?$/i.test(p.licenseUrl))continue;
+ if(!exactPhoto(it,p.creditUrl,p.licenseUrl))continue;
  try{
   const url=new URL(p.url);if(url.hostname!=='upload.wikimedia.org')continue;
   const res=await fetch(url,{redirect:'error',signal:AbortSignal.timeout(7000)});

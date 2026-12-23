@@ -25,6 +25,12 @@ for(const [key,r] of Object.entries(review)){
 }
 for(const x of items){
   if(!edition.article_ids.includes(x.article_id))delete x.home_image_backup;
+  const approved=review[x.article_id];
+  if(!edition.article_ids.includes(x.article_id)&&require('./verified-reader-facts.json')[x.article_id]?.video_insight&&
+      approved?.kind==='licensed-photo'&&approved.credit&&approved.alt&&httpUrl(approved.source)&&httpUrl(approved.license)){
+    const path='assets/story-photos/'+x.article_id+'-real.jpg';
+    if(fs.existsSync(path))x.reviewed_photo={...approved,path};
+  }
   if(!edition.article_ids.includes(x.article_id)&&(!x.reviewed_photo||x.reviewed_photo.kind==='news-figure')&&
       require('./verified-reader-facts.json')[x.article_id]?.video_insight){
     const graphic=figure(x);
@@ -88,6 +94,17 @@ for(const id of edition.article_ids){
   if(!articleVisual(item,items))throw Error('No visual after repair: '+id);
 }
 write('data.json',items);
+// Measure the selected primary, not the offline graphic packaged with every story.
+const recent=[...new Set([...edition.article_ids,...[...(edition.home_shown_story_log||[])].reverse().map(x=>x.article_id)].filter(Boolean))].slice(0,10);
+const photoIds=recent.filter(id=>{
+  const story=items.find(x=>x.article_id===id);
+  if(story)return articleVisual(story,items)?.kind==='photo';
+  return review[id]?.kind==='licensed-photo'&&fs.existsSync('assets/story-photos/'+id+'-real.jpg');
+});
+const upgrades=edition.article_ids.filter(id=>!photoIds.includes(id));
+const mix={article_ids:recent,photos:photoIds.length,target:Math.ceil(recent.length*0.9)};
 write('home-image-queue.json',{edition:edition.edition_day_jst,total:edition.article_ids.length,pending,
-  photo_upgrade_ids:edition.article_ids.filter(id=>items.find(it=>it.article_id===id)?.reviewed_photo?.kind==='news-figure')});
+  photo_upgrade_ids:upgrades,photo_mix:mix});
+if(mix.photos<mix.target||upgrades.length>1)
+  console.warn('::warning::実写 '+mix.photos+'/'+recent.length+'。写真の優先差し替え: '+(upgrades.join(', ')||'過去掲載分'));
 console.log('Images ready: '+(edition.article_ids.length-pending.length)+'/'+edition.article_ids.length+'; queued for editorial production: '+pending.length);

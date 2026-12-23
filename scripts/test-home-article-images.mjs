@@ -4,7 +4,13 @@ import {createHash} from 'node:crypto';
 import {createRequire} from 'node:module';
 const require=createRequire(import.meta.url);
 const {articleVisual}=require('./source-image.cjs');
-const {REVIEW_VERSION,relevantCommonsImage}=require('./article-image-policy.cjs');
+const {REVIEW_VERSION,relevantCommonsImage,exactPhoto}=require('./article-image-policy.cjs');
+const pixel={title:'Google、Pixel 10を発表'};
+const cc='https://creativecommons.org/licenses/by/4.0/';
+const names=['Google_office.jpg','Google_Pixel_100.jpg','Google_Pixel_10_illustration.jpg','Google_Pixel_10.jpg'];
+const eligible=names.filter(name=>exactPhoto(pixel,'https://commons.wikimedia.org/wiki/File:'+name,cc));
+assert.deepEqual(eligible,['Google_Pixel_10.jpg']);
+assert.equal(exactPhoto(pixel,'https://commons.wikimedia.org/wiki/File:Google_Pixel_10.jpg',''),false);
 const appHtml=fs.readFileSync(new URL('../index.html',import.meta.url),'utf8');
 const firstImport=appHtml.slice(appHtml.indexOf('const ex=(it.raw_excerpt||it.summary||\'\').toString();'),appHtml.indexOf('added++;',appHtml.indexOf('const ex=(it.raw_excerpt||it.summary||\'\').toString();')));
 for(const field of ['source_image_url','source_image_page_url','editorial_image_url','editorial_image_alt','commons_image_url','commons_image_page_url','commons_image_credit','commons_image_subject','commons_image_review_version']){

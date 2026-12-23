@@ -54,4 +54,20 @@ function relevantCommonsImage(item,pageUrl){
   return subject.filename.test(original.replace(/[_\.\-]/g,' '));
 }
 function clearCommonsImage(item){for(const field of COMMONS_FIELDS)delete item[field];}
-module.exports={REVIEW_VERSION,COMMONS_FIELDS,subjectFor,relevantCommonsImage,clearCommonsImage};
+// Apply the same acceptance rules while searching as when saving. A generic
+// company photo ranked first must not hide an exact device/person further down.
+function photoTerms(item){
+  const subject=subjectFor(item);
+  if(subject?.person)return [subject.name];
+  const title=item.title||'';
+  return title.match(/\b(?:[A-Z][a-z]+\s+[A-Z][a-z]+|[A-Z]{1,6}[- ]?\d{2,4}[A-Za-z]*|[A-Za-z]+\s+\d+(?:\.\d+)+|Pixel (?:Fold|\d+\w*)|Meta Quest \d+\w*|Vision Pro|Surface (?:Pro|Laptop) \d+|GeForce RTX \d{4}|Jetson Orin|Raspberry Pi \d+)\b/g)||[];
+}
+function exactPhoto(item,pageUrl,licenseUrl){
+  const file=commonsFilename(pageUrl);
+  if(!relevantCommonsImage(item,pageUrl)||!/\sjpe?g$/i.test(file))return false;
+  if(/drawing|illustration|cartoon|parody|generated|montage|collage|caricature|diagram|rendering|mockup|logo|screenshot/i.test(file))return false;
+  if(!/^https:\/\/creativecommons\.org\/(licenses\/by(?:-sa)?\/[234]\.0|publicdomain\/(zero|mark)\/1\.0)\/?$/i.test(licenseUrl))return false;
+  const normalize=s=>' '+s.toLowerCase().replace(/[_.\s-]+/g,' ')+' ';
+  return photoTerms(item).some(term=>normalize(file).includes(normalize(term)));
+}
+module.exports={REVIEW_VERSION,COMMONS_FIELDS,subjectFor,relevantCommonsImage,clearCommonsImage,photoTerms,exactPhoto};

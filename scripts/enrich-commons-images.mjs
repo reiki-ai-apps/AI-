@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import {createRequire} from 'node:module';
 const require=createRequire(import.meta.url);
-const {REVIEW_VERSION,subjectFor,relevantCommonsImage,clearCommonsImage}=require('./article-image-policy.cjs');
+const {REVIEW_VERSION,subjectFor,relevantCommonsImage,clearCommonsImage,photoTerms,exactPhoto}=require('./article-image-policy.cjs');
 
 const dataFile=new URL('../data.json',import.meta.url);
 const editionFile=new URL('../home-edition.json',import.meta.url);
@@ -48,7 +48,7 @@ if(!process.argv.includes('--validate-only')){
 for(const id of topIds){
   const item=items.find(entry=>entry.article_id===id);
   if(!item||registered[id]||item.content_type==='expert_video'||item.commons_image_url)continue;
-  const model=item.title.match(/\b(?:[A-Z]{1,6}[- ]?\d{2,4}[A-Za-z]*|[A-Za-z]+\s+\d+\.\d+)\b/)?.[0];
+  const model=photoTerms(item)[0];
   const subject=subjectFor(item),brand=subject?.name;
   const term=brand?[brand,subject.person?'':model,'filetype:bitmap'].filter(Boolean).join(' '):'';
   if(!term)continue;
@@ -56,7 +56,7 @@ for(const id of topIds){
     const page=(await candidates(term,item)).find(entry=>{
       const info=entry.imageinfo[0];
       return !used.has(info.descriptionurl)&&info.mime==='image/jpeg'&&info.extmetadata?.Artist?.value
-        &&info.extmetadata?.LicenseUrl?.value&&!/drawing|illustration|cartoon|parody|generated|montage|collage|caricature/i.test(entry.title);
+        &&exactPhoto(item,info.descriptionurl,info.extmetadata?.LicenseUrl?.value);
     });
     if(!page)continue;
     const info=page.imageinfo[0];
