@@ -25,6 +25,15 @@ for(const [key,r] of Object.entries(review)){
 }
 for(const x of items){
   if(!edition.article_ids.includes(x.article_id))delete x.home_image_backup;
+  if(!edition.article_ids.includes(x.article_id)&&(!x.reviewed_photo||x.reviewed_photo.kind==='news-figure')&&
+      require('./verified-reader-facts.json')[x.article_id]?.video_insight){
+    const graphic=figure(x);
+    if(graphic&&!x.editorial_image_url&&!x.source_image_url&&!x.commons_image_url){
+      const path='assets/story-photos/'+x.article_id+'-brief.svg';
+      fs.writeFileSync(path,graphic.svg);
+      x.reviewed_photo={kind:'news-figure',path,credit:'KIZASHI編集部',alt:graphic.alt,source:graphic.source};
+    }
+  }
   const isVideo=x.content_type==='expert_video';
   const shown=isVideo?video.video_shown_days?.[x.video_id||x.source_url]:edition.home_shown_days?.[x.article_id];
   const fetched=Date.parse(x.fetched_at);

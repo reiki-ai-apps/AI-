@@ -3907,7 +3907,10 @@ function articleTimelineAt(u){
   return u?.published_at||u?.source_published_at||u?.fetched_at||'';
 }
 function isExpertVideo(u){ return String(u?.content_type||'article').toLowerCase()==='expert_video'; }
-function contentTypeBadge(u){ return isExpertVideo(u)?'<span class="content-type-badge is-video">AI学習動画</span>':'<span class="content-type-badge">記事</span>'; }
+function contentTypeBadge(u){
+  if(u.video_insight||u.video_report)return '<span class="content-type-badge">動画から読む</span>';
+  return isExpertVideo(u)?'<span class="content-type-badge is-video">AI学習動画</span>':'<span class="content-type-badge">記事</span>';
+}
 function sourcePublishedAt(u){
   if(u?.source_published_at)return u.source_published_at;
   const status=String(u?.source_date_status||'');
@@ -4148,7 +4151,7 @@ function readerTopic(u){
 }
 function readerHeadlineRow(u){
   const media=articleVisual(u);
-  const topic=readerTopic(u);
+  const topic=u.video_insight?'動画から読む':readerTopic(u);
   const thumb=media?`<figure data-visual="${esc(media.kind)}"><img src="${esc(media.url)}" alt="${esc(media.alt||media.label)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" ${backupAttrs(u)}><figcaption>${media.kind==='photo'?`<a href="${esc(media.creditUrl)}" target="_blank" rel="noopener noreferrer">資料写真 · ${esc(media.credit)}</a>`:u.reviewed_photo?.kind==='news-figure'?`<a href="${esc(media.creditUrl||'#')}" target="_blank" rel="noopener noreferrer">図解・出典 ↗</a>`:esc(media.label)}</figcaption></figure>`:'';
   return `<article class="reader-row">${thumb}<div>${topic?`<span class="reader-label">${esc(topic)}</span> `:''}${homeOriginBadge(u)} ${readProofBadge(u)}<h3><a href="${esc(publicArticleUrl(u))}">${esc(u.title)}</a></h3></div></article>`;
 }
@@ -4471,19 +4474,21 @@ function renderUpdates(v){
   recomputeAll();
   const tools=getTools();
   const allArticles=getUpdates().slice().sort(byFeedOrder);
-  const articleCount=allArticles.filter(item=>!isExpertVideo(item)).length;
+  const articleCount=allArticles.filter(item=>!isExpertVideo(item)||item.video_report).length;
   const videoCount=allArticles.filter(isExpertVideo).length;
   let list=allArticles.slice();
   const f=upFilter;
   if(f.q){const q=f.q.toLowerCase();list=list.filter(u=>[
     u.title,u.manual_summary,u.ai_summary,u.easy_summary,u.raw_excerpt,u.source_name,
-    u.expert_name,u.expert_role,u.platform,
+    u.expert_name,u.expert_role,u.platform,u.video_insight?.heading,u.video_insight?.label,...(u.video_insight?.paragraphs||[]),
+    u.video_report?.focus,u.video_report?.summary,
     toolById(u.tool_id)?.name,...(u.related_categories||[])
   ].map(s=>s||'').join(' ').toLowerCase().includes(q));}
   if(f.tool)list=list.filter(u=>u.tool_id===f.tool);
   if(f.cat)list=list.filter(u=>(u.related_categories||[]).includes(f.cat));
   if(f.rank)list=list.filter(u=>u.rank===f.rank);
-  if(f.type==='article')list=list.filter(u=>!isExpertVideo(u));
+  if(f.type==='article')list=list.filter(u=>!isExpertVideo(u)||u.video_report);
+  else if(f.type==='video_read')list=list.filter(u=>u.video_insight||u.video_report);
   else if(f.type==='expert_video')list=list.filter(isExpertVideo);
   if(f.status==='read')list=list.filter(isArticleRead);
   else if(f.status==='unread')list=list.filter(u=>!isArticleRead(u));
@@ -4504,7 +4509,7 @@ function renderUpdates(v){
   let html=`<section class="archive-intro" aria-labelledby="archiveTitle"><h2 id="archiveTitle">記事とAI学習動画を探す</h2><p>重要記事${articleCount}件とAI学習動画・講演${videoCount}件を、種類・カテゴリ・キーワード・情報元から探せます。読了後も消えません。</p></section><div class="filterbar">
     <div class="search">${icon('search')}<input id="upSearch" type="search" aria-label="記事とAI学習動画をキーワードで検索" placeholder="タイトル・要約・人物・情報元を検索…" value="${esc(f.q)}" oninput="upFilter.q=this.value;debouncedUpdates()"></div>
     <select class="filter" onchange="upFilter.type=this.value;renderUpdates(document.getElementById('view'))">
-      <option value="">記事・動画すべて</option><option value="article" ${f.type==='article'?'selected':''}>重要記事</option><option value="expert_video" ${f.type==='expert_video'?'selected':''}>AI学習動画</option></select>
+      <option value="">記事・動画すべて</option><option value="article" ${f.type==='article'?'selected':''}>重要記事</option><option value="video_read" ${f.type==='video_read'?'selected':''}>動画から読む</option><option value="expert_video" ${f.type==='expert_video'?'selected':''}>AI学習動画</option></select>
     <select class="filter" onchange="upFilter.tool=this.value;renderUpdates(document.getElementById('view'))">
       <option value="">すべてのツール</option>${tools.map(t=>`<option value="${t.id}" ${f.tool===t.id?'selected':''}>${esc(t.name)}</option>`).join('')}</select>
     <select class="filter" onchange="upFilter.status=this.value;renderUpdates(document.getElementById('view'))">
@@ -4640,12 +4645,17 @@ function renderDetailRead(v,u,tool){
   const source=safeExternalUrl(u.source_url),evidence=safeExternalUrl(u.context_source_url);
   const reader=window.KizashiReaderAction,available=new Set((document.querySelector('meta[name="kizashi-reading-shelves"]')?.content||'').split(','));
   const links=[{href:source,label:u.source_name||(isExpertVideo(u)?'元の動画':'元の記事')},{href:evidence,label:u.context_source_name||'解説の確認元'}];
+  const note=reader?.videoInsight?.(u.video_insight);
+  if(note){
+    if(evidence==='https://www.youtube.com/watch?v='+u.video_insight.id)links.pop();
+    links.push(note.link);
+  }
   const fallbackLink=links.find(l=>l.href);
-  const footer=reader?reader.footer({links,next:reader.choose(u,{available}),date:fmtDate(sourcePublishedAt(u)),qualification:/全編|公式説明と目次/.test(u.context_source_note||'')?'動画は公式の説明・目次に基づく要約です。':''}):
+  const footer=reader?reader.footer({links,next:reader.choose(u,{available}),date:fmtDate(sourcePublishedAt(u)),qualification:u.video_report||/全編|公式説明と目次/.test(u.context_source_note||'')?'動画は公式の説明・目次に基づく要約です。':''}):
     `<footer class="reader-sources" data-layout="one-next"><div class="reader-credit">提供元 ${fallbackLink?`<a href="${esc(fallbackLink.href)}" target="_blank" rel="noopener noreferrer">${esc(fallbackLink.label)}</a>`:'未登録'}</div><a class="reader-next" href="./archive/reading/#latest">次に読むニュースを新しい順に選ぶ →</a></footer>`;
   v.innerHTML = `<div class="app-reader" data-reader="prose-first">
     <h1 class="detail-title-lg">${esc(u.title)}</h1>
-    <div class="article-body">${body.map(p=>'<p>'+esc(p)+'</p>').join('')}</div>
+    <div class="article-body">${body.map(p=>'<p>'+esc(p)+'</p>').join('')}${note?.html||''}</div>
     ${detailVisualHtml(u)}
     ${u.memo&&u.memo.trim()?readBlock(u.id,'自分のメモ',u.memo,'edit','#b45309','#fff2dd'):''}
     ${footer}
@@ -5338,6 +5348,8 @@ function patchTimelineFields(target,it){
 function importedContextSourceFields(it){
   return {
     in_public_feed:true,
+    video_insight:it.video_insight||null,
+    video_report:it.video_report||null,
     story_subject:String(it.story_subject||''),
     home_video_selected_at:String(it.home_video_selected_at||''),
     home_video_origin:it.home_video_origin==='continued'?'continued':it.home_video_origin==='new'?'new':'',

@@ -5,6 +5,24 @@ const rect=(x,y,w,h,fill,rx=0)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height=
 const wrap=(alt,source,art)=>({alt,source,svg:'<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" font-family="system-ui,sans-serif"><title>'+xml(alt)+'</title>'+art+'</svg>'});
 export function figure(it){
  const id=it.article_id;
+ if(id==='article_db5484be0451d976b7d0'){
+  const alt='計算量を毎回1％ずつ減らす例。初めに100とすると、10回後は約90。製品の実測値ではない。';
+  const bars=Array.from({length:11},(_,i)=>{
+   const height=134*Math.pow(.99,i);
+   return rect(19+i*26,183-height,20,height,i===10?'#eb985b':'#55d6c4',3);
+  }).join('');
+  return wrap(alt,'https://www.youtube.com/watch?v=15f-juckQDU&t=823s',
+    rect(0,0,320,240,'#102a40')+word(160,32,'計算量を毎回 1％ 削減',23,'#fff')+bars+
+    rect(46,86,228,55,'#102a40',10)+word(160,126,'100 → 約90',36,'#fff')+word(160,219,'10回重ねた例・実測値ではない',18,'#fff'));
+ }
+ if(id==='article_7e414c97a8c4983832d8'){
+  const alt='Kling AIの公式作例。従来の30秒と、追加の15秒を合わせて45秒間の連続生成。';
+  return wrap(alt,'https://www.youtube.com/watch?v=6G0bhpXgOaE',
+    rect(0,0,320,240,'#fff6ea')+word(160,45,'ひと続きで作れる長さ',23)+
+    rect(19,79,188,74,'#235071',5)+rect(207,79,94,74,'#f9b764',5)+
+    word(113,128,'30秒',36,'#fff')+word(254,125,'+15秒',25)+
+    '<path d="M19 165v10h282v-10" fill="none" stroke="#235071" stroke-width="3"/>'+word(160,216,'45秒',34));
+ }
  if(id==='article_418c3536618690cdcc3a'){
   const alt='中国の非公式市場で報じられたB300サーバー1台の価格。5月の高値210万ドルに対し、12月の提示額は最大270万ドル。成約価格ではない。';
   return wrap(alt,'https://www.bloomberg.com/news/articles/2026-12-10/nvidia-chip-prices-jump-30-in-china-black-market-after-us-curbs',rect(0,0,320,240,'#fcf3e3')+word(160,33,'サーバー1台・万ドル',23)+rect(47,110,80,80,'#bcac97')+rect(188,87,80,103,'#ba4726')+word(87,99,'210',34)+word(228,75,'270',43,'#a33318')+rect(24,190,272,3,'#423e34')+word(87,222,'5月高値',23)+word(228,222,'12月提示',23));

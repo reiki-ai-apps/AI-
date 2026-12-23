@@ -284,6 +284,7 @@ jobs:
           node scripts/visual-release-gate.mjs
           node scripts/test-public-archive.mjs
           node scripts/build-public-articles.mjs
+          node scripts/test-video-insights.mjs
           node scripts/check-visible-images.cjs --repair
           READER_WIDTH=360 node scripts/check-visible-images.cjs --disconnect
           node scripts/visual-release-gate.mjs

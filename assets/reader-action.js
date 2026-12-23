@@ -60,5 +60,18 @@
       (qualification?'<small class="reader-qualification">'+esc(qualification)+'</small>':'')+
       nextLink(next)+'</footer>';
   }
-  return {site,groups,choose,footer,nextLink};
+  function videoInsight(note){
+    if(!note||!/^[-\w]{11}$/.test(note.id)||!note.label||!note.heading||
+       !Array.isArray(note.paragraphs)||!note.paragraphs.length)return null;
+    const mode={transcript:'字幕で確認',demo:'映像で確認',description:'配信元の説明欄から'}[note.basis];
+    if(typeof mode!=='string')return null;
+    const t=note.basis!=='description'&&Number.isInteger(note.start)&&note.start>0?note.start:0;
+    const time=t?Math.floor(t/60)+':'+String(t%60).padStart(2,'0')+'から':'';
+    const href='https://www.youtube.com/watch?v='+note.id+(t?'&t='+t+'s':'');
+    const html='<section class="video-insight"><h2>'+esc(note.heading)+'</h2>'+
+      '<small>'+esc(note.label)+' · '+esc(note.date)+' · '+mode+'</small>'+
+      note.paragraphs.map(p=>'<p>'+esc(p)+'</p>').join('')+'</section>';
+    return {html,link:{href,label:note.label+'を'+time+'見る'}};
+  }
+  return {site,groups,choose,footer,nextLink,videoInsight};
 });

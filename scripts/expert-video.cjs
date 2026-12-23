@@ -360,6 +360,7 @@ function selectExpertVideoReviewCandidates(items,limit=6,maxPerExpert=2,now=Date
         if(/(?:解説|講座|検証|比較|仕組み|実演|実装|条件|課題|対策)/i.test(text))score+=18;
         if(["primary","institutional"].includes(String(item.source_trust||"")))score+=15;
         if(isLearningVideo(item))score+=12;
+        if(/自己改善|AI研究|AI QUEST|動画生成|生成動画|Kling|Runway|Veo\s*\d|新ツール|新機能|アップデート/i.test(item.title||""))score+=16;
         score-=20*(state.published_history||[]).filter(entry=>entry.expert_id===item.expert_id&&Date.parse(entry.day_jst+'T00:00:00+09:00')>=now-7*86400000).length;
         if(LOW_VALUE_PATTERN.test(item.title||""))score-=100;
         const time=new Date(item.source_published_at||item.published_at||item.fetched_at||0).getTime();

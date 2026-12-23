@@ -12,9 +12,12 @@ const {isToolEvolutionCandidate}=require('./home-edition.cjs');
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),"..");
 const reviewed=require('./verified-reader-facts.json');
+const {attachVideoInsights}=require('./video-insights.cjs');
 const original=JSON.parse(fs.readFileSync(path.join(root,"data.json"),"utf8"));
 const data=original.map(item=>{const f=reviewed[item.article_id];return f?{...item,...(f.excerpt?{raw_excerpt:f.excerpt}:{}),title:f.title,change_summary:f.answer,impact_summary:f.impact,detail:f.detail||item.detail,action_suggestion:f.next||item.action_suggestion||'利用する前に、情報元の対象範囲と前提条件を確認してください。',context_source_url:f.url,context_source_name:f.source}:item});
-if(JSON.stringify(original)!==JSON.stringify(data))fs.writeFileSync(path.join(root,'data.json'),JSON.stringify(data,null,2)+'\n');
+const beforeInsights=JSON.stringify(original);
+attachVideoInsights(data,reviewed);
+if(beforeInsights!==JSON.stringify(data))fs.writeFileSync(path.join(root,'data.json'),JSON.stringify(data,null,2)+'\n');
 const baseUrl="https://reiki-ai-apps.github.io/AI-/";
 const outRoot=path.join(root,"articles");
 const archiveRoot=path.join(root,"archive");
@@ -61,7 +64,7 @@ function archiveEntry(item,id){
   return {
     id,title:clean(item.title,120),description:searchDescription(item,String(item.content_type||"")==="expert_video"),
     published:isoDate(item.editorial_published_at||item.source_published_at||item.published_at||item.fetched_at),
-    lastmod:isoDate(item.editorial_published_at||item.source_updated_at||item.source_published_at||item.published_at),
+    lastmod:isoDate(item.video_insight?.checked_at||item.editorial_published_at||item.source_updated_at||item.source_published_at||item.published_at),
     categories:(item.related_categories||[]).map(value=>clean(value,50)).slice(0,3),
     event_type:clean(item.event_type,30),tool_evolution:isToolEvolutionCandidate(item),content_type:clean(item.content_type,30),source_url:safeHttpUrl(item.source_url)
   };
@@ -90,7 +93,7 @@ function page(item,id,next,peers=[],topic=null){
     description,
     image:image?[image]:undefined,
     datePublished:published||undefined,
-    dateModified:updated||published||undefined,
+    dateModified:isoDate(item.video_insight?.checked_at)||updated||published||undefined,
     mainEntityOfPage:canonical,
     author:{"@type":"Organization",name:"KIZASHI",url:baseUrl},
     publisher:{"@type":"Organization",name:"KIZASHI",url:baseUrl,logo:{"@type":"ImageObject",url:`${baseUrl}assets/ai-radar-icon-512.png`}}
@@ -104,11 +107,16 @@ function page(item,id,next,peers=[],topic=null){
       {"@type":"ListItem",position:topic?3:2,name:title,item:canonical}
     ]
   }]};
-  const parts=articleParagraphs(item),body=parts.map(text=>'<p>'+esc(text)+'</p>').join('');
+  const note=readerAction.videoInsight(item.video_insight);
+  const parts=articleParagraphs(item),body=parts.map(text=>'<p>'+esc(text)+'</p>').join('')+(note?.html||'');
   const evidence=safeHttpUrl(item.context_source_url);
   const links=[{href:sourceUrl,label:item.source_name||(expertVideo?'元の動画':'元の記事')},{href:evidence,label:item.context_source_name||'補足資料'}];
+  if(note){
+    if(evidence==='https://www.youtube.com/watch?v='+item.video_insight.id)links.pop();
+    links.push(note.link);
+  }
   const footer=readerAction.footer({links,next,date:displayDate(item.source_published_at||item.published_at||item.fetched_at),
-    editionDate:item.editorial_published_at?displayDate(published):'',editionIso:published,qualification:/全編|公式説明と目次/.test(item.context_source_note||'')?'動画は公式の説明・目次に基づく要約です。':''});
+    editionDate:item.editorial_published_at?displayDate(published):'',editionIso:published,qualification:item.video_report||/全編|公式説明と目次/.test(item.context_source_note||'')?'動画は公式の説明・目次に基づく要約です。':''});
   const backup=item.home_image_backup;
   const recovery=backup?.svg&&backup.alt
     ? `data-backup="${esc(backup.svg)}" data-alt="${esc(backup.alt)}" onerror="this.onerror=null;this.nextElementSibling.textContent='編集部の解説図（実画面ではありません）';this.alt=this.dataset.alt;this.src='data:image/svg+xml;base64,'+this.dataset.backup"`
