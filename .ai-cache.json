@@ -1,379 +1,6 @@
 {
   "version": 1,
   "items": {
-    "url:https://news.google.com/rss/articles/cbmiqafbvv95cuxnrjrqewv0a0z5dxj4ne84auz6t0hweunxtkt0akhfumrjujbzoxd4tdmzczjitw55nxpmmljub3jaa0jwwhbrqu5xm2s5uhvbmfbltjuzrfzgwwjtsgz4qlnwn0rkyuxazwnrwnleugvstwgyutcxuzntoutuazvyeetimvvobgj2oe1et1kzbucwnfvynml3mxq3x2pimenozjhmlxrra28": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmiqafbvv95cuxnrjrqewv0a0z5dxj4ne84auz6t0hweunxtkt0akhfumrjujbzoxd4tdmzczjitw55nxpmmljub3jaa0jwwhbrqu5xm2s5uhvbmfbltjuzrfzgwwjtsgz4qlnwn0rkyuxazwnrwnleugvstwgyutcxuzntoutuazvyeetimvvobgj2oe1et1kzbucwnfvynml3mxq3x2pimenozjhmlxrra28",
-      "content_hash": "fea5d4bbd81b4114b6c12f10c9fc1739c507e8ea53aee7612634fe11a6618985",
-      "story_key": "565681181f2cfdd8b270d4061eb00f88dd5df75f712b08ecb78cfe6a39003bb9",
-      "status": "enriched",
-      "processed_at": "2026-11-23T02:01:53.232Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "",
-      "result": {
-        "tool": "AIベンチマーク・研究速報",
-        "content_type": "article",
-        "expert_id": "",
-        "expert_ids": [],
-        "expert_name": "",
-        "expert_names": [],
-        "expert_role": "",
-        "expert_tier": "",
-        "platform": "",
-        "video_id": "",
-        "source_trust": "",
-        "title": "雑草検出AIの画像認識に重大な欠陥、異なる農場データでの検証で判明",
-        "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRjRQeWV0a0Z5dXJ4NE84aUZ6T0hweUNxTkt0akhFUmRJUjBzOXd4TDMzczJITW55NXpmMlJub3Jaa0JWWHBrQU5xM2s5UHVBMFBLTjUzRFZGWWJTSGZ4QlNwN0RKYUxaZWNRWnlEUGVsTWgyUTcxUzNtOUtUazVYeEtiMVVobGJ2OE1ET1kzbUcwNFVyNml3MXQ3X2piMENOZjhMLXRra28?oc=5",
-        "source_name": "Bioengineer.org",
-        "is_official": false,
-        "published_at": "2026-11-23T00:04:13.000Z",
-        "source_published_at": "2026-11-23T00:04:13.000Z",
-        "source_updated_at": "",
-        "source_date_status": "published",
-        "fetched_at": "2026-11-23T01:58:36.326Z",
-        "event_at": "",
-        "event_status": "発表済み",
-        "event_date_precision": "unknown",
-        "story_entities": [
-          "AI雑草検出",
-          "クロスデータセットベンチマーク"
-        ],
-        "primary_entity": "研究チーム(詳細不明)",
-        "story_subject": "AI雑草検出モデルのクロスデータセット検証",
-        "event_type": "research",
-        "event_stage": "other",
-        "event_scope": "農業AI研究",
-        "fact_slots": [],
-        "new_facts": [
-          "複数の農場データセットを横断して検証したところ、AI雑草検出モデルの精度が大きく低下することが判明した"
-        ],
-        "structured_complete": true,
-        "raw_excerpt": "研究チームが異なる農場のデータセットを横断してAI雑草検出モデルを検証したところ、画像認識に重大な欠陥があることが分かった。",
-        "detail": "研究者らが、農地の雑草を見分けるAI画像認識モデルを、学習時とは別の複数の農場データセットで横断的にテストした。これは「クロスデータセット・ベンチマーキング」と呼ばれる手法で、AIが違う環境でも同じように機能するかを確かめるものだ。その結果、従来は精度が高いとされていたモデルで、性能が大きく落ちることが分かった。\n\nこの検証では、ある農場の写真で学習したAIを別の農場の写真でテストすると、雑草を見分ける精度が大幅に下がることが明らかになった。光の当たり方や作物の種類、カメラの角度といった条件がデータセットごとに異なるためとみられる。農業用AIが実際の畑で安定して使えるかを見極める上で、この発見は重要な意味を持つ。\n\n農業関係者がAIによる雑草検出システムを導入する際は、自分の畑の条件でも十分な精度が出るか事前に確認する必要がある。記事の抜粋には具体的な精度の数値や対象モデル名は示されていない。今後どのような改善策が示されるかはまだ分かっていない。",
-        "change_summary": "複数データセットを横断して検証した結果、AI雑草検出モデルの精度低下が明らかになった。",
-        "impact_summary": "農業分野でAI画像認識を導入する際、環境条件によって精度が変わるリスクが指摘された。",
-        "action_suggestion": "記事には具体的なモデル名や精度の数値は示されておらず、詳細は今後の研究発表を確認する必要がある。",
-        "importance": "C",
-        "related_categories": [
-          "研究・技術",
-          "AIツール・モデル"
-        ],
-        "enrichment_version": "ai-radar-2026-08-30-v13-core-depth"
-      }
-    },
-    "url:https://news.google.com/rss/articles/cbmid0fvx3lxte9lajhwrc1tyuzynhnebk1lwhvoq2jkmtm1yzq2cdjytu5dnwrszxjlvlnwbjbpedjlcvu5vmnfq1bzdfvxy3hxb3vusf9xrglxsgpwahrvwwn2cwtkmejqr2z0a096m3g0uzlynmnnyljzee5kewxz": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmid0fvx3lxte9lajhwrc1tyuzynhnebk1lwhvoq2jkmtm1yzq2cdjytu5dnwrszxjlvlnwbjbpedjlcvu5vmnfq1bzdfvxy3hxb3vusf9xrglxsgpwahrvwwn2cwtkmejqr2z0a096m3g0uzlynmnnyljzee5kewxz",
-      "content_hash": "8eec33e1525d4b64e523d68b28189414f379d89b06cb6f2ce7a8b4673677d45f",
-      "story_key": "2f60093ecfdfb1a5861945f2556d385746408a63edd6211a4f427e31a620ad1f",
-      "status": "enriched",
-      "processed_at": "2026-11-23T02:01:53.233Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "",
-      "result": {
-        "tool": "AI業界・経営重要速報",
-        "content_type": "article",
-        "expert_id": "",
-        "expert_ids": [],
-        "expert_name": "",
-        "expert_names": [],
-        "expert_role": "",
-        "expert_tier": "",
-        "platform": "",
-        "video_id": "",
-        "source_trust": "",
-        "title": "AI関連株に動揺、投資家が市場の脆弱性を意識し始める",
-        "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9LajhwRC1tYUZYNHNEbk1LWHVOQ2JKMTM1YzQ2cDJyTU5DNWRsZXJlVlNwbjBpeDJLcVU5VmNFQ1BZdFVxY3hxb3VUSF9xRGlXSGpwaHRvWWN2cWtkMEJQR2Z0a096M3g0UzlyNmNnYlJZeE5keWxz?oc=5",
-        "source_name": "Bloomberg.com",
-        "is_official": false,
-        "published_at": "2026-11-22T21:45:07.000Z",
-        "source_published_at": "2026-11-22T21:45:07.000Z",
-        "source_updated_at": "",
-        "source_date_status": "published",
-        "fetched_at": "2026-11-23T01:58:36.326Z",
-        "event_at": "",
-        "event_status": "継続中",
-        "event_date_precision": "unknown",
-        "story_entities": [
-          "AI関連株",
-          "市場ボラティリティ"
-        ],
-        "primary_entity": "Bloomberg",
-        "story_subject": "AI関連株の市場変動リスク",
-        "event_type": "other",
-        "event_stage": "other",
-        "event_scope": "金融市場",
-        "fact_slots": [],
-        "new_facts": [
-          "AI関連株の相場に綻びが見え始め、投資家が市場変動リスクの拡大を警戒していると報じられた"
-        ],
-        "structured_complete": true,
-        "raw_excerpt": "Bloombergが、AI関連株の相場に綻びが見え始め、投資家が市場の変動リスク拡大に身構えていると報じた。",
-        "detail": "米ブルームバーグが、AI関連株の相場に綻びが出始めていると報じた。簡単に言うと、これまで上がり続けてきたAI企業の株価に不安定な動きが出てきたという内容だ。これまでAI相場は右肩上がりが続いてきたが、ここにきて値動きの荒さ、いわゆるボラティリティが意識されるようになっている。\n\n記事では、投資家たちが市場の「脆弱性」と向き合う覚悟を求められているとされている。ボラティリティとは株価が短期間で大きく上下する度合いのことで、これが上がると投資のリスクが増す。AI関連株に資金が集中してきた分、何かのきっかけで相場全体が大きく揺れる可能性が意識されている。\n\nAI関連株に投資している個人や機関投資家にとって、今後の値動きへの注意が必要になる。ただし記事の抜粋には具体的な企業名や下落率などの数値は示されていない。どの銘柄がどの程度の影響を受けているかは、今後の続報を確認する必要がある。",
-        "change_summary": "AI株への資金集中が続く中、相場の変動リスクが意識され始めたと報じられた。",
-        "impact_summary": "AI関連株に投資する個人や機関投資家は、相場の急変動リスクへの備えが必要になる。",
-        "action_suggestion": "記事の抜粋には具体的な銘柄名や数値は示されておらず、続報の確認が必要。",
-        "importance": "A",
-        "related_categories": [
-          "企業・株式"
-        ],
-        "enrichment_version": "ai-radar-2026-08-30-v13-core-depth"
-      }
-    },
-    "url:https://news.google.com/rss/articles/cbmieefvx3lxte92ntbhd0wywe1mnkvzzxhhqnpqctqxs092sllhm21pyvv3ruswqxvrrduts005rmfdsge0ulutcnjwavjdu09lwejudnytzmdzdut5vnzzz0pbnunycktxags1y1lls09ttum4tvd4ywdpzlb2lwd4eg": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmieefvx3lxte92ntbhd0wywe1mnkvzzxhhqnpqctqxs092sllhm21pyvv3ruswqxvrrduts005rmfdsge0ulutcnjwavjdu09lwejudnytzmdzdut5vnzzz0pbnunycktxags1y1lls09ttum4tvd4ywdpzlb2lwd4eg",
-      "content_hash": "79dc65fa710e7c8f02229e3c3970149b196fe8b20d9ddd27764dd6019f5d27d5",
-      "story_key": "331b5275b4d9ce878a690842a1d2d83c32974d3cf3eaa8739016d2a80a8ee984",
-      "status": "enriched",
-      "processed_at": "2026-11-23T02:01:53.233Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "",
-      "result": {
-        "tool": "世界の新モデル・速報",
-        "content_type": "article",
-        "expert_id": "",
-        "expert_ids": [],
-        "expert_name": "",
-        "expert_names": [],
-        "expert_role": "",
-        "expert_tier": "",
-        "platform": "",
-        "video_id": "",
-        "source_trust": "",
-        "title": "ゴムマリ、業務用AIエージェント「校正」の提供を開始",
-        "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE92NTBhd0wyWE1MNkVzZXhhQnpqcTQxS092SllhM21PYVV3RUswQXVrRDUtS005RmFDSGE0UlUtcnJWaVJDU09LWEJudnYtZmdzdUt5VnZZZ0pBNUNYcktxaGs1Y1llS09tTUM4TVd4YWdpZlB2LWd4eg?oc=5",
-        "source_name": "ニコニコニュース",
-        "is_official": false,
-        "published_at": "2026-11-23T01:15:34.000Z",
-        "source_published_at": "2026-11-23T01:15:34.000Z",
-        "source_updated_at": "",
-        "source_date_status": "published",
-        "fetched_at": "2026-11-23T01:58:36.326Z",
-        "event_at": "",
-        "event_status": "開始済み",
-        "event_date_precision": "unknown",
-        "story_entities": [
-          "ゴムマリ",
-          "校正"
-        ],
-        "primary_entity": "ゴムマリ",
-        "story_subject": "業務用AIエージェント「校正」",
-        "event_type": "release",
-        "event_stage": "launched",
-        "event_scope": "日本",
-        "fact_slots": [
-          {
-            "type": "availability",
-            "scope": "校正サービス",
-            "value": "提供開始",
-            "normalized_value": "提供開始"
-          }
-        ],
-        "new_facts": [
-          "ゴムマリが文章校正を行う業務用AIエージェント「校正」の提供を開始した"
-        ],
-        "structured_complete": true,
-        "raw_excerpt": "ゴムマリが、文章の校正を行う業務用AIエージェント「校正」の提供を開始したと発表した。",
-        "detail": "ゴムマリという会社が、文章の校正作業を自動で行う業務用AIエージェント「校正」の提供を始めた。業務用AIエージェントとは、人に代わって特定の仕事を自動でこなすAIプログラムのことだ。これまで人手で行っていた文章チェック作業を、AIが代行できるようになる。\n\n「校正」は名前の通り、文章の誤字脱字や表現の誤りをチェックする機能を持つサービスとみられる。業務でたくさんの文書を扱う企業にとって、校正作業の時間を減らせる可能性がある。ただし記事の抜粋には対応言語や料金、精度についての具体的な情報は示されていない。\n\n文書作成業務を抱える企業の担当者は、このサービスが自社の業務にどこまで使えるか確認する必要がある。現時点では提供開始の事実のみが分かっており、詳しい機能や料金体系は今後の発表を待つ必要がある。",
-        "change_summary": "ゴムマリが文章校正に特化した業務用AIエージェントの提供を新たに開始した。",
-        "impact_summary": "文書作成業務を行う企業で、校正作業の負担軽減につながる可能性がある。",
-        "action_suggestion": "料金や対応範囲など詳細情報は示されておらず、公式発表の続報確認が必要。",
-        "importance": "B",
-        "related_categories": [
-          "AIツール・モデル",
-          "アプリ開発・自動化"
-        ],
-        "enrichment_version": "ai-radar-2026-08-30-v13-core-depth"
-      }
-    },
-    "url:https://news.google.com/rss/articles/cbmidefvx3lxte1vd2pbeunpdjngnhleu0neag1ut29qn1zvn1lqdxc2bkl3dtfevzytchuxq2fvukjlqwjtdghhuwhawkltbk92ohbdvdiwdm85qza0tkvus0frzennqvbqufbxaxdnmdrrzdztzlpdwvrcs2hp": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmidefvx3lxte1vd2pbeunpdjngnhleu0neag1ut29qn1zvn1lqdxc2bkl3dtfevzytchuxq2fvukjlqwjtdghhuwhawkltbk92ohbdvdiwdm85qza0tkvus0frzennqvbqufbxaxdnmdrrzdztzlpdwvrcs2hp",
-      "content_hash": "fddcf7f5a91a124a8932c6367801f782c91b755d9a968848ac56545e5bd03b3c",
-      "story_key": "b7d17321cb46f6cd038c688bf27140b513f40b120d17f629823a9c8dea45864e",
-      "status": "enriched",
-      "processed_at": "2026-11-23T02:01:53.233Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "",
-      "result": {
-        "tool": "AI業界・経営重要速報",
-        "content_type": "article",
-        "expert_id": "",
-        "expert_ids": [],
-        "expert_name": "",
-        "expert_names": [],
-        "expert_role": "",
-        "expert_tier": "",
-        "platform": "",
-        "video_id": "",
-        "source_trust": "",
-        "title": "メモリー半導体、20年の長期契約時代へ AI供給網が再編",
-        "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1vd2pBeUNpdjNGNHlEU0NEaG1UT29qN1ZvN1lQdXc2bkl3dTFEVzYtcHUxQ2FVUkJLQWJtdGhHUWhaWklTbk92OHBDVDIwdm85QzA0TkVuS0FRZENNQVBQUFBxaXdnMDRrZDZTZlpDWVRCS2hp?oc=5",
-        "source_name": "BigGo ファイナンス",
-        "is_official": false,
-        "published_at": "2026-11-23T00:05:00.000Z",
-        "source_published_at": "2026-11-23T00:05:00.000Z",
-        "source_updated_at": "",
-        "source_date_status": "published",
-        "fetched_at": "2026-11-23T01:58:36.326Z",
-        "event_at": "",
-        "event_status": "継続中",
-        "event_date_precision": "unknown",
-        "story_entities": [
-          "メモリー半導体",
-          "AI供給網"
-        ],
-        "primary_entity": "メモリー半導体業界",
-        "story_subject": "メモリー半導体の20年長期契約化とAI供給網再編",
-        "event_type": "other",
-        "event_stage": "other",
-        "event_scope": "半導体業界全体",
-        "fact_slots": [],
-        "new_facts": [
-          "メモリー半導体業界で20年単位の長期契約が広がり、AI供給網の力関係が再編されつつあると報じられた"
-        ],
-        "structured_complete": true,
-        "raw_excerpt": "メモリー半導体業界が20年単位の長期契約へ移行し、AI向け半導体の供給網で供給側が強い立場を持つ「スーパー乙」型の再編が進んでいると報じられた。",
-        "detail": "メモリー半導体業界で、20年という長期の供給契約を結ぶ動きが広がっていると報じられた。メモリー半導体とは、データを一時的に記憶するためのAI用チップの部材のことだ。これまでは数年単位の契約が一般的だったが、AI需要の急増を背景に契約期間が大きく延びている。\n\n記事では、この変化によってメモリー半導体メーカーが「スーパー乙」と呼ばれる強い立場を得ているとされている。スーパー乙とは、本来は発注元に従う側だったはずの供給業者が、需要の高まりで逆に強い交渉力を持つようになった状態を指す言葉だ。AI向けチップの需要がメモリー供給網全体の力関係を変えつつあることを示す動きといえる。\n\nAI関連のハードウェアを扱う企業にとって、メモリー半導体の調達コストや契約条件が今後変わる可能性がある。記事の抜粋には具体的な契約企業名や金額は示されていない。どの企業がどのような条件で契約を結んでいるかは、今後の詳細発表を確認する必要がある。",
-        "change_summary": "メモリー半導体の供給契約が数年単位から20年単位の長期契約へ移行しつつある。",
-        "impact_summary": "AI向けハードウェアを調達する企業は、半導体の調達条件や価格交渉力の変化に注意が必要になる。",
-        "action_suggestion": "具体的な契約企業名や金額は示されておらず、詳細情報の続報確認が必要。",
-        "importance": "A",
-        "related_categories": [
-          "半導体・インフラ",
-          "企業・株式"
-        ],
-        "enrichment_version": "ai-radar-2026-08-30-v13-core-depth"
-      }
-    },
-    "url:https://news.google.com/rss/articles/cbmiiafbvv95cuxqnwwtazhiqjj5mlrzczzrtxe5rthorkduwtu2dei4zxrvrwh3bloyntdzyklavuxfaus3m2zulw9odjbhlxu3dgveymj4t1pendfqx000dmoyy2fbdfl1vlhzvtfrcnvtcthuz1hmvuc0tk5wne1vq09yavm3nmowtgrhnfm2qnn1": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmiiafbvv95cuxqnwwtazhiqjj5mlrzczzrtxe5rthorkduwtu2dei4zxrvrwh3bloyntdzyklavuxfaus3m2zulw9odjbhlxu3dgveymj4t1pendfqx000dmoyy2fbdfl1vlhzvtfrcnvtcthuz1hmvuc0tk5wne1vq09yavm3nmowtgrhnfm2qnn1",
-      "content_hash": "72b497767565a55221ff21fa0966efb597b4134667dc3cc8178ea2aadd886506",
-      "story_key": "0019c8697a0997b9864b2e639511f59254916618d777c0fe1fd1d31dad32f53e",
-      "status": "enriched",
-      "processed_at": "2026-11-23T02:01:53.233Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "",
-      "result": {
-        "tool": "AI業界・経営重要速報",
-        "content_type": "article",
-        "expert_id": "",
-        "expert_ids": [],
-        "expert_name": "",
-        "expert_names": [],
-        "expert_role": "",
-        "expert_tier": "",
-        "platform": "",
-        "video_id": "",
-        "source_trust": "",
-        "title": "AI企業CEOの警告を受け、保護者が大学進学積立金を引き出す動き",
-        "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNWwtazhIQjJ5MlRZczZrTXE5RThoRkduWTU2dEI4ZXRVRWh3bloyNTdZYklaVUxFaUs3M2ZULW9odjBHLXU3dGVEYmJ4T1pENDFqX000dmoyY2FBdFl1VlhZVTFRcnVTcThuZ1hMVUc0Tk5wNE1VQ09YaVM3NmowTGRhNFM2QnN1?oc=5",
-        "source_name": "MoneyWise.com",
-        "is_official": false,
-        "published_at": "2026-11-22T20:40:59.000Z",
-        "source_published_at": "2026-11-22T20:40:59.000Z",
-        "source_updated_at": "",
-        "source_date_status": "published",
-        "fetched_at": "2026-11-23T01:58:36.326Z",
-        "event_at": "",
-        "event_status": "不明",
-        "event_date_precision": "unknown",
-        "story_entities": [
-          "529プラン",
-          "AI CEO警告"
-        ],
-        "primary_entity": "不明(AI企業CEO)",
-        "story_subject": "AI CEOの警告と529プラン引き出し動向",
-        "event_type": "other",
-        "event_stage": "other",
-        "event_scope": "米国",
-        "fact_slots": [],
-        "new_facts": [
-          "あるAI企業CEOの警告を受け、米国の保護者が大学進学費用積立金(529プラン)を引き出す動きが出ていると報じられた"
-        ],
-        "structured_complete": true,
-        "raw_excerpt": "あるAI企業CEOの警告をきっかけに、米国の保護者が大学進学費用の積立制度「529プラン」から資金を引き出す動きが出ていると報じられた。",
-        "detail": "米国で、あるAI企業のCEOが発した警告をきっかけに、保護者たちが子どもの大学進学費用を積み立てる「529プラン」という制度からお金を引き出す動きが出ていると報じられた。529プランとは、将来の教育費用のためにあらかじめ積み立てる、税制優遇のある米国の貯蓄制度のことだ。\n\n記事の抜粋では、このAI企業CEOが具体的に何についてどのような警告をしたのかは明らかにされていない。タイトルからは、その警告が大学進学の価値や将来性に関わる内容だったために、保護者が積立金を引き出す判断をしたとみられる。教育費の積み立てという長期的な資産計画に、AI業界の発言が直接影響を与えた事例として注目される。\n\n子どもの教育資金を積み立てている家庭にとって、AI業界の動向が自分たちの資産計画にも関係してくる可能性がある。記事にはどのCEOの発言か、具体的な引き出し額や件数は示されていない。詳しい発言内容や影響の規模は、今後の続報を確認する必要がある。",
-        "change_summary": "AI企業CEOの発言が、米国の家庭の教育費積み立て行動に直接影響を与えた事例が報じられた。",
-        "impact_summary": "AI業界の発言が家計の長期的な資産計画にも波及し得ることを示す事例であり、情報の受け止め方に注意が必要。",
-        "action_suggestion": "どのCEOの発言か、具体的な金額や件数は記事に示されておらず、続報の確認が必要。",
-        "importance": "B",
-        "related_categories": [
-          "その他",
-          "企業・株式"
-        ],
-        "enrichment_version": "ai-radar-2026-08-30-v13-core-depth"
-      }
-    },
-    "url:https://news.google.com/rss/articles/cbmirwfbvv95cuxpajhxdknqr1lcq1frnmd1bdfwyzhwwglcvfnjetzjqjlztkm0mjjvztlzdzvyuelttlniv0xlq0tymgzzq21lz1b1zgzxehlevevhd185u00wufatq3ywtfc0znrhc2w5r1jkztzybhj3dvk5tfl2rezjnlm2qnjndurbexrwuvaxddlbrxlxvzk0ywo2z0fou1z3adi5wnbja3qwyxdbohb0odlkzzhv": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmirwfbvv95cuxpajhxdknqr1lcq1frnmd1bdfwyzhwwglcvfnjetzjqjlztkm0mjjvztlzdzvyuelttlniv0xlq0tymgzzq21lz1b1zgzxehlevevhd185u00wufatq3ywtfc0znrhc2w5r1jkztzybhj3dvk5tfl2rezjnlm2qnjndurbexrwuvaxddlbrxlxvzk0ywo2z0fou1z3adi5wnbja3qwyxdbohb0odlkzzhv",
-      "content_hash": "817b14776b8f4d6b703d88838b69ea453d58933e3650cd3faa8bd4ee45846ba2",
-      "story_key": "49eaffe29a8d983176d33a476137058ac4fe67140a91c2a739543b8cb9b33ad5",
-      "status": "enriched",
-      "processed_at": "2026-11-23T02:04:03.129Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "emergency",
-      "reason": "",
-      "result": {
-        "tool": "AIベンチマーク・研究速報",
-        "content_type": "article",
-        "expert_id": "",
-        "expert_ids": [],
-        "expert_name": "",
-        "expert_names": [],
-        "expert_role": "",
-        "expert_tier": "",
-        "platform": "",
-        "video_id": "",
-        "source_trust": "",
-        "title": "AIが発見したGhostscriptの欠陥、ファイルアップロードが侵入経路に",
-        "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPajhXdkNqR1lCQ1FrNmd1bDFwYzhwWGlCVFNJeTZJQjlZTkM0MjJVZTlzdzVYUElTTlNIV0xLQ0tYMGZZQ21LZ1B1ZGZxeHlEVEVHd185U00wUFAtQ3YwTFc0ZnRHc2w5R1JkZTZybHJ3dVk5TFl2REZjNlM2QnJNdURBeXRWUVAxdDlBRXlXVzk0YWo2Z0FoU1Z3aDI5WnBja3QwYXdBOHB0ODlkZzhV?oc=5",
-        "source_name": "iTnews",
-        "is_official": false,
-        "published_at": "2026-11-22T19:32:00.000Z",
-        "source_published_at": "2026-11-22T19:32:00.000Z",
-        "source_updated_at": "",
-        "source_date_status": "published",
-        "fetched_at": "2026-11-23T01:58:36.326Z",
-        "event_at": "",
-        "event_status": "不明",
-        "event_date_precision": "unknown",
-        "story_entities": [
-          "Ghostscript",
-          "iTnews"
-        ],
-        "primary_entity": "Ghostscript",
-        "story_subject": "AIが発見したGhostscriptの脆弱性",
-        "event_type": "security",
-        "event_stage": "investigating",
-        "event_scope": "ファイルアップロード機能",
-        "fact_slots": [],
-        "new_facts": [
-          "AIがGhostscriptというソフトの脆弱性を発見した",
-          "その脆弱性によりファイルアップロードが遠隔コード実行につながる恐れがある"
-        ],
-        "structured_complete": true,
-        "raw_excerpt": "AIが文書処理ソフト「Ghostscript」の欠陥を発見し、ファイルアップロードが外部からの遠隔操作の侵入口になり得ると報じられた。",
-        "detail": "セキュリティ専門メディアiTnewsが報じた。AIが見つけた欠陥は、文書や画像を処理するソフト「Ghostscript」に存在していた。この欠陥を突かれると、ファイルをアップロードするだけで外部から遠隔操作でプログラムを実行される恐れがある。これまでは人間の研究者が脆弱性を探すのが主流だったが、今回はAIが自動で欠陥を見つけた点が新しい。\n\n具体的な技術の仕組みや発見に使われたAIの名称など、詳しい情報は現時点で確認できていない。ただし、ファイルアップロードを経由した遠隔コード実行は、攻撃者がサーバーを乗っ取れる深刻な種類の欠陥とされる。AIが人間より速く欠陥を見つけられる可能性があり、セキュリティ業界で注目を集めている。\n\nGhostscriptを使うシステムの管理者は、修正の有無や影響範囲を確認する必要がある。現時点では深刻度や対象バージョン、修正状況は本文からは分からない。詳細情報は続報を待つ必要がある。",
-        "change_summary": "AIが自動で見つけたソフトの欠陥が、ファイルアップロードを遠隔操作の侵入口に変える恐れがあると分かった。",
-        "impact_summary": "Ghostscriptを業務システムに組み込んでいる企業は、セキュリティ対応の優先度を見直す必要が出てくる可能性がある。",
-        "action_suggestion": "修正パッチの提供状況や対象バージョンなど、詳細は続報の確認が必要。",
-        "importance": "B",
-        "related_categories": [
-          "セキュリティ",
-          "研究・技術"
-        ],
-        "enrichment_version": "ai-radar-2026-08-30-v13-core-depth"
-      }
-    },
     "url:https://www.youtube.com/watch?v=bumjb2ttac8": {
       "canonical_url": "https://www.youtube.com/watch?v=bumjb2ttac8",
       "content_hash": "d44549e31ddaead18bcb643475dabfe94192392c64fded2fe039e7634a3b96d7",
@@ -19963,17 +19590,6 @@
         "enrichment_version": "ai-radar-2026-08-30-v13-core-depth"
       }
     },
-    "url:https://news.google.com/rss/articles/cbmitefvx3lxtfbjyvl2twzvug1plxhjnmvxb0nhltuzcm1kowt4zxdev0resfc0qtltrgpivej4vgjfahcxy0h1zxbjbglfu2e2dhp4ruu": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmitefvx3lxtfbjyvl2twzvug1plxhjnmvxb0nhltuzcm1kowt4zxdev0resfc0qtltrgpivej4vgjfahcxy0h1zxbjbglfu2e2dhp4ruu",
-      "content_hash": "0ff526d8d8fcfecf5932b3ced7a23070cdd535513b584eb41fcf1d2c529df308",
-      "story_key": "6e14ae20c4dd5f20801d227284bbcc06d94ccbfab6f4cf3135878829e8b80108",
-      "status": "rejected",
-      "processed_at": "2026-12-22T02:13:28.884Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "expert",
-      "reason": "ai_skip: 対談の具体的論点が確認できず抜粋のみで内容不明"
-    },
     "url:https://news.google.com/rss/articles/cbmiy0fvx3lxte1hn1dosmlkx205welavknstkr6mukwmnk4rnrjy0i2v1v0dzrralfra3rsmmdbd2tyujnxvhy1belyqnbsslzpckpidwvjzznpcdzznuhqcuhnytzrng80s3bjna": {
       "canonical_url": "https://news.google.com/rss/articles/cbmiy0fvx3lxte1hn1dosmlkx205welavknstkr6mukwmnk4rnrjy0i2v1v0dzrralfra3rsmmdbd2tyujnxvhy1belyqnbsslzpckpidwvjzznpcdzznuhqcuhnytzrng80s3bjna",
       "content_hash": "c8b85929ebb36264289da0057c790e2e48a15223f10d10bb32383d151a50b0b5",
@@ -20250,17 +19866,6 @@
         "enrichment_version": "ai-radar-2026-08-30-v13-core-depth"
       }
     },
-    "url:https://news.google.com/rss/articles/cbmibkfvx3lxte1jtlayrlped1zievnwmxholxrgstzunw5wltfjmfdiyu4zsxvwrzrku19is3ztcwj2ctbnofpsmupux2tgtvhjovpfluzztkfklupwqwnrx1b1uw5zrfbqwflvtzrrenfnbkqyevbn": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmibkfvx3lxte1jtlayrlped1zievnwmxholxrgstzunw5wltfjmfdiyu4zsxvwrzrku19is3ztcwj2ctbnofpsmupux2tgtvhjovpfluzztkfklupwqwnrx1b1uw5zrfbqwflvtzrrenfnbkqyevbn",
-      "content_hash": "6e40614cbd878e05e8c5b54fd30775f41d697db0d1725c24427d57a7389c823b",
-      "story_key": "d9cf5f6d2a1167ffa2455d62e1711ea9e6880fb449b2d74a211ea212a32a8784",
-      "status": "rejected",
-      "processed_at": "2026-12-22T02:15:52.346Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "ai_skip: 抜粋のみで比較サイトの宣伝的な内容、具体的事実が確認できない"
-    },
     "url:https://news.google.com/rss/articles/cbmimgfbvv95cuxob3jfnk5atelot0lncui4vndzske1thpvx2d2ce5koetlei1svuxym2lxqzfvuudfc3lflu1em05bemjvy2uwc0xrsjzienlhdzf4wtnkmnpwnwppeeryoehmqkl2de9bqw9wn1vqqjnwevjiyuviqldpzvv2r2doekutwlptvwmwmvzelwwwd2tfcvj6lxnlnmpn": {
       "canonical_url": "https://news.google.com/rss/articles/cbmimgfbvv95cuxob3jfnk5atelot0lncui4vndzske1thpvx2d2ce5koetlei1svuxym2lxqzfvuudfc3lflu1em05bemjvy2uwc0xrsjzienlhdzf4wtnkmnpwnwppeeryoehmqkl2de9bqw9wn1vqqjnwevjiyuviqldpzvv2r2doekutwlptvwmwmvzelwwwd2tfcvj6lxnlnmpn",
       "content_hash": "c62a731cd8fa0077fdd9fd37826498b1da73336514123cfa8430a1bd94a3bb81",
@@ -20521,28 +20126,6 @@
         ],
         "enrichment_version": "ai-radar-2026-08-30-v13-core-depth"
       }
-    },
-    "url:https://news.google.com/rss/articles/cbmir0fvx3lxtfbtnfjsotjvnfoxnmtyz2l0bxfdqznguwnjtw5xvgpkc0vnelrfyvvpulrftxjbtglwzkzwukzwblhjofbfvnln": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmir0fvx3lxtfbtnfjsotjvnfoxnmtyz2l0bxfdqznguwnjtw5xvgpkc0vnelrfyvvpulrftxjbtglwzkzwukzwblhjofbfvnln",
-      "content_hash": "207248b047c73d1d7fedfb78502d3acf34cae906bb0d4323338941ea84d27079",
-      "story_key": "41e5ce1c09ae78853e69fa6fadbceed67310001b93ab63712494018a85ca21c9",
-      "status": "rejected",
-      "processed_at": "2026-12-22T02:17:28.453Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "emergency",
-      "reason": "ai_skip: ローカルな無料セミナー告知で宣伝性が高い"
-    },
-    "url:https://news.google.com/rss/articles/cbmibkfvx3lxte5mour5x0pcbzrxm2jfs0nqqutvmlvlz3zpsnjwejjqqlhgmgdmafrhbtvhem8wm0t4bgr0rml3wjbrcwjuympvwmm5bdf6vjjenjbnexrxc09kq2lrew5uamdystzpogpveko4cmd3": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmibkfvx3lxte5mour5x0pcbzrxm2jfs0nqqutvmlvlz3zpsnjwejjqqlhgmgdmafrhbtvhem8wm0t4bgr0rml3wjbrcwjuympvwmm5bdf6vjjenjbnexrxc09kq2lrew5uamdystzpogpveko4cmd3",
-      "content_hash": "62c2c62e40a507ff15d32a3900f181c8b9bd00e13a35ee10cc2b5d6ef93b2777",
-      "story_key": "6ba4d1b760ed9622bc004b09bc1679963c7d273096baf9735cc4ee9e4e170ed6",
-      "status": "rejected",
-      "processed_at": "2026-12-22T02:17:34.927Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "emergency",
-      "reason": "ai_skip: 見出しの繰り返しのみで本文・裏付けが確認できない"
     },
     "url:https://www.youtube.com/watch?v=8qmpzabvzsi": {
       "canonical_url": "https://www.youtube.com/watch?v=8qmpzabvzsi",
@@ -21834,61 +21417,6 @@
         "enrichment_version": "ai-radar-2026-08-30-v13-core-depth"
       }
     },
-    "url:https://news.google.com/rss/articles/cbmigafbvv95cuxpalp0nddjoey2vdbjdwtycdg3c1uyyurkdjj4us1rumnodw56rk9ha1bxctvtx2hnrdlormwtbupcyjlzouliawntb2lpn2fluwxdowpmbvztzg5zs0pddu1dxzhqdzbjrdg0agzcyvlnclzvb0d3zdn6bdl3wwzybw": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmigafbvv95cuxpalp0nddjoey2vdbjdwtycdg3c1uyyurkdjj4us1rumnodw56rk9ha1bxctvtx2hnrdlormwtbupcyjlzouliawntb2lpn2fluwxdowpmbvztzg5zs0pddu1dxzhqdzbjrdg0agzcyvlnclzvb0d3zdn6bdl3wwzybw",
-      "content_hash": "712cb84ac303c57fdad0ac6b8d3a63a699feab8a261ce61df0d12e042a75c367",
-      "story_key": "52bafa9fb704eb06d942d8660124e39fe2c4a02cba83cb70a738985a8dcf1468",
-      "status": "retry",
-      "processed_at": "2026-12-24T00:31:29.985Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "missing_or_incomplete_ai_output"
-    },
-    "url:https://news.google.com/rss/articles/cbmibkfvx3lxte44szbmr3rywffizkq1vepecmxaqw16czkywv8ybkfjotdjuc1uaur0rmvgdkvootlmmjvfak51udhruzvyymlvdjflcgz5sutla1bwz280wfm2cxo4nwlockl0d2c5nwnwsdrjzwx3": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmibkfvx3lxte44szbmr3rywffizkq1vepecmxaqw16czkywv8ybkfjotdjuc1uaur0rmvgdkvootlmmjvfak51udhruzvyymlvdjflcgz5sutla1bwz280wfm2cxo4nwlockl0d2c5nwnwsdrjzwx3",
-      "content_hash": "0052b3864e052afef81fdd2cd2fac63e1f02a444262823d35977d5829f2155c7",
-      "story_key": "d516a5161798b3e0c52147fe5bf2bdd58d8350a7ac3d4d0721dba6d1036b7a29",
-      "status": "retry",
-      "processed_at": "2026-12-24T00:31:29.985Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "missing_or_incomplete_ai_output"
-    },
-    "url:https://news.google.com/rss/articles/cbmimgfbvv95cuxosjk4cnuxmc1yaxc1twd6dnjydvrzyl9fuuj2bl9xcw1tsc16euzwdjj1surwuwpox3hlztktcmwyv1drve5rclbszglzmwj3d18yzupwee5ivg96t21fowxnnxherxdodei3lwljq0kzvwdcou8zyulydmffqtnyx3c2tnfwbmzettzrczqzbm9rslu4vdnvnhhn": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmimgfbvv95cuxosjk4cnuxmc1yaxc1twd6dnjydvrzyl9fuuj2bl9xcw1tsc16euzwdjj1surwuwpox3hlztktcmwyv1drve5rclbszglzmwj3d18yzupwee5ivg96t21fowxnnxherxdodei3lwljq0kzvwdcou8zyulydmffqtnyx3c2tnfwbmzettzrczqzbm9rslu4vdnvnhhn",
-      "content_hash": "958951b0a10a45b950d062645424c8f70603387128b801da3eb324942baa0184",
-      "story_key": "369c41e75f9c161f8d21fa17a3802d4baf5abc253205e77e6846ac84c78b91d0",
-      "status": "retry",
-      "processed_at": "2026-12-24T00:31:29.985Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "missing_or_incomplete_ai_output"
-    },
-    "url:https://news.google.com/rss/articles/cbmisafbvv95cuxnr013rflhrwhilwtmrfhvwkpvyuvinfpnwfbkvdizsmxhsxppbdjuafjlzgdouuyzuxziqtjyywkxyvftsvforvawzw55n2fsn2lostc2mlr0ri1bakrvdkktx1r0yzvcouh0whhdwki5cukzcznomvfvawi4ym52dzhvq2zpzexlnmdwmwxhbe9xmlrputzzoulmcvnkahbvenzpeer2wee5cny4s2rpza": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmisafbvv95cuxnr013rflhrwhilwtmrfhvwkpvyuvinfpnwfbkvdizsmxhsxppbdjuafjlzgdouuyzuxziqtjyywkxyvftsvforvawzw55n2fsn2lostc2mlr0ri1bakrvdkktx1r0yzvcouh0whhdwki5cukzcznomvfvawi4ym52dzhvq2zpzexlnmdwmwxhbe9xmlrputzzoulmcvnkahbvenzpeer2wee5cny4s2rpza",
-      "content_hash": "7eedc56523364f26831b4da9588839610e5da94ffdc3c75bbcd03bb37afca4e6",
-      "story_key": "878e7021c9b98c582a27a5d89d6334c6490e2a55bf5ac5ef20475053c13982a5",
-      "status": "retry",
-      "processed_at": "2026-12-24T00:31:29.985Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "missing_or_incomplete_ai_output"
-    },
-    "url:https://news.google.com/rss/articles/cbmihafbvv95cuxpvgywbg1htthqthbovhfbx25qtuximlnkmxpfmxc3owfvbgniq0pvsjdbodbhafotv2t5oxl2mdborghaawpcn0h3bkxyohhxdg9zmxz5whbodm82rwo2adv2nkxjnhu3y2uycnfhzmzjzgkzauvvlvplrlzjd3h2quvjqnu": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmihafbvv95cuxpvgywbg1htthqthbovhfbx25qtuximlnkmxpfmxc3owfvbgniq0pvsjdbodbhafotv2t5oxl2mdborghaawpcn0h3bkxyohhxdg9zmxz5whbodm82rwo2adv2nkxjnhu3y2uycnfhzmzjzgkzauvvlvplrlzjd3h2quvjqnu",
-      "content_hash": "4a239e2455bede2cfbb45675beffb292a055c457993a5b702336fe7ca3f60371",
-      "story_key": "32458deadc6523220a02e8cd5230a640f7778135728c39d595807e3819fcf6c4",
-      "status": "retry",
-      "processed_at": "2026-12-24T00:31:29.985Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "missing_or_incomplete_ai_output"
-    },
     "url:https://news.google.com/rss/articles/cbmiukfvx3lxtfbvdhjlrw4xa0ddb3niethxsnn3qmxwtdjlmtc1de9rclh2sji3bekzqlhfmklrwk5tmjjat1nywkowrxnsa1pmv05bufg5y1o4cmc": {
       "canonical_url": "https://news.google.com/rss/articles/cbmiukfvx3lxtfbvdhjlrw4xa0ddb3niethxsnn3qmxwtdjlmtc1de9rclh2sji3bekzqlhfmklrwk5tmjjat1nywkowrxnsa1pmv05bufg5y1o4cmc",
       "content_hash": "38d2229a874b358e2c44a3b1175b7a96d0edaf4974a2dbba93538dedca005a27",
@@ -22045,17 +21573,6 @@
       "lane": "regular",
       "reason": "ai_skip: 使い方ガイド記事で速報性がなく宣伝色が強い"
     },
-    "url:https://news.google.com/rss/articles/cbmizkfvx3lxte5hegtjmtn4wjloskfmsnhta3bpmeraouutr0doc1n0afdlwwvtrxfts0c1wtvlchjizmdyqzbsc0p6zk9orhlst3pmotbkrjdlnfp5edm4tgzhrtj2dtj3umjpuzvkuq": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmizkfvx3lxte5hegtjmtn4wjloskfmsnhta3bpmeraouutr0doc1n0afdlwwvtrxfts0c1wtvlchjizmdyqzbsc0p6zk9orhlst3pmotbkrjdlnfp5edm4tgzhrtj2dtj3umjpuzvkuq",
-      "content_hash": "75a8ef129eb5f338a46f14deedff63d7a754d4dd846a1c73aecbac694293812b",
-      "story_key": "e3da0735bc8768749072eefffb05f085358695f19a1df56965b2379099dfdaea",
-      "status": "retry",
-      "processed_at": "2026-12-24T00:32:36.491Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "missing_or_incomplete_ai_output"
-    },
     "url:https://news.google.com/rss/articles/cbmidefvx3lxte1ux21jb2dpmhvlvehksmjpntvwztdxavzubnhrdgfxodm2czlgqvu1v1nvchrbddlguzhvuww2rdnqsg9wcljedjffsmxtvjrqrtzubv9om3r2lwdzz1uzsnq4twvgcwnfzmffnhdkanvnrzj3": {
       "canonical_url": "https://news.google.com/rss/articles/cbmidefvx3lxte1ux21jb2dpmhvlvehksmjpntvwztdxavzubnhrdgfxodm2czlgqvu1v1nvchrbddlguzhvuww2rdnqsg9wcljedjffsmxtvjrqrtzubv9om3r2lwdzz1uzsnq4twvgcwnfzmffnhdkanvnrzj3",
       "content_hash": "3945f95134715b35ea9be16f15dae9389c4e63e13b07aa1eba837defdc089240",
@@ -22066,39 +21583,6 @@
       "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
       "lane": "regular",
       "reason": "ai_skip: 発信者や内容が不明な薄い紹介記事のため除外"
-    },
-    "url:https://news.google.com/rss/articles/cbmiakfvx3lxtfbznuf3vtnqxznpcgnpvvi4zkdvadfured2v094nw9pstzpze1hzmfztghyswfmcerux3lbttdvtfbgc00waznptzhzy3d5mtz1n1bishotbwxcy0tcofvhd2rxsefxckezv0e": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmiakfvx3lxtfbznuf3vtnqxznpcgnpvvi4zkdvadfured2v094nw9pstzpze1hzmfztghyswfmcerux3lbttdvtfbgc00waznptzhzy3d5mtz1n1bishotbwxcy0tcofvhd2rxsefxckezv0e",
-      "content_hash": "dd54fc1d09f1e0393ed5c04ffcd2d27ef823c4a51542415d60ad9fd4a452e94d",
-      "story_key": "98bf2cfb47ab2826a6a53eb27096b2243f2a28f5012a68680d1e01ee1c1c0160",
-      "status": "retry",
-      "processed_at": "2026-12-24T00:33:42.843Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "missing_or_incomplete_ai_output"
-    },
-    "url:https://news.google.com/rss/articles/cbmic0fvx3lxte5lntlicmddre11bmrjrfezdufutf83y1jaazdbwxv5busxynlcvzvrylbksvvwa1nzzudwsljjcnb0nzllrmfftfjabmk0nnhvzgpicmxjznhmne1iy2hqy1d3r2k4r2pfeedjuvjzwm82uee": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmic0fvx3lxte5lntlicmddre11bmrjrfezdufutf83y1jaazdbwxv5busxynlcvzvrylbksvvwa1nzzudwsljjcnb0nzllrmfftfjabmk0nnhvzgpicmxjznhmne1iy2hqy1d3r2k4r2pfeedjuvjzwm82uee",
-      "content_hash": "6102c73820809bf9f2705dd12312459eb700f188a305d21cf2cbf154ea4eecb6",
-      "story_key": "1c5904c66ee19d41b24ac7618cdfe97e4ba5e918d75b6688a5a5072612d5b25e",
-      "status": "retry",
-      "processed_at": "2026-12-24T00:33:42.843Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "missing_or_incomplete_ai_output"
-    },
-    "url:https://news.google.com/rss/articles/cbmidefvx3lxte1udnk5rznqy190tjfuutl0amcwzzhqqwzkvlh3b2dnbtffmv9vsgj6qkzpv1d3du1yovfrwfrxwdlgwwxvekhidjnevnbxdepcs1hcmjrhwhnpnhjqwnvvegdhsjlinuhqzzf0wtvreetmlxbq": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmidefvx3lxte1udnk5rznqy190tjfuutl0amcwzzhqqwzkvlh3b2dnbtffmv9vsgj6qkzpv1d3du1yovfrwfrxwdlgwwxvekhidjnevnbxdepcs1hcmjrhwhnpnhjqwnvvegdhsjlinuhqzzf0wtvreetmlxbq",
-      "content_hash": "8d455cefa3cfd79c1b45f8ada446fc4e6bc62cc0a9daa24f646e97e55d26dac9",
-      "story_key": "774a2cdbb2109e7062fabf9807ce1d48ed86d09031684041a6ff67f18a509cbd",
-      "status": "retry",
-      "processed_at": "2026-12-24T00:33:42.843Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "missing_or_incomplete_ai_output"
     },
     "url:https://news.google.com/rss/articles/cbmiakfvx3lxte5mr1vht3zcnzz0m0ktvkdktf9flu1qyjdkevduczvdlxljalrwv3frrvazzhbqbtzlluhfthrsa0lxajfjvnb3zukwvndouxn2mf9uwjzor1nquwjhnlncmhzlmjnrnlvwswc": {
       "canonical_url": "https://news.google.com/rss/articles/cbmiakfvx3lxte5mr1vht3zcnzz0m0ktvkdktf9flu1qyjdkevduczvdlxljalrwv3frrvazzhbqbtzlluhfthrsa0lxajfjvnb3zukwvndouxn2mf9uwjzor1nquwjhnlncmhzlmjnrnlvwswc",
@@ -23179,7 +22663,161 @@
         ],
         "home_shelf_excluded": true
       }
+    },
+    "url:https://www.youtube.com/watch?v=bzgcb8nxdt8": {
+      "canonical_url": "https://www.youtube.com/watch?v=bzgcb8nxdt8",
+      "content_hash": "bd8a66c1cfa2cf13876aae343208105ac292a3e7a177adaf0a00f0302cc0f456",
+      "story_key": "f46cd080ba0903c6292e53a47e1a737c3f79b806ad3a41da7f79ddaecd54abb2",
+      "status": "enriched",
+      "processed_at": "2026-12-24T09:25:04.823Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "expert",
+      "reason": "",
+      "result": {
+        "tool": "専門家動画・発言",
+        "content_type": "expert_video",
+        "expert_id": "shota-imai",
+        "expert_ids": [
+          "shota-imai"
+        ],
+        "expert_name": "今井翔太",
+        "expert_names": [
+          "今井翔太"
+        ],
+        "expert_role": "AI研究者・解説者",
+        "expert_tier": "core_research",
+        "platform": "YouTube",
+        "video_id": "BzGCb8nxdt8",
+        "source_trust": "trusted_host",
+        "title": "AI研究家bioshokと高橋弘樹が語る、AGIと超知能による人類滅亡リスク論",
+        "source_url": "https://www.youtube.com/watch?v=BzGCb8nxdt8",
+        "source_name": "ReHacQ−リハック−【公式】",
+        "is_official": false,
+        "published_at": "2026-12-24T06:23:30.000Z",
+        "source_published_at": "2026-12-24T06:23:30.000Z",
+        "source_updated_at": "",
+        "source_date_status": "published",
+        "fetched_at": "2026-12-24T09:23:05.806Z",
+        "event_at": "",
+        "event_status": "発表済み",
+        "event_date_precision": "unknown",
+        "story_entities": [
+          "bioshok（有路翔太）",
+          "高橋弘樹",
+          "AGI"
+        ],
+        "primary_entity": "bioshok(有路翔太)",
+        "story_subject": "AGIと超知能による人類滅亡リスクの議論",
+        "event_type": "other",
+        "event_stage": "other",
+        "event_scope": "YouTube動画",
+        "fact_slots": [],
+        "new_facts": [
+          "AI研究家の有路翔太氏(bioshok)が高橋弘樹氏と140分にわたり対談した",
+          "AGIや超知能、人類滅亡のシナリオ、米中の開発競争などが話題として扱われた"
+        ],
+        "structured_complete": true,
+        "raw_excerpt": "AI研究家の有路翔太氏（bioshok）が高橋弘樹氏と140分にわたり、AGIや超知能による人類滅亡のシナリオ、米中の開発競争などを語り合った動画。",
+        "detail": "司会の高橋弘樹氏が、AI研究家の有路翔太氏（bioshok）を招いた対談動画です。汎用人工知能（AGI）や人間の知能を超える超知能について語り合いました。140分にわたり、人類滅亡のシナリオなど幅広いテーマを扱っています。\n\n動画では、米国と中国によるAI開発競争も話題として扱われました。AIがなぜ人類を滅ぼす可能性があるのかという論点も扱われています。AIに人間を大切にするルールを組み込めるかどうかも議論されました。\n\n視聴者はAGIや超知能についての議論を学ぶきっかけになります。ただし動画内での結論や具体的な主張の詳細は示されていません。人類滅亡が起きる時期など確定した見解はまだ示されていません。",
+        "change_summary": "AGIや超知能、人類滅亡のシナリオ、米中のAI開発競争について専門家が140分語り合った点が今回の内容です。",
+        "impact_summary": "AGIや超知能のリスクに関する議論は、AI政策や安全性を考える社会全体の議論に影響する可能性があります。",
+        "action_suggestion": "動画内での具体的な結論や根拠の詳細はこの資料からは確認できず、内容は視聴して確認する必要があります。",
+        "importance": "B",
+        "related_categories": [
+          "研究・技術",
+          "政策・行政"
+        ],
+        "enrichment_version": "ai-radar-2026-08-30-v13-core-depth"
+      }
+    },
+    "url:https://www.youtube.com/watch?v=opdzqc1fvic": {
+      "canonical_url": "https://www.youtube.com/watch?v=opdzqc1fvic",
+      "content_hash": "a3078ec4efee41401eafbd6b8b353f914d5ae1fca6d059022d3bc342d5e3b7b6",
+      "story_key": "bfe34a2d9fbba1fa24c8b1b1afbcb5f46593f11fae7ce9273e1976b6b65d951c",
+      "status": "enriched",
+      "processed_at": "2026-12-24T09:25:04.823Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "expert",
+      "reason": "",
+      "result": {
+        "tool": "専門家動画・発言",
+        "content_type": "expert_video",
+        "expert_id": "tomohiro-ikeda",
+        "expert_ids": [
+          "tomohiro-ikeda"
+        ],
+        "expert_name": "池田朋弘（いけとも）",
+        "expert_names": [
+          "池田朋弘（いけとも）"
+        ],
+        "expert_role": "生成AIの仕事への活用を教える解説者",
+        "expert_tier": "practical_ai_educator",
+        "platform": "YouTube",
+        "video_id": "OpdzQc1FVIc",
+        "source_trust": "primary",
+        "title": "Geminiエージェントが無料開放、日本は対象外で今試せるのは4つのツール",
+        "source_url": "https://www.youtube.com/watch?v=OpdzQc1FVIc",
+        "source_name": "いけともch",
+        "is_official": true,
+        "published_at": "2026-12-24T03:00:19.000Z",
+        "source_published_at": "2026-12-24T03:00:19.000Z",
+        "source_updated_at": "",
+        "source_date_status": "published",
+        "fetched_at": "2026-12-24T09:23:05.806Z",
+        "event_at": "",
+        "event_status": "開始済み",
+        "event_date_precision": "unknown",
+        "story_entities": [
+          "Gemini",
+          "Google",
+          "Geminiエージェント"
+        ],
+        "primary_entity": "Google",
+        "story_subject": "Geminiエージェント無料提供",
+        "event_type": "release",
+        "event_stage": "launched",
+        "event_scope": "米国・カナダ・豪州・韓国(個人向け)、日本は対象外",
+        "fact_slots": [
+          {
+            "type": "region",
+            "scope": "Geminiエージェント提供地域",
+            "value": "米国・カナダ・豪州・韓国",
+            "normalized_value": "米国カナダ豪州韓国"
+          },
+          {
+            "type": "availability",
+            "scope": "日本での提供開始",
+            "value": "未定",
+            "normalized_value": "未定"
+          },
+          {
+            "type": "price",
+            "scope": "Tasks",
+            "value": "無料",
+            "normalized_value": "無料"
+          }
+        ],
+        "new_facts": [
+          "Googleが個人向けGeminiエージェントを無料で提供開始した",
+          "対象地域は米国・カナダ・豪州・韓国で、日本は含まれない",
+          "日本ではGeminiのTasks・Muse・Dots・Claude Duetが利用可能"
+        ],
+        "structured_complete": true,
+        "raw_excerpt": "Googleが個人向けGeminiエージェントを無料提供開始。対象は米加豪韓で、日本は初回対象外だが関連の4ツールは利用可能。",
+        "detail": "Googleが個人向けの新機能Geminiエージェントを無料で提供し始めました。メールや予定を自動で確認し、必要な時に知らせてくれるAI機能です。新しいAI機能が無料で使えるようになった点が今回の変化です。\n\n対象地域は米国・カナダ・豪州・韓国の4か国で、日本は含まれません。日本における提供開始の時期は、現時点ではまだ発表されていません。日本では今、Tasks・Muse・Dots・Claude Duetが試せます。\n\nTasksは無料で使え、Museも基本機能は無料で使えます。DotsとClaude Duetは有料プランに含まれる機能です。解説者の池田氏は、使えるものから慣れておくことを勧めています。",
+        "change_summary": "Geminiエージェントが個人向けに無料提供開始、日本は対象外で4つの代替ツールが使える点が新しい。",
+        "impact_summary": "日本のビジネス利用者は本家機能をまだ使えず、代替ツールでの先行活用が仕事の効率に影響します。",
+        "action_suggestion": "日本での提供開始時期は未発表のため、代替の4ツールの利用可否を確認する必要があります。",
+        "importance": "A",
+        "related_categories": [
+          "AIツール・モデル",
+          "EC・業務活用"
+        ],
+        "enrichment_version": "ai-radar-2026-08-30-v13-core-depth"
+      }
     }
   },
-  "updated_at": "2026-12-24T01:59:12.387Z"
+  "updated_at": "2026-12-24T09:25:04.823Z"
 }
