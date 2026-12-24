@@ -118,7 +118,9 @@ function page(item,id,next,peers=[],topic=null){
   const footer=readerAction.footer({links,next,date:displayDate(item.source_published_at||item.published_at||item.fetched_at),
     editionDate:item.editorial_published_at?displayDate(published):'',editionIso:published,qualification:item.video_report||/全編|公式説明と目次/.test(item.context_source_note||'')?'動画は公式の説明・目次に基づく要約です。':''});
   const backup=item.home_image_backup;
-  const recovery=backup?.svg&&backup.alt
+  const recovery=backup?.jpeg&&/^\/9j\/[A-Za-z0-9+/=]+$/.test(backup.jpeg)
+    ? `data-preview="${esc(backup.jpeg)}" onerror="this.onerror=null;this.src='data:image/jpeg;base64,'+this.dataset.preview"`
+    : backup?.svg&&backup.alt
     ? `data-backup="${esc(backup.svg)}" data-alt="${esc(backup.alt)}" onerror="this.onerror=null;this.nextElementSibling.textContent='編集部の解説図（実画面ではありません）';this.alt=this.dataset.alt;this.src='data:image/svg+xml;base64,'+this.dataset.backup"`
     : 'onerror="this.parentElement.remove()"';
   const picture=visual?`<figure class="article-visual${visual.kind==='brand'?' is-brand':''}"><img class="article-image" src="${esc(visual.url)}" alt="${esc(visual.alt||visual.label)}" loading="lazy" referrerpolicy="no-referrer" ${recovery}><figcaption>${esc(visual.label)}${visual.kind==='photo'?` · 写真: <a href="${esc(visual.creditUrl)}" target="_blank" rel="noopener noreferrer">${esc(visual.credit)}</a>${visual.licenseUrl?`（<a href="${esc(visual.licenseUrl)}" target="_blank" rel="noopener noreferrer">利用条件</a>）`:''}`:''}</figcaption></figure>`:'';

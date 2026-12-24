@@ -58,6 +58,7 @@ for(const id of edition.article_ids){
   delete item.reviewed_photo;
   delete item.editorial_image_url;
   delete item.editorial_image_alt;
+  delete item.editorial_photo_style;
   delete item.source_image_url;
   delete item.source_image_page_url;
   for(const key of Object.keys(item))if(key.startsWith('commons_image_'))delete item[key];
@@ -83,7 +84,8 @@ for(const id of edition.article_ids){
     if(valid&&rights&&!seen.has(hash)&&!history.has(hash)&&!pastSources.has(r.source)&&!rejected.has(id)){
       seen.add(hash);
       if(r.kind==='editorial')Object.assign(item,{editorial_image_url:path,editorial_image_alt:r.alt});
-      else {item.reviewed_photo={...r,path};pastSources.add(r.source);}
+      if(r.kind==='editorial' && r.style==='photorealistic' && r.reviewed===true)item.editorial_photo_style=r.style;
+      if(r.kind!=='editorial'){item.reviewed_photo={...r,path};pastSources.add(r.source);}
     }else console.warn('Using local figure instead of invalid, unavailable or repeated image:',id);
   }
   if(!articleVisual(item,items)){

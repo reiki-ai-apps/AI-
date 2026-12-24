@@ -4,6 +4,12 @@ import {createHash} from 'node:crypto';
 import {createRequire} from 'node:module';
 const require=createRequire(import.meta.url);
 const {articleVisual}=require('./source-image.cjs');
+const {sceneFor}=require('./photo-scenes.cjs');
+const meeting=sceneFor({title:'AIで会議の議事録を作成'});
+assert.ok(meeting.matches('File:Team_video_conference_2024.jpg'));
+for(const name of ['Video_conference_logo.jpg','AI_generated_video_conference.jpeg','Video_conference_diagram.jpg','Cat.jpg','Video_conference.png'])
+  assert.ok(!meeting.matches(name));
+assert.equal(sceneFor({title:'今週のAIニュース'}),undefined);
 const {REVIEW_VERSION,relevantCommonsImage,exactPhoto}=require('./article-image-policy.cjs');
 const pixel={title:'Google、Pixel 10を発表'};
 const cc='https://creativecommons.org/licenses/by/4.0/';
@@ -85,6 +91,8 @@ for(const id of edition.article_ids){
   assert.ok(url.pathname.startsWith('/AI-/assets/'));
   const bytes=fs.readFileSync(new URL('..'+url.pathname.slice(4),import.meta.url));
   assert.ok(bytes.length>100&&visual.alt&&item.home_image_backup?.svg,'Missing caption, bytes or offline visual: '+id);
+  if(['photo','editorial'].includes(visual.kind))
+    assert.match(item.home_image_backup.jpeg||'',/^\/9j\//,'Missing offline thumbnail; run check-visible-images.cjs --repair: '+id);
   const hash=createHash('sha256').update(bytes).digest('hex');
   assert.ok(!fingerprints.has(hash),'Duplicated file contents: '+id);
   fingerprints.add(hash);

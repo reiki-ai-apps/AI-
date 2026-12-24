@@ -12,7 +12,12 @@ if(ready(actual,feed,queue)){
   assert.ok(!ready(actual,feed,queue),'Renamed or recolored artwork is not a different image');
 }
 const ids=['a','b','c','d','e'], e={edition_day_jst:'today',article_ids:ids}, q={edition:'today',total:5,pending:[]};
-const items=ids.map((article_id,i)=>({article_id,home_top_rank:i+1,url:article_id})),v=x=>({url:x.url});
+const items=ids.map((article_id,i)=>({article_id,home_top_rank:i+1,url:article_id})),v=x=>({url:x.url,kind:'photo'});
+const mix=n=>x=>({...v(x),kind:x.home_top_rank<=n?'diagram':'photo'});
+assert.ok(ready(e,items,q,mix(1)));
+for(const n of [2,3,4,5])assert.ok(!ready(e,items,{...q,photo_mix:{photos:10}},mix(n)));
+assert.ok(!ready(e,items,q,x=>({...v(x),kind:'editorial'})));
+assert.ok(ready(e,items.map(x=>({...x,editorial_photo_style:'photorealistic'})),q,x=>({...v(x),kind:'editorial'})));
 assert.ok(ready(e,items,q,v));
 for(const count of [0,1,4])assert.ok(!ready({...e,article_ids:ids.slice(0,count)},items,q,v));
 assert.ok(!ready(e,items,{...q,pending:[{article_id:'e'}]},v));

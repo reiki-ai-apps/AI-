@@ -2325,6 +2325,8 @@
   .reader-list .reader-row{align-items:flex-start;padding-block:16px}
   .reader-list .reader-row::before{align-self:flex-start;margin-top:5px}
   .reader-list .reader-row figure[data-visual]{margin:0}
+  .reader-list .reader-row figure:is([data-visual="photo"],[data-visual="editorial"]){width:clamp(94px,27vw,148px)}
+  .reader-list .reader-row figure:is([data-visual="photo"],[data-visual="editorial"]) img{height:auto;aspect-ratio:4/3;object-fit:cover}
   .reader-list .reader-row figure:has(img[src*="-brief.svg"]){width:clamp(104px,31vw,160px)}
   .reader-list .reader-row figure img[src*="-brief.svg"]{height:auto;aspect-ratio:4/3}
   .reader-list .reader-row figure[data-visual] img{background:#132238}
@@ -2337,7 +2339,9 @@
   .radar-overview.mag-cover .overview-copy{background:#faf8f2;color:#132739}
   .radar-overview.mag-cover .overview-copy h2,.radar-overview.mag-cover .overview-copy h2 a{color:#132739}
   .radar-overview.mag-cover .overview-copy>p,.radar-overview.mag-cover .daily-cover-source,.radar-overview.mag-cover .daily-cover-note{color:#425469}
-  .radar-overview.mag-cover .daily-cover-actions a.btn{color:#075c60}
+  .radar-overview.mag-cover .daily-cover-actions a.btn.btn-primary{color:#075c60!important;-webkit-text-fill-color:#075c60;border:1px solid #52918f!important;padding:7px 14px}
+  .radar-overview.mag-cover .overview-copy :is(h2,h2 a,p,.daily-cover-actions a,.daily-cover-meta){text-shadow:none!important}
+  .radar-overview.mag-cover .daily-cover-meta .home-origin-badge{color:#075c60!important;border-color:#84bfb3}
   #frontpage-headlines{scroll-margin-top:150px}
   @media(min-width:900px){.mag-cover .overview-copy:has(.daily-cover-image){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-content:start;align-items:start}.mag-cover .radar-frontplate{grid-column:1/-1}.mag-cover .overview-copy .daily-cover-image{grid-column:1;grid-row:2/span 4}.mag-cover .overview-copy:has(.daily-cover-image)>:is(h2,p,.daily-cover-meta,.daily-cover-actions){grid-column:2}}
 </style>
@@ -3970,6 +3974,8 @@ function articleMedia(u){
 }
 function backupAttrs(item){
   const b=item.home_image_backup;
+  if(b?.jpeg&&/^\/9j\/[A-Za-z0-9+/=]+$/.test(b.jpeg))
+    return 'data-preview="'+esc(b.jpeg)+'" onerror="this.onerror=null;this.src=\'data:image/jpeg;base64,\'+this.dataset.preview"';
   if(!b?.alt||!b.svg||!/^[-A-Za-z0-9+/=]+$/.test(b.svg))return 'onerror="this.parentElement.remove()"';
   return 'data-backup="'+esc(b.svg)+'" data-backup-alt="'+esc(b.alt)+'" onerror="showStoryMap(this)"';
 }
@@ -4149,8 +4155,7 @@ function readerTopic(u){
   ])if(pattern.test(title))return label;
   return '';
 }
-function readerHeadlineRow(u){
-  const media=articleVisual(u);
+function readerHeadlineRow(u,media=articleVisual(u)){
   const topic=u.video_insight?'動画から読む':readerTopic(u);
   const thumb=media?`<figure data-visual="${esc(media.kind)}"><img src="${esc(media.url)}" alt="${esc(media.alt||media.label)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" ${backupAttrs(u)}><figcaption>${media.kind==='photo'?`<a href="${esc(media.creditUrl)}" target="_blank" rel="noopener noreferrer">資料写真 · ${esc(media.credit)}</a>`:u.reviewed_photo?.kind==='news-figure'?`<a href="${esc(media.creditUrl||'#')}" target="_blank" rel="noopener noreferrer">図解・出典 ↗</a>`:esc(media.label)}</figcaption></figure>`:'';
   return `<article class="reader-row">${thumb}<div>${topic?`<span class="reader-label">${esc(topic)}</span> `:''}${homeOriginBadge(u)} ${readProofBadge(u)}<h3><a href="${esc(publicArticleUrl(u))}">${esc(u.title)}</a></h3></div></article>`;
@@ -4333,13 +4338,23 @@ function renderHome(v){
 
   const feedList=cover?list.filter(item=>item.id!==cover.id).slice(0,4):list.slice(0,5);
   if(feedList.length)html+=`<section class="reader-list" aria-label="今日の見出し"><h2 id="frontpage-headlines" tabindex="-1">見出し一覧 <small>トップを含む${list.length}件</small></h2>`;
-  feedList.forEach(u=>{html+=readerHeadlineRow(u);});
+  // Old cached editions and the secondary shelf must not restore a wall of icons.
+  let diagramShown=coverVisual?.kind==='diagram';
+  const homeRow=u=>{
+    let media=articleVisual(u);
+    if(media?.kind==='diagram'){
+      if(diagramShown)media=null;
+      diagramShown=true;
+    }
+    return readerHeadlineRow(u,media);
+  };
+  feedList.forEach(u=>{html+=homeRow(u);});
   if(feedList.length)html+='</section>';
   if(others.length){
     const visible=others.slice(0,5),more=others.slice(5);
     const heading=visible.every(u=>u.home_display_date==='今日公開')?'今日のニュース':'今日・最近のニュース';
-    html+=`<section class="reader-list reader-extra"><h2>${heading}</h2>${visible.map(readerHeadlineRow).join('')}`;
-    if(more.length)html+=`<details><summary>もっとニュースを見る（${more.length}件）</summary>${more.map(readerHeadlineRow).join('')}</details>`;
+    html+=`<section class="reader-list reader-extra"><h2>${heading}</h2>${visible.map(homeRow).join('')}`;
+    if(more.length)html+=`<details><summary>もっとニュースを見る（${more.length}件）</summary>${more.map(homeRow).join('')}</details>`;
     html+='</section>';
   }
   html+=expertVideoHtml+homeSecondaryHtml+todayOneHtml+`</div>`;

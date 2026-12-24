@@ -49,7 +49,15 @@ async function inspect(fig,id,expected) {
   assert.ok(w>0&&x>0&&y>0&&alt&&await img.isVisible(),id+' hidden or missing alt');
   const caption=fig.locator('figcaption, :scope > a, :scope > span').first();
   assert.ok(await caption.isVisible()&&(await caption.innerText()).trim(),id+' missing caption');
-  if(fault){
+  if(fault&&expected.home_image_backup?.jpeg){
+    assert.equal(url,'data:image/jpeg;base64,'+expected.home_image_backup.jpeg,id+' offline photo mismatch');
+    const v=articleVisual(expected,[]);
+    assert.equal(alt,v.alt);
+    if(v.kind==='photo'){
+      assert.ok((await caption.innerText()).includes(v.credit));
+      assert.equal(await fig.locator('a').first().getAttribute('href'),v.creditUrl);
+    }
+  }else if(fault){
     assert.ok(url.startsWith('data:image/svg+xml;base64,')&&alt===expected.home_image_backup.alt,id+' backup failed');
     assert.match(await caption.innerText(),/解説図/);
   }else{
@@ -121,9 +129,23 @@ async function run(){
       }
       if(bad.length){
         execFileSync(process.execPath,['scripts/prepare-home-visuals.mjs',...bad],{cwd:root,stdio:'inherit'});
-        execFileSync(process.execPath,['scripts/build-public-articles.mjs'],{cwd:root,stdio:'inherit'});
         items=read('data.json');
       }
+      // A failed asset request must not turn five photos into five icons. Embed
+      // a small preview of each actual approved asset, retaining its attribution.
+      for(const id of ids){
+        const item=find(id),v=articleVisual(item,items);
+        if(!['photo','editorial'].includes(v.kind))continue;
+        item.home_image_backup.jpeg=await page.evaluate(async url=>{
+          const img=new Image(); img.src=url; await img.decode();
+          const c=document.createElement('canvas'),scale=Math.min(1,400/Math.max(img.naturalWidth,img.naturalHeight));
+          c.width=Math.round(img.naturalWidth*scale);c.height=Math.round(img.naturalHeight*scale);
+          c.getContext('2d').drawImage(img,0,0,c.width,c.height);
+          return c.toDataURL('image/jpeg',0.78).split(',')[1];
+        },v.url);
+      }
+      fs.writeFileSync(path.join(root,'data.json'),JSON.stringify(items,null,2)+'\n');
+      execFileSync(process.execPath,['scripts/build-public-articles.mjs'],{cwd:root,stdio:'inherit'});
     }
     await goto(base);
     await page.locator('.mag-cover h2 a').first().waitFor();

@@ -287,6 +287,7 @@ jobs:
           node scripts/test-video-insights.mjs
           node scripts/check-visible-images.cjs --repair
           READER_WIDTH=360 node scripts/check-visible-images.cjs --disconnect
+          node scripts/test-visual-release-gate.mjs
           node scripts/visual-release-gate.mjs
           node scripts/test-home-article-images.mjs
           node scripts/test-edition-publishing.mjs
