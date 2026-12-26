@@ -11,6 +11,14 @@ const excludedKey='ai_radar_exclude_operator_browser_v1';
 const sessionKey='sb-ncosmmesecpqhzfikpmn-auth-token';
 const registeredKey='ai_radar_unique_visitor_registered_v1';
 const prefix='ai_radar_pending_open_v2:';
+const signalPrefix='ai_radar_pending_signal_v1:';
+for(const dir of ['topics','archive']){
+  const folder=new URL('../'+dir+'/',import.meta.url);
+  for(const file of fs.readdirSync(folder,{recursive:true}).filter(f=>f.endsWith('index.html'))){
+    const page=read(dir+'/'+file.replaceAll('\\','/'));
+    assert.equal(page.split('assets/visitor-tracker.js').length,2,'one tracker on '+file);
+  }
+}
 assert.equal((html.match(/id="visitorTracker"/g)||[]).length,1);
 assert.ok(html.includes('defer src="./assets/visitor-tracker.js"'));
 assert.ok(!html.includes('APP_OPEN_EVENT_ID'),'shell must not have a second counting engine');
@@ -77,6 +85,34 @@ for(const early of [true,false]){
   assert.deepEqual(b.calls.filter(x=>x.name==='mark_reader_signal').map(x=>x.body.p_automated),[true]);
 }
 
+for(const next of ['timer','reload','operator','expired']){
+  let offline=true;
+  const b=browser({respond:async name=>{if(name==='mark_reader_signal'&&offline)throw Error('offline');}});
+  await b.settle();
+  b.emit('document','touchstart',{isTrusted:true});
+  await new Promise(resolve=>setImmediate(resolve));
+  const id=[...b.opens][0],key=signalPrefix+id;
+  assert.ok(b.storage.has(key));
+  assert.equal(b.queue().length,0,'acknowledged opening is never queued again');
+  assert.ok(!b.storage.get(key).includes('hash'));
+  offline=false;
+  if(next==='expired')b.storage.set(key,JSON.stringify({id,createdAt:Date.now()-86400001,automated:false}));
+  const restored=next==='timer'?b:browser({storage:b.storage,opens:b.opens,hidden:next==='operator'});
+  if(next==='operator')restored.ctx.window.aiRadarAnalytics.identityChanged(true);
+  if(next==='timer')await b.fire(4000);
+  await restored.settle();
+  const marks=restored.calls.filter(c=>c.name==='mark_reader_signal');
+  assert.equal(marks.length,next==='timer'?2:next==='reload'?1:0,next);
+  for(const mark of marks)assert.equal(mark.body.p_event_id,id);
+  assert.equal(b.storage.has(key),false,next);
+  assert.equal(restored.calls.filter(c=>c.name==='record_app_open_v3'&&c.body.p_event_id===id).length,next==='timer'?1:0);
+}
+for(const pathname of ['/AI-/topics/ai-tools/','/AI-/archive/']){
+  const b=browser({location:{pathname,href:'https://reiki-ai-apps.github.io'+pathname}});
+  await b.settle();
+  assert.equal(b.calls.find(c=>c.name==='record_app_open_v3').body.p_landing,'');
+  assert.ok(!b.calls.some(c=>c.name==='mark_reader_signal'),'passive visit remains unconfirmed');
+}
 for(const [label,options,expected] of [
   ['reader',{},1],
   ['returning reader',{storage:{[registeredKey]:'1'}},1],

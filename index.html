@@ -937,7 +937,7 @@
     .mobile-operator-metrics-slot .operator-metrics{display:flex;position:static;width:100%;min-height:38px;align-items:center;justify-content:space-between;gap:8px;padding:6px 12px;font-size:12px;box-shadow:0 8px 24px rgba(35,53,80,.16),0 0 18px rgba(35,205,220,.12);pointer-events:auto}
     .operator-metrics::before{display:none}.operator-funnel-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
     .operator-metrics strong{font-size:17px}
-    .operator-metrics-status{justify-self:end;padding-left:5px;font-size:7.5px}
+    .operator-metrics-status{justify-self:end;padding-left:5px;font-size:11px}
     .operator-metric-grid{grid-template-columns:1fr}
     .content{padding:16px 14px calc(92px + env(safe-area-inset-bottom))}
     .radar-overview{display:block;min-height:214px;padding:25px 23px;margin-bottom:17px;border-radius:18px}
@@ -2653,10 +2653,13 @@ function validOperatorMetrics(data){
   if(dailyOpens!==null&&(!Number.isFinite(dailyOpens)||dailyOpens<0))return null;
   const rawDailyVisitors=data?.daily_unique_browsers;
   const rawUnknownOpens=data?.daily_unknown_opens;
+  const rawPending=data?.daily_pending_browsers;
+  if(rawPending!=null&&!validCount(rawPending))return null;
   if(rawDailyVisitors!=null&&!validCount(rawDailyVisitors))return null;
   if(rawUnknownOpens!=null&&!validCount(rawUnknownOpens))return null;
   return {uniqueVisitors,dailyOpens,dailyUniqueBrowsers:rawDailyVisitors==null?null:Number(rawDailyVisitors),
     dailyUnknownOpens:rawUnknownOpens==null?null:Number(rawUnknownOpens),
+    dailyPendingBrowsers:rawPending==null?null:Number(rawPending),
     dailyOpensDate:String(data?.daily_opens_date||new Date(Date.now()+9*3600000).toISOString().slice(0,10))};
 }
 const OPERATOR_METRICS_CACHE_KEY='ai_radar_operator_metrics_snapshot_v2';
@@ -2667,6 +2670,7 @@ function cachedOperatorMetrics(userId){
     if(snapshot?.userId!==userId||!Number.isFinite(Date.parse(snapshot?.updatedAt)))return null;
     const metrics=validOperatorMetrics({unique_visitors:snapshot.metrics?.uniqueVisitors,daily_opens:snapshot.metrics?.dailyOpens,
       daily_unique_browsers:snapshot.metrics?.dailyUniqueBrowsers,daily_unknown_opens:snapshot.metrics?.dailyUnknownOpens,
+      daily_pending_browsers:snapshot.metrics?.dailyPendingBrowsers,
       daily_opens_date:snapshot.metrics?.dailyOpensDate});
     return metrics?{metrics,updatedAt:snapshot.updatedAt}:null;
   }catch(_error){return null;}
@@ -2675,7 +2679,7 @@ function displayedOperatorMetrics(){
   const metrics=memberState.operatorMetrics;
   const today=new Date(Date.now()+9*3600000).toISOString().slice(0,10);
   return metrics&&metrics.dailyOpensDate&&metrics.dailyOpensDate!==today
-    ?{...metrics,dailyOpens:null,dailyUniqueBrowsers:null,dailyUnknownOpens:null}:metrics;
+    ?{...metrics,dailyOpens:null,dailyUniqueBrowsers:null,dailyUnknownOpens:null,dailyPendingBrowsers:null}:metrics;
 }
 async function loadOperatorMetrics(){
   if(!memberClient||!memberState.user||memberState.subscription?.access_source!=='operator_grant')return null;
@@ -2687,6 +2691,7 @@ async function loadOperatorMetrics(){
     throw new Error('invalid today access insights');
   const metrics=validOperatorMetrics({unique_visitors:data?.totals?.unique_browsers,
     daily_opens:data?.summary?.opens,daily_unique_browsers:data?.summary?.unique_browsers,
+    daily_pending_browsers:data?.excluded?.pending,
     daily_unknown_opens:data?.summary?.unknown_opens,daily_opens_date:data.from});
   if(!metrics)throw new Error('invalid operator metrics');
   return metrics;
@@ -2708,13 +2713,16 @@ function operatorMetricsStatusLabel(){
 function updateOperatorMetricsBadge(badge,metrics,status,statusLabel){
   badge.className='operator-metrics';
   const unknown=metrics?.dailyUnknownOpens;
+  const pending=metrics?.dailyPendingBrowsers;
+  if(pending)statusLabel=`別途、操作未確認で判定保留 ${pending}ブラウザー。${statusLabel}`;
   badge.setAttribute('aria-label',`運営者専用。今日の推定読者${metrics?.dailyUniqueBrowsers==null?'未取得':`${metrics.dailyUniqueBrowsers}ブラウザー`}。${unknown?`識別できないアクセス${unknown}回。`:''}${statusLabel}`);
   badge.title=memberState.operatorMetricsError||statusLabel;
   badge.innerHTML='<span>今日の推定読者 <strong data-operator-daily-visitors></strong><small>ブラウザー</small></span><span class="operator-metrics-status" data-operator-metrics-status></span>';
   badge.querySelector('[data-operator-daily-visitors]').textContent=metrics?.dailyUniqueBrowsers!=null?metrics.dailyUniqueBrowsers.toLocaleString('ja-JP'):'—';
   const badgeStatus=badge.querySelector('[data-operator-metrics-status]');
   badgeStatus.className=`operator-metrics-status ${status==='live'?'is-live':status==='stale'?'is-stale':status==='error'?'is-error':''}`;
-  badgeStatus.textContent=status==='live'?(unknown?`未識別 ${unknown}回`:operatorMetricsTimeLabel(memberState.operatorMetricsUpdatedAt)):status==='stale'?'再取得待ち':status==='error'?'エラー':'確認中';
+  const liveLabel=pending?`判定保留 ${pending}`:unknown?`未識別 ${unknown}回`:operatorMetricsTimeLabel(memberState.operatorMetricsUpdatedAt);
+  badgeStatus.textContent=status==='live'?liveLabel:status==='stale'?'再取得待ち':status==='error'?'エラー':'確認中';
 }
 function knownOperatorBrowser(){
   try{return localStorage.getItem('ai_radar_exclude_operator_browser_v1')==='1';}catch(_error){return false;}

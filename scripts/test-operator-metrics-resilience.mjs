@@ -8,7 +8,7 @@ const code=section('async function operatorRpc(name,params){','function updateOp
 const refresh=section('async function refreshOperatorMetrics(){','function startOperatorMetricsRefresh(){');
 const cacheKey='ai_radar_operator_metrics_snapshot_v2';
 const report=(day,uniqueVisitors,dailyUniqueBrowsers,dailyOpens,unknownOpens=0)=>({version:1,filter_version:1,period:'today',timezone:'Asia/Tokyo',from:day,
-  totals:{unique_browsers:uniqueVisitors},summary:{unique_browsers:dailyUniqueBrowsers,opens:dailyOpens,unknown_opens:unknownOpens}});
+  excluded:{pending:9},totals:{unique_browsers:uniqueVisitors},summary:{unique_browsers:dailyUniqueBrowsers,opens:dailyOpens,unknown_opens:unknownOpens}});
 function setup(){
   let now=Date.parse('2026-09-11T14:59:59Z'),id=0;
   class Clock extends Date{constructor(...args){super(...(args.length?args:[now]));}static now(){return now;}}
@@ -45,10 +45,12 @@ function setup(){
   assert.equal(b.state.operatorMetricsStatus,'live');
   assert.ok(b.storage.has(cacheKey),'successful values persist for reload');
   assert.equal(b.ctx.cachedOperatorMetrics('owner').metrics.uniqueVisitors,97);
+  assert.equal(b.ctx.cachedOperatorMetrics('owner').metrics.dailyPendingBrowsers,9);
   assert.equal(b.ctx.cachedOperatorMetrics('other'),null,'another account cannot restore owner snapshot');
   b.setTime('2026-09-11T15:00:00Z');
   assert.equal(b.ctx.displayedOperatorMetrics().dailyOpens,null,'yesterday daily count cannot appear as today');
   assert.equal(b.ctx.displayedOperatorMetrics().dailyUniqueBrowsers,null,'yesterday visitors cannot appear as today');
+  assert.equal(b.ctx.displayedOperatorMetrics().dailyPendingBrowsers,null);
   assert.equal(b.ctx.displayedOperatorMetrics().uniqueVisitors,97,'cumulative total survives midnight');
   assert.match(b.ctx.operatorMetricsTimeLabel(b.state.operatorMetricsUpdatedAt),/9\/11/,'older verification includes date');
   b.ctx.memberClient.rpc=async()=>{throw Error('network failed');};
@@ -117,6 +119,10 @@ function setup(){
   assert.equal(elements.get('mobileOperatorMetricsSlot').hidden,false,'verified operator sees the mobile counter');
   assert.match(elements.get('mobileOperatorMetrics').innerHTML,/今日の推定読者/);
   assert.equal(elements.get('mobileOperatorMetrics').fields.get('[data-operator-daily-visitors]').textContent,'4');
+  ctx.displayedOperatorMetrics=()=>({dailyUniqueBrowsers:0,dailyPendingBrowsers:9});
+  ctx.renderOperatorMetrics();
+  assert.equal(elements.get('mobileOperatorMetrics').fields.get('[data-operator-daily-visitors]').textContent,'0');
+  assert.equal(elements.get('mobileOperatorMetrics').fields.get('[data-operator-metrics-status]').textContent,'判定保留 9');
   state.subscription=null;storage.set('ai_radar_exclude_operator_browser_v1','1');ctx.renderOperatorMetrics();
   assert.match(elements.get('mobileOperatorMetrics').innerHTML,/ログイン/,'signed-out operator sees a login path');
   assert.doesNotMatch(elements.get('mobileOperatorMetrics').innerHTML,/data-operator-daily-visitors/,'signed-out view does not reveal private counts');

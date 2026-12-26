@@ -88,7 +88,7 @@
     if(!x)return '';
     return '<h4>推定読者 '+count(data.summary.unique_browsers)+' ブラウザー</h4>'+
       '<p>集計から除外：自動巡回の疑い '+count(x.automated)+' ／ 判定保留 '+count(x.pending)+' ブラウザー</p>'+
-      '<p>タップなどの操作があったブラウザーを重複なく数えます。操作のない閲覧は保留です。実人数とは異なります。'+
+      '<p>2026年12月20日の切り替え以降、タップなどの操作があったブラウザーを重複なく数えます。読むだけで操作がない場合は判定保留です。実人数とは異なります。'+
       (x.legacy_browsers?'変更前の記録から巡回の疑いを除いた推定値を含みます。':'')+
       (x.unidentified_opens?'識別できない閲覧 '+count(x.unidentified_opens)+' 回も除外しています。':'')+'</p>';
   }

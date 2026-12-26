@@ -11,18 +11,49 @@
   const REVIEWER='ai_radar_public_reviewer_v1';
   const REGISTERED='ai_radar_unique_visitor_registered_v1';
   const PREFIX='ai_radar_pending_open_v2:';
+  const SIGNAL='ai_radar_pending_signal_v1:';
+  const signals=new Map(),sending=new Set();
   const memory=new Map();
   let active=false,started=false,inFlight=null,retryTimer=null,failures=0;
   let identityOverride=null;
   let hashPromise=null,v2RetryAt=0,firstOpening=true;
   let currentOpen=null;
-  async function sendEvidence(item){
+  // Acknowledging an open does not acknowledge a tap. Keep only its UUID,
+  // timestamp and bot flag across navigation, within the RPC's 24h window.
+  function forgetSignal(id){
+    signals.delete(id);
+    try{localStorage.removeItem(SIGNAL+id);}catch{}
+  }
+  function pendingSignals(){
+    try{for(let i=0;i<localStorage.length;i++){
+      const key=localStorage.key(i);
+      if(!key?.startsWith(SIGNAL))continue;
+      const item=object(get(key));
+      if(item&&key===SIGNAL+item.id&&/^[0-9a-f-]{36}$/i.test(item.id)&&
+        Number.isFinite(item.createdAt)&&typeof item.automated==='boolean')signals.set(item.id,item);
+    }}catch{}
+    return [...signals.values()];
+  }
+  async function deliverSignal(item,hash){
+    if(sending.has(item.id)||excluded()||!isPublicPage())return;
+    if(Date.now()-item.createdAt>=86400000){forgetSignal(item.id);return;}
+    sending.add(item.id);
+    try{
+      hash=hash||await getHash();
+      if(!hash||excluded()){forgetSignal(item.id);return;}
+      if(await rpc('mark_reader_signal',{p_event_id:item.id,p_visitor_key_hash:hash,
+        p_automated:item.automated})!==true)throw Error('signal not acknowledged');
+      forgetSignal(item.id);
+    }catch{retry();}
+    finally{sending.delete(item.id);}
+  }
+  function sendEvidence(item){
     if(!item?.hash||item.sent||(!item.interacted&&!item.automated)||excluded()||!isPublicPage())return;
     item.sent=true;
-    try{
-      item.sent=await rpc('mark_reader_signal',{p_event_id:item.id,p_visitor_key_hash:item.hash,
-        p_automated:!!item.automated})===true;
-    }catch{item.sent=false;} // Retry on the next gesture or reconnect, never replay an open.
+    const signal={id:item.id,createdAt:item.createdAt,automated:!!item.automated};
+    signals.set(item.id,signal);
+    put(SIGNAL+item.id,JSON.stringify(signal));
+    void deliverSignal(signal,item.hash);
   }
   function noteReader(event){
     const item=currentOpen;
@@ -55,6 +86,7 @@
   function excludeBrowser(){
     identityOverride='operator';put(EXCLUDED,'1');
     for(const item of pending())forget(item.id);
+    for(const item of pendingSignals())forgetSignal(item.id);
     if(retryTimer!==null){clearTimeout(retryTimer);retryTimer=null;}
   }
   async function rpc(name,body={},token=KEY){
@@ -155,8 +187,10 @@
     inFlight=(async()=>{
       try{
         if(!await isReader())return;
+        const queued=pendingSignals();
         const results=await Promise.allSettled([registerUnique(),sendOpens()]);
-        if(results.some(result=>result.status==='rejected'))retry();
+        for(const item of queued)if(signals.has(item.id))await deliverSignal(item);
+        if(results.some(result=>result.status==='rejected')||[...signals.keys()].some(id=>!sending.has(id)))retry();
         else{failures=0;if(pending().length)retry();}
       }catch{retry();}
       finally{inFlight=null;}
@@ -182,7 +216,8 @@
     const campaign=/^kizashi-[a-z0-9-]{1,64}$/.test(value)?value:'';
     const article=url.pathname.match(/\/articles\/(article_[A-Za-z0-9_-]{8,90})\//)?.[1];
     const guide=url.pathname.match(/\/guides\/([a-z0-9-]{1,64})\//)?.[1];
-    return {campaign,landing:article||(guide?'guide-'+guide:'home')};
+    const listing=/\/AI-\/(topics|archive)\//.test(url.pathname);
+    return {campaign,landing:article||(guide?'guide-'+guide:listing?'':'home')};
   }
   function sourceGroup(){
     const classify=value=>{
