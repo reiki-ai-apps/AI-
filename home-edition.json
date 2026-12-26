@@ -7,54 +7,59 @@
     "13:17",
     "19:17"
   ],
-  "window_start": "2026-12-24T11:29:28.963Z",
-  "window_end": "2026-12-25T18:59:59.635Z",
-  "last_window_end": "2026-12-25T18:59:59.635Z",
-  "last_checked_at": "2026-12-25T19:04:53.150Z",
-  "last_published_at": "2026-12-25T19:04:53.150Z",
-  "home_content_changed_at": "2026-12-25T19:04:53.150Z",
+  "window_start": "2026-12-25T18:59:59.635Z",
+  "window_end": "2026-12-26T10:59:10.860Z",
+  "last_window_end": "2026-12-26T10:59:10.860Z",
+  "last_checked_at": "2026-12-26T11:02:02.385Z",
+  "last_published_at": "2026-12-26T11:02:02.385Z",
+  "home_content_changed_at": "2026-12-26T11:02:02.385Z",
   "consecutive_unchanged_editions": 0,
   "consecutive_zero_candidate_editions": 0,
   "update_health": "HEALTHY",
   "update_health_reasons": [],
   "edition_status": "NEW_STORIES",
-  "candidate_count": 9,
-  "distinct_candidate_count": 9,
+  "candidate_count": 4,
+  "distinct_candidate_count": 4,
   "duplicate_candidate_count": 0,
   "duplicate_groups": [],
-  "novel_candidate_count": 9,
+  "novel_candidate_count": 4,
   "cross_edition_duplicate_count": 0,
   "cross_edition_duplicate_groups": [],
   "selected_count": 5,
   "target_selected_count": 5,
   "minimum_selected_count": 3,
-  "new_selected_count": 5,
-  "continued_selected_count": 0,
-  "tool_evolution_selected_count": 2,
+  "new_selected_count": 4,
+  "continued_selected_count": 1,
+  "tool_evolution_selected_count": 1,
   "carried_forward": false,
-  "partially_carried_forward": false,
+  "partially_carried_forward": true,
   "article_ids": [
-    "article_0d6766f762321957ddbd",
-    "article_be586760875fbd853d02",
-    "article_1da2793c4bed33f6d048",
-    "article_8cab642ebc50355a288b",
-    "article_026a576c33c9144fc5b3"
+    "article_be586760875fbd853d02_rev_dfa6f5421ad7",
+    "article_cb1664802e8374ceee9d",
+    "article_3cf62594f3816cf03b1f",
+    "article_acce06593f26aa364eb6",
+    "article_e8d9b9172a0be98c54b5"
   ],
   "new_article_ids": [
-    "article_0d6766f762321957ddbd",
-    "article_be586760875fbd853d02",
-    "article_1da2793c4bed33f6d048",
-    "article_8cab642ebc50355a288b",
-    "article_026a576c33c9144fc5b3"
+    "article_cb1664802e8374ceee9d",
+    "article_3cf62594f3816cf03b1f",
+    "article_acce06593f26aa364eb6",
+    "article_e8d9b9172a0be98c54b5"
   ],
-  "continued_article_ids": [],
-  "continuation_sources": {},
+  "continued_article_ids": [
+    "article_be586760875fbd853d02_rev_dfa6f5421ad7"
+  ],
+  "continuation_sources": {
+    "article_be586760875fbd853d02_rev_dfa6f5421ad7": "previous_edition"
+  },
   "daily_unique_rule": "前の日（日本時間）までにホームへ載せた記事と同じ出来事の記事は、二度とホームへ載せない",
   "edition_day_jst": "2026-12-26",
-  "same_day_article_ids": [],
+  "same_day_article_ids": [
+    "article_be586760875fbd853d02_rev_dfa6f5421ad7"
+  ],
   "first_time_article_ids": [],
   "repeated_from_previous_day_ids": [],
-  "blocked_previous_day_count": 33,
+  "blocked_previous_day_count": 25,
   "home_shown_days": {
     "article_730c1e906529abdc4a62": "2026-10-24",
     "article_4363ed6a8a73c54c0dca": "2026-10-24",
@@ -536,7 +541,12 @@
     "article_be586760875fbd853d02": "2026-12-26",
     "article_1da2793c4bed33f6d048": "2026-12-26",
     "article_8cab642ebc50355a288b": "2026-12-26",
-    "article_026a576c33c9144fc5b3": "2026-12-26"
+    "article_026a576c33c9144fc5b3": "2026-12-26",
+    "article_be586760875fbd853d02_rev_dfa6f5421ad7": "2026-12-26",
+    "article_cb1664802e8374ceee9d": "2026-12-26",
+    "article_3cf62594f3816cf03b1f": "2026-12-26",
+    "article_acce06593f26aa364eb6": "2026-12-26",
+    "article_e8d9b9172a0be98c54b5": "2026-12-26"
   },
   "home_shown_story_log": [
     {
@@ -3227,38 +3237,183 @@
       "selected_at": "2026-12-25T19:04:53.150Z",
       "edition_window_end": "2026-12-25T18:59:59.635Z",
       "shown_day": "2026-12-26"
+    },
+    {
+      "article_id": "article_be586760875fbd853d02_rev_dfa6f5421ad7",
+      "story_id": "story_7f1e63e21199da5fca",
+      "title": "テスラ、国内で車載ソフト更新を配信開始 IntelチップのModel 3/YもGrok対応に",
+      "primary_entity": "Tesla",
+      "story_subject": "テスラ ホリデーアップデート2026.44.25.2(Grok対応拡大)",
+      "event_type": "release",
+      "event_stage": "launched",
+      "event_scope": "日本",
+      "story_entities": [
+        "Tesla",
+        "Grok",
+        "xAI",
+        "tesla",
+        "grok"
+      ],
+      "fact_slots": [
+        {
+          "type": "version",
+          "scope": "テスラ車載ソフトウェア",
+          "value": "2026.44.25.2",
+          "normalized_value": "2026.44.25.2"
+        },
+        {
+          "type": "region",
+          "scope": "配信地域",
+          "value": "日本",
+          "normalized_value": "japan"
+        }
+      ],
+      "relation_type": "new",
+      "dedupe_decision": "uncertain",
+      "previous_article_id": "",
+      "selected_at": "2026-12-26T11:02:02.385Z",
+      "edition_window_end": "2026-12-26T10:59:10.860Z",
+      "shown_day": "2026-12-26"
+    },
+    {
+      "article_id": "article_cb1664802e8374ceee9d",
+      "story_id": "story_978ea6cd621960d597",
+      "title": "富士通CTOが国産CPU「モナカ」の優位性に自信、NVIDIAやArmにも強気姿勢",
+      "primary_entity": "富士通",
+      "story_subject": "国産CPU「モナカ」",
+      "event_type": "other",
+      "event_stage": "other",
+      "event_scope": "日本国内(半導体開発)",
+      "story_entities": [
+        "富士通",
+        "モナカ",
+        "NVIDIA",
+        "nvidia",
+        "no.1"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-26T11:02:02.385Z",
+      "edition_window_end": "2026-12-26T10:59:10.860Z",
+      "shown_day": "2026-12-26"
+    },
+    {
+      "article_id": "article_3cf62594f3816cf03b1f",
+      "story_id": "story_a726e7fec9a7ebc133",
+      "title": "政府のAI活用、自動実行の利用が対話型を初めて逆転",
+      "primary_entity": "デジタル庁",
+      "story_subject": "源内(政府AIシステム)の利用統計",
+      "event_type": "other",
+      "event_stage": "other",
+      "event_scope": "日本政府内",
+      "story_entities": [
+        "デジタル庁"
+      ],
+      "fact_slots": [
+        {
+          "type": "count",
+          "scope": "エージェント実行回数(1日あたり)",
+          "value": "46720回",
+          "normalized_value": "46720"
+        },
+        {
+          "type": "count",
+          "scope": "源内利用者数",
+          "value": "36000人",
+          "normalized_value": "36000"
+        },
+        {
+          "type": "count",
+          "scope": "対象職員数",
+          "value": "180000人",
+          "normalized_value": "180000"
+        }
+      ],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-26T11:02:02.385Z",
+      "edition_window_end": "2026-12-26T10:59:10.860Z",
+      "shown_day": "2026-12-26"
+    },
+    {
+      "article_id": "article_acce06593f26aa364eb6",
+      "story_id": "story_d5f9c08e5e5010b423",
+      "title": "ムーンショットAIが「Kimi K3.2 Flash」を発表、出力単価88%減でもタスク費用は66%減",
+      "primary_entity": "ムーンショットAI",
+      "story_subject": "Kimi K3.2 Flash",
+      "event_type": "release",
+      "event_stage": "announced",
+      "event_scope": "不明",
+      "story_entities": [
+        "ムーンショットAI",
+        "Kimi K3.2 Flash",
+        "ムーンショットai",
+        "kimik3.2flash",
+        "moonshot-ai"
+      ],
+      "fact_slots": [
+        {
+          "type": "price",
+          "scope": "出力単価の下落率",
+          "value": "88%減",
+          "normalized_value": "88%"
+        },
+        {
+          "type": "price",
+          "scope": "タスク費用の下落率",
+          "value": "66%減",
+          "normalized_value": "66%"
+        }
+      ],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-26T11:02:02.385Z",
+      "edition_window_end": "2026-12-26T10:59:10.860Z",
+      "shown_day": "2026-12-26"
+    },
+    {
+      "article_id": "article_e8d9b9172a0be98c54b5",
+      "story_id": "story_c1238d92fb7a1653f4",
+      "title": "セキュリティ企業Sablefellが650万ユーロを調達、AIサイバー防御技術を開発へ",
+      "primary_entity": "Sablefell",
+      "story_subject": "AIサイバーセキュリティ防御システム開発",
+      "event_type": "funding",
+      "event_stage": "announced",
+      "event_scope": "不明",
+      "story_entities": [
+        "Sablefell",
+        "sablefell"
+      ],
+      "fact_slots": [
+        {
+          "type": "amount",
+          "scope": "資金調達額",
+          "value": "€6.5 million",
+          "normalized_value": "6500000"
+        }
+      ],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-26T11:02:02.385Z",
+      "edition_window_end": "2026-12-26T10:59:10.860Z",
+      "shown_day": "2026-12-26"
     }
   ],
   "scores": {
-    "article_0d6766f762321957ddbd": {
-      "article_id": "article_0d6766f762321957ddbd",
-      "total": 85,
-      "breakdown": {
-        "importance": 45,
-        "topicality": 20,
-        "scope": 10,
-        "authority": 5,
-        "freshness": 5,
-        "tool_evolution": 0,
-        "economic_only": 0,
-        "penalty": 0
-      },
-      "reasons": [
-        "重要度A",
-        "制度・安全への影響",
-        "大きな製品・市場変化"
-      ],
-      "published_at": "2026-12-25T02:25:07.000Z"
-    },
-    "article_be586760875fbd853d02": {
-      "article_id": "article_be586760875fbd853d02",
-      "total": 80,
+    "article_be586760875fbd853d02_rev_dfa6f5421ad7": {
+      "article_id": "article_be586760875fbd853d02_rev_dfa6f5421ad7",
+      "total": 75,
       "breakdown": {
         "importance": 25,
         "topicality": 15,
         "scope": 6,
         "authority": 5,
-        "freshness": 5,
+        "freshness": 0,
         "tool_evolution": 24,
         "economic_only": 0,
         "penalty": 0
@@ -3271,55 +3426,15 @@
       ],
       "published_at": "2026-12-25T03:38:55.000Z"
     },
-    "article_1da2793c4bed33f6d048": {
-      "article_id": "article_1da2793c4bed33f6d048",
-      "total": 79,
+    "article_cb1664802e8374ceee9d": {
+      "article_id": "article_cb1664802e8374ceee9d",
+      "total": 54,
       "breakdown": {
         "importance": 25,
-        "topicality": 10,
+        "topicality": 15,
         "scope": 6,
         "authority": 5,
-        "freshness": 9,
-        "tool_evolution": 24,
-        "economic_only": 0,
-        "penalty": 0
-      },
-      "reasons": [
-        "重要度B",
-        "大きな製品・市場変化",
-        "AIツールの新機能・実践価値"
-      ],
-      "published_at": "2026-12-25T14:25:00.000Z"
-    },
-    "article_8cab642ebc50355a288b": {
-      "article_id": "article_8cab642ebc50355a288b",
-      "total": 77,
-      "breakdown": {
-        "importance": 45,
-        "topicality": 17,
-        "scope": 6,
-        "authority": 5,
-        "freshness": 4,
-        "tool_evolution": 0,
-        "economic_only": 0,
-        "penalty": 0
-      },
-      "reasons": [
-        "重要度A",
-        "制度・安全への影響",
-        "重要な経営・研究体制"
-      ],
-      "published_at": "2026-12-24T23:20:00.000Z"
-    },
-    "article_026a576c33c9144fc5b3": {
-      "article_id": "article_026a576c33c9144fc5b3",
-      "total": 69,
-      "breakdown": {
-        "importance": 25,
-        "topicality": 20,
-        "scope": 10,
-        "authority": 5,
-        "freshness": 9,
+        "freshness": 3,
         "tool_evolution": 0,
         "economic_only": 0,
         "penalty": 0
@@ -3327,33 +3442,72 @@
       "reasons": [
         "重要度B",
         "主要AI企業・基盤",
-        "制度・安全への影響",
-        "重要な経営・研究体制"
+        "大きな製品・市場変化"
       ],
-      "published_at": "2026-12-25T16:56:06.000Z"
+      "published_at": "2026-12-25T23:03:09.000Z"
+    },
+    "article_3cf62594f3816cf03b1f": {
+      "article_id": "article_3cf62594f3816cf03b1f",
+      "total": 53,
+      "breakdown": {
+        "importance": 25,
+        "topicality": 10,
+        "scope": 10,
+        "authority": 5,
+        "freshness": 3,
+        "tool_evolution": 0,
+        "economic_only": 0,
+        "penalty": 0
+      },
+      "reasons": [
+        "重要度B",
+        "制度・安全への影響"
+      ],
+      "published_at": "2026-12-25T23:00:03.000Z"
+    },
+    "article_acce06593f26aa364eb6": {
+      "article_id": "article_acce06593f26aa364eb6",
+      "total": 46,
+      "breakdown": {
+        "importance": 25,
+        "topicality": 10,
+        "scope": 6,
+        "authority": 5,
+        "freshness": 0,
+        "tool_evolution": 0,
+        "economic_only": 0,
+        "penalty": 0
+      },
+      "reasons": [
+        "重要度B",
+        "大きな製品・市場変化",
+        "遅れて確認できた新着"
+      ],
+      "published_at": "2026-12-25T17:10:34.000Z"
+    },
+    "article_e8d9b9172a0be98c54b5": {
+      "article_id": "article_e8d9b9172a0be98c54b5",
+      "total": 44,
+      "breakdown": {
+        "importance": 25,
+        "topicality": 20,
+        "scope": 10,
+        "authority": 5,
+        "freshness": 2,
+        "tool_evolution": 0,
+        "economic_only": -18,
+        "penalty": 0
+      },
+      "reasons": [
+        "重要度B",
+        "制度・安全への影響",
+        "大きな製品・市場変化",
+        "経済・投資中心の記事はホームで抑制"
+      ],
+      "published_at": "2026-12-25T22:13:16.000Z"
     }
   },
   "recent_story_history": [
-    {
-      "article_id": "article_f46d7dc2b1840ede3b2c",
-      "story_id": "story_49373cf1470563bb05",
-      "title": "DeepSeek、6月に続き大型資金調達か",
-      "primary_entity": "DeepSeek",
-      "story_subject": "DeepSeekの資金調達",
-      "event_type": "funding",
-      "event_stage": "announced",
-      "event_scope": "中国・世界のAI業界",
-      "story_entities": [
-        "DeepSeek",
-        "deepseek"
-      ],
-      "fact_slots": [],
-      "relation_type": "new",
-      "dedupe_decision": "uncertain",
-      "previous_article_id": "",
-      "selected_at": "2026-12-23T00:46:10.326Z",
-      "edition_window_end": "2026-12-23T00:32:52.386Z"
-    },
     {
       "article_id": "article_6661759da9b5270d27af_rev_4f6bd5f5e779",
       "story_id": "story_64ffa7ec959fba8f91",
@@ -3907,6 +4061,166 @@
       "previous_article_id": "",
       "selected_at": "2026-12-25T19:04:53.150Z",
       "edition_window_end": "2026-12-25T18:59:59.635Z"
+    },
+    {
+      "article_id": "article_be586760875fbd853d02_rev_dfa6f5421ad7",
+      "story_id": "story_7f1e63e21199da5fca",
+      "title": "テスラ、国内で車載ソフト更新を配信開始 IntelチップのModel 3/YもGrok対応に",
+      "primary_entity": "Tesla",
+      "story_subject": "テスラ ホリデーアップデート2026.44.25.2(Grok対応拡大)",
+      "event_type": "release",
+      "event_stage": "launched",
+      "event_scope": "日本",
+      "story_entities": [
+        "Tesla",
+        "Grok",
+        "xAI",
+        "tesla",
+        "grok"
+      ],
+      "fact_slots": [
+        {
+          "type": "version",
+          "scope": "テスラ車載ソフトウェア",
+          "value": "2026.44.25.2",
+          "normalized_value": "2026.44.25.2"
+        },
+        {
+          "type": "region",
+          "scope": "配信地域",
+          "value": "日本",
+          "normalized_value": "japan"
+        }
+      ],
+      "relation_type": "new",
+      "dedupe_decision": "uncertain",
+      "previous_article_id": "",
+      "selected_at": "2026-12-26T11:02:02.385Z",
+      "edition_window_end": "2026-12-26T10:59:10.860Z"
+    },
+    {
+      "article_id": "article_cb1664802e8374ceee9d",
+      "story_id": "story_978ea6cd621960d597",
+      "title": "富士通CTOが国産CPU「モナカ」の優位性に自信、NVIDIAやArmにも強気姿勢",
+      "primary_entity": "富士通",
+      "story_subject": "国産CPU「モナカ」",
+      "event_type": "other",
+      "event_stage": "other",
+      "event_scope": "日本国内(半導体開発)",
+      "story_entities": [
+        "富士通",
+        "モナカ",
+        "NVIDIA",
+        "nvidia",
+        "no.1"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-26T11:02:02.385Z",
+      "edition_window_end": "2026-12-26T10:59:10.860Z"
+    },
+    {
+      "article_id": "article_3cf62594f3816cf03b1f",
+      "story_id": "story_a726e7fec9a7ebc133",
+      "title": "政府のAI活用、自動実行の利用が対話型を初めて逆転",
+      "primary_entity": "デジタル庁",
+      "story_subject": "源内(政府AIシステム)の利用統計",
+      "event_type": "other",
+      "event_stage": "other",
+      "event_scope": "日本政府内",
+      "story_entities": [
+        "デジタル庁"
+      ],
+      "fact_slots": [
+        {
+          "type": "count",
+          "scope": "エージェント実行回数(1日あたり)",
+          "value": "46720回",
+          "normalized_value": "46720"
+        },
+        {
+          "type": "count",
+          "scope": "源内利用者数",
+          "value": "36000人",
+          "normalized_value": "36000"
+        },
+        {
+          "type": "count",
+          "scope": "対象職員数",
+          "value": "180000人",
+          "normalized_value": "180000"
+        }
+      ],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-26T11:02:02.385Z",
+      "edition_window_end": "2026-12-26T10:59:10.860Z"
+    },
+    {
+      "article_id": "article_acce06593f26aa364eb6",
+      "story_id": "story_d5f9c08e5e5010b423",
+      "title": "ムーンショットAIが「Kimi K3.2 Flash」を発表、出力単価88%減でもタスク費用は66%減",
+      "primary_entity": "ムーンショットAI",
+      "story_subject": "Kimi K3.2 Flash",
+      "event_type": "release",
+      "event_stage": "announced",
+      "event_scope": "不明",
+      "story_entities": [
+        "ムーンショットAI",
+        "Kimi K3.2 Flash",
+        "ムーンショットai",
+        "kimik3.2flash",
+        "moonshot-ai"
+      ],
+      "fact_slots": [
+        {
+          "type": "price",
+          "scope": "出力単価の下落率",
+          "value": "88%減",
+          "normalized_value": "88%"
+        },
+        {
+          "type": "price",
+          "scope": "タスク費用の下落率",
+          "value": "66%減",
+          "normalized_value": "66%"
+        }
+      ],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-26T11:02:02.385Z",
+      "edition_window_end": "2026-12-26T10:59:10.860Z"
+    },
+    {
+      "article_id": "article_e8d9b9172a0be98c54b5",
+      "story_id": "story_c1238d92fb7a1653f4",
+      "title": "セキュリティ企業Sablefellが650万ユーロを調達、AIサイバー防御技術を開発へ",
+      "primary_entity": "Sablefell",
+      "story_subject": "AIサイバーセキュリティ防御システム開発",
+      "event_type": "funding",
+      "event_stage": "announced",
+      "event_scope": "不明",
+      "story_entities": [
+        "Sablefell",
+        "sablefell"
+      ],
+      "fact_slots": [
+        {
+          "type": "amount",
+          "scope": "資金調達額",
+          "value": "€6.5 million",
+          "normalized_value": "6500000"
+        }
+      ],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-26T11:02:02.385Z",
+      "edition_window_end": "2026-12-26T10:59:10.860Z"
     }
   ]
 }
