@@ -21325,14 +21325,14 @@
     },
     "url:https://www.youtube.com/watch?v=1xiraw6ft2u": {
       "canonical_url": "https://www.youtube.com/watch?v=1xiraw6ft2u",
-      "content_hash": "b3cf42f654fcfd4f4d556982711bd9d4a32f10eeffa7dd05af4b81c2677c5ae8",
+      "content_hash": "028fb517a6fe0d1284badd8a30ca06e0940e4921863a60dedf3475ef7d562e51",
       "story_key": "baee6137230cfd600268f23796cbef115cde5aec7e1da0c40dbd80d607ed1ca6",
       "status": "rejected",
-      "processed_at": "2026-12-26T00:12:53.946Z",
+      "processed_at": "2026-12-26T11:01:22.457Z",
       "model": "claude-sonnet-5",
       "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
       "lane": "expert",
-      "reason": "ai_skip: 政治党首配信で具体的AI技術内容が乏しい"
+      "reason": "ai_skip: 政治活動報告が中心でAIの具体的内容が薄い"
     },
     "url:https://www.youtube.com/watch?v=p9y9tcbenb4": {
       "canonical_url": "https://www.youtube.com/watch?v=p9y9tcbenb4",
@@ -21697,6 +21697,73 @@
       "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
       "lane": "expert",
       "reason": "ai_skip: 説明文なく具体的発言内容が確認できない"
+    },
+    "url:https://www.youtube.com/watch?v=gp8hk6s5jei": {
+      "canonical_url": "https://www.youtube.com/watch?v=gp8hk6s5jei",
+      "content_hash": "799be26963744593b90d2f8ea0bcdcae70839f0aca2686348c021a353cf46c38",
+      "story_key": "a46fd72228ef84b60f34aeb7778637d6516e31111b67050986fc7b1c57bd66ef",
+      "status": "enriched",
+      "processed_at": "2026-12-26T11:01:16.682Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "expert",
+      "reason": "",
+      "result": {
+        "tool": "専門家動画・発言",
+        "content_type": "expert_video",
+        "expert_id": "takahiro-anno",
+        "expert_ids": [
+          "takahiro-anno"
+        ],
+        "expert_name": "安野貴博",
+        "expert_names": [
+          "安野貴博"
+        ],
+        "expert_role": "AIエンジニア・起業家・政策当事者",
+        "expert_tier": "core_engineering_policy",
+        "platform": "YouTube",
+        "video_id": "gP8hK6s5jEI",
+        "source_trust": "institutional",
+        "title": "チームみらい、AI失業時代に国がすべきことと人の役割を議論",
+        "source_url": "https://www.youtube.com/watch?v=gP8hK6s5jEI",
+        "source_name": "チームみらい【公式】",
+        "is_official": true,
+        "published_at": "2026-12-26T09:00:22.000Z",
+        "source_published_at": "2026-12-26T09:00:22.000Z",
+        "source_updated_at": "",
+        "source_date_status": "published",
+        "fetched_at": "2026-12-26T10:59:10.860Z",
+        "event_at": "",
+        "event_status": "継続中",
+        "event_date_precision": "unknown",
+        "story_entities": [
+          "チームみらい",
+          "安野貴博",
+          "AI失業"
+        ],
+        "primary_entity": "チームみらい",
+        "story_subject": "AI失業・AI就職氷河期への政策対応案",
+        "event_type": "other",
+        "event_stage": "other",
+        "event_scope": "日本の政策議論",
+        "fact_slots": [],
+        "new_facts": [
+          "チームみらいがAI失業対策として状況把握・学び直し支援・ベーシックインカムを含む案を議論した",
+          "動画内でフリーランスや障害のある人へのAIインタビュー事例を紹介した"
+        ],
+        "structured_complete": true,
+        "raw_excerpt": "チームみらいの安野貴博氏らが、AI就職氷河期への備えとして状況把握や学び直し支援、ベーシックインカムを含む国の対策を議論した動画の後編。",
+        "detail": "政治団体チームみらいの党首・安野貴博氏が、AI失業対策を語る動画の後編を公開した。AIが仕事を奪う「AI失業」や「AI就職氷河期」が来るかどうかを扱う内容だ。前編に続き、会社員やフリーランス、障害のある人へのAIインタビュー事例を紹介している。\n\n動画では、AI失業に備えて国がやるべきことを3つ挙げている。具体的には、状況をきめ細かく把握すること、学び直し（リスキリング）支援、生活を支える仕組みだ。生活支援の一つとして、ベーシックインカムの可能性にも触れている。\n\n視聴者は、AIに仕事が置き換わった後に人へ残る役割について考える材料を得られる。ただし動画内の提案は党の見解であり、具体的な制度化の時期は明らかではない。AI失業対策提言の全文は別ページで公開されているが、詳しい政策決定の時期は示されていない。",
+        "change_summary": "AI失業・AI就職氷河期に備えた国の対策案として、状況把握、学び直し支援、ベーシックインカムを提示した点が新しい。",
+        "impact_summary": "AIによる雇用変化への備えとして、働く人や事業者が国の支援策の方向性を知る手がかりになる。",
+        "action_suggestion": "AI失業対策提言の全文はチームみらいの公式ページで公開されている。",
+        "importance": "B",
+        "related_categories": [
+          "政策・行政",
+          "その他"
+        ],
+        "enrichment_version": "ai-radar-2026-08-30-v13-core-depth"
+      }
     },
     "url:https://news.google.com/rss/articles/cbmiakfvx3lxte5mr1vht3zcnzz0m0ktvkdktf9flu1qyjdkevduczvdlxljalrwv3frrvazzhbqbtzlluhfthrsa0lxajfjvnb3zukwvndouxn2mf9uwjzor1nquwjhnlncmhzlmjnrnlvwswc": {
       "canonical_url": "https://news.google.com/rss/articles/cbmiakfvx3lxte5mr1vht3zcnzz0m0ktvkdktf9flu1qyjdkevduczvdlxljalrwv3frrvazzhbqbtzlluhfthrsa0lxajfjvnb3zukwvndouxn2mf9uwjzor1nquwjhnlncmhzlmjnrnlvwswc",
@@ -22778,12 +22845,12 @@
         "home_shelf_excluded": true
       }
     },
-    "url:https://www.youtube.com/watch?v=gp8hk6s5jei": {
-      "canonical_url": "https://www.youtube.com/watch?v=gp8hk6s5jei",
-      "content_hash": "7c4ec6d0201ee8421c4d0198edce4290339a623dd3ebb7a90769f57cfa623229",
-      "story_key": "a46fd72228ef84b60f34aeb7778637d6516e31111b67050986fc7b1c57bd66ef",
+    "url:https://www.youtube.com/watch?v=ulojups-o_u": {
+      "canonical_url": "https://www.youtube.com/watch?v=ulojups-o_u",
+      "content_hash": "47dbd204ae45a25e43492057f9340e1cabfbbd16eae14e50c1a838abbdbd4c4a",
+      "story_key": "764be03e52c7c0f6a2ad90c6dc1abd62a1ee8598ae19b4ca30b03aedb50bc63e",
       "status": "enriched",
-      "processed_at": "2026-12-26T09:06:16.377Z",
+      "processed_at": "2026-12-26T11:01:16.682Z",
       "model": "claude-sonnet-5",
       "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
       "lane": "expert",
@@ -22791,60 +22858,105 @@
       "result": {
         "tool": "専門家動画・発言",
         "content_type": "expert_video",
-        "expert_id": "takahiro-anno",
+        "expert_id": "keito-aiweb",
         "expert_ids": [
-          "takahiro-anno"
+          "keito-aiweb"
         ],
-        "expert_name": "安野貴博",
+        "expert_name": "KEITO",
         "expert_names": [
-          "安野貴博"
+          "KEITO"
         ],
-        "expert_role": "AIエンジニア・起業家・政策当事者",
-        "expert_tier": "core_engineering_policy",
+        "expert_role": "AIツールの使い方・検証を発信する解説者",
+        "expert_tier": "practical_ai_educator",
         "platform": "YouTube",
-        "video_id": "gP8hK6s5jEI",
-        "source_trust": "institutional",
-        "title": "チームみらいの安野貴博氏ら、AI失業への国の対策と人に残る役割を動画で議論",
-        "source_url": "https://www.youtube.com/watch?v=gP8hK6s5jEI",
-        "source_name": "チームみらい【公式】",
+        "video_id": "ULojUPS-O_U",
+        "source_trust": "primary",
+        "title": "ローカルLLM徹底比較、Muse・Qwen・Gemma・GPT OSSの速度と性能を検証",
+        "source_url": "https://www.youtube.com/watch?v=ULojUPS-O_U",
+        "source_name": "KEITO【AI&WEB ch】",
         "is_official": true,
-        "published_at": "2026-12-26T09:00:22.000Z",
-        "source_published_at": "2026-12-26T09:00:22.000Z",
+        "published_at": "2026-12-26T09:00:26.000Z",
+        "source_published_at": "2026-12-26T09:00:26.000Z",
         "source_updated_at": "",
         "source_date_status": "published",
-        "fetched_at": "2026-12-26T09:05:27.632Z",
+        "fetched_at": "2026-12-26T10:59:10.860Z",
         "event_at": "",
-        "event_status": "継続中",
+        "event_status": "発表済み",
         "event_date_precision": "unknown",
         "story_entities": [
-          "チームみらい",
-          "安野貴博",
-          "AI失業対策"
+          "Muse Glimmer 1.5",
+          "Qwen4",
+          "Gemma 4"
         ],
-        "primary_entity": "チームみらい",
-        "story_subject": "AI失業・AI就職氷河期対策",
+        "primary_entity": "KEITO",
+        "story_subject": "ローカルLLM比較(Muse Glimmer 1.5・Qwen4・Gemma 4ほか)",
         "event_type": "other",
         "event_stage": "other",
-        "event_scope": "日本",
-        "fact_slots": [],
+        "event_scope": "YouTube動画",
+        "fact_slots": [
+          {
+            "type": "version",
+            "scope": "Museモデル",
+            "value": "Glimmer 1.5",
+            "normalized_value": "glimmer1.5"
+          },
+          {
+            "type": "version",
+            "scope": "Qwenモデル",
+            "value": "4",
+            "normalized_value": "4"
+          },
+          {
+            "type": "version",
+            "scope": "Gemmaモデル",
+            "value": "4",
+            "normalized_value": "4"
+          }
+        ],
         "new_facts": [
-          "動画はAI失業対策として現状把握・学び直し支援・生活保障(ベーシックインカム含む)の3点を挙げている",
-          "AIインタビューでは会社・フリーランス・障害のある人・学生や親など複数の立場の声を紹介している",
-          "前編に続く後編として、AIで仕事が減った後に人に残る役割についても議論している"
+          "KEITOがMuse Glimmer 1.5、Qwen4、Gemma 4などのローカルLLMを同じパソコンで比較した",
+          "クラウド型のClaudeとも性能を見比べている"
         ],
         "structured_complete": true,
-        "raw_excerpt": "チームみらい党首の安野貴博氏らが、AI失業・AI就職氷河期への国の対策と人に残る役割を後編動画で議論した。",
-        "detail": "政治団体チームみらいの党首・安野貴博氏らが公開の動画で発言した。AIで仕事が減る「AI就職氷河期」への備えを話す内容である。前編に続く後編で、今回は具体策と人の役割に焦点を当てている。\n\n動画では現状把握、学び直し支援、生活を支える仕組みを柱に挙げた。生活を支える仕組みの一つとして、ベーシックインカムの可能性にも触れた。あわせて、AIで仕事が減った後に人に残る役割についても議論した。\n\n視聴者は、AI失業に関する具体的な論点や当事者の声を知ることができる。動画内のAIインタビューは会社員やフリーランス、障害のある人など複数の声を紹介している。これらは党としての提言段階であり、制度化の時期や内容はまだ決まっていない。",
-        "change_summary": "チームみらいが、AI失業対策として現状把握・学び直し支援・生活保障（ベーシックインカム含む）の3本柱を示し、人に残る役割についても議論した動画。",
-        "impact_summary": "AIによる仕事の減少に不安を持つ会社員やフリーランス、学生・親世代にとって、国の対策や生活保障の論点を知る材料になる。",
-        "action_suggestion": "チームみらいが公開しているAI失業対策提言の全文や、AIインタビューの公開ページで詳細を確認できる。",
+        "raw_excerpt": "AI解説者のKEITOが、Muse Glimmer 1.5やQwen4、Gemma 4などのローカルLLMを同一環境で比較し、速度やメモリ使用量、画像生成力をClaudeとも見比べた。",
+        "detail": "AIツール解説者のKEITOが、ローカルLLM比較動画を公開した。ローカルLLMとは、パソコン単体で動くAI、つまりネット接続なしで使える人工知能のことだ。今回はMuse Glimmer 1.5やQwen4、Gemma 4など複数のモデルを同じパソコンで比較した点が新しい。\n\n動画では、イラストやロゴ、図解の仕上がりをモデルごとに見比べている。さらにコードで作るアニメーションやグラフ、ゲームやWebサイトの制作力も検証した。回答速度やメモリ使用量、消費電力量まで数値で比べ、モデルを圧縮した場合の性能変化も扱う。\n\n用途別におすすめのローカルAIを3つ紹介しており、選び方の参考になる内容だ。クラウド型のClaudeとも比較しているが、具体的な数値結果は動画内でしか確認できない。比較結果をまとめた資料はLINE登録者向けに配布されており、詳しい測定条件は公式情報として未公開の部分も残る。",
+        "change_summary": "Muse Glimmer 1.5やQwen4、Gemma 4などのローカルLLMを同一環境で比較し、Claudeとも性能を見比べた点が新しい。",
+        "impact_summary": "ローカルAIの性能差が分かることで、業務用途に合わせたモデル選びや導入コスト判断がしやすくなる。",
+        "action_suggestion": "動画内で紹介された比較結果まとめのPDFはLINE登録で入手できるとされている。",
         "importance": "B",
         "related_categories": [
-          "政策・行政"
+          "AIツール・モデル",
+          "研究・技術"
         ],
-        "enrichment_version": "ai-radar-2026-08-30-v13-core-depth"
+        "enrichment_version": "ai-radar-2026-08-30-v13-core-depth",
+        "video_report": {
+          "focus": "Muse Glimmer 1.5",
+          "summary": "Muse Glimmer 1.5やQwen4、Gemma 4などのローカルAIを同じパソコンで動かし、ゲームの快適さや回答速度、メモリ使用量を比較検証した。"
+        }
       }
+    },
+    "url:https://news.google.com/rss/articles/cbmixgfbvv95cuxobm5hsmrpt3d4svrizmtdwkxxoervawoxn2xbqllxckroblnuugfedtaybzltaufptm1ibed4amtru3bwym1fmhvrvvpsavlqaxm1cdv6supkd1z1ddznaldyzm1jrhc3m2g4vwhvnvntz0pdrmtyedzsdm9ir1lbtg92mwtvrgvza0voshrustjhnvljberfendvswpqb1d2mhpct01dyudxbwp5t0rwclznzc1lmnpnqmxknksza0d5v1a3nhc": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmixgfbvv95cuxobm5hsmrpt3d4svrizmtdwkxxoervawoxn2xbqllxckroblnuugfedtaybzltaufptm1ibed4amtru3bwym1fmhvrvvpsavlqaxm1cdv6supkd1z1ddznaldyzm1jrhc3m2g4vwhvnvntz0pdrmtyedzsdm9ir1lbtg92mwtvrgvza0voshrustjhnvljberfendvswpqb1d2mhpct01dyudxbwp5t0rwclznzc1lmnpnqmxknksza0d5v1a3nhc",
+      "content_hash": "e2353c5426568f845872fef95662f168dde550a82ad9b395b17bcf97f4fe99db",
+      "story_key": "e18fe53080ed8eb4f67ba9ae5b063486bfe05cf8fa10db3a4bf24c95d02d57df",
+      "status": "rejected",
+      "processed_at": "2026-12-26T11:01:55.059Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "emergency",
+      "reason": "ai_skip: 出所がクリプト系サイトで詳細不明、具体的根拠が乏しい"
+    },
+    "url:https://news.google.com/rss/articles/cbmiu0fvx3lxte1lc20zogzjnhdkdmyzc21mwgzjtl9gv0lktfvxnli3netwsxv1b0r3zvfdd1czwkhrd1vpzln0a3jitzu5uej5dfbrrlgtdfvabmc4": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmiu0fvx3lxte1lc20zogzjnhdkdmyzc21mwgzjtl9gv0lktfvxnli3netwsxv1b0r3zvfdd1czwkhrd1vpzln0a3jitzu5uej5dfbrrlgtdfvabmc4",
+      "content_hash": "ebcb0aeccf03600576ba51621d9bff6d93fcda97aebe3d27da5645c0b6e1578f",
+      "story_key": "24b9de6cea5f2c21f88fc3fec77a37214b02855dc0de1eff676c9c9d800eed13",
+      "status": "retry",
+      "processed_at": "2026-12-26T11:01:55.059Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "emergency",
+      "reason": "missing_or_incomplete_ai_output"
     }
   },
-  "updated_at": "2026-12-26T09:06:16.377Z"
+  "updated_at": "2026-12-26T11:01:55.059Z"
 }
