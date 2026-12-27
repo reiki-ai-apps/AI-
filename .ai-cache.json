@@ -19839,28 +19839,6 @@
         "enrichment_version": "ai-radar-2026-08-30-v13-core-depth"
       }
     },
-    "url:https://www.youtube.com/watch?v=mmep2srb9cm": {
-      "canonical_url": "https://www.youtube.com/watch?v=mmep2srb9cm",
-      "content_hash": "07057a2677e7822b4cb8f531831dd28ab09691fe48d1a812c5786d8ff53bc03e",
-      "story_key": "67a1b40a6174412ff3d6ad0cb06fe06e6b022b1d981438ddbdcb86740df536e9",
-      "status": "rejected",
-      "processed_at": "2026-12-25T09:41:33.349Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "expert",
-      "reason": "ai_skip: 宣伝色が強く具体的な論点が確認できない"
-    },
-    "url:https://news.google.com/rss/articles/cbmia0fvx3lxte96zzrisdb5txnoyxnkntlxsxy3tg5ntgdocvh4uy16dfozuktntgjdnlrxytncmviyudqyyxjtav83weq0djh0vc1stvpmexdmn3e1adnfm0zvm25in1n6zkn5dfdxq2nfmf9j": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmia0fvx3lxte96zzrisdb5txnoyxnkntlxsxy3tg5ntgdocvh4uy16dfozuktntgjdnlrxytncmviyudqyyxjtav83weq0djh0vc1stvpmexdmn3e1adnfm0zvm25in1n6zkn5dfdxq2nfmf9j",
-      "content_hash": "0183adccdb7f15d13c02b37462364c05696df71a1971944321be1d8434bcb380",
-      "story_key": "115f8ba77e1bb591a9b8115381aead66fa14bcc59f375a4ecafb39b9659749d5",
-      "status": "rejected",
-      "processed_at": "2026-12-25T09:41:33.350Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "expert",
-      "reason": "ai_skip: 雑誌発売告知で具体的な発言内容が不明"
-    },
     "url:https://www.youtube.com/watch?v=-u6mldhv348": {
       "canonical_url": "https://www.youtube.com/watch?v=-u6mldhv348",
       "content_hash": "4aa20188d9deed84e0ba80be8b2dba40580de56d8808d98b659f52b4cb4f8fda",
@@ -22977,7 +22955,204 @@
         ],
         "home_shelf_excluded": true
       }
+    },
+    "url:https://news.google.com/rss/articles/cbmia0fvx3lxte96zzrisdb5txnoyxnkntlxsxy3tg5ntgdocvh4uy16dfozuktntgjdnlrxytncmviyudqyyxjtav83weq0djh0vc1stvpmexdmn3e1adnfm0zvm25in1n6zkn5dfdxq2nfmf9j": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmia0fvx3lxte96zzrisdb5txnoyxnkntlxsxy3tg5ntgdocvh4uy16dfozuktntgjdnlrxytncmviyudqyyxjtav83weq0djh0vc1stvpmexdmn3e1adnfm0zvm25in1n6zkn5dfdxq2nfmf9j",
+      "content_hash": "0183adccdb7f15d13c02b37462364c05696df71a1971944321be1d8434bcb380",
+      "story_key": "115f8ba77e1bb591a9b8115381aead66fa14bcc59f375a4ecafb39b9659749d5",
+      "status": "rejected",
+      "processed_at": "2026-12-27T11:12:50.575Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "expert",
+      "reason": "ai_skip: 雑誌発売の宣伝で具体的な内容が確認できない"
+    },
+    "url:https://www.youtube.com/watch?v=koymcnf_6xk": {
+      "canonical_url": "https://www.youtube.com/watch?v=koymcnf_6xk",
+      "content_hash": "5fcc52a5f2fc10e52b9451d1d3a0dc7bc7a76465d1fec935c458ec66b4990c9c",
+      "story_key": "57cc5b86c6c05b2c475b1e45b6cd488e57cbe4e96976f9510b61e7a614c9c674",
+      "status": "retry",
+      "processed_at": "2026-12-27T11:12:50.575Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "expert",
+      "reason": "missing_or_incomplete_ai_output",
+      "editorial_revision": {
+        "draft": {
+          "i": 1,
+          "title_ja": "いけともch、週刊AIニュース14選を解説（Claude Opus・Sonnet 5.6公開など）",
+          "summary_ja": "いけともch（池田朋弘氏）が週刊AIニュース動画でClaude Opus・Sonnet 5.6公開など14件を解説した。",
+          "detail_paragraphs": [
+            [
+              "池田朋弘さん（いけともch）が週刊AIニュースをまとめた動画を公開した。",
+              "動画では1週間で起きた14件のAI関連の出来事を順番に解説している。",
+              "Claude Opus 5.6とSonnet 5.6という新モデルの公開が紹介された。"
+            ],
+            [
+              "ChatGPTには会議の内容をまとめる「dots」という機能が追加された。",
+              "Amazonでは買い物をAIエージェントが代行する連携も紹介されている。",
+              "複数の新しいAIモデルや仕組みが一度に動き出した週として扱われている。"
+            ],
+            [
+              "この動画を見ると今週のAI関連ニュースを短時間で把握できる。",
+              "動画にはスポンサー企業の紹介や書籍の宣伝も含まれている。",
+              "各トピックの詳しい裏付けは本編動画でしか確認できない。"
+            ]
+          ],
+          "change_ja": "Claude Opus 5.6・Sonnet 5.6の公開やChatGPTの会議機能追加など、1週間のAI関連ニュース14件が動画でまとめて紹介された。",
+          "impact_ja": "ビジネスで生成AIを使う人にとって、主要モデルの更新状況を一度に把握できる機会になる。",
+          "action_ja": "動画の各チャプターで紹介された個別ニュースの詳細は、本編動画や各企業の公式発表で確認する必要がある。",
+          "event_date": "",
+          "event_status": "発表済み",
+          "story_entities": [
+            "いけともch",
+            "Claude Opus 5.6",
+            "Claude Sonnet 5.6"
+          ],
+          "importance": "B",
+          "categories": [
+            "AIツール・モデル",
+            "企業・株式",
+            "セキュリティ"
+          ],
+          "primary_entity": "いけともch（池田朋弘）",
+          "story_subject": "週刊AIニュースまとめ動画（Claude Opus/Sonnet 5.6ほか14件）",
+          "event_type": "other",
+          "event_stage": "other",
+          "event_scope": "YouTube動画",
+          "fact_slots": [
+            {
+              "type": "version",
+              "scope": "Claude Opus",
+              "value": "5.6"
+            },
+            {
+              "type": "version",
+              "scope": "Claude Sonnet",
+              "value": "5.6"
+            }
+          ],
+          "new_facts_ja": [
+            "動画でClaude Opus 5.6とSonnet 5.6の公開が紹介された",
+            "ChatGPTのdotsに会議機能が追加されたと紹介された",
+            "Amazonのaiエージェントによる買い物連携が紹介された",
+            "skills.shで偽スキルが首位になった問題が取り上げられた"
+          ]
+        },
+        "issues": [
+          "専門語「AIエージェント」に説明がありません"
+        ],
+        "measured": {
+          "characters": 303,
+          "paragraphs": 3,
+          "sentences": 9
+        }
+      }
+    },
+    "url:https://www.youtube.com/watch?v=auz8gnh6vko": {
+      "canonical_url": "https://www.youtube.com/watch?v=auz8gnh6vko",
+      "content_hash": "9f561e4813ec2e5a84b3ff9a71d1e6a22b81343df18acff675603355d9301ca3",
+      "story_key": "fe134aaeb73492323398e6c27f03974e767be2c991ca04bce2cb57435219ef9d",
+      "status": "enriched",
+      "processed_at": "2026-12-27T11:13:23.532Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "expert",
+      "reason": "",
+      "result": {
+        "tool": "専門家動画・発言",
+        "content_type": "expert_video",
+        "expert_id": "tomohiro-ikeda",
+        "expert_ids": [
+          "tomohiro-ikeda"
+        ],
+        "expert_name": "池田朋弘（いけとも）",
+        "expert_names": [
+          "池田朋弘（いけとも）"
+        ],
+        "expert_role": "生成AIの仕事への活用を教える解説者",
+        "expert_tier": "practical_ai_educator",
+        "platform": "YouTube",
+        "video_id": "Auz8GNH6vko",
+        "source_trust": "primary",
+        "title": "AI活用の上位企業と中位企業の差は8.1倍、鍵は「スキル」機能 ― OpenAI企業向けデータ12月版",
+        "source_url": "https://www.youtube.com/watch?v=Auz8GNH6vko",
+        "source_name": "いけともch",
+        "is_official": true,
+        "published_at": "2026-12-27T03:00:13.000Z",
+        "source_published_at": "2026-12-27T03:00:13.000Z",
+        "source_updated_at": "",
+        "source_date_status": "published",
+        "fetched_at": "2026-12-27T11:10:52.342Z",
+        "event_at": "",
+        "event_status": "継続中",
+        "event_date_precision": "unknown",
+        "story_entities": [
+          "OpenAI",
+          "Enterprise Signals",
+          "スキル機能"
+        ],
+        "primary_entity": "池田朋弘(いけとも)",
+        "story_subject": "OpenAI Enterprise Signals 12月版のスキル活用分析",
+        "event_type": "research",
+        "event_stage": "other",
+        "event_scope": "企業のAI活用(法人向けデータ)",
+        "fact_slots": [
+          {
+            "type": "other",
+            "scope": "AI活用度の上位企業と中位企業の差",
+            "value": "8.1倍",
+            "normalized_value": "8.1"
+          },
+          {
+            "type": "other",
+            "scope": "5月時点の差",
+            "value": "4.9倍",
+            "normalized_value": "4.9"
+          },
+          {
+            "type": "count",
+            "scope": "週3日以上スキル利用の上位企業割合",
+            "value": "42%",
+            "normalized_value": "42%"
+          },
+          {
+            "type": "count",
+            "scope": "週3日以上スキル利用の中位企業割合",
+            "value": "16%",
+            "normalized_value": "16%"
+          }
+        ],
+        "new_facts": [
+          "OpenAIの法人データ12月版で、AI活用上位企業は中位企業より8.1倍多くAIに文章・コードを書かせている",
+          "5月時点の差は4.9倍で、半年で差が拡大した",
+          "週3日以上スキルを使う人は上位企業で42%、中位企業で16%"
+        ],
+        "structured_complete": true,
+        "raw_excerpt": "OpenAIの企業向けデータ12月版で、AI活用の上位企業は中位企業より8.1倍多くAIに作業をさせ、差は「スキル」機能で最大という。",
+        "detail": "池田朋弘さんが、OpenAIの企業向けデータ12月版を解説した動画。AIをよく使う上位企業は、中位企業より8.1倍多くAIに文章やコードを書かせていた。5月時点の差は4.9倍で、半年でその差が大きく広がった。\n\n差が最も大きい機能は「スキル」という、作業手順を登録する仕組みだった。週3日以上スキルを使う人は、上位企業で42%、中位企業で16%だった。OpenAIは2027年へ向けて、企業が取るべき5つの準備を示したという。\n\n池田さんは、一度行った手順をスキルに登録し精度を上げる工夫を勧めている。まず繰り返す仕事を1つスキル化し、周囲に配ることから始められるという。8.1倍はAIが書いた量の差であり、成果そのものの倍率ではない点に注意が必要。",
+        "change_summary": "5月の4.9倍から8.1倍へ、AI活用の上位企業と中位企業の差が半年で拡大したことが示された。",
+        "impact_summary": "日本企業も、繰り返す業務の手順をAIに登録して使う工夫が、競争力の差につながる可能性がある。",
+        "action_suggestion": "詳しい解説はX投稿で確認でき、OpenAIが示す2027年に向けた5つの準備事項は動画や資料で言及されている。",
+        "importance": "B",
+        "related_categories": [
+          "AIツール・モデル",
+          "企業・株式"
+        ],
+        "enrichment_version": "ai-radar-2026-08-30-v13-core-depth"
+      }
+    },
+    "url:https://news.google.com/rss/articles/cbmirafbvv95cuxqehyzc3dzb1diblbjmtr4whjqa3fqu1fuofvhylb4rwi1sm9xz0pvvy1jrvd1znu2dki3btlhsxhdlvzlz0lpcjvjuwgyzl9rmgn5rdndd3bodhawc3k0u21oslnzsenycw9znfrdngnxrzvlv0vctxryzdbvcc1yzxi3duvmwktmttrzwjg4ngthzznfrngwqznxdhvdt1pjcduxuvzmmf9zwkdn": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmirafbvv95cuxqehyzc3dzb1diblbjmtr4whjqa3fqu1fuofvhylb4rwi1sm9xz0pvvy1jrvd1znu2dki3btlhsxhdlvzlz0lpcjvjuwgyzl9rmgn5rdndd3bodhawc3k0u21oslnzsenycw9znfrdngnxrzvlv0vctxryzdbvcc1yzxi3duvmwktmttrzwjg4ngthzznfrngwqznxdhvdt1pjcduxuvzmmf9zwkdn",
+      "content_hash": "a1b6e726d2dc1f33b55fa34fe234ce1ed7504b0928f840e795ee4d0e07fbbb3e",
+      "story_key": "24ccf8f1fccbf31eb22aad34afb9a79961ba13ed667fdca4e33db1c3b17d4894",
+      "status": "retry",
+      "processed_at": "2026-12-27T11:13:40.144Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "emergency",
+      "reason": "missing_or_incomplete_ai_output"
     }
   },
-  "updated_at": "2026-12-27T07:47:39.834Z"
+  "updated_at": "2026-12-27T11:13:40.144Z"
 }
