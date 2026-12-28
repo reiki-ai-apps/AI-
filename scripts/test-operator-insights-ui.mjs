@@ -30,7 +30,9 @@ function setup(){
 {
   const b=setup();b.mount();await settle();assert.match(b.host.innerHTML,/YouTube/);assert.match(b.host.innerHTML,/再訪/);
   assert.match(b.host.innerHTML,/推定読者 5 ブラウザー/);
-  assert.match(b.host.innerHTML,/自動巡回の疑い 81 ／ 判定保留 2/);
+  assert.match(b.host.innerHTML,/自動巡回の疑いで除外：81 ブラウザー/);
+  assert.match(b.host.innerHTML,/読むだけの訪問も含みます/);
+  assert.doesNotMatch(b.host.innerHTML,/判定保留/);
   b.elements['[data-export]'].onclick();assert.equal(b.clicks(),1);assert.match(await b.blob().text(),/時間帯/);
   b.setResult({error:{code:'PGRST202'}});b.elements['[data-reload]'].onclick();await settle();assert.match(b.host.innerHTML,/SQLが未適用/);
   b.setResult({error:{message:'offline'}});b.elements['[data-reload]'].onclick();await settle();assert.match(b.host.innerHTML,/前回確認値/);

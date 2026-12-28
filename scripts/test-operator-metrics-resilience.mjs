@@ -6,7 +6,7 @@ const html=fs.readFileSync(new URL('../index.html',import.meta.url),'utf8');
 const section=(start,end)=>html.slice(html.indexOf(start),html.indexOf(end));
 const code=section('async function operatorRpc(name,params){','function updateOperatorMetricsBadge(');
 const refresh=section('async function refreshOperatorMetrics(){','function startOperatorMetricsRefresh(){');
-const cacheKey='ai_radar_operator_metrics_snapshot_v2';
+const cacheKey='ai_radar_operator_metrics_snapshot_v3';
 const report=(day,uniqueVisitors,dailyUniqueBrowsers,dailyOpens,unknownOpens=0)=>({version:1,filter_version:1,period:'today',timezone:'Asia/Tokyo',from:day,
   excluded:{pending:9},totals:{unique_browsers:uniqueVisitors},summary:{unique_browsers:dailyUniqueBrowsers,opens:dailyOpens,unknown_opens:unknownOpens}});
 function setup(){
@@ -122,7 +122,7 @@ function setup(){
   ctx.displayedOperatorMetrics=()=>({dailyUniqueBrowsers:0,dailyPendingBrowsers:9});
   ctx.renderOperatorMetrics();
   assert.equal(elements.get('mobileOperatorMetrics').fields.get('[data-operator-daily-visitors]').textContent,'0');
-  assert.equal(elements.get('mobileOperatorMetrics').fields.get('[data-operator-metrics-status]').textContent,'判定保留 9');
+  assert.equal(elements.get('mobileOperatorMetrics').fields.get('[data-operator-metrics-status]').textContent,'23:59');
   state.subscription=null;storage.set('ai_radar_exclude_operator_browser_v1','1');ctx.renderOperatorMetrics();
   assert.match(elements.get('mobileOperatorMetrics').innerHTML,/ログイン/,'signed-out operator sees a login path');
   assert.doesNotMatch(elements.get('mobileOperatorMetrics').innerHTML,/data-operator-daily-visitors/,'signed-out view does not reveal private counts');

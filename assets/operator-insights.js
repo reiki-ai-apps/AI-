@@ -87,9 +87,9 @@
     const x=data?.excluded;
     if(!x)return '';
     return '<h4>推定読者 '+count(data.summary.unique_browsers)+' ブラウザー</h4>'+
-      '<p>集計から除外：自動巡回の疑い '+count(x.automated)+' ／ 判定保留 '+count(x.pending)+' ブラウザー</p>'+
-      '<p>2026年12月20日の切り替え以降、タップなどの操作があったブラウザーを重複なく数えます。読むだけで操作がない場合は判定保留です。実人数とは異なります。'+
-      (x.legacy_browsers?'変更前の記録から巡回の疑いを除いた推定値を含みます。':'')+
+      '<p>自動巡回の疑いで除外：'+count(x.automated)+' ブラウザー</p>'+
+      '<p>読むだけの訪問も含みます。期間内の同じブラウザーは1回だけ数え、実人数とは異なります。短時間の集中や規則的な間隔から巡回と判定すると、後で数が減ることがあります。'+
+      (x.legacy_browsers?'操作記録のない過去の集計を含みます。':'')+
       (x.unidentified_opens?'識別できない閲覧 '+count(x.unidentified_opens)+' 回も除外しています。':'')+'</p>';
   }
   function paint(message=''){

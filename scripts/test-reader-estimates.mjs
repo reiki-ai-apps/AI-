@@ -45,5 +45,38 @@ assert.equal(result.excluded.raw_browsers,4);
 assert.equal((await report('yesterday')).excluded.automated,81);
 assert.equal((await report('all')).totals.unique_browsers,1);
 assert.equal((await db.query('select public.operator_campaign_insights(14) as c')).rows[0].c.campaigns[0].opens,2);
+await db.exec('reset role');
+const passive=load('reader-estimates-2026-12-28');
+await db.exec(passive);
+await db.exec(passive);
+await db.exec('set role anon');
+await assert.rejects(db.query("select * from radar_private.reader_events"),/permission denied/);
+await db.exec('reset role;set role authenticated');
+const updated=await report('today');
+assert.equal(updated.summary.opens,3);
+assert.equal(updated.summary.unique_browsers,2);
+assert.equal(updated.excluded.pending,0);
+assert.equal(updated.excluded.automated,2);
+assert.equal((await report('yesterday')).excluded.automated,81);
+assert.equal((await db.query('select public.operator_campaign_insights(14) as c')).rows[0].c.campaigns[0].opens,3);
+await db.exec("reset role; set request.headers='{}'");
+let fixtureDay=2;
+async function sample(seconds,expected,source='direct_unknown',repeat=false){
+  const day=fixtureDay++;
+  await db.exec(`insert into public.app_open_events
+   select gen_random_uuid(),t,lpad(('${day}d'||${repeat?'1':'i'})::text,64,'f'),t,'${source}','article'
+   from unnest(array[${seconds}]) with ordinality as s(sec,i)
+   cross join lateral (select (((now() at time zone 'Asia/Tokyo')::date-${day})::timestamp at time zone 'Asia/Tokyo') + sec*interval '1 second' as t) a;`);
+  const stats=(await db.query(`select count(*)::int n,count(*) filter(where verdict='reader')::int readers from radar_private.reader_events
+    where time_jst::date=(now() at time zone 'Asia/Tokyo')::date-${day}`)).rows[0];
+  assert.deepEqual(stats,{n:seconds.length,readers:expected});
+}
+await sample([0,90,431,444,1105,1455,1741,6857],8);
+await sample([0,1,2,3],4);
+await sample([0,1,2,3,4,1800],1);
+await sample([0,4,4,35,38,69,70],0);
+await sample([0,3197,6400,9606,12799,15995],0);
+await sample([0,60,120,180,240,300],0,'direct_unknown',true);
+await sample([0,1,2,3,4,5,6],7,'x');
 await db.close();
 console.log('Reader estimates: permissions, repeats, pending, automation, cadence and campaigns passed');

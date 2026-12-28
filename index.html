@@ -2662,7 +2662,7 @@ function validOperatorMetrics(data){
     dailyPendingBrowsers:rawPending==null?null:Number(rawPending),
     dailyOpensDate:String(data?.daily_opens_date||new Date(Date.now()+9*3600000).toISOString().slice(0,10))};
 }
-const OPERATOR_METRICS_CACHE_KEY='ai_radar_operator_metrics_snapshot_v2';
+const OPERATOR_METRICS_CACHE_KEY='ai_radar_operator_metrics_snapshot_v3';
 function cachedOperatorMetrics(userId){
   if(!cachedOperatorAccessForUser(userId))return null;
   try{
@@ -2713,15 +2713,13 @@ function operatorMetricsStatusLabel(){
 function updateOperatorMetricsBadge(badge,metrics,status,statusLabel){
   badge.className='operator-metrics';
   const unknown=metrics?.dailyUnknownOpens;
-  const pending=metrics?.dailyPendingBrowsers;
-  if(pending)statusLabel=`別途、操作未確認で判定保留 ${pending}ブラウザー。${statusLabel}`;
   badge.setAttribute('aria-label',`運営者専用。今日の推定読者${metrics?.dailyUniqueBrowsers==null?'未取得':`${metrics.dailyUniqueBrowsers}ブラウザー`}。${unknown?`識別できないアクセス${unknown}回。`:''}${statusLabel}`);
   badge.title=memberState.operatorMetricsError||statusLabel;
   badge.innerHTML='<span>今日の推定読者 <strong data-operator-daily-visitors></strong><small>ブラウザー</small></span><span class="operator-metrics-status" data-operator-metrics-status></span>';
   badge.querySelector('[data-operator-daily-visitors]').textContent=metrics?.dailyUniqueBrowsers!=null?metrics.dailyUniqueBrowsers.toLocaleString('ja-JP'):'—';
   const badgeStatus=badge.querySelector('[data-operator-metrics-status]');
   badgeStatus.className=`operator-metrics-status ${status==='live'?'is-live':status==='stale'?'is-stale':status==='error'?'is-error':''}`;
-  const liveLabel=pending?`判定保留 ${pending}`:unknown?`未識別 ${unknown}回`:operatorMetricsTimeLabel(memberState.operatorMetricsUpdatedAt);
+  const liveLabel=unknown?`未識別 ${unknown}回`:operatorMetricsTimeLabel(memberState.operatorMetricsUpdatedAt);
   badgeStatus.textContent=status==='live'?liveLabel:status==='stale'?'再取得待ち':status==='error'?'エラー':'確認中';
 }
 function knownOperatorBrowser(){
@@ -5784,7 +5782,7 @@ function renderOperator(v){
       <div class="operator-metric-state ${memberState.operatorMetricsStatus==='live'?'is-live':memberState.operatorMetricsStatus==='stale'?'is-stale':memberState.operatorMetricsStatus==='error'?'is-error':''}" data-operator-metrics-state><span>${esc(operatorMetricsStatusLabel())}</span><button class="btn operator-metric-refresh" type="button" onclick="refreshOperatorMetrics()">今すぐ再取得</button></div>
       <details class="insights-help"><summary>人数・回数の数え方</summary><p class="billing-help">累計ユニークは同じ端末・ブラウザーを重複させない閲覧者数の概算です。今日の回数は、リピーターも含めてアプリ・公開記事を開いた時や、別のアプリから戻って表示した時に加算します。画面内の移動や通信の再試行では二重に加算しません。</p>
       <p class="billing-help">日本時間の当日中にサーバーへ記録された回数です。通信が途切れた記録は復旧後に反映されます。数値は毎分・再表示時に再取得し、取得に失敗した時は0回にせず最後の確認値と時刻を表示します。</p>
-      <p class="billing-help">運営者として確認済みのブラウザーからの閲覧は、今後の人数・回数に加算しません。ログアウト後も除外を維持します。別のブラウザーや端末では一度運営者としてログインしてください。自動巡回の疑いがあるアクセスを除外し、変更後はタップなどの操作が確認できたブラウザーを数えます。変更前の記録は操作の有無を確認できないため参考値です。</p></details>
+      <p class="billing-help">読むだけの訪問も含め、日本時間の今日、同じブラウザーは1回だけ数えます。自動巡回とみられる集中・定期アクセスは除きます。後から巡回と分かると数が減ることがあります。運営者として確認済みのブラウザーはログアウト後も対象外です。別のブラウザーや端末では一度運営者としてログインしてください。</p></details>
     </section>`:''}
     <details class="insights-help"><summary>ログイン情報・ログアウト</summary><div class="member-summary">
       <div class="member-row"><span>メールアドレス</span><strong>${esc(memberState.user.email||'—')}</strong></div>
