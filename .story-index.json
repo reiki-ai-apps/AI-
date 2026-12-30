@@ -342,13 +342,13 @@
       "story_sequence": 1,
       "relation_type": "new",
       "relation_confidence": 0.5,
-      "title": "AWSがOpenAIのAIエージェント運用基盤をプレビュー公開",
+      "title": "AWSが請求書チェックを実演、発注額より15％高い請求をAIはどう扱う？",
       "source_published_at": "2026-12-28T23:55:00.000Z",
       "published_at": "2026-12-28T23:55:00.000Z",
       "fetched_at": "2026-12-29T03:02:18.797Z",
       "event_at": "",
       "event_status": "開始済み",
-      "raw_excerpt": "AWSが、推論をBedrockで行い実行は自社環境で処理するOpenAIのAIエージェント運用基盤をプレビュー公開した。",
+      "raw_excerpt": "AWSは12月28日、OpenAIの技術を使ったAIエージェントが請求額の差を見つけ、修正後にもう一度確かめる例を公開しました。発注額は1万6,000ドル、届いた請求書は1万8,400ドル。金額が違えば支払いをいったん止める、という設定です。",
       "source_name": "BigGo ファイナンス",
       "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zTUJCT0ZtMXBpbm1RREhtVTlUbm9mbXhmU3Jyc2lCSThNVWJFM2lqUUdQWWE2NnprWGZDbXJMU3praGoxSjdYYUJMTDdnY0YwVGRZMUJKWW9uYjl2MXhVMTNDWkZ2dW4xLTh3S2tOUE1rRWZN?oc=5",
       "story_entities": [
@@ -377,12 +377,10 @@
         "shared_entity",
         "same_subject"
       ],
-      "change_summary": "OpenAIのエージェント機能がAWSのクラウド上でも動かせるようになり、推論と実行の処理が役割分担される点が新しい。",
-      "detail": "AWSが、OpenAIが作ったAIエージェントを動かすための仕組みを試験的に公開しました。AIエージェントとは、指示を受けて自分で考えながら作業を進めるプログラムのことです。これまでOpenAIのエージェント機能は主にOpenAI自身のクラウドで使う形でしたが、今回AWSのクラウドでも扱えるようになりました。\n\n公開された仕組みでは、AIが考えて答えを出す「推論」という処理はAWSのAIサービスであるBedrockが担当します。一方、エージェントが実際に作業を進める「実行」の部分はAWS自身の環境で処理されます。推論と実行の担当を分けることで、企業は自社のデータ管理方針に合わせて扱いを調整しやすくなります。\n\n企業にとっては、AWSを使いながらOpenAIの高度なエージェント機能を利用できる選択肢が増えることになります。現時点ではプレビュー段階であり、正式リリースの時期や料金、対応地域などの詳細はまだ発表されていません。",
+      "change_summary": "AWSは12月28日、OpenAIの技術を使ったAIエージェントが請求額の差を見つけ、修正後にもう一度確かめる例を公開しました。",
+      "detail": "請求書が届いたら、金額だけでなく、注文した品数と実際に届いた品数も見比べます。AWSが紹介した例では、AIが発注書と納品記録を照合しました。請求額は発注額を2,400ドル上回っていました。\n\n例に登場する経理部門のルールは、注文時より単価が2％を超えて高ければ支払いを保留するというものです。このルールはAIへの指示で、送金を強制的に止める機能ではありません。取引先が請求書を直すと、AIは前回のやり取りを引き継ぎ、400個分の単価が発注どおりの40ドルになったかを調べます。\n\n使ったのは、試験提供中の「Amazon Bedrock Managed Agents for OpenAI」です。次に何を調べるかはクラウド上のAIが判断し、明細の計算は利用企業が用意した環境で行います。今回の発表は仕組みの解説で、実際の企業の支払い記録ではありません。",
       "new_facts": [
-        "AWSがOpenAIのAIエージェント運用基盤のプレビューを公開した",
-        "推論処理はAmazon Bedrockで行われる",
-        "エージェントの実行処理はAWSの自社環境で行われる"
+        "AWSは12月28日、OpenAIの技術を使ったAIエージェントが請求額の差を見つけ、修正後にもう一度確かめる例を公開しました。"
       ],
       "event_date_precision": "unknown"
     },
@@ -434,13 +432,13 @@
       "story_sequence": 1,
       "relation_type": "new",
       "relation_confidence": 0.5593750000000001,
-      "title": "Anthropic、中国向けライセンスからClaude関連を除外",
+      "title": "中国Ant Groupの研究チーム、AIモデルの利用許諾からAnthropicを除外",
       "source_published_at": "2026-12-28T22:49:40.000Z",
       "published_at": "2026-12-28T22:49:40.000Z",
       "fetched_at": "2026-12-28T22:58:38.168Z",
       "event_at": "",
       "event_status": "不明",
-      "raw_excerpt": "AnthropicがClaudeを巡り、中国向けの利用許諾から一部を除外する措置を取ったことが分かったが、詳細な条件はまだ明らかではない。",
+      "raw_excerpt": "中国Ant Groupの研究チーム「InclusionAI」が、表のデータを分析するAIモデル「RefineICL-2」の利用許諾から、米Anthropicとその関連会社などを除外しました。中国でClaudeが使えなくなるという話ではありません。制限されるのは、公開された研究成果を誰が利用できるかです。",
       "source_name": "株式会社エクサウィザーズ",
       "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIZUhKQzI0VHVKM3VCWm80ajVjd0tkd0RtSTBfX2FadW9xYzk4WFVreDVVcTdSWERJQW85aFZpWFd5cmFod1NSaUhaeC15Y1dHTDZCbGxNc1h6Z25JdklCS2hkOU4wREVY?oc=5",
       "story_entities": [
@@ -462,10 +460,10 @@
         "uncertain_subject",
         "same_event_type"
       ],
-      "change_summary": "Anthropicが中国に関連する利用許諾の一部を除外する動きを取ったことが新たに分かった。",
-      "detail": "Anthropicが、中国に関連したライセンス（利用を許可する契約）から一部の対象を除外する措置を取ったことが分かりました。ライセンス除外とは、特定の相手に対してサービスや技術の利用を認めないようにすることです。これまでの詳しい経緯は記事からは確認できませんが、AnthropicのAIモデルであるClaudeを巡る動きとみられます。\n\n記事のタイトルには「そっちこそ真似するな」という表現があり、模倣や無断利用を巡る摩擦が背景にある可能性がうかがえます。ただし、具体的にどのような契約内容が除外されたのか、対象となる企業や条件については、現時点で詳細が確認できていません。\n\nAIモデルを巡る米中間のライセンスや利用制限の動きは、今後の国際的なAI開発競争に影響する可能性があります。日本企業がAnthropicのサービスを利用する際の条件に直接影響するかどうかは、現時点では分かっていません。続報が待たれます。",
+      "change_summary": "中国Ant Groupの研究チーム「InclusionAI」が、表のデータを分析するAIモデル「RefineICL-2」の利用許諾から、米Anthropicとその関連会社などを除外しました。",
+      "detail": "RefineICL-2は、行と列に分かれた表のデータを分析するためのAIモデルです。研究チームはプログラムとともに、学習した内容を記録したモデルのデータも公開しました。今回注目されたのは、公開ページに付いた利用条件です。\n\nこの条件には「MIT + NO CLAUDE」という名前が付いています。プログラムの複製や変更などを広く認める一方で、Anthropicやその関連会社、同社のために作業する人などを対象外にしています。制限は、公開された成果をAIの学習や性能評価に使う場合にも及びます。\n\n対象はプログラムだけではありません。モデルのデータや技術報告書、研究チーム自身の評価結果も含まれます。第三者が作ったコードやデータセットには、それぞれ別の利用条件が適用されます。",
       "new_facts": [
-        "Anthropicが中国に関連するライセンスから一部を除外する動きを取ったことが分かった"
+        "中国Ant Groupの研究チーム「InclusionAI」が、表のデータを分析するAIモデル「RefineICL-2」の利用許諾から、米Anthropicとその関連会社などを除外しました。"
       ],
       "event_date_precision": "unknown"
     },
@@ -515,13 +513,13 @@
       "story_sequence": 1,
       "relation_type": "new",
       "relation_confidence": 0.82,
-      "title": "Google、Gemini搭載の「AI受信箱」をGmailに展開開始",
+      "title": "Gmailの「AI Inbox」が支払期限や返信を整理、日本語で使える？",
       "source_published_at": "2026-12-28T22:30:42.000Z",
       "published_at": "2026-12-28T22:30:42.000Z",
       "fetched_at": "2026-12-28T22:58:38.168Z",
       "event_at": "",
       "event_status": "開始済み",
-      "raw_excerpt": "GoogleがAI技術Geminiを使ったメール整理機能「AI Inbox」をGmailに段階的に展開し始めたことが分かった。",
+      "raw_excerpt": "Googleの「AI Inbox」は、メールから対応が必要な用件と話題をまとめます。現在は米国の英語環境向けで、日本語にはまだ対応していません。Googleは対象地域と言語を2027年に広げる予定ですが、日本での開始日は示していません。",
       "source_name": "Online Tech Tips",
       "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQU2MtVzZjckNZTXN1M3BUbElnZHNVMGppV0dVWEs4Nk9YYjZFU3dRZEQta3ZqX3BkSGxwRFdDdWxkX2RHNTJUMzNVTGJjSXEtUFR6RGhheDZpSlhsazlMV2pORjJ4dFdNamlhZC1MVUdiTm02RkZxbXpwQldGeEJmM3pMSWlwZ2JHSnBvYkhCSlpvQ045QTM0?oc=5",
       "story_entities": [
@@ -547,10 +545,10 @@
         "stage_changed",
         "low_confidence_follow_up_demoted"
       ],
-      "change_summary": "GoogleがGemini搭載の自動メール整理機能「AI Inbox」をGmailで段階的に展開し始めた。",
-      "detail": "Googleが、自社のAI技術であるGeminiを使ったメール整理機能「AI Inbox」をGmailに展開し始めたことが分かりました。AI Inboxとは、AIがメールを自動で分類・整理してくれる受信箱の仕組みです。これまでGmailは利用者が自分でメールを振り分けていましたが、今回の機能ではAIが内容を判断して自動で整理する点が新しくなっています。\n\n展開はロールアウトと呼ばれる段階的な公開方法で始まっており、すべての利用者に一斉に提供されるわけではなく、順次広がっていく形になります。GeminiはGoogleが開発している生成AIで、文章の理解や要約が得意とされています。メールの内容を理解して自動分類する仕組みに、この技術が使われているとみられます。\n\n利用者にとっては、受信箱の整理にかかる手間が減る可能性があります。一方で、対象となる利用者の範囲や、日本語メールへの対応状況、具体的な機能の詳細は記事からは確認できていません。今後の展開範囲の拡大が注目されます。",
+      "change_summary": "Googleの「AI Inbox」は、メールから対応が必要な用件と話題をまとめます。現在は米国の英語環境向けで、日本語にはまだ対応していません。",
+      "detail": "受信順に並んだメールの中から、電気代の支払期限が書かれた一通を探す。そんなとき、Gmailの「AI Inbox」では、期限のある用件を先に一覧で見られます。個別の作業とは別に、関連するメールの話題をまとめて振り返る欄もあります。\n\nGoogleの案内では、個人向けの対象プランはGoogle AI Plus、Pro、Ultraです。仕事や学校のアカウントは、対象のGoogle Workspaceプランが必要です。条件を満たす職場のアカウントでは、Geminiに返信の下書きを頼める場合もあります。\n\n機能はまだ試験提供中です。対象のパソコンでは、Gmailの設定から「受信トレイ」を開き、AI Inboxの表示を切り替えられます。スマート機能を有効にしてから最初の一覧が出るまで、最長7日かかる場合があります。",
       "new_facts": [
-        "GoogleがGemini搭載のAI Inbox機能をGmailに段階的に展開し始めた"
+        "Googleの「AI Inbox」は、メールから対応が必要な用件と話題をまとめます。現在は米国の英語環境向けで、日本語にはまだ対応していません。"
       ],
       "event_date_precision": "unknown"
     },
@@ -637,13 +635,13 @@
       "story_sequence": 1,
       "relation_type": "new",
       "relation_confidence": 0.6411428571428572,
-      "title": "米国でデータセンター反発が拡大、ハイパースケーラーは最大の恩恵を受ける見通し",
+      "title": "米国でデータセンター建設に反発、なぜ大手クラウドに有利との見方がある？",
       "source_published_at": "2026-12-28T18:25:00.000Z",
       "published_at": "2026-12-28T18:25:00.000Z",
       "fetched_at": "2026-12-28T20:48:32.894Z",
       "event_at": "",
       "event_status": "継続中",
-      "raw_excerpt": "米国各地でデータセンター建設への住民の反発が強まる一方、巨大クラウド企業が最終的に最大の利益を得る見通しと報じられた。",
+      "raw_excerpt": "米国でデータセンターの建設に反対する動きが広がる中、対策費を負担できる大手ほど有利になるとの見方をBigGoが伝えました。地域の電気料金や設備の騒音にどう対応するかが、建設計画の課題になっています。",
       "source_name": "BigGo ファイナンス",
       "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pNTNDdHM1bzRCLUJSekpDejc5Z0VZOUxkT2tnQ3JLRnpPOFpodC1wbDhZTTVSZkJJUnZnS0dlQzkxUUJkaHhfMmZvRi1rT3BhcmFmRlJuY3VDVHUwS2hnU1V0WXlDX0l2MUh2NFVrLUt6dWJW?oc=5",
       "story_entities": [
@@ -664,10 +662,10 @@
         "uncertain_subject",
         "same_scope"
       ],
-      "change_summary": "データセンター建設への住民反発がAI投資計画に影響を与え始めている一方、巨大クラウド企業が利益を得る構図が報じられた点が新しい動き。",
-      "detail": "米国各地で、AIを動かすための大規模な施設であるデータセンターの建設に対して、住民の反発が強まっていると報じられています。データセンターとは、AIを動かすために大量のコンピューターを集めて稼働させる施設のことです。これまでAI関連の投資計画は順調に進むと見られがちでしたが、地域社会からの反発がその計画を脅かす要因として浮上しています。\n\n記事では、こうした反発の広がりにもかかわらず、ハイパースケーラーと呼ばれる巨大なクラウド・AI企業が最終的に最大の恩恵を受ける見通しだと伝えられています。ただし、具体的にどの地域でどのような反発が起きているのか、恩恵の中身についての詳細な数字は記事の抜粋からは確認できません。AIインフラへの投資がどこまで持続できるかは、今後のAI普及のペースに直結する話題です。\n\nデータセンターの誘致を検討する自治体や企業にとっては、住民との合意形成がこれまで以上に重要になりそうです。反発の具体的な内容や、各企業への影響の詳細はまだ明らかになっていません。",
+      "change_summary": "米国でデータセンターの建設に反対する動きが広がる中、対策費を負担できる大手ほど有利になるとの見方をBigGoが伝えました。",
+      "detail": "AIの計算に使うサーバーを集めたデータセンターは、建物を確保すればすぐに稼働できるわけではありません。大量の電力をどう調達するか、近くに住む人にどんな影響があるかも問われます。企業にとっては、地域の条件を満たすための費用が生じます。\n\n例えば米ウィスコンシン州のスターテバント村では、マイクロソフトが倉庫をデータセンターに転用する計画を示しました。提案には高さ約11メートルの防音壁が含まれます。同社は、計画によって地元の電気料金が上がらないよう費用を負担する方針も示しています。\n\nこうした追加費用を引き受けられるかどうかで、事業者の間に差が生まれます。そこが、大規模なクラウド事業者に有利とみる理由です。利益が実際に増えたという決算の話ではなく、今後の競争についての予測です。",
       "new_facts": [
-        "米国でデータセンター建設への住民反発が強まっているがハイパースケーラーが最大の恩恵を受ける見通しと報じられた"
+        "米国でデータセンターの建設に反対する動きが広がる中、対策費を負担できる大手ほど有利になるとの見方をBigGoが伝えました。"
       ],
       "event_date_precision": "unknown"
     },
@@ -807,13 +805,13 @@
       "story_sequence": 1,
       "relation_type": "new",
       "relation_confidence": 0.6224999999999999,
-      "title": "グーグル、Geminiシリーズ最新モデルに暗号解読防止策を導入",
+      "title": "Google、Geminiの暗号解読への悪用を防ぐ対策を開始",
       "source_published_at": "2026-12-28T08:29:00.000Z",
       "published_at": "2026-12-28T08:29:00.000Z",
       "fetched_at": "2026-12-29T03:02:18.797Z",
       "event_at": "",
       "event_status": "発表済み",
-      "raw_excerpt": "グーグルが最新のGeminiモデルに暗号解読を防ぐ対策を導入したと報じられたが、詳細はまだ明らかではない。",
+      "raw_excerpt": "Google DeepMindは、Geminiの「Carbon」と「Neon」で、広く使われている暗号の解読にAIを悪用するのを防ぐ対策を導入し始めました。暗号について学ぶことや、ソフトウェアの安全性を高める作業まで一律に禁止するものではありません。",
       "source_name": "ニューズウィーク日本版",
       "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uM0J6Y0txNUNCbHJIT0U3d2NoM1l6Nm5yLUhQZ2U2STlabm5qWG4wRGhwbG1FSnJaV1dQaUhJbnpTWUhqRFJrTWh5dElCaHE0SW1pUGJsVWN1QQ?oc=5",
       "story_entities": [
@@ -835,10 +833,10 @@
         "same_primary_entity",
         "same_subject"
       ],
-      "change_summary": "Geminiの最新モデルに暗号解読を防ぐ対策が導入されたと報じられた。",
-      "detail": "グーグルは、AIチャットサービス「Gemini」シリーズの最新モデルに、暗号を解読されにくくする対策を導入したと報じられました。簡単に言うと、AIが暗号文の中身を推測して読み解いてしまう力を弱める仕組みです。これまでのGeminiにはこうした対策が明確にはなかったとみられ、今回が新しい動きとされています。\n\n今回の報道では、どの暗号方式を対象にしているか、どのモデルから適用されるかといった詳しい数字や仕組みはまだ明らかになっていません。AIモデルの性能が上がると暗号を解析する能力も高まり、セキュリティ上のリスクになる懸念が指摘されてきました。そのため企業がAIに暗号解読対策を組み込むこと自体が、AIの安全対策として重要な動きとされています。\n\n利用者にとっては、Geminiを使う際のセキュリティが強化される可能性がありますが、具体的にどんな場面で効果が出るかは今の時点ではわかりません。対象モデルの範囲や実際の対策手法については、グーグルからの続報や公式発表の確認が必要です。",
+      "change_summary": "Google DeepMindは、Geminiの「Carbon」と「Neon」で、広く使われている暗号の解読にAIを悪用するのを防ぐ対策を導入し始めました。",
+      "detail": "今回変わるのは、AIに依頼できる作業の範囲です。スマートフォンのロック方法や、利用者がメッセージを送る手順が変わるという発表ではありません。Googleは、利用方針の見直しに合わせて、対象のモデルで対策を順次適用すると説明しています。\n\n暗号は、個人のメッセージやオンライン決済など、日常の通信を守る役割を担っています。ソフトウェアを安全に更新するときにも使われます。今回の対策は、こうした仕組みを弱める目的にAIが使われるのを防ぐためのものです。\n\n一方で、教科書に沿って暗号の基礎を学ぶことには、引き続き対応するとしています。開発者が自分のソフトウェアを守るために、より新しい暗号方式へ移行する作業も例に挙げています。利用者の端末に新たな保護機能を加えるわけではありません。",
       "new_facts": [
-        "グーグルがGeminiシリーズ最新モデルに暗号解読を防ぐ対策を導入したと報じられた"
+        "Google DeepMindは、Geminiの「Carbon」と「Neon」で、広く使われている暗号の解読にAIを悪用するのを防ぐ対策を導入し始めました。"
       ],
       "event_date_precision": "unknown"
     },
@@ -2595,13 +2593,13 @@
       "story_sequence": 1,
       "relation_type": "new",
       "relation_confidence": 1,
-      "title": "トランプ大統領、AIチップ輸出法案への署名を表明 中国は報復措置を示唆",
+      "title": "トランプ氏、対中AIチップ輸出規制法案に署名の意向。中国は対抗措置を示唆",
       "source_published_at": "2026-12-25T02:25:07.000Z",
       "published_at": "2026-12-25T02:25:07.000Z",
       "fetched_at": "2026-12-25T17:13:29.157Z",
       "event_at": "",
       "event_status": "不明",
-      "raw_excerpt": "トランプ大統領がAI半導体の輸出を規制する法案に署名する意向を表明し、中国が報復措置の可能性を示唆したと報じられた。",
+      "raw_excerpt": "米国のトランプ大統領は12月24日、中国への先端半導体の輸出規制を強める法案に署名する意向を示しました。中国商務省は翌25日、対抗措置を取る姿勢を示しました。",
       "source_name": "Cryptopolitan",
       "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNEVqMzBrSVRsUk84Zy00YVg2TmZoZ1NZbWFVVVVpRDhJTXQySG9SZzgyOC1QSno0eEFQejVfdWtFZEpfcmFMYml3Rk00X0hvOVVfampKeU5md3JwQ2I5RS1hSjdQZjd1OGtqVTR4MnMybHpKRTJhRFFVa0duc1dSZUI4NEhFUzRZNlFuWVBIU3pMLW9SY2FNOWczVk1FeTdULVQ3aEVmSzlTZ1M5RUNFUDdB?oc=5",
       "story_entities": [
@@ -2625,8 +2623,8 @@
         "same_scope",
         "same_url_content_changed"
       ],
-      "change_summary": "トランプ大統領がAIチップ輸出を規制する法案への署名意向を表明し、中国が報復を示唆した。",
-      "detail": "トランプ大統領は、AIチップ（人工知能向け半導体）の輸出を規制する法案に署名する意向を表明しました。簡単に言うと、米国政府が高性能なAI用半導体を海外へ売る際のルールを法律で定める動きです。これまでも輸出規制はありましたが、法案という形で枠組みを固める点が今回の変化です。\n\n記事によると、この署名表明を受けて中国側は報復措置を取る可能性を示唆しました。AIチップは高度な計算に使われる部品で、どの国がどれだけ強力なチップを使えるかはAI開発の競争力に直結します。米中間でチップを巡る駆け引きが続いていることが、この一件からもわかります。\n\n日本企業にとっても、米国製AIチップの入手や中国との取引条件が変わる可能性があり、半導体や製造に関わる企業は影響を注視する必要があります。ただし、法案の具体的な中身や正式な署名日、中国の報復措置の内容はこの記事だけでは明らかではありません。今後の正式発表を確認する必要があります。",
+      "change_summary": "米国のトランプ大統領は12月24日、中国への先端半導体の輸出規制を強める法案に署名する意向を示しました。",
+      "detail": "米国のトランプ大統領は12月24日、中国への先端半導体の輸出規制を強める法案に署名する意向を示しました。中国商務省は翌25日、対抗措置を取る姿勢を示しました。声明では、対象にする製品や実施日は挙げていません。\n\n焦点は、AIの計算に使う高性能な半導体を米国企業が中国にどこまで販売できるかです。米議会が可決したのは、2026年輸出管理近代化法案です。AP通信によると、トランプ氏は販売を認めるチップの判断に、法案が認める大統領の裁量を使うとも述べました。\n\n中国商務省は、規制が実施されれば国際的な供給網に混乱を招くと反発しています。署名の意向を示すことと、個々の製品の輸出が止まることは別です。今回の発言だけでは、どの製品がいつから販売できなくなるかまでは分かりません。",
       "new_facts": [
         "トランプ大統領がAIチップ輸出を規制する法案への署名意向を表明した",
         "中国側がこれに対し報復措置の可能性を示唆した"
