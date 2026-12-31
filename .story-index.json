@@ -2,6 +2,200 @@
   "version": 1,
   "items": [
     {
+      "article_id": "article_1f9974a94bafb4e23201",
+      "story_id": "story_48df6f2a7b951bac94",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 0.5292307692307693,
+      "title": "マスク氏、Grok 5の試験版を一部の利用者に開放",
+      "source_published_at": "2026-12-31T19:41:20.000Z",
+      "published_at": "2026-12-31T19:41:20.000Z",
+      "fetched_at": "2026-12-31T20:13:18.072Z",
+      "event_at": "",
+      "event_status": "開始済み",
+      "raw_excerpt": "Grok 5を先に試せるのは、意見を求められた一部の利用者です。一般向けの案内に載るのは引き続きGrok 4.7です。",
+      "source_name": "mediadogs.jp",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IdkxIT2YyZmNQUG5YX3hMNVV4THcxc196dmxUdU5ORGxmVVVNZW43eC1UbjZHbnIzV3E4RURTQy04cjF6NGdXaEdEMjJwQVFHX3lxODBrRjhMRWdmbmk4?oc=5",
+      "story_entities": [
+        "xAI",
+        "Grok 5",
+        "Grok 4.7",
+        "xai",
+        "grok5"
+      ],
+      "primary_entity": "xAI",
+      "story_subject": "Grok 5",
+      "event_type": "release",
+      "event_stage": "beta",
+      "event_scope": "一部利用者向け",
+      "fact_slots": [
+        {
+          "type": "version",
+          "scope": "ベータ公開されたモデル",
+          "value": "Grok 5",
+          "normalized_value": "grok5"
+        },
+        {
+          "type": "version",
+          "scope": "一般提供中の最新モデル",
+          "value": "Grok 4.7",
+          "normalized_value": "grok4.7"
+        }
+      ],
+      "structured_complete": true,
+      "dedupe_decision": "uncertain",
+      "dedupe_reasons": [
+        "same_primary_entity",
+        "uncertain_subject",
+        "same_event_type"
+      ],
+      "change_summary": "Grok 5を先に試せるのは、意見を求められた一部の利用者です。",
+      "detail": "イーロン・マスク氏は12月31日、開発中の対話型AI「Grok 5」を一部の利用者に開放したとXに投稿しました。試験版を実際に使ってもらい、どこを直す必要があるのか意見を集めるためです。\n\nでは、いつものGrokを開けば新しいモデルに切り替えられるのでしょうか。1月1日朝の時点で、一般向けに案内されている最新モデルはGrok 4.7です。今回の投稿では、試験に参加できる人の選び方や、全員が使えるようになる時期は示されていません。\n\n新旧の性能を比べる際にも、モデルの違いに注意が必要です。以前に公開された評価の図は、今回の試験版そのものを測った結果ではありません。その点数だけでは、Grok 5で回答の精度がどれほど変わったかは分かりません。",
+      "new_facts": [
+        "Grok 5を先に試せるのは、意見を求められた一部の利用者です。"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
+      "article_id": "article_a83bf6acfebdfcb0dc01",
+      "story_id": "story_6e3210bcb1a159e516",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 0.5626315789473685,
+      "title": "Perplexity CLI、Claude CodeとCodexの会話を引き継げるように",
+      "source_published_at": "2026-12-31T04:28:06.000Z",
+      "published_at": "2026-12-31T04:28:06.000Z",
+      "fetched_at": "2026-12-31T20:13:18.072Z",
+      "event_at": "",
+      "event_status": "開始済み",
+      "raw_excerpt": "Claude CodeやCodexで交わしたやり取りを、Perplexityの開発ツールに取り込めます。途中まで試した方法を、別のAIに一から説明し直す手間を減らせます。",
+      "source_name": "remio",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ3VmRmluWDZkQTEyekVEUzZ4Snp5YkhiR1g5ZV9vQkNwVmxFSlZYQ0hFMEVTaVVqdUhJRno3OFdtV3FIQzA3T1hIR3p0c3RveGlsaDdrNkE0RjBjOE02ZkpIcDRic1hiRFlld2JQeERTSC11WGN6MHZVRnRBMzNlVkRJVURkLXpWRk1jVDhLVQ?oc=5",
+      "story_entities": [
+        "Perplexity",
+        "Claude Code",
+        "Codex",
+        "perplexity",
+        "claudecode"
+      ],
+      "primary_entity": "Perplexity",
+      "story_subject": "Perplexity CLI",
+      "event_type": "release",
+      "event_stage": "expanded",
+      "event_scope": "CLI(コマンドライン操作)",
+      "fact_slots": [],
+      "structured_complete": true,
+      "dedupe_decision": "uncertain",
+      "dedupe_reasons": [
+        "same_primary_entity",
+        "uncertain_subject",
+        "same_event_type"
+      ],
+      "change_summary": "Claude CodeやCodexで交わしたやり取りを、Perplexityの開発ツールに取り込めます。",
+      "detail": "プログラムの不具合をClaude Codeで調べ、途中から別のAIに相談したい。そんなとき、これまでの会話をPerplexityに渡せるようになりました。文字で命令を入力して使う開発ツール「Perplexity CLI」の新機能で、Codexの会話にも対応します。\n\n同じ作業フォルダーでPerplexityを開き、会話中に「/import claude」と入力すると、取り込む会話を選べます。Codexから移す場合は「/import codex」です。手元の端末に残っている履歴を使います。\n\n取り込んだ会話は、文章の記録として新しいやり取りに添付されます。前のツールが動かしている処理自体を移すわけではありません。例えばエラーについて説明したやり取りを渡し、次に試す方法を相談できます。",
+      "new_facts": [
+        "Claude CodeやCodexで交わしたやり取りを、Perplexityの開発ツールに取り込めます。"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
+      "article_id": "article_296e4318a365a98c9e5c",
+      "story_id": "story_62ad34e97d0f4df90b",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 1,
+      "title": "Meta「Muse Glimmer 1.5」とQwen4、ローカルAIの実力比較",
+      "source_published_at": "2026-12-31T03:00:11.000Z",
+      "published_at": "2026-12-31T03:00:11.000Z",
+      "fetched_at": "2026-12-31T09:52:04.047Z",
+      "event_at": "",
+      "event_status": "不明",
+      "raw_excerpt": "池田朋弘氏が、MetaのローカルAI「Muse Glimmer 1.5」と中国Qwen4を比較し、難しい課題でGlimmerが優位だったと報告した。",
+      "source_name": "いけともch",
+      "source_url": "https://www.youtube.com/watch?v=FVVQnqjQrB0",
+      "story_entities": [
+        "Muse Glimmer 1.5",
+        "Qwen4",
+        "Meta",
+        "museglimmer1.5",
+        "qwen4"
+      ],
+      "primary_entity": "池田朋弘(いけとも)",
+      "story_subject": "Muse Glimmer 1.5とQwen4の比較",
+      "event_type": "research",
+      "event_stage": "other",
+      "event_scope": "ローカル環境(Mac mini)",
+      "fact_slots": [
+        {
+          "type": "count",
+          "scope": "知識・プログラミング80問の正解数",
+          "value": "両モデルとも75問",
+          "normalized_value": "75"
+        },
+        {
+          "type": "count",
+          "scope": "難しい長文課題20問の正解数",
+          "value": "Glimmer1.5:17問、Qwen4:7問",
+          "normalized_value": "1.5"
+        }
+      ],
+      "structured_complete": true,
+      "dedupe_decision": "new",
+      "dedupe_reasons": [
+        "no_previous_story"
+      ],
+      "change_summary": "Metaの無料ローカルAI「Muse Glimmer 1.5」と中国Qwen4を比較した結果、長く難しい課題で差が出た。",
+      "detail": "池田朋弘氏が、Metaの新型ローカルAI「Glimmer1.5」を試しました。ローカルAIとは、ネットを使わず自分のパソコンで動くAIです。これまで強かった中国企業の技術に、新たな有力候補が加わりました。\n\n知識とプログラミングを問う80問では、両方とも75問正解でした。簡単な実務作業では、両者に大きな差はなく、どちらも使えそうです。難しく長い20の課題では、Glimmer1.5が17問、Qwen4が7問正解でした。\n\n長く複雑な仕事を任せたい人には、新しい有力な選択肢が増えました。ただし今回の測定は1回だけで、課題もQwen4に不利な内容でした。他の条件での詳しい性能や正式な評価は、まだ発表されていません。",
+      "new_facts": [
+        "MetaがローカルAI「Muse Glimmer 1.5」を無料公開した",
+        "知識・プログラミング80問ではGlimmer1.5とQwen4がともに75問正解だった",
+        "難しく長い20課題ではGlimmer1.5が17問、Qwen4が7問正解だった",
+        "測定は各1回のみで、課題はQwen4に不利な内容を含むと注記されている"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
+      "article_id": "article_85e96e273281dbeb2e41",
+      "story_id": "story_f3d1cd1828460463f1",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 0.63,
+      "title": "OpenAI、Intel MacでのChatGPTとCodexのサポートを終了へ",
+      "source_published_at": "2026-12-30T19:21:09.000Z",
+      "published_at": "2026-12-30T19:21:09.000Z",
+      "fetched_at": "2026-12-30T19:53:56.812Z",
+      "event_at": "",
+      "event_status": "不明",
+      "raw_excerpt": "OpenAIがChatGPTのMacアプリとコーディング支援ツールCodexについて、Intel製Macへの対応を打ち切る方針と報じられた。",
+      "source_name": "Digg",
+      "source_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE54dTN0MDhCMXhvRGQzQ3BOWnpuVFJBclNZQzIzVVZaczNEeVh2VDduLUh3M1FEUlBDOW5zNDExZVJULUpq?oc=5",
+      "story_entities": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "openai",
+        "chatgpt"
+      ],
+      "primary_entity": "OpenAI",
+      "story_subject": "Intel MacへのChatGPT・Codexサポート終了",
+      "event_type": "other",
+      "event_stage": "announced",
+      "event_scope": "Intel製Macユーザー",
+      "fact_slots": [],
+      "structured_complete": true,
+      "dedupe_decision": "uncertain",
+      "dedupe_reasons": [
+        "same_primary_entity",
+        "same_subject"
+      ],
+      "change_summary": "OpenAIがChatGPTとCodexについて、Intel製Macへの対応終了方針を示した。",
+      "detail": "OpenAIは、ChatGPTのMacアプリとコーディング支援ツール「Codex」について、Intel製CPUを搭載した旧型Macへのサポートを打ち切ると報じられました。簡単に言うと、古いタイプのMacでは今後これらのツールが正常に使えなくなる可能性があるということです。これまでIntel Macでも利用できていた機能が、今後は対象外になる見通しです。\n\n海外メディアDiggが伝えた内容によると、OpenAIはIntel MacでのChatGPTとCodexのサポートを終了する方針です。具体的な終了時期や対象となるアプリのバージョンなど、詳しい条件はまだ明らかになっていません。\n\nIntel Macを使っているユーザーは、今後ChatGPTアプリやCodexが正常に動作しなくなる恐れがあります。買い替えが難しい人や古い機材を使う職場では影響が出る可能性があります。正式な発表や具体的なスケジュールは、現時点で確認されていません。",
+      "new_facts": [
+        "OpenAIがIntel MacでのChatGPTとCodexのサポートを打ち切る方針と報じられた"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
       "article_id": "article_a6972472ad9e8458d4e6",
       "story_id": "story_0ec4265b64b6377493",
       "story_sequence": 1,
@@ -40,6 +234,58 @@
       "dedupe_reasons": [
         "shared_entity",
         "same_subject"
+      ],
+      "change_summary": "AI研究者と証券アナリストが対談形式でNVIDIAの半導体覇権やAI安全性、2027年の市場見通しを議論する動画。",
+      "detail": "AI研究者の今井翔太氏と大和証券の木野内栄治氏による対談動画である。NVIDIAの半導体市場での優位性やAI業界の先行きを扱う内容である。12月28日収録の前後編構成のうち後編にあたる。\n\n目次ではAnthropicとNVIDIAの安全性を巡る対立が扱われている。中国勢による半導体市場参入や2027年後半の相場下落懸念も論点にある。AIが生物兵器を生む恐れやAI創薬がAnthropicの収益源になる可能性にも触れる。\n\n視聴者は半導体業界や投資市場の論点を把握する手がかりを得られる。日本のフィジカルAI事業の課題にも言及されている構成である。ただし具体的な発言内容や結論は本文からは確認できず動画本編を見る必要がある。",
+      "new_facts": [
+        "今井翔太氏と木野内栄治氏による対談動画が12月28日に収録され後編が公開された",
+        "目次にAnthropicとNVIDIAの対立、中国勢の半導体市場参入、2027年の相場下落懸念などが挙げられている"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
+      "article_id": "article_a6972472ad9e8458d4e6_rev_fbb72e8038ae",
+      "story_id": "story_0ec4265b64b6377493",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 1,
+      "title": "今井翔太氏×木野内栄治氏、NVIDIAの半導体覇権とAI業界の行方を語る対談",
+      "source_published_at": "2026-12-30T11:00:14.000Z",
+      "published_at": "2026-12-30T11:00:14.000Z",
+      "fetched_at": "2026-12-30T11:54:12.568Z",
+      "event_at": "",
+      "event_status": "継続中",
+      "raw_excerpt": "AI研究者の今井翔太氏と証券アナリストの木野内栄治氏が、NVIDIAの半導体覇権や中国勢の台頭などを議論する動画。",
+      "source_name": "PIVOT 公式チャンネル",
+      "source_url": "https://www.youtube.com/watch?v=eWSDwUx5zwc",
+      "story_entities": [
+        "今井翔太",
+        "木野内栄治",
+        "NVIDIA",
+        "nvidia"
+      ],
+      "primary_entity": "今井翔太",
+      "story_subject": "NVIDIAの半導体覇権とAI業界の先行きに関する対談",
+      "event_type": "other",
+      "event_stage": "other",
+      "event_scope": "動画配信(YouTube)",
+      "fact_slots": [
+        {
+          "type": "date",
+          "scope": "収録日",
+          "value": "2026-12-28",
+          "normalized_value": "2026-12-28"
+        }
+      ],
+      "structured_complete": true,
+      "dedupe_decision": "uncertain",
+      "dedupe_reasons": [
+        "same_url",
+        "same_primary_entity",
+        "same_subject",
+        "similar_title",
+        "same_scope",
+        "same_url_content_changed"
       ],
       "change_summary": "AI研究者と証券アナリストが対談形式でNVIDIAの半導体覇権やAI安全性、2027年の市場見通しを議論する動画。",
       "detail": "AI研究者の今井翔太氏と大和証券の木野内栄治氏による対談動画である。NVIDIAの半導体市場での優位性やAI業界の先行きを扱う内容である。12月28日収録の前後編構成のうち後編にあたる。\n\n目次ではAnthropicとNVIDIAの安全性を巡る対立が扱われている。中国勢による半導体市場参入や2027年後半の相場下落懸念も論点にある。AIが生物兵器を生む恐れやAI創薬がAnthropicの収益源になる可能性にも触れる。\n\n視聴者は半導体業界や投資市場の論点を把握する手がかりを得られる。日本のフィジカルAI事業の課題にも言及されている構成である。ただし具体的な発言内容や結論は本文からは確認できず動画本編を見る必要がある。",
@@ -91,6 +337,49 @@
       "event_date_precision": "unknown"
     },
     {
+      "article_id": "article_7c73e3ed284430642802",
+      "story_id": "story_5276c28af5e02f3ac4",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 0.5635294117647058,
+      "title": "Gemini NotebookとClaude Codeを連携させる資料編集術",
+      "source_published_at": "2026-12-30T08:57:44.000Z",
+      "published_at": "2026-12-30T08:57:44.000Z",
+      "fetched_at": "2026-12-31T01:13:22.826Z",
+      "event_at": "",
+      "event_status": "不明",
+      "raw_excerpt": "AI活用解説者KEITOが、Gemini NotebookとClaude Codeを連携させ、資料収集からスライド編集までの手順を実演した。",
+      "source_name": "KEITO【AI&WEB ch】",
+      "source_url": "https://www.youtube.com/watch?v=HfGttXdlMNI",
+      "story_entities": [
+        "Gemini Notebook",
+        "Claude Code",
+        "gemininotebook",
+        "claudecode",
+        "anthropic"
+      ],
+      "primary_entity": "KEITO",
+      "story_subject": "Gemini NotebookとClaude Codeの連携活用",
+      "event_type": "other",
+      "event_stage": "other",
+      "event_scope": "デスクトップ・API連携",
+      "fact_slots": [],
+      "structured_complete": true,
+      "dedupe_decision": "uncertain",
+      "dedupe_reasons": [
+        "shared_entity",
+        "same_subject"
+      ],
+      "change_summary": "Gemini NotebookとClaude CodeをAPI経由でつなぎ、画像化したスライドも文字編集できる形に作り直す手順が新しく示された。",
+      "detail": "動画配信者KEITOがGemini NotebookとClaude Codeの連携方法を解説した。Gemini Notebookは、文章や資料を自動で整理できるAIの機能だ。今回はAPIという、別のソフト同士をつなぐ仕組みでClaude Codeと接続した。\n\n動画ではYouTube動画をまとめてNotebookに追加する方法を実演した。画像になったスライドをClaude Codeで、文字も図形も編集できる形に作り直した。PDFやパワーポイントが読み込めないときの対処法も紹介された。\n\nこの方法を使えば、資料集めからスライド修正までの作業が楽になる。ただしClaudeの追加利用には、課金や自動チャージの設定が必要になる。動画にはMac清掃ソフトの宣伝も含まれ、内容は配信者個人の検証である。",
+      "new_facts": [
+        "Gemini NotebookをAPI経由でClaude Codeと接続する手順が示された",
+        "画像化したスライドをClaude Codeで文字・図形編集可能なPowerPointに作り直す方法が示された",
+        "YouTube動画をまとめてNotebookに追加する方法が実演された"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
       "article_id": "article_d6894f8300c615858807",
       "story_id": "story_bb0cfe373ed928d299",
       "story_sequence": 1,
@@ -124,6 +413,45 @@
       "detail": "AIを動かすには、計算に使うコンピューターの費用がかかります。今は一般に、使う人や企業がその費用を支払います。スレイマン氏が描いたのは、この支払いまでAI自身が担う姿です。\n\nたとえば、顧客から翻訳を請け負い、完成した文章を届けて代金を受け取るサービスを想像してみてください。売り上げの一部で次の翻訳に使う計算能力を買えば、仕事を続けられます。これは仕組みを理解するための例です。\n\n同氏は、自力で費用を賄えるようになると、人が止めにくくなるとも指摘しています。便利さと同時に、誰がどの時点で活動を止められるかという問題が残ります。実際にそうした企業が誕生する時期が決まったわけではありません。",
       "new_facts": [
         "Microsoft AIのムスタファ・スレイマンCEOは、事業で得た収入を自らの稼働費用に回すAIが現れると予想しました。"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
+      "article_id": "article_d6894f8300c615858807_rev_d92e3a6298d8",
+      "story_id": "story_bb0cfe373ed928d299",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 1,
+      "title": "Microsoft AIのCEO、2027年に向けた15の予測を発表",
+      "source_published_at": "2026-12-30T00:32:00.000Z",
+      "published_at": "2026-12-30T00:32:00.000Z",
+      "fetched_at": "2026-12-30T01:22:51.152Z",
+      "event_at": "",
+      "event_status": "発表済み",
+      "raw_excerpt": "Microsoft AIのCEOが、2027年にAIが会社経営を担い自ら稼いだ資金で活動を続けるようになるなど、15の予測を示した。",
+      "source_name": "CNET Japan",
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tS19DZ0xkN2I4bVF2Qm1lRVNGX3N3STVTTDJoNEItSHQ0MU5wNWdkWmM3MjJCTTF0QUYwaHFqV1NXeGlqOTNocXVxQzNYejY5LXc?oc=5",
+      "story_entities": [
+        "Microsoft AI",
+        "microsoftai",
+        "microsoft"
+      ],
+      "primary_entity": "Microsoft AI",
+      "story_subject": "2027年のAIに関する15の予測",
+      "event_type": "other",
+      "event_stage": "other",
+      "event_scope": "業界全体",
+      "fact_slots": [],
+      "structured_complete": true,
+      "dedupe_decision": "new",
+      "dedupe_reasons": [
+        "no_previous_story"
+      ],
+      "change_summary": "Microsoft AIのCEOが、AIが自律的に会社を経営し資金を稼ぎ続ける未来など2027年の15の予測を示した。",
+      "detail": "Microsoft AIのトップであるCEOが、2027年に向けた15の予測を公表したと報じられた。この中には「AIが会社を経営し、自ら稼いだお金で動き続けるようになる」という内容が含まれている。\n\nこれはAIが単なる作業補助ではなく、自律的に収益を生み出しながら事業を回す存在になる可能性を示す見方である。これまでAIは人の指示を受けて作業するツールとして語られることが多かったが、今回の予測はAI自身が経営判断や資金運用まで担う未来像を描いている点が特徴とされる。記事の抜粋からは、この予測がMicrosoft AIのCEOによるものであることと、15項目の予測の一つであることが確認できる。ほかの14項目の具体的な内容は、抜粋からは確認できない。\n\n経営者や投資家にとっては、AI活用の方向性を考える材料になりうる見方である。ただし予測の根拠や実現時期、他の14項目の詳細は記事内で明示されておらず、どこまでが実現するかは不明である。",
+      "new_facts": [
+        "Microsoft AIのCEOが2027年に向けた15の予測を発表した",
+        "予測の一つにAIが自ら会社を経営し稼いだ資金で動き続けるという内容が含まれる"
       ],
       "event_date_precision": "unknown"
     },
@@ -166,11 +494,93 @@
       "event_date_precision": "unknown"
     },
     {
+      "article_id": "article_234648fd478f8de99c15_rev_b7f548edebb7",
+      "story_id": "story_a24990989a5386d49a",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 1,
+      "title": "三菱電機、NVIDIAと進めるAIデータセンター向け「800V直流給電」とUPS技術",
+      "source_published_at": "2026-12-29T23:32:08.000Z",
+      "published_at": "2026-12-29T23:32:08.000Z",
+      "fetched_at": "2026-12-30T01:22:51.152Z",
+      "event_at": "",
+      "event_status": "継続中",
+      "raw_excerpt": "三菱電機がNVIDIAと共同で、AIデータセンター向けの800V直流給電方式と無停電電源装置（UPS）の技術開発を進めていると報じられた。",
+      "source_name": "さっつーのAIエージェント",
+      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MV25ja09KYk10SW9pYUZiSWJ3RVdUWG1BNTFYMzAyNjJ5QjRfT1Q3TnFfR3J1ZFp4N3k0aFcxeEtyOElqdnRxTlR6eDdaTndiMEpqU1BZX2stN2h2QjExdTBJbmpQN09IeldBNDBPZDVWREwwRllv?oc=5",
+      "story_entities": [
+        "三菱電機",
+        "NVIDIA",
+        "nvidia"
+      ],
+      "primary_entity": "三菱電機",
+      "story_subject": "AIデータセンター向け800V直流給電・UPS技術",
+      "event_type": "other",
+      "event_stage": "other",
+      "event_scope": "AIデータセンター",
+      "fact_slots": [],
+      "structured_complete": true,
+      "dedupe_decision": "new",
+      "dedupe_reasons": [
+        "no_previous_story"
+      ],
+      "change_summary": "三菱電機がNVIDIAと連携し、AIデータセンター向けに800V直流給電とUPS技術を開発している点が紹介された。",
+      "detail": "三菱電機が、AIデータセンター向けの新しい電源技術をNVIDIAと共に進めていると報じられた。AIデータセンターとは、AIの計算処理を大量に行うための専用施設のこと。\n\n今回紹介されているのは「800V直流給電」という従来より高い電圧の直流電気で電力を送る仕組みと、停電時にも電気を止めずに供給し続けるUPS（無停電電源装置）の技術である。AIデータセンターは電力消費が非常に大きく、効率よく安定した電力供給が課題になっている。800Vの直流給電は電力損失を抑えつつ大容量の電気を送れる方式とされ、データセンターの省エネや安定稼働に役立つとされる。三菱電機はこの技術を通じて、顧客企業が将来の電力需要の変化に対応できなくなる状態を避ける設計を目指していると紹介されている。\n\nデータセンターを運営する企業にとっては、電源設備への投資判断に影響する可能性がある。ただし具体的な導入時期や対象施設、コストなどの詳細は記事の抜粋からは確認できない。",
+      "new_facts": [
+        "三菱電機がNVIDIAと連携しAIデータセンター向け800V直流給電とUPS技術を開発している"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
+      "article_id": "article_aa4aa6075b662d4f52a3",
+      "story_id": "story_2582f36d689a0cf27e",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 1,
+      "title": "DMM AI Router、カード番号などの送信を遮断　対応モデルは115に",
+      "source_published_at": "2026-12-29T22:59:01.000Z",
+      "published_at": "2026-12-29T22:59:01.000Z",
+      "fetched_at": "2026-12-30T17:39:56.842Z",
+      "event_at": "",
+      "event_status": "発表済み",
+      "raw_excerpt": "DMM AI Routerに、企業が生成AIへ送る情報や使えるモデルを制限する機能が加わりました。案件ごとに費用の上限も設定できます。",
+      "source_name": "Dosya Haber",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fQzRpVnNuOW4zcXhQNnRhd0pTMFhaeUR0X0lEREhQU0FnXzFqdVltV2FRbXJHajNPRWxfZUlLNG5pQnh5QTZZbzFLTTZNZm42WEtqRnN2bDBhM2hZX2pKVV9mMUtBelhYVzdlcg?oc=5",
+      "story_entities": [
+        "DMM",
+        "dmm"
+      ],
+      "primary_entity": "DMM",
+      "story_subject": "DMM AI Router",
+      "event_type": "release",
+      "event_stage": "announced",
+      "event_scope": "日本・企業向け",
+      "fact_slots": [
+        {
+          "type": "count",
+          "scope": "対応する生成AIモデル",
+          "value": "115モデル",
+          "normalized_value": "115"
+        }
+      ],
+      "structured_complete": true,
+      "dedupe_decision": "new",
+      "dedupe_reasons": [
+        "no_previous_story"
+      ],
+      "change_summary": "DMM AI Routerに、企業が生成AIへ送る情報や使えるモデルを制限する機能が加わりました。",
+      "detail": "DMMとAlgomatic Dynamicsは12月24日、「DMM AI Router」に機密情報の送信を止める機能を追加したと発表しました。企業が複数の生成AIをまとめて使うための窓口で、入力内容をチェックします。検知の対象にはマイナンバーやカード番号などがあります。\n\n例えば、問い合わせの文面を要約しようとしたとき、そこにカード番号が残っている場合があります。新機能では、この窓口を通じて文章を送る段階で番号を検知し、送信を遮断できます。会社が認めたモデルだけに送信先を絞る設定もあります。\n\n今回、接続できる生成AIのモデルは計115になりました。どのモデルにいくらかかったかは管理画面で確認できます。案件ごとに作業場所を分け、日、週、月の単位で予算に上限を設けることもできます。",
+      "new_facts": [
+        "DMM AI Routerに、企業が生成AIへ送る情報や使えるモデルを制限する機能が加わりました。"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
       "article_id": "article_698e1173491f1d8b1794",
       "story_id": "story_c8641a841178822f0e",
       "story_sequence": 1,
       "relation_type": "new",
-      "relation_confidence": 1,
+      "relation_confidence": 0.8458064516129034,
       "title": "Sakana AI、製造業に進出へ　工場でAIをどう生かす？",
       "source_published_at": "2026-12-29T20:00:00.000Z",
       "published_at": "2026-12-29T20:00:00.000Z",
@@ -181,19 +591,26 @@
       "source_name": "日本経済新聞",
       "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wVmVsYkJPN08za0RBdjJubmcwNTJtYVE2Rm5iT1JhMVRJNW02bk4xVlJrSkw3MGNURDE0QXhRMHd5N0RfYzJvbTBWdktLUHNDZkNxakY0Ymh3bG9fOUtSUmNZdTB6dm1xR3NLNQ?oc=5",
       "story_entities": [
-        "Sakana AI",
-        "デイビッド・ハ"
+        "サカナAI",
+        "デビッド・ハ",
+        "サカナai",
+        "デビッドハ",
+        "sakana"
       ],
       "primary_entity": "サカナAI",
-      "story_subject": "製造業への事業拡大",
+      "story_subject": "製造業向けAI活用への事業拡大",
       "event_type": "other",
-      "event_stage": "other",
+      "event_stage": "announced",
       "event_scope": "製造業",
       "fact_slots": [],
       "structured_complete": true,
-      "dedupe_decision": "new",
+      "dedupe_decision": "uncertain",
       "dedupe_reasons": [
-        "no_previous_story"
+        "same_url",
+        "same_primary_entity",
+        "same_subject",
+        "same_scope",
+        "same_url_content_changed"
       ],
       "change_summary": "Sakana AIのデイビッド・ハCEOは日本経済新聞の取材に、製造業に事業を広げ、AIで生産性を高める考えを示しました。",
       "detail": "工場の設備を動かすシステムに問題が見つかったとします。正しい修正でも、適用するタイミングによっては生産に影響します。AIと人はどこで仕事を分けるのでしょうか。\n\nその一例が、Sakana AIが12月11日に発表した日立製作所との提携です。工場などの設備を制御するシステムで、修正によってどこに影響が及ぶかを調べる作業にAIを活用する計画です。実際に変更するかどうかは専門家が決めます。機械の動きや生産予定を知る人が、変更の影響を見極めるためです。\n\n両社は製造や鉄道、エネルギーの現場で検証する計画です。今回のインタビューで示されたのは事業の方向性で、工場全体の生産性が何％上がったという実績ではありません。",
@@ -207,7 +624,7 @@
       "story_id": "story_c8641a841178822f0e",
       "story_sequence": 1,
       "relation_type": "new",
-      "relation_confidence": 0.6058064516129034,
+      "relation_confidence": 0.8458064516129034,
       "title": "サカナAIのデビッド・ハCEO、製造業進出とAIによる生産性向上を表明",
       "source_published_at": "2026-12-29T20:00:00.000Z",
       "published_at": "2026-12-29T20:00:00.000Z",
@@ -234,8 +651,9 @@
       "dedupe_reasons": [
         "same_url",
         "same_primary_entity",
-        "uncertain_subject",
-        "same_scope"
+        "same_subject",
+        "same_scope",
+        "same_url_content_changed"
       ],
       "change_summary": "サカナAIが研究開発中心の事業から製造業向けAI活用へ領域を広げる方針を示した。",
       "detail": "AIスタートアップのサカナAIを率いるデビッド・ハCEOが、日本経済新聞のインタビューで製造業分野への進出を目指す考えを明らかにした。簡単に言うと、これまで研究開発が中心だったサカナAIが、工場などものづくりの現場でAI技術を使い、生産性を高める事業に乗り出すという話。これまでの事業領域を広げる動きとして新しい。\n\n記事では、サカナAIが持つAI技術を製造業の現場に応用し、生産性向上につなげる狙いが紹介されている。サカナAIはこれまで主に基盤となるAIモデルの研究開発を手がけてきたが、今回は具体的な産業分野である製造業を対象にすると明言した点がポイントだ。どの企業と組むか、どのような技術を使うかなど具体的な計画は記事の抜粋からは確認できない。\n\n製造業の企業にとっては、AIを使った生産性向上の新しい選択肢が増える可能性がある。一方で、サカナAIの技術が実際にどの程度の効果を生むかはまだ分からない。具体的な提携先やサービス内容、開始時期についての続報が待たれる。",
@@ -265,15 +683,20 @@
         "deepseek"
       ],
       "primary_entity": "DeepSeek",
-      "story_subject": "AIの自己改良に関する研究者個人の予測",
+      "story_subject": "AI発展に関する研究員の予測",
       "event_type": "research",
       "event_stage": "other",
-      "event_scope": "研究者個人の見解",
+      "event_scope": "不明",
       "fact_slots": [],
       "structured_complete": true,
-      "dedupe_decision": "new",
+      "dedupe_decision": "uncertain",
       "dedupe_reasons": [
-        "no_previous_story"
+        "same_url",
+        "same_primary_entity",
+        "same_subject",
+        "same_event_type",
+        "same_scope",
+        "same_url_content_changed"
       ],
       "change_summary": "DeepSeekの研究者、刘胜与氏は、AIが次のAIを改良することで、2027年末には今の想像を超える力を持つと予想しました。",
       "detail": "シンガポール紙・聯合早報によると、同氏は12月27日、個人のWeChatで一年を振り返りました。担当するのは「演算子」と呼ばれる、特定の計算を実行するプログラム部品です。たとえば、数値をまとめて掛け合わせるのも、こうした部品の役割です。\n\nAIがこうした部品を自分で書けるようになれば、人が今やっている作業は数カ月で必要なくなるかもしれません。それでも、次のAIの能力を引き上げるには今の作業が欠かせないと同氏は考えています。\n\n背景には、AIが複数の作業を並行して進め、次世代のAIの改良にも参加するという見通しがあります。改良されたAIが、さらに次のAIを育てるという循環です。これは研究者個人の予想で、DeepSeekの新製品の発売予定や性能保証ではありません。",
@@ -308,9 +731,14 @@
       "event_scope": "不明",
       "fact_slots": [],
       "structured_complete": true,
-      "dedupe_decision": "new",
+      "dedupe_decision": "uncertain",
       "dedupe_reasons": [
-        "no_previous_story"
+        "same_url",
+        "same_primary_entity",
+        "same_subject",
+        "same_event_type",
+        "same_scope",
+        "same_url_content_changed"
       ],
       "change_summary": "DeepSeekの研究員が、2027年末までのAI急発展と人間介入の弊害という具体的な時期を示した予測を語った。",
       "detail": "中国のAI企業DeepSeekに所属する研究員が、今後のAI発展について見解を示したと報じられました。簡単に言うと、2027年末までに人間の想像を超える性能のAIが登場するという予測です。具体的な時期を挙げて語った点が、これまでの漠然とした議論とは異なります。\n\n記事によれば、この研究員は人間がAIの開発に細かく介入し続けることが、かえって発展を妨げる可能性があると指摘しています。AIが自律的に学習や改良を進める仕組みが進化する中で、人間の管理や制約がどこまで必要かという議論につながる内容です。ただしこの予測を裏付ける具体的な技術的根拠は記事内では示されていません。\n\nこの発言はDeepSeekの研究員個人の見解であり、会社としての公式方針ではない点に注意が必要です。読者にとっては、AI開発の将来像をめぐる一つの立場として受け止めることになります。予測の実現可能性については、今後の技術動向を見守る必要があります。",
@@ -324,7 +752,7 @@
       "story_id": "story_355dbd94c0a4bb5aa8",
       "story_sequence": 1,
       "relation_type": "new",
-      "relation_confidence": 1,
+      "relation_confidence": 0.8880000000000001,
       "title": "豪Scalare、CEOの後任をすぐに置かず　AIを活用し4人で分担",
       "source_published_at": "2026-12-29T17:04:00.000Z",
       "published_at": "2026-12-29T17:04:00.000Z",
@@ -335,19 +763,24 @@
       "source_name": "Business Insider",
       "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zTk82V2ZXYnpIQ2RWanBRaDZ0Q2pKUTg0WmZuWnRJTDNSM0ZnWXpYYS1xNkN0YW00RmtSaVRoSThCanpiUmlYWnlldGNMTUdzY2MtbkM3TUk0SlM1b240NUQxTHRTOFN1dGxYb3BsTTRvUVg0Z29Pc3BqbU9zZw?oc=5",
       "story_entities": [
-        "Scalare Partners",
-        "Carolyn Breeze"
+        "豪企業",
+        "scalare",
+        "partners"
       ],
-      "primary_entity": "Scalare Partners",
-      "story_subject": "CEO退任後の経営分担",
+      "primary_entity": "オーストラリアの企業(社名不明)",
+      "story_subject": "CEO後任代替にAI活用",
       "event_type": "other",
       "event_stage": "other",
       "event_scope": "オーストラリア",
       "fact_slots": [],
       "structured_complete": true,
-      "dedupe_decision": "new",
+      "dedupe_decision": "uncertain",
       "dedupe_reasons": [
-        "no_previous_story"
+        "same_url",
+        "same_primary_entity",
+        "same_subject",
+        "same_scope",
+        "same_url_content_changed"
       ],
       "change_summary": "豪Scalare Partnersは12月29日、CEOの退任を受け、経営パートナー4人で職務を分担すると発表しました。",
       "detail": "退任したキャロリン・ブリーズ氏に代わり、投資先の管理、グループの売上拡大、事業運営、企業買収や上場規則への対応などを4人で分けます。たとえば、投資先の管理はニック・ロバーツ氏が引き継ぎます。投資家への説明はこのうち2人で担います。\n\n同社はすでに財務や人事、マーケティングなどでAIを使っています。こうした業務の効率化により、少人数の経営陣でも事業を拡大できると説明しています。個々の投資判断をAIに任せるという発表ではありません。\n\n人員体制の変更にはパートナー5人の報酬半減も含まれます。CEOのポストを廃止したわけではなく、2027年中に改めて後任の起用を検討します。",
@@ -361,7 +794,7 @@
       "story_id": "story_355dbd94c0a4bb5aa8",
       "story_sequence": 1,
       "relation_type": "new",
-      "relation_confidence": 1,
+      "relation_confidence": 0.8880000000000001,
       "title": "豪企業、退任するCEOの後任を置かずAIで業務を補う",
       "source_published_at": "2026-12-29T17:04:00.000Z",
       "published_at": "2026-12-29T17:04:00.000Z",
@@ -381,9 +814,13 @@
       "event_scope": "オーストラリア",
       "fact_slots": [],
       "structured_complete": true,
-      "dedupe_decision": "new",
+      "dedupe_decision": "uncertain",
       "dedupe_reasons": [
-        "no_previous_story"
+        "same_url",
+        "same_primary_entity",
+        "same_subject",
+        "same_scope",
+        "same_url_content_changed"
       ],
       "change_summary": "豪企業がCEOの後任採用をせず、AIで経営業務の一部を補う取り組みを明らかにした。",
       "detail": "オーストラリアのある企業が、退任する最高経営責任者（CEO）の後任を新たに雇わず、AIを使って業務を補っていると報じられました。簡単に言うと、経営トップが抜けた後の業務の一部を、人を採用する代わりにAIに任せる試みです。これまでは経営トップの交代時に新しい人材を採用するのが一般的でしたが、この企業はAIで代替する道を選びました。\n\n報道によれば、同社はAIを活用することで、CEOが担っていた業務の一部を維持できていると説明しています。ただし、AIが具体的にどの業務を担当し、どの程度の権限を持つのかについて、記事内で詳細は示されていません。経営トップの役割をAIがどこまで代替できるかは、企業経営のあり方そのものに関わる注目点です。\n\nこの事例は、経営層の人員配置でもAI活用が広がりつつあることを示しています。ただしこれは一企業の個別の取り組みであり、他の企業にそのまま当てはまるとは限りません。AIが経営判断をどこまで任されているのか、今後の詳しい説明が待たれます。",
@@ -538,6 +975,66 @@
       "event_date_precision": "unknown"
     },
     {
+      "article_id": "article_6f548ea6d1b2ae29b596_rev_65969f33df75",
+      "story_id": "story_18b5116ee788e0fe58",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 0.5527272727272727,
+      "title": "DeepSeekで月内10回目の障害、ウェブとAPIが34分間停止",
+      "source_published_at": "2026-12-29T10:35:00.000Z",
+      "published_at": "2026-12-29T10:35:00.000Z",
+      "fetched_at": "2026-12-30T01:22:51.152Z",
+      "event_at": "",
+      "event_status": "不明",
+      "raw_excerpt": "中国のAI企業DeepSeekで月内10回目のサービス障害が発生し、ウェブとAPIの性能低下が34分間続き、復旧30分後に再び異常が起きた。",
+      "source_name": "BigGo ファイナンス",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01SHljSWRRTms3WHdoT2pyZVJTTVF6N2NTT21jbEs2bmdlaE1fdEplbTI4VWZuc2JJRlJXRHM1WU5GV21nM2dGZkF4NVdaWklsNTZ6SllRVXAweXR0OEVsdHN0UHU1cDFCZXFzdHhOUXM0d0No?oc=5",
+      "story_entities": [
+        "DeepSeek",
+        "deepseek"
+      ],
+      "primary_entity": "DeepSeek",
+      "story_subject": "DeepSeekのサービス障害",
+      "event_type": "security",
+      "event_stage": "investigating",
+      "event_scope": "ウェブ・API",
+      "fact_slots": [
+        {
+          "type": "count",
+          "scope": "月内障害回数",
+          "value": "10回",
+          "normalized_value": "10"
+        },
+        {
+          "type": "other",
+          "scope": "性能低下の継続時間",
+          "value": "34分間",
+          "normalized_value": "34"
+        },
+        {
+          "type": "other",
+          "scope": "復旧から再発までの時間",
+          "value": "30分後",
+          "normalized_value": "30"
+        }
+      ],
+      "structured_complete": true,
+      "dedupe_decision": "uncertain",
+      "dedupe_reasons": [
+        "same_primary_entity",
+        "uncertain_subject",
+        "same_event_type"
+      ],
+      "change_summary": "DeepSeekで月内10回目となるサービス障害が確認され、復旧後わずか30分で再発したこと。",
+      "detail": "中国のAI企業DeepSeekで、今月10回目となるサービス障害が発生したと報じられた。簡単に言うと、DeepSeekのチャット画面や、他のソフトからAIを呼び出すための接続口である「API」が、一時的にうまく動かなくなったということ。今月すでに9回同様の不具合が起きており、今回で10回目となる点が今までとの違いだ。\n\n具体的には、ウェブサイトとAPIの性能低下が34分間続いたと報じられている。さらに、一度復旧したあとも30分後に再び異常が発生したという。短い間隔での再発は、根本的な原因がまだ解消されていない可能性を示している点で注目される。\n\nDeepSeekをAPI経由で業務に組み込んでいる開発者や企業にとっては、サービスが突然止まるリスクを見込んでおく必要がある。記事では障害の原因やDeepSeek側からの公式説明は確認されていない。再発防止策や今後の対応についても、まだ発表されていない。",
+      "new_facts": [
+        "DeepSeekで月内10回目の障害が発生した",
+        "ウェブとAPIの性能低下が34分間続いた",
+        "復旧から30分後に再び異常が発生した"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
       "article_id": "article_d18b341106cb5ae1713b",
       "story_id": "story_190bc4b0d7728327f2",
       "story_sequence": 1,
@@ -581,11 +1078,59 @@
       "event_date_precision": "unknown"
     },
     {
+      "article_id": "article_d18b341106cb5ae1713b_rev_485bcc8c41b0",
+      "story_id": "story_190bc4b0d7728327f2",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 0.76,
+      "title": "中国、AIに関する初の法律案を立法機関の第一読会に提出",
+      "source_published_at": "2026-12-29T10:02:09.000Z",
+      "published_at": "2026-12-29T10:02:09.000Z",
+      "fetched_at": "2026-12-30T01:22:51.152Z",
+      "event_at": "",
+      "event_status": "不明",
+      "raw_excerpt": "中国でAI分野を包括的に規律する初の法律案が、6章81条の構成で立法機関の第一読会に提出された。",
+      "source_name": "Pasquale Pillitteri",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ1VjR2xuRDdoT1ZWcmE4TnNDN00tajdhV2VCOC1sM0dQeWZEZHdTTEdLZmpTaFBBdXA1b214STZzVk5XVWxfLWlDQmFINkt3VEhfREJKanl0cHdqRUdsZXpoVkN4Um1DNzQ2a0YzLUw0R2RSUl9XenpZVG5lRElUZ0FpZHExT0RiNVlWMDFHU3hXT1FBRnN1WDdaaEtWNFZwZi14eVdhUVdxaVU?oc=5",
+      "story_entities": [
+        "人工知能法案"
+      ],
+      "primary_entity": "中国",
+      "story_subject": "中国の人工知能法(草案)",
+      "event_type": "policy",
+      "event_stage": "proposed",
+      "event_scope": "中国",
+      "fact_slots": [
+        {
+          "type": "count",
+          "scope": "法案の構成",
+          "value": "6章81条",
+          "normalized_value": "6"
+        }
+      ],
+      "structured_complete": true,
+      "dedupe_decision": "uncertain",
+      "dedupe_reasons": [
+        "same_url",
+        "same_primary_entity",
+        "uncertain_subject",
+        "same_event_type",
+        "same_scope",
+        "same_url_content_changed"
+      ],
+      "change_summary": "中国でAIに関する初の法律案が6章81条の形で立法機関の第一読会に提出された。",
+      "detail": "中国の立法機関が、中国で初めてとなる人工知能（AI）に関する法律の案を審議の最初の段階である「第一読会」に提出した。簡単に言うと、AIの開発や利用のルールを国全体で定める法律の原案が、国会にあたる機関での審議を始めたということ。これまで中国にはAI全体を包括的に規律する単独の法律はなかった。\n\n法案は6つの章と81の条文で構成されていることが分かっている。各章の具体的な内容や規制対象の詳細は、現時点の報道からは確認できていない。立法手続きの最初の段階であり、今後さらに審議を重ねた上で正式に成立するかどうかが決まる。\n\n法律が成立すれば、中国国内でAIを開発・提供する企業の活動に新たなルールが課される可能性がある。中国向けにAIサービスを展開する日本企業にも影響が及びうる。法案の条文の具体的な中身や施行時期はまだ発表されていない。",
+      "new_facts": [
+        "中国で初のAI法案が6章81条の構成で第一読会に提出された"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
       "article_id": "article_ca0556ea43dd94a4de0f",
       "story_id": "story_79bd627fdc49f82ccf",
       "story_sequence": 1,
       "relation_type": "new",
-      "relation_confidence": 1,
+      "relation_confidence": 0.8580000000000001,
       "title": "NVIDIA、AIチップの検査部門を再編か　出荷前に実機で何を調べる？",
       "source_published_at": "2026-12-29T09:35:40.000Z",
       "published_at": "2026-12-29T09:35:40.000Z",
@@ -597,18 +1142,25 @@
       "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBlTzN1YkZZWVpPVE5aSWdzMnpCdGloTUgyQkhnTjE4NU1YOVJjM0JpM3JkbWdMcEpGWVFJWEhNenJRdjNTanZGSzF4aFNQcDRLOVAxVkdSZ0ViOUt2MHZoMnZzTWc4bFB2YkI4QjhUTTU4WXlMNFFLTEdLOA?oc=5",
       "story_entities": [
         "NVIDIA",
-        "nvidia"
+        "nvidia",
+        "business",
+        "insider",
+        "liang"
       ],
       "primary_entity": "NVIDIA",
-      "story_subject": "AIチップの実機試験部門の再編報道",
+      "story_subject": "半導体テスト部門の組織再編",
       "event_type": "other",
       "event_stage": "other",
       "event_scope": "社内組織",
       "fact_slots": [],
       "structured_complete": true,
-      "dedupe_decision": "new",
+      "dedupe_decision": "uncertain",
       "dedupe_reasons": [
-        "no_previous_story"
+        "same_url",
+        "same_primary_entity",
+        "same_subject",
+        "same_scope",
+        "same_url_content_changed"
       ],
       "change_summary": "NVIDIAが、完成したチップを実際の利用環境に近い条件で試す部門を再編したと、Business Insiderが報じました。",
       "detail": "チップの設計をコンピューター上で検証する作業と、工場で作ったチップが想定どおりに動くかを確かめる作業は別です。設計段階では、まずコンピューターで動きを再現して調べます。今回の報道で焦点になったのは後者です。\n\n製造後の試験では、顧客が使う環境に近づけてチップを動かし、出荷前に不具合を探します。たとえば、動作の条件を変えたときに処理速度がどう変わるかを測ります。こうした試験を担う部門が「System Level Test」です。\n\n報道を伝えたBenzingaによると、Xue氏はこれまで試験方法の開発や、動作条件を変えたときの性能評価に携わってきました。人事の詳細は報道に基づくもので、NVIDIAの公式発表ではありません。",
@@ -620,9 +1172,9 @@
     {
       "article_id": "article_ca0556ea43dd94a4de0f_rev_82c9ce0a694c",
       "story_id": "story_79bd627fdc49f82ccf",
-      "story_sequence": 1,
-      "relation_type": "new",
-      "relation_confidence": 1,
+      "story_sequence": 2,
+      "relation_type": "follow_up",
+      "relation_confidence": 0.8580000000000001,
       "title": "エヌビディア、半導体テスト部門を再編しシニア管理職の権限を拡大",
       "source_published_at": "2026-12-29T09:35:40.000Z",
       "published_at": "2026-12-29T09:35:40.000Z",
@@ -643,9 +1195,12 @@
       "event_scope": "社内組織",
       "fact_slots": [],
       "structured_complete": true,
-      "dedupe_decision": "new",
+      "dedupe_decision": "follow_up",
       "dedupe_reasons": [
-        "no_previous_story"
+        "same_url",
+        "same_primary_entity",
+        "same_subject",
+        "same_scope"
       ],
       "change_summary": "エヌビディアが半導体テスト部門の組織を見直し、上級管理職の権限を拡大した。",
       "detail": "半導体大手エヌビディアが、自社の半導体テスト部門の組織体制を見直したと報じられました。簡単に言うと、チップの検査や品質確認を担う部署の仕組みを変更し、上級管理職により大きな権限を持たせる再編です。従来の体制からどう変わったのか、詳しい内容は記事内では明らかにされていません。\n\n報道によれば、この再編はシニア管理職の権限拡大が柱となっており、意思決定の速さや責任範囲に影響する可能性があります。半導体のテスト工程はAI向けチップの品質を左右する重要な部分であり、組織体制の変更は生産の効率や品質管理に関わる可能性があります。ただし具体的な対象人事や再編の理由は記事内で示されていません。\n\nエヌビディア製チップを使う企業や開発者にとっては、品質管理体制の変化が将来的な製品供給の安定性に影響する可能性があります。現時点では再編の詳細や実施時期は公表されておらず、今後の続報を確認する必要があります。",
@@ -677,15 +1232,20 @@
         "codexcloud"
       ],
       "primary_entity": "OpenAI",
-      "story_subject": "iOSアプリのライブプレビュー",
+      "story_subject": "Codex Cloud",
       "event_type": "release",
       "event_stage": "announced",
       "event_scope": "iOS/iPhone",
       "fact_slots": [],
       "structured_complete": true,
-      "dedupe_decision": "new",
+      "dedupe_decision": "uncertain",
       "dedupe_reasons": [
-        "no_previous_story"
+        "same_url",
+        "same_primary_entity",
+        "same_subject",
+        "same_event_type",
+        "same_scope",
+        "same_url_content_changed"
       ],
       "change_summary": "Codex Cloudで作りたいアプリを文章で伝え、チャットの横に表示されるプレビューを操作できるようになりました。",
       "detail": "たとえば、買い物リストのアプリを作るとします。品物を追加したり、買い終えた項目に印を付けたりする操作をプレビューで試します。ボタンが小さければ同じチャットで修正を頼む、という使い方です。\n\nプレビューの対象はiPhoneとiPad向けのアプリです。操作を始める端末はスマートフォンでもパソコンでも構いません。プレビューは完成予想図を見るだけの機能ではなく、画面を実際に操作して試せます。\n\nOpenAIの開発者コミュニティでは、ChatGPTのPlus、Pro、BusinessでCodexのクラウド環境を選ぶ手順を案内しています。ここで試せるのは開発中のアプリの動作で、App Storeへの公開とは別の工程です。",
@@ -697,8 +1257,8 @@
     {
       "article_id": "article_6031ca3713f382897d82_rev_d55a25e177a6",
       "story_id": "story_4a938b8f3bf8e64349",
-      "story_sequence": 1,
-      "relation_type": "new",
+      "story_sequence": 2,
+      "relation_type": "follow_up",
       "relation_confidence": 1,
       "title": "OpenAIが「Codex Cloud」発表、iPhoneだけでiOSアプリ開発・プレビューが可能に",
       "source_published_at": "2026-12-29T05:00:37.000Z",
@@ -723,9 +1283,13 @@
       "event_scope": "iOS/iPhone",
       "fact_slots": [],
       "structured_complete": true,
-      "dedupe_decision": "new",
+      "dedupe_decision": "follow_up",
       "dedupe_reasons": [
-        "no_previous_story"
+        "same_url",
+        "same_primary_entity",
+        "same_subject",
+        "same_event_type",
+        "same_scope"
       ],
       "change_summary": "iPhone単体でのiOSアプリ開発・プレビューとチャット形式の修正が可能になった点が新しい。",
       "detail": "OpenAIが新機能「Codex Cloud」を発表したと報じられた。これは、AIがプログラムのコードを書く作業を手伝う仕組みの新しい使い方だ。これまでiOSアプリを作るには、Appleが提供する開発ソフト「Xcode」をパソコンに事前に設定する必要があった。\n\n今回の発表では、iPhoneだけでiOSアプリの開発とプレビュー（画面の仮表示）ができるようになったとされる。利用者はXcodeを前もって準備しなくても、チャットでAIに指示しながらアプリの不具合を直せるという。パソコンを使わずにアプリ開発が進められる点が特徴とされている。\n\nこの機能により、外出先や移動中でもアプリの修正作業ができるようになる可能性がある。ただし、提供時期や対応範囲、料金など詳しい条件はまだ分かっていない。元記事はタイトルのみの短い伝聞情報であり、詳細な仕様は今後の発表を待つ必要がある。",
@@ -787,9 +1351,9 @@
     {
       "article_id": "article_cfc77a8406c1a03c93cf_rev_6235ea7e9b30",
       "story_id": "story_a33789ba8af5e331ad",
-      "story_sequence": 2,
-      "relation_type": "follow_up",
-      "relation_confidence": 1,
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 0.5,
       "title": "AWSがOpenAIのAIエージェント運用基盤をプレビュー公開",
       "source_published_at": "2026-12-28T23:55:00.000Z",
       "published_at": "2026-12-28T23:55:00.000Z",
@@ -820,13 +1384,10 @@
         }
       ],
       "structured_complete": true,
-      "dedupe_decision": "follow_up",
+      "dedupe_decision": "uncertain",
       "dedupe_reasons": [
-        "same_url",
-        "same_primary_entity",
-        "same_subject",
-        "same_event_type",
-        "same_scope"
+        "shared_entity",
+        "same_subject"
       ],
       "change_summary": "OpenAIのエージェント機能がAWSのクラウド上でも動かせるようになり、推論と実行の処理が役割分担される点が新しい。",
       "detail": "AWSが、OpenAIが作ったAIエージェントを動かすための仕組みを試験的に公開しました。AIエージェントとは、指示を受けて自分で考えながら作業を進めるプログラムのことです。これまでOpenAIのエージェント機能は主にOpenAI自身のクラウドで使う形でしたが、今回AWSのクラウドでも扱えるようになりました。\n\n公開された仕組みでは、AIが考えて答えを出す「推論」という処理はAWSのAIサービスであるBedrockが担当します。一方、エージェントが実際に作業を進める「実行」の部分はAWS自身の環境で処理されます。推論と実行の担当を分けることで、企業は自社のデータ管理方針に合わせて扱いを調整しやすくなります。\n\n企業にとっては、AWSを使いながらOpenAIの高度なエージェント機能を利用できる選択肢が増えることになります。現時点ではプレビュー段階であり、正式リリースの時期や料金、対応地域などの詳細はまだ発表されていません。",
@@ -884,7 +1445,7 @@
       "story_id": "story_db151d5c24cc28e517",
       "story_sequence": 1,
       "relation_type": "new",
-      "relation_confidence": 1,
+      "relation_confidence": 0.5593750000000001,
       "title": "Anthropic、中国向けライセンスからClaude関連を除外",
       "source_published_at": "2026-12-28T22:49:40.000Z",
       "published_at": "2026-12-28T22:49:40.000Z",
@@ -909,12 +1470,9 @@
       "structured_complete": true,
       "dedupe_decision": "uncertain",
       "dedupe_reasons": [
-        "same_url",
         "same_primary_entity",
-        "same_subject",
-        "same_event_type",
-        "same_scope",
-        "same_url_content_changed"
+        "uncertain_subject",
+        "same_event_type"
       ],
       "change_summary": "Anthropicが中国に関連する利用許諾の一部を除外する動きを取ったことが新たに分かった。",
       "detail": "Anthropicが、中国に関連したライセンス（利用を許可する契約）から一部の対象を除外する措置を取ったことが分かりました。ライセンス除外とは、特定の相手に対してサービスや技術の利用を認めないようにすることです。これまでの詳しい経緯は記事からは確認できませんが、AnthropicのAIモデルであるClaudeを巡る動きとみられます。\n\n記事のタイトルには「そっちこそ真似するな」という表現があり、模倣や無断利用を巡る摩擦が背景にある可能性がうかがえます。ただし、具体的にどのような契約内容が除外されたのか、対象となる企業や条件については、現時点で詳細が確認できていません。\n\nAIモデルを巡る米中間のライセンスや利用制限の動きは、今後の国際的なAI開発競争に影響する可能性があります。日本企業がAnthropicのサービスを利用する際の条件に直接影響するかどうかは、現時点では分かっていません。続報が待たれます。",
@@ -968,7 +1526,7 @@
       "story_id": "story_29c24f5a47f314adc0",
       "story_sequence": 1,
       "relation_type": "new",
-      "relation_confidence": 1,
+      "relation_confidence": 0.82,
       "title": "Google、Gemini搭載の「AI受信箱」をGmailに展開開始",
       "source_published_at": "2026-12-28T22:30:42.000Z",
       "published_at": "2026-12-28T22:30:42.000Z",
@@ -996,10 +1554,10 @@
       "dedupe_reasons": [
         "same_url",
         "same_primary_entity",
-        "same_subject",
+        "uncertain_subject",
         "same_event_type",
-        "same_scope",
-        "same_url_content_changed"
+        "stage_changed",
+        "low_confidence_follow_up_demoted"
       ],
       "change_summary": "GoogleがGemini搭載の自動メール整理機能「AI Inbox」をGmailで段階的に展開し始めた。",
       "detail": "Googleが、自社のAI技術であるGeminiを使ったメール整理機能「AI Inbox」をGmailに展開し始めたことが分かりました。AI Inboxとは、AIがメールを自動で分類・整理してくれる受信箱の仕組みです。これまでGmailは利用者が自分でメールを振り分けていましたが、今回の機能ではAIが内容を判断して自動で整理する点が新しくなっています。\n\n展開はロールアウトと呼ばれる段階的な公開方法で始まっており、すべての利用者に一斉に提供されるわけではなく、順次広がっていく形になります。GeminiはGoogleが開発している生成AIで、文章の理解や要約が得意とされています。メールの内容を理解して自動分類する仕組みに、この技術が使われているとみられます。\n\n利用者にとっては、受信箱の整理にかかる手間が減る可能性があります。一方で、対象となる利用者の範囲や、日本語メールへの対応状況、具体的な機能の詳細は記事からは確認できていません。今後の展開範囲の拡大が注目されます。",
@@ -1009,18 +1567,58 @@
       "event_date_precision": "unknown"
     },
     {
+      "article_id": "article_45cd29726e8e51b5af73",
+      "story_id": "story_8718fccbc456592312",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 1,
+      "title": "『VIVANT』の爆発シーンはどう作った？　TBSが動画生成AI「Veo」を活用",
+      "source_published_at": "2026-12-28T22:00:34.000Z",
+      "published_at": "2026-12-28T22:00:34.000Z",
+      "fetched_at": "2026-12-31T17:52:49.976Z",
+      "event_at": "",
+      "event_status": "不明",
+      "raw_excerpt": "TBSは『VIVANT』で、病院の屋上が爆発する場面などに生成AIを使いました。動くカメラで撮ったように見せる数秒の映像に、静止画と動画の技術を組み合わせています。",
+      "source_name": "Jetstream",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS0xKM3BTckp2NDBtREJ6MVRaRG5hX1FjVE5XbjI2WGQxMkNEN21mVkNiMUNEWlM5Si00TFB4NmFpblcyOTVCbzhXYTQxRHgwREJEM1N0cC1icDdYc3FiNjR2OVhMLTIxY1VYalMwbkFESUVITVVvVEZ3M3BiNXlTS2FCRXBkWW9jMjh0VnBRYw?oc=5",
+      "story_entities": [
+        "Google",
+        "Veo",
+        "VIVANT",
+        "google",
+        "veo"
+      ],
+      "primary_entity": "Google",
+      "story_subject": "VIVANTとVeo",
+      "event_type": "partnership",
+      "event_stage": "announced",
+      "event_scope": "2026年の協業事例",
+      "fact_slots": [],
+      "structured_complete": true,
+      "dedupe_decision": "new",
+      "dedupe_reasons": [
+        "no_previous_story"
+      ],
+      "change_summary": "TBSは『VIVANT』で、病院の屋上が爆発する場面などに生成AIを使いました。",
+      "detail": "病院の屋上で機械室が爆発する。ドラマ『VIVANT』の第11話で、カメラの視点が動く中、爆発が映るのはわずか数秒です。TBSはこの場面の映像づくりに生成AIを使ったと明かしています。\n\nもう一つの例は、登場人物が大きなディスプレーで見る監視カメラの映像です。画面の中央に映し出されるボイラー室の爆発にも生成AIを使いました。どちらも、物語の中で起きた出来事を見せるための短いカットです。\n\n制作を担当したTBSアクトのチームは、動画を作る「Veo 3」と静止画を作る「Nano Banana」を併用しました。狙った通りに細部を調整するには、映像を合成したり加工したりする技術も必要だと説明しています。Googleは12月、国内の制作現場との協業例としてこの作品を紹介しました。",
+      "new_facts": [
+        "TBSは『VIVANT』で、病院の屋上が爆発する場面などに生成AIを使いました。"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
       "article_id": "article_bc1dfea4dcc55c6c452c",
       "story_id": "story_0b40d02bd9a429f886",
       "story_sequence": 1,
       "relation_type": "new",
       "relation_confidence": 0.5,
-      "title": "OpenAI、ハードウェア販売に向けて人材を募集",
+      "title": "OpenAI、端末の店頭体験を設計する責任者を募集",
       "source_published_at": "2026-12-28T22:00:00.000Z",
       "published_at": "2026-12-28T22:00:00.000Z",
       "fetched_at": "2026-12-28T22:58:38.168Z",
       "event_at": "",
       "event_status": "不明",
-      "raw_excerpt": "OpenAIが独自ハードウェア製品の販売に向けて人材を募集していることが分かり、ChatGPT専用端末の実店舗展開の可能性が注目されている。",
+      "raw_excerpt": "OpenAIが一般向け機器の実演や売り場づくりを担う責任者を募集しています。求人にあるのは販売の準備で、直営店の開店や製品の発売を発表したものではありません。",
       "source_name": "ASCII.jp",
       "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qcGNteG1JZEpIMG92dkF5TDBscTZvaUJrOWFURmVDazM0UkdTeVhBZ09sUmxJNmhIcXdSS28xbkFLQ3JoeV9ZUFJuTnBPdUVqaFNQbQ?oc=5",
       "story_entities": [
@@ -1030,10 +1628,10 @@
         "chatgpt"
       ],
       "primary_entity": "OpenAI",
-      "story_subject": "OpenAIのハードウェア販売計画",
+      "story_subject": "OpenAIの機器販売",
       "event_type": "other",
-      "event_stage": "rumor",
-      "event_scope": "不明",
+      "event_stage": "other",
+      "event_scope": "販売関連の採用",
       "fact_slots": [],
       "structured_complete": true,
       "dedupe_decision": "uncertain",
@@ -1041,10 +1639,10 @@
         "shared_entity",
         "same_subject"
       ],
-      "change_summary": "OpenAIがハードウェア製品の販売体制づくりのため人材募集を始めたことが新たに分かった。",
-      "detail": "OpenAIが、自社ハードウェア製品を販売するための人材を募集していることが分かりました。ハードウェアとは、ChatGPTのようなソフトではなく、実際に手で触れる機械のことです。これまでOpenAIはソフトウェアであるAIサービス中心の会社でしたが、今回の募集は自社製品を店頭などで売る体制づくりに動いていることを示しています。\n\n記事のタイトルでは「ChatGPTのお店」という表現が使われており、ChatGPTを使った専用端末のような製品を想定した販売網づくりが進んでいる可能性があります。ただし、現時点で発表されている情報は人材募集の事実のみで、具体的な製品名や発売時期、価格などは明らかになっていません。\n\nもし実現すれば、AIを使ったサービス会社から、自社の機械を売る会社へと事業の幅が広がることになります。利用者にとっては、ChatGPTを搭載した専用機器を店舗で購入できるようになるかもしれません。ただし、製品の詳細や発売スケジュールはまだ発表されていません。",
+      "change_summary": "OpenAIが一般向け機器の実演や売り場づくりを担う責任者を募集しています。",
+      "detail": "OpenAIが、一般向けの機器を店頭でどう試してもらうかを考える責任者の求人を掲載しました。勤務地は米国サンフランシスコです。募集要項には、製品を初めて目にした人が実際に触れ、購入し、その後のサポートを受けるまでの流れを設計する仕事が並びます。\n\n売り場には二つの形が想定されています。一つはOpenAI自身が用意する体験の場で、空間の使い方やスタッフの配置まで担当します。もう一つは提携する小売店で、展示台や案内表示、製品の実演方法などの基準を決めます。\n\nこの求人から読み取れるのは、実物に触れられる場を販売計画に組み込もうとしていることです。常設の直営店をどこに開くかは示されていません。製品の名前や価格、発売日も募集要項からは分かりません。",
       "new_facts": [
-        "OpenAIがハードウェア製品の販売に向けて人材を募集していることが分かった"
+        "OpenAIが一般向け機器の実演や売り場づくりを担う責任者を募集しています。"
       ],
       "event_date_precision": "unknown"
     },
@@ -1090,6 +1688,47 @@
       "event_date_precision": "unknown"
     },
     {
+      "article_id": "article_b3db60f8c82f669d396d_rev_d0661c76e4cf",
+      "story_id": "story_2ea3d205745dbaada9",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 0.673125,
+      "title": "動画生成AI「Kling 4.0」、日本語対応と30秒動画の実力をレビュー",
+      "source_published_at": "2026-12-28T21:10:36.000Z",
+      "published_at": "2026-12-28T21:10:36.000Z",
+      "fetched_at": "2026-12-30T01:22:51.152Z",
+      "event_at": "",
+      "event_status": "発表済み",
+      "raw_excerpt": "動画生成AI「Kling AI」の新版「Kling 4.0」について、日本語の会話や30秒動画の生成精度を実際に試したレビュー記事が公開された。",
+      "source_name": "CoRRiENTE",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yM2pucERaTWhnN0R1Q0JFNHNYeVA0WVFJMWU3d1M0bUpwSW1xOHNTemVFSE1LZGFLOTg3bmE3dEY5QWF2TG1nTzF0eTZxaW1iMmdtXzN1YUR5NWvSAWBBVV95cUxQYUk4X2I1ZVkwa3Y5T245TElQdDZuYkstQ2Z3eHJZOGljTjJRS2FMNHVtcDJPZFpnNDYxTmpyYXNrLVZfOG1RMHkzekJYeWpWZnZwbDV2ZVNuelVoTElTcXU?oc=5",
+      "story_entities": [
+        "Kling AI",
+        "Kling 4.0",
+        "klingai",
+        "kling4.0",
+        "kling"
+      ],
+      "primary_entity": "Kling AI",
+      "story_subject": "Kling 4.0",
+      "event_type": "other",
+      "event_stage": "launched",
+      "event_scope": "動画生成AI・日本語対応",
+      "fact_slots": [],
+      "structured_complete": true,
+      "dedupe_decision": "uncertain",
+      "dedupe_reasons": [
+        "same_primary_entity",
+        "same_subject"
+      ],
+      "change_summary": "「Kling 4.0」の日本語会話シーンや30秒動画の生成精度を検証したレビューが公開された。",
+      "detail": "動画生成AIサービス「Kling AI」の新しいバージョン「Kling 4.0」について、実際に使って試したレビュー記事が公開された。動画生成AIとは、文章などの指示から動画を自動で作るAIのこと。\n\n今回のレビューでは、日本語での会話シーンの生成精度や、最長30秒の動画を作る際の仕上がりが確認されている。これまでのバージョンと比べて、日本語対応や長めの動画生成がどこまで実用的になったかを検証した内容とされる。記事の抜粋には「実際に使って分かった実力と課題」という表現があり、良い点だけでなく課題も報告されていることがうかがえる。ただし具体的にどのような点が優れ、どのような課題が残るかは抜粋だけでは確認できない。\n\n動画制作や広告、SNS投稿などで動画素材を作りたい人にとって、日本語対応の精度は使いやすさを左右する要素になる。利用を検討する人は、このレビューで示された具体的な評価内容を確認すると参考になる。料金や商用利用条件などの詳細は記事内で確認できる範囲に限られる。",
+      "new_facts": [
+        "Kling AIの新版Kling 4.0について日本語会話と30秒動画生成精度を検証するレビューが公開された"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
       "article_id": "article_1ed50e68f247ec8727bc",
       "story_id": "story_80888e4db63dde2225",
       "story_sequence": 1,
@@ -1131,7 +1770,7 @@
       "story_id": "story_80888e4db63dde2225",
       "story_sequence": 1,
       "relation_type": "new",
-      "relation_confidence": 0.8811428571428572,
+      "relation_confidence": 0.6411428571428572,
       "title": "米国でデータセンター反発が拡大、ハイパースケーラーは最大の恩恵を受ける見通し",
       "source_published_at": "2026-12-28T18:25:00.000Z",
       "published_at": "2026-12-28T18:25:00.000Z",
@@ -1156,9 +1795,8 @@
       "dedupe_reasons": [
         "same_url",
         "same_primary_entity",
-        "same_subject",
-        "same_scope",
-        "same_url_content_changed"
+        "uncertain_subject",
+        "same_scope"
       ],
       "change_summary": "データセンター建設への住民反発がAI投資計画に影響を与え始めている一方、巨大クラウド企業が利益を得る構図が報じられた点が新しい動き。",
       "detail": "米国各地で、AIを動かすための大規模な施設であるデータセンターの建設に対して、住民の反発が強まっていると報じられています。データセンターとは、AIを動かすために大量のコンピューターを集めて稼働させる施設のことです。これまでAI関連の投資計画は順調に進むと見られがちでしたが、地域社会からの反発がその計画を脅かす要因として浮上しています。\n\n記事では、こうした反発の広がりにもかかわらず、ハイパースケーラーと呼ばれる巨大なクラウド・AI企業が最終的に最大の恩恵を受ける見通しだと伝えられています。ただし、具体的にどの地域でどのような反発が起きているのか、恩恵の中身についての詳細な数字は記事の抜粋からは確認できません。AIインフラへの投資がどこまで持続できるかは、今後のAI普及のペースに直結する話題です。\n\nデータセンターの誘致を検討する自治体や企業にとっては、住民との合意形成がこれまで以上に重要になりそうです。反発の具体的な内容や、各企業への影響の詳細はまだ明らかになっていません。",
@@ -1374,6 +2012,55 @@
       "detail": "デビッド・サックス氏は、米国のAI（人工知能）政策を担当する政府高官です。彼は、米国でのAI規制の方向性が今後3カ月以内に固まるとの見通しを示しました。これまで米国では、連邦政府と州ごとのAI規制のあり方について議論が続いていました。\n\n今回のコメントでは、具体的な規制内容や対象企業については明らかにされていません。米国では、州ごとに異なるAI規制が乱立する状況を懸念する声があり、連邦レベルでの統一的なルール作りが検討されてきました。サックス氏の発言は、この議論が近く決着に向かう可能性を示すものです。\n\n企業にとっては、今後数カ月でAI開発や利用に関する法的な枠組みが明確になる可能性があります。ただし、現時点で規制の具体的な内容や施行時期は発表されていません。今後の政府発表や法案の動向を注視する必要があります。",
       "new_facts": [
         "デビッド・サックス氏が、米AI規制の方向性は今後3カ月以内に決まるとの見方を示した"
+      ],
+      "event_date_precision": "unknown"
+    },
+    {
+      "article_id": "article_cf1fbac834cd9104e819",
+      "story_id": "story_5579ead2a4323ac81e",
+      "story_sequence": 1,
+      "relation_type": "new",
+      "relation_confidence": 1,
+      "title": "週刊AIニュース14選：Claude Opus 5.6公開やメタリアルの作業禁止令など",
+      "source_published_at": "2026-12-27T06:00:27.000Z",
+      "published_at": "2026-12-27T06:00:27.000Z",
+      "fetched_at": "2026-12-31T01:06:44.309Z",
+      "event_at": "",
+      "event_status": "不明",
+      "raw_excerpt": "AI解説者いけともが、Claude Opus 5.6・Sonnet 5.6の公開やメタリアルの「作業禁止令」などAI関連14項目を動画で解説した。",
+      "source_name": "いけともch",
+      "source_url": "https://www.youtube.com/watch?v=KoYMcNF_6xk",
+      "story_entities": [
+        "Claude Opus 5.6",
+        "OpenAI Voyager",
+        "メタリアル",
+        "claudeopus5.6",
+        "openaivoyager"
+      ],
+      "primary_entity": "いけとも(池田朋弘)",
+      "story_subject": "週刊AIニュースまとめ(Claude Opus 5.6ほか14項目)",
+      "event_type": "other",
+      "event_stage": "other",
+      "event_scope": "AI業界全般",
+      "fact_slots": [
+        {
+          "type": "version",
+          "scope": "Anthropicのモデル名",
+          "value": "Claude Opus 5.6 / Sonnet 5.6",
+          "normalized_value": "claudeopus5.6sonnet5.6"
+        }
+      ],
+      "structured_complete": true,
+      "dedupe_decision": "new",
+      "dedupe_reasons": [
+        "no_previous_story"
+      ],
+      "change_summary": "Claude Opus 5.6やOpenAI Voyagerなど複数のAI関連ニュースをまとめて一本の動画で解説している点が新しい。",
+      "detail": "AI解説者のいけともが、今週の注目AIニュース14項目を動画で紹介した。取り上げたのは新しいAIモデルの登場や企業のAI利用ルールなど幅広い話題である。一つのニュースだけでなく、業界全体の動きをまとめて把握できる点が特徴である。\n\n動画ではAnthropicの新型AI「Claude Opus 5.6」と「Sonnet 5.6」の公開を紹介した。また、ある企業が「作業禁止令」を出したことやOpenAIの新サービス「Voyager」にも触れた。AI同士が予定を調整する仕組みや、偽のAIスキルが人気首位になった問題も扱った。\n\n視聴者は最新AIモデルや企業の対応方針を短時間でまとめて確認できる。ただし各項目は簡単な紹介にとどまり、詳しい背景は動画内で確認する必要がある。具体的な数値や詳細な技術内容は、記事の抜粋だけでは十分に確認できない。",
+      "new_facts": [
+        "Claude Opus 5.6とSonnet 5.6が公開されたと紹介された",
+        "メタリアルという企業が「作業禁止令」を出したと紹介された",
+        "OpenAIの新サービス「Voyager」でGPT-Adaが先行提供されたと紹介された"
       ],
       "event_date_precision": "unknown"
     },

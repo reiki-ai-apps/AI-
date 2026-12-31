@@ -7,54 +7,66 @@
     "13:17",
     "19:17"
   ],
-  "window_start": "2026-12-29T20:28:05.281Z",
-  "window_end": "2026-12-30T11:54:12.568Z",
-  "last_window_end": "2026-12-30T11:54:12.568Z",
-  "last_checked_at": "2026-12-30T11:56:45.189Z",
-  "last_published_at": "2026-12-30T11:56:45.189Z",
-  "home_content_changed_at": "2026-12-30T11:56:45.189Z",
+  "window_start": "2026-12-30T11:54:12.568Z",
+  "window_end": "2026-12-31T20:13:18.072Z",
+  "last_window_end": "2026-12-31T20:13:18.072Z",
+  "last_checked_at": "2026-12-31T20:16:32.863Z",
+  "last_published_at": "2026-12-31T20:16:32.863Z",
+  "home_content_changed_at": "2026-12-31T20:16:32.863Z",
   "consecutive_unchanged_editions": 0,
   "consecutive_zero_candidate_editions": 0,
   "update_health": "HEALTHY",
   "update_health_reasons": [],
   "edition_status": "NEW_STORIES",
   "candidate_count": 5,
-  "distinct_candidate_count": 5,
-  "duplicate_candidate_count": 0,
-  "duplicate_groups": [],
-  "novel_candidate_count": 5,
+  "distinct_candidate_count": 4,
+  "duplicate_candidate_count": 1,
+  "duplicate_groups": [
+    {
+      "representative_id": "article_a83bf6acfebdfcb0dc01",
+      "duplicate_ids": [
+        "article_85e96e273281dbeb2e41"
+      ]
+    }
+  ],
+  "novel_candidate_count": 4,
   "cross_edition_duplicate_count": 0,
   "cross_edition_duplicate_groups": [],
   "selected_count": 5,
   "target_selected_count": 5,
   "minimum_selected_count": 3,
-  "new_selected_count": 5,
-  "continued_selected_count": 0,
-  "tool_evolution_selected_count": 0,
+  "new_selected_count": 4,
+  "continued_selected_count": 1,
+  "tool_evolution_selected_count": 2,
   "carried_forward": false,
-  "partially_carried_forward": false,
+  "partially_carried_forward": true,
   "article_ids": [
-    "article_d6894f8300c615858807",
-    "article_d18b341106cb5ae1713b",
-    "article_234648fd478f8de99c15",
-    "article_6f548ea6d1b2ae29b596",
-    "article_b3db60f8c82f669d396d"
+    "article_1f9974a94bafb4e23201",
+    "article_aa4aa6075b662d4f52a3",
+    "article_a83bf6acfebdfcb0dc01",
+    "article_45cd29726e8e51b5af73",
+    "article_bc1dfea4dcc55c6c452c"
   ],
   "new_article_ids": [
-    "article_d6894f8300c615858807",
-    "article_d18b341106cb5ae1713b",
-    "article_234648fd478f8de99c15",
-    "article_6f548ea6d1b2ae29b596",
-    "article_b3db60f8c82f669d396d"
+    "article_1f9974a94bafb4e23201",
+    "article_aa4aa6075b662d4f52a3",
+    "article_a83bf6acfebdfcb0dc01",
+    "article_45cd29726e8e51b5af73"
   ],
-  "continued_article_ids": [],
-  "continuation_sources": {},
+  "continued_article_ids": [
+    "article_bc1dfea4dcc55c6c452c"
+  ],
+  "continuation_sources": {
+    "article_bc1dfea4dcc55c6c452c": "previous_edition"
+  },
   "daily_unique_rule": "前の日（日本時間）までにホームへ載せた記事と同じ出来事の記事は、二度とホームへ載せない",
-  "edition_day_jst": "2026-12-30",
-  "same_day_article_ids": [],
+  "edition_day_jst": "2027-01-01",
+  "same_day_article_ids": [
+    "article_bc1dfea4dcc55c6c452c"
+  ],
   "first_time_article_ids": [],
   "repeated_from_previous_day_ids": [],
-  "blocked_previous_day_count": 24,
+  "blocked_previous_day_count": 34,
   "home_shown_days": {
     "article_730c1e906529abdc4a62": "2026-10-24",
     "article_4363ed6a8a73c54c0dca": "2026-10-24",
@@ -561,322 +573,14 @@
     "article_d18b341106cb5ae1713b": "2026-12-30",
     "article_234648fd478f8de99c15": "2026-12-30",
     "article_6f548ea6d1b2ae29b596": "2026-12-30",
-    "article_b3db60f8c82f669d396d": "2026-12-30"
+    "article_b3db60f8c82f669d396d": "2026-12-30",
+    "article_1f9974a94bafb4e23201": "2027-01-01",
+    "article_aa4aa6075b662d4f52a3": "2027-01-01",
+    "article_a83bf6acfebdfcb0dc01": "2027-01-01",
+    "article_45cd29726e8e51b5af73": "2027-01-01",
+    "article_bc1dfea4dcc55c6c452c": "2027-01-01"
   },
   "home_shown_story_log": [
-    {
-      "article_id": "article_e5f1b7c6bfd8561a5a26",
-      "story_id": "story_8a2e2a1471ac23740d",
-      "title": "DeepSeekの新モデル、価格はクロードの33分の1 演算子を自作しエヌビディアに対抗",
-      "primary_entity": "DeepSeek",
-      "story_subject": "DeepSeekの新モデル",
-      "event_type": "release",
-      "event_stage": "announced",
-      "event_scope": "全世界",
-      "story_entities": [
-        "DeepSeek",
-        "Claude",
-        "Nvidia",
-        "deepseek",
-        "claude"
-      ],
-      "fact_slots": [
-        {
-          "type": "price",
-          "scope": "DeepSeek新モデルとClaudeの価格比較",
-          "value": "Claudeの1/33",
-          "normalized_value": "1"
-        }
-      ],
-      "relation_type": "new",
-      "dedupe_decision": "uncertain",
-      "previous_article_id": "",
-      "selected_at": "2026-12-15T15:48:47.027Z",
-      "edition_window_end": "2026-12-15T15:43:16.826Z",
-      "shown_day": "2026-12-16"
-    },
-    {
-      "article_id": "article_6ce429c28392089c9c95",
-      "story_id": "story_dd40d5c51acd9c52e0",
-      "title": "DeepSeek V4.1 Flash「1214」が公開、初日からサブスクリプション提供開始",
-      "primary_entity": "DeepSeek",
-      "story_subject": "DeepSeek V4.1 Flash 1214",
-      "event_type": "release",
-      "event_stage": "launched",
-      "event_scope": "全世界",
-      "story_entities": [
-        "DeepSeek",
-        "V4.1 Flash 1214",
-        "deepseek",
-        "v4.1flash1214",
-        "v4.1"
-      ],
-      "fact_slots": [
-        {
-          "type": "version",
-          "scope": "DeepSeekモデルのバージョン",
-          "value": "V4.1 Flash 1214",
-          "normalized_value": "v4.1flash1214"
-        },
-        {
-          "type": "availability",
-          "scope": "提供形態",
-          "value": "サブスクリプション",
-          "normalized_value": "サブスクリプション"
-        }
-      ],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-12-15T15:48:47.027Z",
-      "edition_window_end": "2026-12-15T15:43:16.826Z",
-      "shown_day": "2026-12-16"
-    },
-    {
-      "article_id": "article_5578ce9bd763e2de5fe2",
-      "story_id": "story_5cdbc3b7856443719b",
-      "title": "日本政府、米オープンAIと覚書締結 脆弱性情報を早期入手へ",
-      "primary_entity": "日本政府",
-      "story_subject": "オープンAIとの脆弱性情報共有に関する覚書",
-      "event_type": "policy",
-      "event_stage": "announced",
-      "event_scope": "日本",
-      "story_entities": [
-        "OpenAI",
-        "日本政府",
-        "openai"
-      ],
-      "fact_slots": [],
-      "relation_type": "new",
-      "dedupe_decision": "uncertain",
-      "previous_article_id": "",
-      "selected_at": "2026-12-15T15:48:47.027Z",
-      "edition_window_end": "2026-12-15T15:43:16.826Z",
-      "shown_day": "2026-12-16"
-    },
-    {
-      "article_id": "article_1a3904cc8a32757ecb9d",
-      "story_id": "story_f40cc715cece36f316",
-      "title": "ChatGPTの新機能「Skydive」、話しかけるだけでMacを操作可能に",
-      "primary_entity": "OpenAI",
-      "story_subject": "ChatGPT Skydive",
-      "event_type": "release",
-      "event_stage": "announced",
-      "event_scope": "Mac(デスクトップ)",
-      "story_entities": [
-        "OpenAI",
-        "ChatGPT",
-        "Skydive",
-        "openai",
-        "chatgpt"
-      ],
-      "fact_slots": [],
-      "relation_type": "new",
-      "dedupe_decision": "uncertain",
-      "previous_article_id": "",
-      "selected_at": "2026-12-15T15:48:47.027Z",
-      "edition_window_end": "2026-12-15T15:43:16.826Z",
-      "shown_day": "2026-12-16"
-    },
-    {
-      "article_id": "article_a288afaf8bd0d3f625d5",
-      "story_id": "story_ec8db35eb1feb80636",
-      "title": "Kling AI、新モデル「Kling 4.5 Preview」公開 最長45秒の動画生成に対応",
-      "primary_entity": "Kling AI",
-      "story_subject": "Kling 4.5 Previewの公開",
-      "event_type": "release",
-      "event_stage": "beta",
-      "event_scope": "動画生成",
-      "story_entities": [
-        "Kling AI",
-        "Kling 4.5 Preview",
-        "klingai",
-        "kling4.5preview",
-        "kling"
-      ],
-      "fact_slots": [
-        {
-          "type": "other",
-          "scope": "動画生成の最長時間",
-          "value": "45秒",
-          "normalized_value": "45"
-        },
-        {
-          "type": "version",
-          "scope": "モデル名",
-          "value": "Kling 4.5 Preview",
-          "normalized_value": "kling4.5preview"
-        }
-      ],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-12-15T15:48:47.027Z",
-      "edition_window_end": "2026-12-15T15:43:16.826Z",
-      "shown_day": "2026-12-16"
-    },
-    {
-      "article_id": "article_427b0cb531bb4ae2d782",
-      "story_id": "story_3d6c4e032c8c9e353a",
-      "title": "中国軍、エヌビディア製AI半導体への需要なお強いと報道",
-      "primary_entity": "NVIDIA",
-      "story_subject": "中国軍によるエヌビディア製AI半導体の需要",
-      "event_type": "policy",
-      "event_stage": "other",
-      "event_scope": "中国・米国間の輸出規制",
-      "story_entities": [
-        "NVIDIA",
-        "中国軍",
-        "半導体輸出規制",
-        "nvidia"
-      ],
-      "fact_slots": [],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-12-16T20:00:59.719Z",
-      "edition_window_end": "2026-12-16T19:55:14.745Z",
-      "shown_day": "2026-12-17"
-    },
-    {
-      "article_id": "article_4d9ce05e0a32f94e8eda",
-      "story_id": "story_5bf1922d42a0d3e690",
-      "title": "米下院議員、汎用AIモデルに免許制を課す「FAIR法案」提出へ",
-      "primary_entity": "Landsman議員",
-      "story_subject": "FAIR法案(汎用AIモデルの免許制)",
-      "event_type": "policy",
-      "event_stage": "proposed",
-      "event_scope": "米国",
-      "story_entities": [
-        "Landsman議員",
-        "FAIR法案",
-        "landsman議員",
-        "fair法案",
-        "fair"
-      ],
-      "fact_slots": [],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-12-16T20:00:59.719Z",
-      "edition_window_end": "2026-12-16T19:55:14.745Z",
-      "shown_day": "2026-12-17"
-    },
-    {
-      "article_id": "article_7f4569c59fdf11824ad5",
-      "story_id": "story_6e70d2d8c5c8ac34a3",
-      "title": "OpenAI、音声操作対応の新macOSアプリ「Skydive」を発表",
-      "primary_entity": "OpenAI",
-      "story_subject": "Skydive(macOS向けChatGPT音声操作アプリ)",
-      "event_type": "release",
-      "event_stage": "announced",
-      "event_scope": "macOS",
-      "story_entities": [
-        "OpenAI",
-        "ChatGPT",
-        "Skydive",
-        "openai",
-        "chatgpt"
-      ],
-      "fact_slots": [
-        {
-          "type": "other",
-          "scope": "操作速度の向上倍率",
-          "value": "17倍",
-          "normalized_value": "17"
-        }
-      ],
-      "relation_type": "new",
-      "dedupe_decision": "uncertain",
-      "previous_article_id": "",
-      "selected_at": "2026-12-16T20:00:59.719Z",
-      "edition_window_end": "2026-12-16T19:55:14.745Z",
-      "shown_day": "2026-12-17"
-    },
-    {
-      "article_id": "article_0320a65f83fd239e2955",
-      "story_id": "story_071e98bf3782d55660",
-      "title": "Canva、画像・動画・音声生成AIモデル22種を新機能「Dream Lab」に追加と報道",
-      "primary_entity": "Canva",
-      "story_subject": "Dream Lab",
-      "event_type": "release",
-      "event_stage": "announced",
-      "event_scope": "Canva Dream Lab",
-      "story_entities": [
-        "Canva",
-        "Dream Lab",
-        "canva",
-        "dreamlab",
-        "dream"
-      ],
-      "fact_slots": [
-        {
-          "type": "count",
-          "scope": "Dream Labに追加されたAIモデル数",
-          "value": "22種類",
-          "normalized_value": "22"
-        }
-      ],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-12-16T20:00:59.719Z",
-      "edition_window_end": "2026-12-16T19:55:14.745Z",
-      "shown_day": "2026-12-17"
-    },
-    {
-      "article_id": "article_f1f7c8bd30fbd4e52f13",
-      "story_id": "story_3d0fa2133defee81f0",
-      "title": "元シスコCEO、「AI企業の半数は5年以内に失敗」と警告",
-      "primary_entity": "元シスコCEO",
-      "story_subject": "AI企業の淘汰予測",
-      "event_type": "other",
-      "event_stage": "other",
-      "event_scope": "AI業界全般",
-      "story_entities": [
-        "シスコ",
-        "AI企業",
-        "ai企業"
-      ],
-      "fact_slots": [],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-12-16T20:00:59.719Z",
-      "edition_window_end": "2026-12-16T19:55:14.745Z",
-      "shown_day": "2026-12-17"
-    },
-    {
-      "article_id": "article_0944572f000ba7f5e3ef",
-      "story_id": "story_c8c910241771625c2d",
-      "title": "MetaのAIエージェント「Muse」のWindows版、Microsoft Storeで無料公開",
-      "primary_entity": "Meta",
-      "story_subject": "Muse(Windows版)",
-      "event_type": "release",
-      "event_stage": "launched",
-      "event_scope": "Windows/Microsoft Store",
-      "story_entities": [
-        "Meta",
-        "Muse",
-        "Microsoft Store",
-        "meta",
-        "muse"
-      ],
-      "fact_slots": [
-        {
-          "type": "availability",
-          "scope": "Muse Windows版の提供",
-          "value": "Microsoft Storeで無料公開",
-          "normalized_value": "microsoftstoreで無料公開"
-        }
-      ],
-      "relation_type": "new",
-      "dedupe_decision": "new",
-      "previous_article_id": "",
-      "selected_at": "2026-12-17T01:31:43.028Z",
-      "edition_window_end": "2026-12-17T01:26:52.491Z",
-      "shown_day": "2026-12-17"
-    },
     {
       "article_id": "article_4b9cc2d0f5ff59f5e77d",
       "story_id": "story_992627b625bcd2d3c4",
@@ -3365,58 +3069,197 @@
       "selected_at": "2026-12-30T11:56:45.189Z",
       "edition_window_end": "2026-12-30T11:54:12.568Z",
       "shown_day": "2026-12-30"
+    },
+    {
+      "article_id": "article_1f9974a94bafb4e23201",
+      "story_id": "story_48df6f2a7b951bac94",
+      "title": "マスク氏、Grok 5の試験版を一部の利用者に開放",
+      "primary_entity": "xAI",
+      "story_subject": "Grok 5",
+      "event_type": "release",
+      "event_stage": "beta",
+      "event_scope": "一部利用者向け",
+      "story_entities": [
+        "xAI",
+        "Grok 5",
+        "Grok 4.7",
+        "xai",
+        "grok5"
+      ],
+      "fact_slots": [
+        {
+          "type": "version",
+          "scope": "ベータ公開されたモデル",
+          "value": "Grok 5",
+          "normalized_value": "grok5"
+        },
+        {
+          "type": "version",
+          "scope": "一般提供中の最新モデル",
+          "value": "Grok 4.7",
+          "normalized_value": "grok4.7"
+        }
+      ],
+      "relation_type": "new",
+      "dedupe_decision": "uncertain",
+      "previous_article_id": "",
+      "selected_at": "2026-12-31T20:16:32.863Z",
+      "edition_window_end": "2026-12-31T20:13:18.072Z",
+      "shown_day": "2027-01-01"
+    },
+    {
+      "article_id": "article_aa4aa6075b662d4f52a3",
+      "story_id": "story_2582f36d689a0cf27e",
+      "title": "DMM AI Router、カード番号などの送信を遮断　対応モデルは115に",
+      "primary_entity": "DMM",
+      "story_subject": "DMM AI Router",
+      "event_type": "release",
+      "event_stage": "announced",
+      "event_scope": "日本・企業向け",
+      "story_entities": [
+        "DMM",
+        "dmm"
+      ],
+      "fact_slots": [
+        {
+          "type": "count",
+          "scope": "対応する生成AIモデル",
+          "value": "115モデル",
+          "normalized_value": "115"
+        }
+      ],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-31T20:16:32.863Z",
+      "edition_window_end": "2026-12-31T20:13:18.072Z",
+      "shown_day": "2027-01-01"
+    },
+    {
+      "article_id": "article_a83bf6acfebdfcb0dc01",
+      "story_id": "story_6e3210bcb1a159e516",
+      "title": "Perplexity CLI、Claude CodeとCodexの会話を引き継げるように",
+      "primary_entity": "Perplexity",
+      "story_subject": "Perplexity CLI",
+      "event_type": "release",
+      "event_stage": "expanded",
+      "event_scope": "CLI(コマンドライン操作)",
+      "story_entities": [
+        "Perplexity",
+        "Claude Code",
+        "Codex",
+        "perplexity",
+        "claudecode"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "uncertain",
+      "previous_article_id": "",
+      "selected_at": "2026-12-31T20:16:32.863Z",
+      "edition_window_end": "2026-12-31T20:13:18.072Z",
+      "shown_day": "2027-01-01"
+    },
+    {
+      "article_id": "article_45cd29726e8e51b5af73",
+      "story_id": "story_8718fccbc456592312",
+      "title": "『VIVANT』の爆発シーンはどう作った？　TBSが動画生成AI「Veo」を活用",
+      "primary_entity": "Google",
+      "story_subject": "VIVANTとVeo",
+      "event_type": "partnership",
+      "event_stage": "announced",
+      "event_scope": "2026年の協業事例",
+      "story_entities": [
+        "Google",
+        "Veo",
+        "VIVANT",
+        "google",
+        "veo"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-31T20:16:32.863Z",
+      "edition_window_end": "2026-12-31T20:13:18.072Z",
+      "shown_day": "2027-01-01"
+    },
+    {
+      "article_id": "article_bc1dfea4dcc55c6c452c",
+      "story_id": "story_0b40d02bd9a429f886",
+      "title": "OpenAI、端末の店頭体験を設計する責任者を募集",
+      "primary_entity": "OpenAI",
+      "story_subject": "OpenAIの機器販売",
+      "event_type": "other",
+      "event_stage": "other",
+      "event_scope": "販売関連の採用",
+      "story_entities": [
+        "OpenAI",
+        "ChatGPT",
+        "openai",
+        "chatgpt"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "uncertain",
+      "previous_article_id": "",
+      "selected_at": "2026-12-31T20:16:32.863Z",
+      "edition_window_end": "2026-12-31T20:13:18.072Z",
+      "shown_day": "2027-01-01"
     }
   ],
   "scores": {
-    "article_d6894f8300c615858807": {
-      "article_id": "article_d6894f8300c615858807",
-      "total": 71,
+    "article_1f9974a94bafb4e23201": {
+      "article_id": "article_1f9974a94bafb4e23201",
+      "total": 105,
       "breakdown": {
         "importance": 45,
-        "topicality": 12,
+        "topicality": 15,
         "scope": 6,
         "authority": 5,
-        "freshness": 3,
-        "tool_evolution": 0,
+        "freshness": 10,
+        "tool_evolution": 24,
         "economic_only": 0,
         "penalty": 0
       },
       "reasons": [
         "重要度A",
         "主要AI企業・基盤",
-        "重要な経営・研究体制"
+        "大きな製品・市場変化",
+        "AIツールの新機能・実践価値"
       ],
-      "published_at": "2026-12-30T00:32:00.000Z"
+      "published_at": "2026-12-31T19:41:20.000Z"
     },
-    "article_d18b341106cb5ae1713b": {
-      "article_id": "article_d18b341106cb5ae1713b",
-      "total": 66,
+    "article_aa4aa6075b662d4f52a3": {
+      "article_id": "article_aa4aa6075b662d4f52a3",
+      "total": 80,
       "breakdown": {
-        "importance": 45,
-        "topicality": 10,
+        "importance": 25,
+        "topicality": 20,
         "scope": 6,
         "authority": 5,
         "freshness": 0,
-        "tool_evolution": 0,
+        "tool_evolution": 24,
         "economic_only": 0,
         "penalty": 0
       },
       "reasons": [
-        "重要度A",
+        "重要度B",
         "制度・安全への影響",
-        "遅れて確認できた新着"
+        "大きな製品・市場変化",
+        "遅れて確認できた新着",
+        "AIツールの新機能・実践価値"
       ],
-      "published_at": "2026-12-29T10:02:09.000Z"
+      "published_at": "2026-12-29T22:59:01.000Z"
     },
-    "article_234648fd478f8de99c15": {
-      "article_id": "article_234648fd478f8de99c15",
+    "article_a83bf6acfebdfcb0dc01": {
+      "article_id": "article_a83bf6acfebdfcb0dc01",
       "total": 53,
       "breakdown": {
         "importance": 25,
         "topicality": 15,
-        "scope": 6,
+        "scope": 3,
         "authority": 5,
-        "freshness": 2,
+        "freshness": 5,
         "tool_evolution": 0,
         "economic_only": 0,
         "penalty": 0
@@ -3426,14 +3269,14 @@
         "主要AI企業・基盤",
         "大きな製品・市場変化"
       ],
-      "published_at": "2026-12-29T23:32:08.000Z"
+      "published_at": "2026-12-31T04:28:06.000Z"
     },
-    "article_6f548ea6d1b2ae29b596": {
-      "article_id": "article_6f548ea6d1b2ae29b596",
-      "total": 46,
+    "article_45cd29726e8e51b5af73": {
+      "article_id": "article_45cd29726e8e51b5af73",
+      "total": 41,
       "breakdown": {
         "importance": 25,
-        "topicality": 10,
+        "topicality": 5,
         "scope": 6,
         "authority": 5,
         "freshness": 0,
@@ -3443,29 +3286,29 @@
       },
       "reasons": [
         "重要度B",
-        "制度・安全への影響",
-        "遅れて確認できた新着"
+        "主要AI企業・基盤"
       ],
-      "published_at": "2026-12-29T10:35:00.000Z"
+      "published_at": "2026-12-28T22:00:34.000Z"
     },
-    "article_b3db60f8c82f669d396d": {
-      "article_id": "article_b3db60f8c82f669d396d",
-      "total": 21,
+    "article_bc1dfea4dcc55c6c452c": {
+      "article_id": "article_bc1dfea4dcc55c6c452c",
+      "total": 31,
       "breakdown": {
-        "importance": 10,
-        "topicality": 0,
+        "importance": 25,
+        "topicality": 5,
         "scope": 6,
         "authority": 5,
         "freshness": 0,
         "tool_evolution": 0,
         "economic_only": 0,
-        "penalty": 0
+        "penalty": -10
       },
       "reasons": [
-        "重要度C",
-        "遅れて確認できた新着"
+        "重要度B",
+        "主要AI企業・基盤",
+        "未確認情報を減点"
       ],
-      "published_at": "2026-12-28T21:10:36.000Z"
+      "published_at": "2026-12-28T22:00:00.000Z"
     }
   },
   "recent_story_history": [
@@ -3807,6 +3650,137 @@
       "previous_article_id": "",
       "selected_at": "2026-12-30T11:56:45.189Z",
       "edition_window_end": "2026-12-30T11:54:12.568Z"
+    },
+    {
+      "article_id": "article_1f9974a94bafb4e23201",
+      "story_id": "story_48df6f2a7b951bac94",
+      "title": "マスク氏、Grok 5の試験版を一部の利用者に開放",
+      "primary_entity": "xAI",
+      "story_subject": "Grok 5",
+      "event_type": "release",
+      "event_stage": "beta",
+      "event_scope": "一部利用者向け",
+      "story_entities": [
+        "xAI",
+        "Grok 5",
+        "Grok 4.7",
+        "xai",
+        "grok5"
+      ],
+      "fact_slots": [
+        {
+          "type": "version",
+          "scope": "ベータ公開されたモデル",
+          "value": "Grok 5",
+          "normalized_value": "grok5"
+        },
+        {
+          "type": "version",
+          "scope": "一般提供中の最新モデル",
+          "value": "Grok 4.7",
+          "normalized_value": "grok4.7"
+        }
+      ],
+      "relation_type": "new",
+      "dedupe_decision": "uncertain",
+      "previous_article_id": "",
+      "selected_at": "2026-12-31T20:16:32.863Z",
+      "edition_window_end": "2026-12-31T20:13:18.072Z"
+    },
+    {
+      "article_id": "article_aa4aa6075b662d4f52a3",
+      "story_id": "story_2582f36d689a0cf27e",
+      "title": "DMM AI Router、カード番号などの送信を遮断　対応モデルは115に",
+      "primary_entity": "DMM",
+      "story_subject": "DMM AI Router",
+      "event_type": "release",
+      "event_stage": "announced",
+      "event_scope": "日本・企業向け",
+      "story_entities": [
+        "DMM",
+        "dmm"
+      ],
+      "fact_slots": [
+        {
+          "type": "count",
+          "scope": "対応する生成AIモデル",
+          "value": "115モデル",
+          "normalized_value": "115"
+        }
+      ],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-31T20:16:32.863Z",
+      "edition_window_end": "2026-12-31T20:13:18.072Z"
+    },
+    {
+      "article_id": "article_a83bf6acfebdfcb0dc01",
+      "story_id": "story_6e3210bcb1a159e516",
+      "title": "Perplexity CLI、Claude CodeとCodexの会話を引き継げるように",
+      "primary_entity": "Perplexity",
+      "story_subject": "Perplexity CLI",
+      "event_type": "release",
+      "event_stage": "expanded",
+      "event_scope": "CLI(コマンドライン操作)",
+      "story_entities": [
+        "Perplexity",
+        "Claude Code",
+        "Codex",
+        "perplexity",
+        "claudecode"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "uncertain",
+      "previous_article_id": "",
+      "selected_at": "2026-12-31T20:16:32.863Z",
+      "edition_window_end": "2026-12-31T20:13:18.072Z"
+    },
+    {
+      "article_id": "article_45cd29726e8e51b5af73",
+      "story_id": "story_8718fccbc456592312",
+      "title": "『VIVANT』の爆発シーンはどう作った？　TBSが動画生成AI「Veo」を活用",
+      "primary_entity": "Google",
+      "story_subject": "VIVANTとVeo",
+      "event_type": "partnership",
+      "event_stage": "announced",
+      "event_scope": "2026年の協業事例",
+      "story_entities": [
+        "Google",
+        "Veo",
+        "VIVANT",
+        "google",
+        "veo"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "new",
+      "previous_article_id": "",
+      "selected_at": "2026-12-31T20:16:32.863Z",
+      "edition_window_end": "2026-12-31T20:13:18.072Z"
+    },
+    {
+      "article_id": "article_bc1dfea4dcc55c6c452c",
+      "story_id": "story_0b40d02bd9a429f886",
+      "title": "OpenAI、端末の店頭体験を設計する責任者を募集",
+      "primary_entity": "OpenAI",
+      "story_subject": "OpenAIの機器販売",
+      "event_type": "other",
+      "event_stage": "other",
+      "event_scope": "販売関連の採用",
+      "story_entities": [
+        "OpenAI",
+        "ChatGPT",
+        "openai",
+        "chatgpt"
+      ],
+      "fact_slots": [],
+      "relation_type": "new",
+      "dedupe_decision": "uncertain",
+      "previous_article_id": "",
+      "selected_at": "2026-12-31T20:16:32.863Z",
+      "edition_window_end": "2026-12-31T20:13:18.072Z"
     }
   ]
 }
