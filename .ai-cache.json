@@ -1,158 +1,6 @@
 {
   "version": 1,
   "items": {
-    "url:https://news.google.com/rss/articles/cbminwfbvv95cuxnahrnq19faxlnzfjvvmpes0zhumzjx1hksl9arw1qshjezmd2ywnmsjfgvvdut2nrq0rjwhbdwv9lbvrsvta4lunfdwvlddnqufaxcgdyyxffqzbhavk2benjuzhkbvjud0l3mdnjsjhmallduu9vm0tpns1hc3zjbzfsehvud0lhrs1kdtawylb0vvdmsc1utwjwt2dmq3c": {
-      "canonical_url": "https://news.google.com/rss/articles/cbminwfbvv95cuxnahrnq19faxlnzfjvvmpes0zhumzjx1hksl9arw1qshjezmd2ywnmsjfgvvdut2nrq0rjwhbdwv9lbvrsvta4lunfdwvlddnqufaxcgdyyxffqzbhavk2benjuzhkbvjud0l3mdnjsjhmallduu9vm0tpns1hc3zjbzfsehvud0lhrs1kdtawylb0vvdmsc1utwjwt2dmq3c",
-      "content_hash": "1286fbbd487b05e09a9159dcbec0851cf109a3623b0bdbbb223779187530b55c",
-      "story_key": "dea63aecc7fb57b7913712bd21c51db8612efc6ff2aa97e8268b7aae6c883b22",
-      "status": "enriched",
-      "processed_at": "2026-12-02T16:17:17.621Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "",
-      "result": {
-        "tool": "Notion AI",
-        "content_type": "article",
-        "expert_id": "",
-        "expert_ids": [],
-        "expert_name": "",
-        "expert_names": [],
-        "expert_role": "",
-        "expert_tier": "",
-        "platform": "",
-        "video_id": "",
-        "source_trust": "",
-        "title": "ラクスルなど複数サービスでサイバー攻撃被害、Notion AIにも影響",
-        "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaHRnQ19faXlNZFJVVmpES0ZhUmZJX1hKSl9aRW1qSHJEZmd2YWNMSjFGVVdUT2NRQ0RjWHBDWV9LbVRsVTA4LUNFdWVLdDNqUFAxcGdYYXFFQzBhaVk2bENjUzhkbVJUd0l3MDNjSjhMallDUU9VM0tPNS1hc3ZjbzFSeHVud0lhRS1kdTAwYlB0VVdmSC1uTWJWT2dMQ3c?oc=5",
-        "source_name": "合同会社ロケットボーイズ",
-        "is_official": false,
-        "published_at": "2026-12-02T07:19:34.000Z",
-        "source_published_at": "2026-12-02T07:19:34.000Z",
-        "source_updated_at": "",
-        "source_date_status": "published",
-        "fetched_at": "2026-12-02T16:14:44.579Z",
-        "event_at": "",
-        "event_status": "発表済み",
-        "event_date_precision": "unknown",
-        "story_entities": [
-          "ラクスル",
-          "KARTE",
-          "Notion AI"
-        ],
-        "primary_entity": "ラクスル",
-        "story_subject": "KARTEへのサイバー攻撃による情報漏洩",
-        "event_type": "security",
-        "event_stage": "investigating",
-        "event_scope": "日本",
-        "fact_slots": [
-          {
-            "type": "count",
-            "scope": "情報漏洩の総件数",
-            "value": "約511万件",
-            "normalized_value": "5110000"
-          },
-          {
-            "type": "count",
-            "scope": "Notion AI影響人数",
-            "value": "3929人",
-            "normalized_value": "3929"
-          }
-        ],
-        "new_facts": [
-          "ラクスルが使用する顧客管理システムKARTEへの攻撃で約511万件の情報漏洩の恐れがある",
-          "Notion AI利用者3929人の情報にも影響が及んだ可能性がある",
-          "ダンボールワンやペライチも影響を受けた"
-        ],
-        "structured_complete": true,
-        "raw_excerpt": "ラクスルの顧客管理システムKARTEへの攻撃で約511万件の情報漏洩の恐れがあり、Notion AI利用者3929人にも影響した。",
-        "detail": "ラクスルが利用する顧客管理ツールKARTEがサイバー攻撃を受けました。簡単に言うと、顧客情報を管理するシステムに不正アクセスがあり、情報が外部に漏れた可能性があるということです。影響はラクスル本体だけでなく、ダンボールワンやペライチ、文章作成支援サービスNotion AIの利用者にも広がりました。\n\n発表によると、延べ約511万件の情報が漏洩した恐れがあります。このうちNotion AIの利用者については3929人分の情報が影響を受けた可能性があるとされています。KARTEは顧客の行動データなどを一元管理するツールで、複数の企業がまとめて同じ基盤を使っていたため被害が広範囲に及びました。\n\nNotion AIや関連サービスを利用している人は、自分の情報が対象になっていないか確認が必要です。漏洩した情報の具体的な中身や原因、再発防止策については記事では詳しく示されていません。ラクスル側からの正式な説明や対応状況は今後の発表を待つ必要があります。",
-        "change_summary": "KARTEへの攻撃による情報漏洩がNotion AI利用者3929人を含む延べ約511万件に及ぶ可能性が判明した。",
-        "impact_summary": "Notion AIや関連サービスを業務で使う企業・個人は、自分の情報が漏洩対象になっていないか確認する必要がある。",
-        "action_suggestion": "漏洩の原因や再発防止策、対象者への個別連絡についてはラクスル側の続報を確認する必要がある。",
-        "importance": "A",
-        "related_categories": [
-          "セキュリティ"
-        ],
-        "enrichment_version": "ai-radar-2026-08-30-v13-core-depth"
-      }
-    },
-    "url:https://news.google.com/rss/articles/cbmizefvx3lxte1ly1vmwjbcc3oycup3awpsdvzqbhc4bnzxb2jobnfwdlfsstnwclqwvxm3mke1eetvc3ownu1tew9pt25olwnmttzbyzbprzlpti1raefyq3ruy0nsekq0ru0ty2bsawpbvv95cuxoujcxqkstqknlady5blbnehrxmg5kz3pcd0fdqllpa2nfefhvtklmbvheavdgsddhemlkttf2nxoyqxctr2jsmxjimfpquxnhmw11cwn6d1zwrfnmexnztmrebgw3szbwz0tr": {
-      "canonical_url": "https://news.google.com/rss/articles/cbmizefvx3lxte1ly1vmwjbcc3oycup3awpsdvzqbhc4bnzxb2jobnfwdlfsstnwclqwvxm3mke1eetvc3ownu1tew9pt25olwnmttzbyzbprzlpti1raefyq3ruy0nsekq0ru0ty2bsawpbvv95cuxoujcxqkstqknlady5blbnehrxmg5kz3pcd0fdqllpa2nfefhvtklmbvheavdgsddhemlkttf2nxoyqxctr2jsmxjimfpquxnhmw11cwn6d1zwrfnmexnztmrebgw3szbwz0tr",
-      "content_hash": "f9159d526ed460465fef8d795354804e3e09c39e27f8d3ccaaf1eca115aabf2b",
-      "story_key": "ba60205d40ed048772748ea877b371abc807b45d8d5f3887fb2b5c8900c4b26c",
-      "status": "enriched",
-      "processed_at": "2026-12-02T16:18:30.545Z",
-      "model": "claude-sonnet-5",
-      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
-      "lane": "regular",
-      "reason": "",
-      "result": {
-        "tool": "Claude / Claude Code",
-        "content_type": "article",
-        "expert_id": "",
-        "expert_ids": [],
-        "expert_name": "",
-        "expert_names": [],
-        "expert_role": "",
-        "expert_tier": "",
-        "platform": "",
-        "video_id": "",
-        "source_trust": "",
-        "title": "Anthropic、Claude向けApple Watchアプリを公開、音声会話は無料プランでも利用可能",
-        "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lY1VMWjBCc3oycUp3aWpsdVZQbHc4bnZXb2JobnFWdlFsSTNWclQwVXM3MkE1eEtVc3owNU1teW9pT25OLWNmTTZBYzBpRzlpTi1raEFyQ3RUY0NSekQ0RU0tY2bSAWpBVV95cUxOUjcxQkstQkNLaDY5blBNeHRXMG5KZ3pCd0FDQllpa2NFeFhvTklMbVhEaVdGSDdHemlkTTF2NXoyQXctR2JSMXJIMFpqUXNhMW11cWN6d1ZWRFNmeXNzTmREbGw3SzBwZ0tR?oc=5",
-        "source_name": "すまほん!!",
-        "is_official": false,
-        "published_at": "2026-12-02T13:13:59.000Z",
-        "source_published_at": "2026-12-02T13:13:59.000Z",
-        "source_updated_at": "",
-        "source_date_status": "published",
-        "fetched_at": "2026-12-02T16:14:44.579Z",
-        "event_at": "",
-        "event_status": "発表済み",
-        "event_date_precision": "unknown",
-        "story_entities": [
-          "Anthropic",
-          "Claude",
-          "Apple Watch"
-        ],
-        "primary_entity": "Anthropic",
-        "story_subject": "Claude Apple Watchアプリ",
-        "event_type": "release",
-        "event_stage": "launched",
-        "event_scope": "Apple Watch、無料プラン含む",
-        "fact_slots": [
-          {
-            "type": "availability",
-            "scope": "提供プラン",
-            "value": "無料プランでも利用可",
-            "normalized_value": "無料プランでも利用可"
-          },
-          {
-            "type": "other",
-            "scope": "対応デバイス",
-            "value": "Apple Watch",
-            "normalized_value": "applewatch"
-          }
-        ],
-        "new_facts": [
-          "AnthropicがClaudeのApple Watch向けアプリを公開した",
-          "腕時計から音声でClaudeと会話できる",
-          "無料プランのユーザーも利用できる"
-        ],
-        "structured_complete": true,
-        "raw_excerpt": "AnthropicがClaudeのApple Watch専用アプリを公開し、腕時計から音声で会話できる機能を無料プランでも使えるようにした。",
-        "detail": "Anthropicが、AIチャットサービス「Claude」のApple Watch向けアプリを公開したと伝えられています。Apple Watchは腕にはめる小型の携帯端末で、このアプリを使うと腕時計の画面から直接Claudeとやり取りできます。これまでClaudeはスマートフォンやパソコンのアプリ、ブラウザからの利用が中心でした。\n\n新しいApple Watchアプリでは、声で話しかけてClaudeと会話できる機能が搭載されています。画面が小さい腕時計でも、文字を打たずに声だけでやり取りできる点が特徴です。有料プランに入っていない無料プランの利用者でも、このアプリを使うことができます。\n\n手が離せない場面でも、腕時計に話しかけるだけでAIに質問や相談ができるようになります。ただし、対応するApple Watchの機種や音声会話でできる操作の範囲は、記事では明らかにされていません。日本での配信時期や対応言語についても、現時点ではわかっていません。",
-        "change_summary": "Claude向けのApple Watch専用アプリが新たに登場し、音声での会話操作に対応した。",
-        "impact_summary": "スマホを取り出さなくても腕時計からAIに相談できるようになり、外出中や作業中のAI活用の幅が広がる。",
-        "action_suggestion": "対応機種や日本での配信時期など詳細は、Anthropicの公式発表を確認する必要がある。",
-        "importance": "B",
-        "related_categories": [
-          "AIツール・モデル"
-        ],
-        "enrichment_version": "ai-radar-2026-08-30-v13-core-depth"
-      }
-    },
     "url:https://news.google.com/rss/articles/cbmid0fvx3lxte9knlj6tmzjs0xtmdmzmwrqtvjbwdzfcjdmoxzzs3pozujwq2pmdm0tqky3tmdpq0s4tloxbmvoslnnwvh5mutaxzu3x0hrv0vvzxlqmktwuextafrnwknqmy1tzu1gegtrumzwt0u1dklpmddxzdnr": {
       "canonical_url": "https://news.google.com/rss/articles/cbmid0fvx3lxte9knlj6tmzjs0xtmdmzmwrqtvjbwdzfcjdmoxzzs3pozujwq2pmdm0tqky3tmdpq0s4tloxbmvoslnnwvh5mutaxzu3x0hrv0vvzxlqmktwuextafrnwknqmy1tzu1gegtrumzwt0u1dklpmddxzdnr",
       "content_hash": "8511141ffd4d49482b663c484dffffc9360f7f2a55c3a501fb781b739c8a84c6",
@@ -22443,7 +22291,232 @@
         ],
         "home_shelf_excluded": true
       }
+    },
+    "url:https://news.google.com/rss/articles/cbmirafbvv95cuxoatg2y2pucfbkrwprogl4a3lstemwdzzvqtrxs2nlb251owlgetrey21hzuoxvne5rdlkc3nbotf0rew1mjbbz0e1tvatbwzqz1nmqnvvzuxiyufhyw1acxz2x0y1ag5sczdisfd1vjmxuemylw52c0i3vs04a1pdzjrvuefuwfazz212z0uya3zxcgthrglismvxvdzyng9jvwplbfgxnv9ycnpr": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmirafbvv95cuxoatg2y2pucfbkrwprogl4a3lstemwdzzvqtrxs2nlb251owlgetrey21hzuoxvne5rdlkc3nbotf0rew1mjbbz0e1tvatbwzqz1nmqnvvzuxiyufhyw1acxz2x0y1ag5sczdisfd1vjmxuemylw52c0i3vs04a1pdzjrvuefuwfazz212z0uya3zxcgthrglismvxvdzyng9jvwplbfgxnv9ycnpr",
+      "content_hash": "3878153fc31ea4b75a06940d5608ca5e4d41c72b904ef8c06be472050ae2830e",
+      "story_key": "f5f6ca9671297eb6eff389ff46610690f1205b6b40d68eec8630f63f5e07c912",
+      "status": "enriched",
+      "processed_at": "2027-01-02T16:57:17.322Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "regular",
+      "reason": "",
+      "result": {
+        "tool": "AI業界・経営重要速報",
+        "content_type": "article",
+        "expert_id": "",
+        "expert_ids": [],
+        "expert_name": "",
+        "expert_names": [],
+        "expert_role": "",
+        "expert_tier": "",
+        "platform": "",
+        "video_id": "",
+        "source_trust": "",
+        "title": "メイヨークリニックの新CEO、AI活用を主導へ",
+        "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaTg2Y2pUcFBkRWprOGl4a3lsTEMwdzZvQTRXS2NLb251OWlGeTREY21hZUoxVnE5RDlKc3NBOTF0REw1MjBBZ0E1TVAtbWZQZ1NMQnVvZUxiYUFhYW1acXZ2X0Y1aG5sczdiSFd1VjMxUEMyLW52c0I3VS04a1pDZjRvUEFUWFAzZ212Z0Uya3ZXcGtHRGliSmVXVDZyNG9jVWplbFgxNV9Ycnpr?oc=5",
+        "source_name": "MPR News",
+        "is_official": false,
+        "published_at": "2027-01-02T13:00:00.000Z",
+        "source_published_at": "2027-01-02T13:00:00.000Z",
+        "source_updated_at": "",
+        "source_date_status": "published",
+        "fetched_at": "2027-01-02T16:54:31.874Z",
+        "event_at": "",
+        "event_status": "発表済み",
+        "event_date_precision": "unknown",
+        "story_entities": [
+          "Mayo Clinic"
+        ],
+        "primary_entity": "Mayo Clinic",
+        "story_subject": "メイヨークリニックの新CEOによるAI活用方針",
+        "event_type": "other",
+        "event_stage": "announced",
+        "event_scope": "米国医療機関",
+        "fact_slots": [],
+        "new_facts": [
+          "メイヨークリニックで新CEOが就任し、AI活用を主導する方針を示した。"
+        ],
+        "structured_complete": true,
+        "raw_excerpt": "米医療機関メイヨークリニックの新しい最高経営責任者が就任し、AI活用を本格的に進める方針を示した。",
+        "detail": "米国の大手医療機関メイヨークリニックで新しい最高経営責任者（CEO、組織の経営トップ）が就任しました。簡単に言うと、病院の経営トップが交代し、新しいトップがAIを医療現場へ本格的に取り入れる方針を掲げたという発表です。これまでもAI活用は進んでいましたが、新CEOのもとでさらに力を入れる姿勢が示されています。\n\n記事によれば、新CEOは医療の現場でAIをより深く活用する方針を主導するとされています。ただし、具体的にどの業務にAIを使うのか、予算や導入時期などの詳細は記事の抜粋からは確認できません。大手医療機関のトップ交代とAI活用方針は、医療分野でのAI導入が経営レベルの重要課題になっていることを示しています。\n\n患者や医療スタッフにとって、AI活用が進むことで診断や事務作業の効率が変わる可能性があります。ただし、具体的な施策やスケジュールはまだ明らかになっておらず、今後の発表を確認する必要があります。",
+        "change_summary": "メイヨークリニックで新CEOが就任し、AI活用を主導する方針を示した。",
+        "impact_summary": "大手医療機関の経営トップ交代により、医療現場でのAI導入が加速する可能性がある。",
+        "action_suggestion": "AI活用の具体的な施策や導入時期について、今後の発表を確認する必要がある。",
+        "importance": "B",
+        "related_categories": [
+          "企業・株式",
+          "その他"
+        ],
+        "enrichment_version": "ai-radar-2026-08-30-v13-core-depth"
+      }
+    },
+    "url:https://news.google.com/rss/articles/cbmidefvx3lxtfa4v2jrekpluu9kykzfsdkxtty4oxdnvxlcdglzbnrud2h0s2dyyjhidu1yblvlsu9du1dacnr6tlftatlllu1tedhsxzd6wjrvcurnqktqa1oztulgtefwdertczdxmgtuv3gwunvpmfvpd2zz": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmidefvx3lxtfa4v2jrekpluu9kykzfsdkxtty4oxdnvxlcdglzbnrud2h0s2dyyjhidu1yblvlsu9du1dacnr6tlftatlllu1tedhsxzd6wjrvcurnqktqa1oztulgtefwdertczdxmgtuv3gwunvpmfvpd2zz",
+      "content_hash": "d73fd29e97317fc8e7de17176192abe99314b4e6eea329fe76485535c160aebd",
+      "story_key": "747a98e0633c40d45883d511962c82524364fe8c76e609e5c37bafebcb8cf4f6",
+      "status": "retry",
+      "processed_at": "2027-01-02T16:57:17.322Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "regular",
+      "reason": "missing_or_incomplete_ai_output"
+    },
+    "url:https://news.google.com/rss/articles/cbmikgfbvv95cuxoa2lbq1bvzfllm1rjdexwzki3mwjttzjxddcwz3ixvwywt0povlbnektqlthsa1gzz3lwt29eoxm2n0lodlrtvvdsqmrhmtgzlu1nzvb3zgthm0yzcthzn3hgq21ptu1esvhxrxbta2jhwmxmrkxjrta2d2zru3dbue9gtxjocni0mmhhutd0njn6dw": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmikgfbvv95cuxoa2lbq1bvzfllm1rjdexwzki3mwjttzjxddcwz3ixvwywt0povlbnektqlthsa1gzz3lwt29eoxm2n0lodlrtvvdsqmrhmtgzlu1nzvb3zgthm0yzcthzn3hgq21ptu1esvhxrxbta2jhwmxmrkxjrta2d2zru3dbue9gtxjocni0mmhhutd0njn6dw",
+      "content_hash": "d25faebaa0599d81c34ef51e74c3e2abd0242bdd10f741face1d3bc3baa9a13a",
+      "story_key": "1056eb2a1f375f7f477431f35699fb25c1c9f85269f6cc4faec42e480af153f0",
+      "status": "retry",
+      "processed_at": "2027-01-02T16:57:17.323Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "regular",
+      "reason": "missing_or_incomplete_ai_output"
+    },
+    "url:https://news.google.com/rss/articles/cbmimgfbvv95cuxqsk9xq3hwb09qce9xwvd2umjiuei0t3c2odcwa2tnogvbn1pktnnrzuhtc1lkofrrmuuyrkutrmutcfjgmfjactjoq1p4bv9wv0preuptbxh4zwvysnlhnwh2btv3djdyz28wwg1vedjjngpvqwjjdhbxmeg4nxbvtwvbr19anfltnnfycuriskdyu1fxqw9eywzn": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmimgfbvv95cuxqsk9xq3hwb09qce9xwvd2umjiuei0t3c2odcwa2tnogvbn1pktnnrzuhtc1lkofrrmuuyrkutrmutcfjgmfjactjoq1p4bv9wv0preuptbxh4zwvysnlhnwh2btv3djdyz28wwg1vedjjngpvqwjjdhbxmeg4nxbvtwvbr19anfltnnfycuriskdyu1fxqw9eywzn",
+      "content_hash": "117f8ef9877a9138bdd95b7b9148dad38c8d3172ac8e3f3ae239aadb09f8f104",
+      "story_key": "624522132361722ab1bd294e11e03d81198f9e4f96348d24319e7027ec120155",
+      "status": "retry",
+      "processed_at": "2027-01-02T16:57:17.323Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "regular",
+      "reason": "missing_or_incomplete_ai_output"
+    },
+    "url:https://news.google.com/rss/articles/cbmiaefvx3lxtfbpmty3vznyudvpvmpxshfqmthjetjylwpqz1gwtvnfyzbwt1y4tzdfxzytnmhkwus1vunyd3fpumc2q21ibgztblcywgu2wum3tuiwshzzshjmufpzcvdxbuexve1kufhz": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmiaefvx3lxtfbpmty3vznyudvpvmpxshfqmthjetjylwpqz1gwtvnfyzbwt1y4tzdfxzytnmhkwus1vunyd3fpumc2q21ibgztblcywgu2wum3tuiwshzzshjmufpzcvdxbuexve1kufhz",
+      "content_hash": "5460ced240e31e38b889cc492e121d97b4c60d638c3997f5ad459da6a7481e2f",
+      "story_key": "6caf3a6d3b2c3a9bf2c5aab5dcaf3e65e9f894dffb53c1dc4a8bd1162d093613",
+      "status": "retry",
+      "processed_at": "2027-01-02T16:57:17.323Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "regular",
+      "reason": "missing_or_incomplete_ai_output"
+    },
+    "url:https://news.google.com/rss/articles/cbmivwfbvv95cuxqel9py3dytm9pc2zcr1jfndzzd1djc3vnv0jmzmp5z2s1zm96bnjotdjxsurpz0qztdb0sjqtelvsbmryx0vvm3e3etbbumvnuwvis0h3wndenxzxyndxtmlgng9fcfk1q0lqswf6suzzc0fyblvdoerpd0v1mtn6bdv5q01yeljwajnpvdvly0himm1yblcyajvzx0oxbxjhnzleq2vntfpiq0rnsc1ewxe1d2l2bhnbn1nlcmpbbw": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmivwfbvv95cuxqel9py3dytm9pc2zcr1jfndzzd1djc3vnv0jmzmp5z2s1zm96bnjotdjxsurpz0qztdb0sjqtelvsbmryx0vvm3e3etbbumvnuwvis0h3wndenxzxyndxtmlgng9fcfk1q0lqswf6suzzc0fyblvdoerpd0v1mtn6bdv5q01yeljwajnpvdvly0himm1yblcyajvzx0oxbxjhnzleq2vntfpiq0rnsc1ewxe1d2l2bhnbn1nlcmpbbw",
+      "content_hash": "b7dbaa6d196ef9d7d4cc1f528301084bc9d7c0b687ee010a41bbed833fc39dde",
+      "story_key": "32458deadc6523220a02e8cd5230a640f7778135728c39d595807e3819fcf6c4",
+      "status": "retry",
+      "processed_at": "2027-01-02T16:57:17.323Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "regular",
+      "reason": "missing_or_incomplete_ai_output"
+    },
+    "url:https://news.google.com/rss/articles/cbmikafbvv95cuxqsuetewjyevnwtmxsdv9tru53a2nyzvk4cy1leuxovw1qx1zpdxv3sklpcjfwvzd6ahfiq1babxz3segwewrqexjrtvb6yufcukvtvgztdzhybvvwwxp4tgfbmjbhcuryqlzfrxzprgg0vgdrr3ppefpeoddvvmxizznkquxbtgo2s1e2svjgmhi": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmikafbvv95cuxqsuetewjyevnwtmxsdv9tru53a2nyzvk4cy1leuxovw1qx1zpdxv3sklpcjfwvzd6ahfiq1babxz3segwewrqexjrtvb6yufcukvtvgztdzhybvvwwxp4tgfbmjbhcuryqlzfrxzprgg0vgdrr3ppefpeoddvvmxizznkquxbtgo2s1e2svjgmhi",
+      "content_hash": "f675e3ed9f68a37fe9f23623bf005d1a9cbdd3d232ba75802939ea09d1e08ca0",
+      "story_key": "55d843945c2f8331654d03647af53b77f8d7fa5b8853c1a8ed855dc6056880b0",
+      "status": "rejected",
+      "processed_at": "2027-01-02T16:58:07.690Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "regular",
+      "reason": "ai_skip: タイトルが意味不明で実質的内容を確認できない"
+    },
+    "url:https://news.google.com/rss/articles/cbmitkfvx3lxte1medbkbmpncc05z3zhmvbmc3zqbxfrsgxosnhfauxizho2zzl1lvzuymljznhfbutoznlawfeyz1hzyjvmc0gxctayng84dw": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmitkfvx3lxte1medbkbmpncc05z3zhmvbmc3zqbxfrsgxosnhfauxizho2zzl1lvzuymljznhfbutoznlawfeyz1hzyjvmc0gxctayng84dw",
+      "content_hash": "e00d4a8e0df9c003aadf53277240be58ece4fb59f959178ecb30aa2800aea4de",
+      "story_key": "511c38c150dd51b2139296b3e68b42d30a5275c25e49a553e8ac5ef3835a574f",
+      "status": "rejected",
+      "processed_at": "2027-01-02T16:58:07.690Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "regular",
+      "reason": "ai_skip: 具体的事実のない一般的な比較記事で内容が薄い"
+    },
+    "url:https://news.google.com/rss/articles/cbmiowfbvv95cuxoa1mydzluwwhlumfpugqtcjftynhmstvoamo3mljcue01ce0xzvuxu1jvuc1jwm1gz2lfyvnsm3prrgzjdw4tlxjrmm9hueotzwswlvvsdjvcnhdtnvoxq2pfztjteezkvgswrhzva3zvcmzob1jztvnkm2xoovjculjowjrfek5fdw5hzfjmte55mhpyq0zpbmnaemn1rm0xsuvf": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmiowfbvv95cuxoa1mydzluwwhlumfpugqtcjftynhmstvoamo3mljcue01ce0xzvuxu1jvuc1jwm1gz2lfyvnsm3prrgzjdw4tlxjrmm9hueotzwswlvvsdjvcnhdtnvoxq2pfztjteezkvgswrhzva3zvcmzob1jztvnkm2xoovjculjowjrfek5fdw5hzfjmte55mhpyq0zpbmnaemn1rm0xsuvf",
+      "content_hash": "76a86e13e8ff88e11a99b543f116cf9909e87b6b84a1c434a5b42156b429be5e",
+      "story_key": "91d08b403207b139192c81ea3b75f04e8b48a6033f5fb8a872b21ff3a2d5722a",
+      "status": "rejected",
+      "processed_at": "2027-01-02T16:58:07.690Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "regular",
+      "reason": "ai_skip: AIと無関係な航空機事故の記事"
+    },
+    "url:https://news.google.com/rss/articles/cbmiw0fvx3lxte5zalntr0dlqi1tbzhfwvbaymhecg9um0o3u0tzqxiysunxt25yqm1ybg5vzefplvnnvfjtd2fzreo0luxnz3rmnnlxazhrmtjpdvv4z3q0nmduem8": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmiw0fvx3lxte5zalntr0dlqi1tbzhfwvbaymhecg9um0o3u0tzqxiysunxt25yqm1ybg5vzefplvnnvfjtd2fzreo0luxnz3rmnnlxazhrmtjpdvv4z3q0nmduem8",
+      "content_hash": "a3af00ae2fa90cbdba0cf36f64eef20d99092fea2fbc1290f03cc3c8e7bdd9ca",
+      "story_key": "73b29021f002d346bb541cc9516d6531fd48f793fb745badf6ba94c79e4dd67b",
+      "status": "rejected",
+      "processed_at": "2027-01-02T16:58:07.690Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "regular",
+      "reason": "ai_skip: 具体的事実のない宣伝的なマーケティング記事"
+    },
+    "url:https://news.google.com/rss/articles/cbmizefvx3lxte5mu0pbcervmjvvu29deflpnelzqnbfbgjoutjwqvdyeffgnddmrmnnukn0rhkwdgvxtgz4r1botffbc1pfnjbyci16meq0og9naxljrug4uwvawfjdqvzgwdaywnm": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmizefvx3lxte5mu0pbcervmjvvu29deflpnelzqnbfbgjoutjwqvdyeffgnddmrmnnukn0rhkwdgvxtgz4r1botffbc1pfnjbyci16meq0og9naxljrug4uwvawfjdqvzgwdaywnm",
+      "content_hash": "191a374de589b414ef7d9ab1b67c2ffb374bac302254a6173f15c5cd351bf9a0",
+      "story_key": "6ac21236e88b1d4939dc56ef1ab18bfea8d8dfa2222a301b6badcd08e19449e6",
+      "status": "retry",
+      "processed_at": "2027-01-02T16:58:07.690Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "regular",
+      "reason": "missing_or_incomplete_ai_output"
+    },
+    "url:https://news.google.com/rss/articles/cbmiowfbvv95cuxnbvjmykjzu041txdtadn4dgyzrkhqznvoeldyqnmzemfrx3brzldmsnvkyjr5ov9qbw5wltdzavdqvmnxdhvmmg9zzhbzzxdhcwxhdjvjvknleel6d3boelfkcuziytu1uhe1ltd6y2hmvw4zegthswh1ngrhevhscxrjrgyxnuxmsdbrbg1ftdjla1dmtkpzn3dgute4wkzfm093": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmiowfbvv95cuxnbvjmykjzu041txdtadn4dgyzrkhqznvoeldyqnmzemfrx3brzldmsnvkyjr5ov9qbw5wltdzavdqvmnxdhvmmg9zzhbzzxdhcwxhdjvjvknleel6d3boelfkcuziytu1uhe1ltd6y2hmvw4zegthswh1ngrhevhscxrjrgyxnuxmsdbrbg1ftdjla1dmtkpzn3dgute4wkzfm093",
+      "content_hash": "f696d4ed4d846cb21c5410b22069b71699fcb94b9ed3b809659a88c460456bf1",
+      "story_key": "b7b5db085bf86d93b94828bc97e1f27f5df7781fbb890a23e0384c774e2da3ab",
+      "status": "retry",
+      "processed_at": "2027-01-02T16:58:07.690Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "regular",
+      "reason": "missing_or_incomplete_ai_output"
+    },
+    "url:https://news.google.com/rss/articles/cbmigafbvv95cuxqbwlybvden1ezyku5rzhzvvctqm5ht2r0emqxazrrzhb1d2lqcve1rgromzvmvjhqt09wvkfkrfdazuzwc3h3uddodvdkrgp6u1rimkdayun4buxscmpnuhbpnm1rd1g5em9elulsofpackxsqwfqndrgsg9cszlboa": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmigafbvv95cuxqbwlybvden1ezyku5rzhzvvctqm5ht2r0emqxazrrzhb1d2lqcve1rgromzvmvjhqt09wvkfkrfdazuzwc3h3uddodvdkrgp6u1rimkdayun4buxscmpnuhbpnm1rd1g5em9elulsofpackxsqwfqndrgsg9cszlboa",
+      "content_hash": "502168b22ec2a60b6caea47812422486215fc2d31797c5d117a9566e7c1c8a9e",
+      "story_key": "b83a17461ecc9027f4986febb8611eb8c5e5f8577b6314b88c3ed72df94470d5",
+      "status": "rejected",
+      "processed_at": "2027-01-02T16:58:13.052Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "regular",
+      "reason": "ai_skip: 抜粋がタイトル繰り返しのみで具体的事実が確認できない"
+    },
+    "url:https://news.google.com/rss/articles/cbmiu0fvx3lxte9tbelwahi2sfjyumq0uvpemnpju3rvclblwegybthdme9vwtbnel9fmdvyrlpiumv4ynnentzfzmrjajf4ova1wwhtskx2yxpculn3": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmiu0fvx3lxte9tbelwahi2sfjyumq0uvpemnpju3rvclblwegybthdme9vwtbnel9fmdvyrlpiumv4ynnentzfzmrjajf4ova1wwhtskx2yxpculn3",
+      "content_hash": "d7312906064ab429901b38e8b3b5f744d816988a42dbc31c753e8ffdebd8f34c",
+      "story_key": "8d6dd5e5ee6eac8b691699ff4e87a3d18c393a55416148e83336965b1e0faf72",
+      "status": "rejected",
+      "processed_at": "2027-01-02T16:58:13.052Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "regular",
+      "reason": "ai_skip: 抜粋がタイトル繰り返しのみで具体的事実が確認できない"
+    },
+    "url:https://news.google.com/rss/articles/cbmixkfvx3lxtfbhc0tbnkdubmqwx3lqm1vievj1s3uyntexsjlrn21ydu50tnfybjjaa3fncdnqzhjbbzu2bmqwsexob08td1riwmvja3hxbgf6x0rqt1dmul9abmsyd2c": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmixkfvx3lxtfbhc0tbnkdubmqwx3lqm1vievj1s3uyntexsjlrn21ydu50tnfybjjaa3fncdnqzhjbbzu2bmqwsexob08td1riwmvja3hxbgf6x0rqt1dmul9abmsyd2c",
+      "content_hash": "a0ae4a0cc87092ec88a6359d162345b20ed92c15e579999cb591bc389f469430",
+      "story_key": "fcaf8d5edb96b13b0e816cb39bfda2a7f45d1e6450ca221241480e8354ce6e32",
+      "status": "rejected",
+      "processed_at": "2027-01-02T16:58:13.052Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "regular",
+      "reason": "ai_skip: 抜粋がタイトルのみで具体的な比較事実が確認できない"
+    },
+    "url:https://news.google.com/rss/articles/cbmitkfvx3lxte9tnjhxlwstbenfdm9mtge3ngvnawl6b0xwzws1bjjra0t3a0tir3nknmpvzzb3smrzmtdynec1skxrlvfjdnkzluiyal9fqq": {
+      "canonical_url": "https://news.google.com/rss/articles/cbmitkfvx3lxte9tnjhxlwstbenfdm9mtge3ngvnawl6b0xwzws1bjjra0t3a0tir3nknmpvzzb3smrzmtdynec1skxrlvfjdnkzluiyal9fqq",
+      "content_hash": "5b34f0ac9bcaeb50fd0f8ca9d8eff2b78565b6f18d3d0eb86d556a4ea937ac0f",
+      "story_key": "afda55ecf05746842f267c1e2558f6397fcb046a70e3b2ea9a9b89593ddd2448",
+      "status": "rejected",
+      "processed_at": "2027-01-02T16:58:13.052Z",
+      "model": "claude-sonnet-5",
+      "prompt_version": "ai-radar-2026-08-30-v13-core-depth",
+      "lane": "regular",
+      "reason": "ai_skip: 抜粋がタイトルのみで料金の具体的事実が確認できない"
     }
   },
-  "updated_at": "2027-01-02T11:31:22.329Z"
+  "updated_at": "2027-01-02T16:58:13.052Z"
 }
